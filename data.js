@@ -1,6 +1,12 @@
 /* Gezgin – metinler ve şehir rehberleri */
 window.I18N={
-tr:{navExplore:'Keşfet',navGuides:'Rehberler',navList:'Listem',
+tr:{
+ routeBtn:'Bana rota yap',routeT:'Senin için yürüyüş rotası',routeSum:(n,km,t)=>`${n} durak · ${km} · yaklaşık ${t}`,routeAddAll:'Hepsini listeme ekle',routeOpen:'Google Haritalar’da aç',routeClear:'Rotayı kaldır',
+ routeNone:'Rota için bu alanda yeterli yer yok. Alanı büyütmeyi dene.',routeHint:'Yürüme mesafesindeki en ilgi çekici yerler, en kısa sırayla.',hrs:(h,m)=>h?`${h} sa ${m} dk`:`${m} dk`,
+ sort:'Sırala',sortDist:'En yakın',sortTop:'Öne çıkanlar',searchArea:'Bu alanda ara',share:'Paylaş',shared:'Link kopyalandı',
+ visitedOn:'✓ Gezdim',visitedOff:'Gezdim olarak işaretle',nearby:'Yakındakiler',progress:(a,b)=>`${a}/${b} gezildi`,visitedCount:n=>`Şimdiye kadar ${n} yer gezdin`,
+ photos:'Fotoğraflar',guideFilter:'Şehir ara…',allAdded:'Rotadaki yerler listene eklendi',noSuggest:'Öneri yok',
+ navExplore:'Keşfet',navGuides:'Rehberler',navList:'Listem',
  heroTitle:'Nerede olursan ol, tarih yanı başında.',
  heroLead:'Bulunduğun ya da gideceğin yerdeki tarihi yapıları, müzeleri ve o tarihteki konserleri haritada, sana uzaklıklarıyla gör. Dokun, kısa hikâyesini oku, listene ekle.',
  searchPh:'Şehir, semt ya da yer ara (ör. Safranbolu)',search:'Ara',useLoc:'Konumumu kullan',seeGuides:'Şehir rehberleri',
@@ -34,7 +40,13 @@ tr:{navExplore:'Keşfet',navGuides:'Rehberler',navList:'Listem',
  privacy:'Konumun yalnızca arama için kullanılır, hiçbir yere kaydedilmez. Listen sadece bu cihazda durur.',save:'Kaydet',
  mosque:'Cami',church:'Kilise',synagogue:'Sinagog',worship:'Tarihi ibadethane',histPlace:'Tarihi yer',museumK:'Müze',concert:'Konser',
  routeLimit:'Google Haritalar en fazla 10 durak alır; ilk 10 yer kullanıldı.'},
-en:{navExplore:'Explore',navGuides:'Guides',navList:'My list',
+en:{
+ routeBtn:'Plan me a route',routeT:'Your walking route',routeSum:(n,km,t)=>`${n} stops · ${km} · about ${t}`,routeAddAll:'Add all to my list',routeOpen:'Open in Google Maps',routeClear:'Clear route',
+ routeNone:'Not enough places here for a route. Try a larger area.',routeHint:'The most interesting places within walking distance, in the shortest order.',hrs:(h,m)=>h?`${h} h ${m} min`:`${m} min`,
+ sort:'Sort',sortDist:'Nearest',sortTop:'Highlights',searchArea:'Search this area',share:'Share',shared:'Link copied',
+ visitedOn:'✓ Visited',visitedOff:'Mark as visited',nearby:'Nearby',progress:(a,b)=>`${a}/${b} visited`,visitedCount:n=>`You’ve visited ${n} places so far`,
+ photos:'Photos',guideFilter:'Find a city…',allAdded:'Route stops added to your list',noSuggest:'No suggestions',
+ navExplore:'Explore',navGuides:'Guides',navList:'My list',
  heroTitle:'Wherever you are, history is right next to you.',
  heroLead:'See historic sites, museums and that day’s concerts around you or wherever you’re heading, on a map with distances. Tap to read the short story, save it to your list.',
  searchPh:'Search a city, district or place (e.g. Safranbolu)',search:'Search',useLoc:'Use my location',seeGuides:'City guides',
@@ -128,4 +140,74 @@ window.GUIDES=[
  ['Hıdırlık Tepesi','Hıdırlık Hill','hist',41.2410,32.6950,'Eski şehri tepeden gören seyir noktası; Hasan Paşa türbesi de burada.','Viewpoint over the old town, home to the tomb of Hasan Paşa.'],
  ['Safranbolu Kent Tarihi Müzesi','Safranbolu City History Museum','museum',41.2460,32.6890,'Eski hükümet konağında; kentin tarihini ve zanaatlarını anlatır.','In the old government house; tells the town’s history and crafts.'],
  ['İncekaya Su Kemeri','İncekaya Aqueduct','hist',41.2700,32.6800,'Tokatlı Kanyonu üzerindeki su kemeri; 18. yüzyılda onarıldı.','Aqueduct over Tokatlı Canyon, restored in the 18th century.']]}
+,{id:'bursa',n:['Bursa','Bursa'],r:['İlk Osmanlı başkenti','First Ottoman capital'],c:[40.1830,29.0660],col:'#3f6b3a',p:[
+ ['Bursa Ulu Camii','Grand Mosque of Bursa','hist',40.1840,29.0617,'1399’da tamamlanan, 20 kubbeli dev cami; içindeki şadırvanıyla ünlü.','Completed in 1399; a vast mosque with 20 domes and an indoor fountain.'],
+ ['Yeşil Camii','Green Mosque','hist',40.1822,29.0755,'Çelebi Mehmed döneminde yapılan, yeşil-mavi çinileriyle erken Osmanlı şaheseri.','Built under Mehmed I; an early Ottoman masterpiece of green-blue tiles.'],
+ ['Yeşil Türbe','Green Tomb','hist',40.1817,29.0738,'Çelebi Mehmed’in turkuaz çinilerle kaplı türbesi.','The turquoise-tiled tomb of Sultan Mehmed I.'],
+ ['Koza Han','Koza Han','hist',40.1836,29.0632,'15. yüzyıl sonunda yapılan han; asırlardır ipek ticaretinin merkezi.','Late-15th-century inn that has been the centre of the silk trade for centuries.'],
+ ['Osman Gazi Türbesi','Tomb of Osman I','hist',40.1880,29.0560,'Osmanlı Devleti’nin kurucusu Osman Gazi’nin türbesi, Tophane’de.','Tomb of Osman I, founder of the Ottoman state, at Tophane.'],
+ ['Cumalıkızık','Cumalıkızık','hist',40.1745,29.1735,'Osmanlı dönemi evleriyle korunmuş köy; UNESCO listesinde.','A village of preserved Ottoman-era houses; UNESCO-listed.']]},
+{id:'konya',n:['Konya','Konya'],r:['Selçuklu başkenti','Seljuk capital'],c:[37.8720,32.4950],col:'#2b5d6e',p:[
+ ['Mevlana Müzesi','Mevlana Museum','museum',37.8705,32.5048,'Mevlana Celaleddin Rumi’nin türbesi ve dergâhı; yeşil kubbesiyle şehrin simgesi.','Tomb and lodge of Rumi; its green dome is the city’s symbol.'],
+ ['Alaeddin Camii','Alaeddin Mosque','hist',37.8740,32.4930,'Alaeddin Tepesi’ndeki Anadolu Selçuklu dönemi camisi.','Anatolian Seljuk-era mosque on Alaeddin Hill.'],
+ ['Karatay Medresesi','Karatay Madrasa','museum',37.8756,32.4953,'13. yüzyıl Selçuklu medresesi; bugün çini eserleri müzesi.','13th-century Seljuk madrasa, now a museum of tiles.'],
+ ['İnce Minareli Medrese','İnce Minareli Madrasa','museum',37.8728,32.4906,'Taş işçiliğiyle ünlü taç kapısı olan Selçuklu medresesi; taş ve ahşap eserler müzesi.','Seljuk madrasa famed for its carved stone portal; now a stone and wood museum.'],
+ ['Çatalhöyük','Çatalhöyük','hist',37.6666,32.8282,'Dünyanın bilinen en eski yerleşimlerinden Neolitik köy; UNESCO Dünya Mirası.','One of the world’s oldest known Neolithic settlements; UNESCO World Heritage.'],
+ ['Sille','Sille','hist',37.9970,32.4300,'Taş evleri ve Aya Elenia Kilisesi’yle tarihi köy.','Historic village of stone houses and the Church of St Helena.']]},
+{id:'trabzon',n:['Trabzon','Trabzon'],r:['Karadeniz','Black Sea'],c:[41.0040,39.7200],col:'#2f5f4f',p:[
+ ['Sümela Manastırı','Sümela Monastery','hist',40.6900,39.6584,'Altındere Vadisi’nde sarp kayalığa kurulmuş, freskli Rum Ortodoks manastırı.','Greek Orthodox monastery with frescoes, set into a cliff in the Altındere Valley.'],
+ ['Trabzon Ayasofya Camii','Hagia Sophia of Trabzon','hist',41.0050,39.6957,'13. yüzyıl Trabzon İmparatorluğu dönemi yapısı; zengin freskleriyle ünlü.','13th-century building of the Empire of Trebizond, famed for its frescoes.'],
+ ['Atatürk Köşkü','Atatürk Pavilion','museum',40.9927,39.6826,'Bahçeler içinde 20. yüzyıl başı köşk; Atatürk burada kaldı, bugün müze.','Early-20th-century villa in gardens where Atatürk stayed; now a museum.'],
+ ['Gülbahar Hatun Camii','Gülbahar Hatun Mosque','hist',41.0047,39.7163,'Yavuz Sultan Selim’in annesi Gülbahar Hatun adına yapılan cami ve türbe.','Mosque and tomb built in honour of Gülbahar Hatun, mother of Selim I.'],
+ ['Trabzon Müzesi','Trabzon Museum','museum',41.0038,39.7224,'Kostaki Konağı’nda; bölgenin arkeolojik ve etnografik eserleri.','In the Kostaki Mansion; archaeological and ethnographic finds from the region.']]},
+{id:'antalya',n:['Antalya','Antalya'],r:['Kaleiçi ve antik kentler','Old town & ancient cities'],c:[36.8850,30.7050],col:'#1f6f8b',p:[
+ ['Kaleiçi','Kaleiçi','hist',36.8841,30.7056,'Dar sokakları ve eski evleriyle Antalya’nın tarihi limanı ve surlar içi.','Antalya’s historic harbour and walled old town of narrow lanes.'],
+ ['Hadrian Kapısı','Hadrian’s Gate','hist',36.8853,30.7085,'İmparator Hadrianus’un ziyareti için 2. yüzyılda yapılan üç kemerli kapı.','Triple-arched gate built in the 2nd century for Emperor Hadrian’s visit.'],
+ ['Yivli Minare','Yivli Minaret','hist',36.8869,30.7046,'Selçuklu dönemine ait, yivli gövdesiyle şehrin simgesi minare.','Seljuk-era fluted minaret, a symbol of the city.'],
+ ['Antalya Müzesi','Antalya Museum','museum',36.8853,30.6806,'Perge heykelleriyle ünlü, Türkiye’nin en büyük müzelerinden biri.','One of Turkey’s largest museums, famed for its statues from Perge.'],
+ ['Aspendos Antik Tiyatrosu','Aspendos Theatre','hist',36.9389,31.1722,'2. yüzyıl Roma tiyatrosu; dünyanın en iyi korunmuş antik tiyatrolarından.','2nd-century Roman theatre, among the best preserved in the world.'],
+ ['Perge Antik Kenti','Perge','hist',36.9614,30.8540,'Sütunlu caddesi ve stadyumuyla büyük Pamfilya kenti.','Major Pamphylian city with a colonnaded street and stadium.']]},
+{id:'edirne',n:['Edirne','Edirne'],r:['Osmanlı başkenti','Ottoman capital'],c:[41.6770,26.5560],col:'#6b2d3a',p:[
+ ['Selimiye Camii','Selimiye Mosque','hist',41.6779,26.5595,'Mimar Sinan’ın “ustalık eserim” dediği cami; UNESCO Dünya Mirası.','The mosque Mimar Sinan called his masterpiece; UNESCO World Heritage.'],
+ ['Eski Cami','Old Mosque','hist',41.6768,26.5550,'15. yüzyıl başında tamamlanan, dev hat yazılarıyla ünlü cami.','Early-15th-century mosque famed for its giant calligraphy.'],
+ ['Üç Şerefeli Cami','Üç Şerefeli Mosque','hist',41.6788,26.5541,'15. yüzyıl ortasında yapıldı; üç şerefeli minaresiyle adını aldı.','Mid-15th-century mosque named for its minaret with three balconies.'],
+ ['Rüstem Paşa Kervansarayı','Rüstem Pasha Caravanserai','hist',41.6755,26.5545,'Mimar Sinan’ın yaptığı kervansaray; bugün otel olarak kullanılıyor.','Caravanserai by Mimar Sinan, now used as a hotel.'],
+ ['Sultan II. Bayezid Külliyesi Sağlık Müzesi','Bayezid II Complex Health Museum','museum',41.6880,26.5460,'Osmanlı darüşşifasında müzik ve su sesiyle tedavinin anlatıldığı müze.','A museum in an Ottoman hospital that shows treatment with music and water.'],
+ ['Meriç Köprüsü','Meriç Bridge','hist',41.6600,26.5500,'19. yüzyıl ortasında yapılan taş köprü; gün batımı manzarasıyla ünlü.','Mid-19th-century stone bridge, famous for its sunsets.']]},
+{id:'gaziantep',n:['Gaziantep','Gaziantep'],r:['Mozaikler ve çarşılar','Mosaics & bazaars'],c:[37.0660,37.3830],col:'#9a4a1c',p:[
+ ['Zeugma Mozaik Müzesi','Zeugma Mosaic Museum','museum',37.0766,37.3833,'Zeugma antik kentinden mozaikler; ünlü “Çingene Kızı” burada.','Mosaics from ancient Zeugma, including the famous “Gypsy Girl”.'],
+ ['Gaziantep Kalesi','Gaziantep Castle','hist',37.0660,37.3830,'Şehrin ortasındaki höyük üzerinde yükselen tarihi kale.','Historic castle rising on a mound in the city centre.'],
+ ['Zincirli Bedesten','Zincirli Bedesten','hist',37.0645,37.3817,'18. yüzyıl sonunda yapılan kapalı çarşı.','A covered market built in the late 18th century.'],
+ ['Tahmis Kahvesi','Tahmis Coffee House','hist',37.0640,37.3810,'17. yüzyıldan kalma tarihi kahvehane.','A historic coffee house dating from the 17th century.'],
+ ['Bakırcılar Çarşısı','Coppersmiths’ Bazaar','hist',37.0640,37.3820,'Bakır ustalarının hâlâ çalıştığı tarihi çarşı.','Historic bazaar where coppersmiths still work.'],
+ ['Zeugma Antik Kenti','Zeugma','hist',37.0570,37.8730,'Fırat kıyısında Roma dönemi kenti; villaları mozaikleriyle ünlü.','Roman-era city on the Euphrates, known for its mosaic-filled villas.']]},
+{id:'sanliurfa',n:['Şanlıurfa','Şanlıurfa'],r:['Göbeklitepe ve Harran','Göbeklitepe & Harran'],c:[37.1490,38.7860],col:'#8c5a2b',p:[
+ ['Göbeklitepe','Göbekli Tepe','hist',37.2232,38.9224,'Yaklaşık 12.000 yıllık dikilitaşlı tapınak alanı; UNESCO Dünya Mirası.','A sanctuary of carved pillars about 12,000 years old; UNESCO World Heritage.'],
+ ['Balıklıgöl','Balıklıgöl','hist',37.1490,38.7860,'Hz. İbrahim’le ilişkilendirilen kutsal balıklı havuz ve çevresindeki camiler.','Sacred fish pool linked to Abraham, ringed by mosques.'],
+ ['Şanlıurfa Kalesi','Şanlıurfa Castle','hist',37.1460,38.7880,'Balıklıgöl’e bakan tepedeki kale; iki büyük sütunuyla tanınır.','Hilltop castle above Balıklıgöl, known for its two tall columns.'],
+ ['Şanlıurfa Arkeoloji Müzesi','Şanlıurfa Archaeology Museum','museum',37.1580,38.7810,'Göbeklitepe buluntuları ve Urfa Adamı heykeliyle büyük müze.','Large museum with Göbekli Tepe finds and the Urfa Man statue.'],
+ ['Harran','Harran','hist',36.8640,39.0310,'Konik kubbeli evleri ve antik üniversite kalıntılarıyla tarihi kent.','Historic town of beehive houses and ruins of an ancient university.']]},
+{id:'canakkale',n:['Çanakkale','Çanakkale'],r:['Troya ve Gelibolu','Troy & Gallipoli'],c:[40.1460,26.4060],col:'#2d4a6e',p:[
+ ['Troya Antik Kenti','Troy','hist',39.9575,26.2390,'Binlerce yıllık katmanlarıyla efsanevi Troya; UNESCO Dünya Mirası.','Legendary Troy with millennia of layers; UNESCO World Heritage.'],
+ ['Troya Müzesi','Troy Museum','museum',39.9550,26.2490,'Troya ve çevresinden buluntuların sergilendiği modern müze.','Modern museum displaying finds from Troy and its region.'],
+ ['Çanakkale Şehitler Abidesi','Çanakkale Martyrs’ Memorial','hist',40.0480,26.2190,'Gelibolu Yarımadası’nda 1915 Çanakkale Savaşı şehitleri anıtı.','Memorial on the Gallipoli Peninsula to those who fell in 1915.'],
+ ['Çimenlik Kalesi','Çimenlik Castle','hist',40.1460,26.4020,'Fatih Sultan Mehmed döneminde boğazı korumak için yapılan kale.','Castle built under Mehmed II to guard the strait.'],
+ ['Kilitbahir Kalesi','Kilitbahir Castle','hist',40.1490,26.3830,'Boğazın Avrupa yakasında, yonca biçimli iç kalesiyle Osmanlı kalesi.','Ottoman fortress on the European shore with a clover-shaped keep.'],
+ ['Assos','Assos','hist',39.4890,26.3370,'Athena Tapınağı ile denize bakan antik kent.','Ancient city overlooking the sea, crowned by the Temple of Athena.']]},
+{id:'pamukkale',n:['Pamukkale','Pamukkale'],r:['Denizli · Hierapolis','Denizli · Hierapolis'],c:[37.9240,29.1250],col:'#4a7aa0',p:[
+ ['Hierapolis','Hierapolis','hist',37.9255,29.1260,'Travertenlerin üstündeki antik şifa kenti; Pamukkale ile birlikte UNESCO listesinde.','Ancient spa city above the travertines; UNESCO-listed with Pamukkale.'],
+ ['Hierapolis Tiyatrosu','Theatre of Hierapolis','hist',37.9283,29.1290,'Kabartmalarıyla ünlü, iyi korunmuş Roma tiyatrosu.','Well-preserved Roman theatre famous for its reliefs.'],
+ ['Antik Havuz','Antique Pool','hist',37.9246,29.1257,'Devrik antik sütunların arasında yüzülebilen termal havuz.','A thermal pool where you swim among fallen ancient columns.'],
+ ['Hierapolis Arkeoloji Müzesi','Hierapolis Archaeology Museum','museum',37.9230,29.1250,'Antik Roma hamamında; Hierapolis heykel ve lahitleri.','In a Roman bath; statues and sarcophagi from Hierapolis.'],
+ ['Laodikeia','Laodicea','hist',37.8350,29.1070,'Sütunlu caddeleri ve tiyatrolarıyla büyük antik kent.','Large ancient city with colonnaded streets and theatres.']]},
+{id:'van',n:['Van','Van'],r:['Urartu ve Van Gölü','Urartu & Lake Van'],c:[38.5030,43.3800],col:'#2a5f86',p:[
+ ['Akdamar Kilisesi','Akdamar Church','hist',38.3410,43.0340,'Van Gölü’ndeki adada, taş kabartmalarıyla ünlü 10. yüzyıl kilisesi.','10th-century church on an island in Lake Van, famed for its stone reliefs.'],
+ ['Van Kalesi','Van Fortress','hist',38.5030,43.3420,'Urartu başkenti Tuşpa’nın kalesi; göl manzaralı kayalık.','Fortress of the Urartian capital Tushpa on a rock above the lake.'],
+ ['Hoşap Kalesi','Hoşap Castle','hist',38.3200,43.8070,'Kayalık üzerinde 17. yüzyıl Kürt beyliği kalesi.','17th-century castle of a Kurdish lordship on a rocky crag.'],
+ ['Van Müzesi','Van Museum','museum',38.4950,43.3800,'Urartu eserleri ağırlıklı arkeoloji müzesi.','Archaeology museum focused on Urartian finds.']]},
+{id:'bodrum',n:['Bodrum','Bodrum'],r:['Muğla','Muğla'],c:[37.0350,27.4290],col:'#1d5f7a',p:[
+ ['Bodrum Kalesi','Bodrum Castle','museum',37.0320,27.4290,'Saint Jean Şövalyeleri’nin kalesi; içinde Sualtı Arkeoloji Müzesi var.','Castle of the Knights of St John, home to the Museum of Underwater Archaeology.'],
+ ['Halikarnas Mozolesi','Mausoleum at Halicarnassus','hist',37.0380,27.4240,'Antik Dünyanın Yedi Harikası’ndan biri olan anıt mezarın kalıntıları.','Remains of the tomb that was one of the Seven Wonders of the Ancient World.'],
+ ['Bodrum Antik Tiyatrosu','Bodrum Ancient Theatre','hist',37.0420,27.4220,'Şehre ve kaleye bakan antik tiyatro.','Ancient theatre overlooking the town and castle.'],
+ ['Myndos Kapısı','Myndos Gate','hist',37.0400,27.4160,'Antik Halikarnas surlarının batı kapısı.','The western gate of ancient Halicarnassus’s walls.']]}
 ];
