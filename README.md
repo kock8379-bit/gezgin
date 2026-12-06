@@ -10,4 +10,10 @@ Bulunduğun ya da gideceğin yerdeki tarihi yerleri, müzeleri ve konserleri har
 - Gezi listesi ve Google Haritalar rotası
 - Türkçe / English
 
-Veriler: OpenStreetMap, Vikipedi, Ticketmaster (isteğe bağlı).
+Veriler: OpenStreetMap, Vikipedi, Ticketmaster.
+
+## Konser listesi
+
+Konserler `events.json` dosyasından gelir. Bu dosyayı GitHub Actions (`.github/workflows/concerts.yml`) her gün Ticketmaster'dan yeniler; ziyaretçilerin anahtar girmesi gerekmez.
+
+Kurulum: developer.ticketmaster.com'dan ücretsiz bir anahtar al, depoda **Settings → Secrets and variables → Actions → New repository secret** ile `TM_KEY` adıyla kaydet, sonra **Actions → Konser listesini güncelle → Run workflow** ile ilk listeyi oluştur.

@@ -109,8 +109,16 @@ async function fromWiki(R,lang){
   return Object.values(d.query?.pages||{}).filter(p=>p.coordinates).map(p=>{const cat=wikiCat((p.description||'')+' '+p.title);if(!cat)return null;
     return{id:'w'+lang+p.pageid,cat,kind:p.description||'',kindKey:p.description?null:(cat==='museum'?'museumK':'histPlace'),name:p.title,lat:p.coordinates[0].lat,lon:p.coordinates[0].lon,thumb:p.thumbnail?.source,wiki:lang+':'+p.title}}).filter(Boolean);
 }
+let EVJ=null;   // günlük konser listesi (events.json), GitHub Actions her gün yeniler
+async function fromList(R){
+  EVJ=EVJ||getJSON('./events.json',{cache:'no-cache'}).catch(e=>{EVJ=null;throw e});
+  const d=await EVJ;if(!d.updated)return null;
+  const day=$('#date').value||today();
+  return (d.events||[]).filter(e=>e.ld===day&&dist(S.center.lat,S.center.lon,e.lat,e.lon)<=R*1.05).map(e=>({id:'t'+e.id,cat:'event',kind:e.g,kindKey:e.g?null:'concert',
+    name:e.n,lat:e.lat,lon:e.lon,thumb:e.img,url:e.u,date:e.d,venue:e.v,info:''}));
+}
 async function fromTM(R){
-  const key=store.get('tmKey','');if(!key)return null;
+  const key=store.get('tmKey','');if(!key)return fromList(R);
   const day=$('#date').value||today();
   const d=await getJSON(`https://app.ticketmaster.com/discovery/v2/events.json?apikey=${encodeURIComponent(key)}&latlong=${S.center.lat},${S.center.lon}&radius=${Math.max(5,Math.ceil(R/1000))}&unit=km&classificationName=music&startDateTime=${day}T00:00:00Z&endDateTime=${day}T23:59:59Z&size=100&sort=date,asc&locale=*`);
   return (d._embedded?.events||[]).map(e=>{const v=e._embedded?.venues?.[0]||{};const lat=+v.location?.latitude,lon=+v.location?.longitude;if(!lat)return null;
