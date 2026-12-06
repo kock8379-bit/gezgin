@@ -11,3 +11,15 @@ Bulunduğun ya da gideceğin yerdeki tarihi yerleri, müzeleri ve konserleri har
 - Türkçe / English
 
 Veriler: OpenStreetMap, Vikipedi, Ticketmaster (isteğe bağlı).
+
+## Testler
+
+Sayfanın açıldığını ve aramanın çalıştığını kontrol eden tarayıcı testleri `tests/` klasöründedir. Dış servisler (Nominatim, Overpass, Vikipedi) sahte yanıtlarla değiştirilir, bu yüzden internet bağlantısına bağlı değildir. Her push ve pull request'te GitHub Actions'ta otomatik çalışır.
+
+Yerelde çalıştırmak için (Node.js ve Python 3 gerekir):
+
+```
+npm ci
+npx playwright install chromium
+npm test
+```
