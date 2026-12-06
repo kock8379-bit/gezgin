@@ -29,6 +29,17 @@ let VIS=new Set();try{VIS=new Set(JSON.parse(store.get('gz-visited','[]'))||[])}
 const saveFavs=()=>{store.set('gz-favs',JSON.stringify(FAVS));$('#favCount').textContent=FAVS.length};
 const saveVis=()=>store.set('gz-visited',JSON.stringify([...VIS]));
 const isFav=id=>FAVS.some(f=>f.id===id);
+/* son bakılan bölgeler: internet yokken gösterebilmek için bu cihazda saklanır */
+let AREAS=[];try{AREAS=JSON.parse(store.get('gz-areas','[]'))||[]}catch{AREAS=[]}
+const slimArea=i=>{const o={id:i.id,cat:i.cat,name:i.name,lat:i.lat,lon:i.lon,kind:i.kind,kindKey:i.kindKey,thumb:i.thumb,wiki:i.wiki,wd:i.wd,url:i.url,date:i.date,venue:i.venue};
+  if(i.tags){o.tags={};for(const k of['website','contact:website','opening_hours','heritage','fee','charge','wheelchair','start_date','construction_date','historic:civilization','historic:period','architect','description','addr:street','addr:housenumber','addr:district','addr:suburb','phone','contact:phone'])if(i.tags[k])o.tags[k]=i.tags[k]}
+  return o};
+function saveArea(R){const a={lat:S.center.lat,lon:S.center.lon,place:S.place,R,lang:LANG,ts:Date.now(),items:S.items.filter(i=>i.cat!=='event').map(slimArea)};
+  AREAS=[a,...AREAS.filter(x=>dist(x.lat,x.lon,a.lat,a.lon)>300)].slice(0,6);
+  while(AREAS.length){try{localStorage.setItem('gz-areas',JSON.stringify(AREAS));break}catch{AREAS.pop()}}}
+const savedArea=()=>AREAS.filter(a=>dist(a.lat,a.lon,S.center.lat,S.center.lon)<Math.max(1500,a.R/2)).sort((a,b)=>(a.lang===LANG?0:1)-(b.lang===LANG?0:1))[0];
+const fmtTs=ts=>new Date(ts).toLocaleString(LANG==='tr'?'tr-TR':'en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+const recentHTML=()=>AREAS.length?`<p>${esc(t('recentAreas'))}</p><div class="links">${AREAS.map((a,k)=>`<button class="btn sec" data-area="${k}">${esc(a.place)}</button>`).join('')}</div>`:'';
 
 /* ---------- harita ---------- */
 const map=L.map('map').setView([39,35],5);
@@ -99,7 +110,9 @@ async function search(q){
   status(`<div class="spin"></div><p>“${esc(q)}” ${esc(t('searching'))}</p>`);
   try{const r=await getJSON(`https://nominatim.openstreetmap.org/search?format=json&limit=1&addressdetails=1&accept-language=${LANG}&q=${encodeURIComponent(q)}`);
     if(!r.length)throw 0;S.center={lat:+r[0].lat,lon:+r[0].lon};S.place=placeName(r[0]);setURL(q);load()}
-  catch{status(`<h3>${esc(t('notFound'))}</h3><p>${esc(t('notFoundD'))}</p>`)}
+  catch{const a=AREAS.find(a=>norm(a.place).includes(norm(q)));if(a&&norm(q))return goTo(a.lat,a.lon,a.place);
+    if(!navigator.onLine)return status(`<h3>${esc(t('offline'))}</h3><p>${esc(t('offlineSearch'))}</p>${recentHTML()}`);
+    status(`<h3>${esc(t('notFound'))}</h3><p>${esc(t('notFoundD'))}</p>`)}
 }
 function goTo(lat,lon,place,q){S.started=true;S.center={lat,lon};S.place=place;hideSug();goExplore();setURL(q||place);load()}
 
@@ -174,6 +187,11 @@ async function load(note){
   areaCircle=L.circle([S.center.lat,S.center.lon],{radius:R,color:'#7a2e1d',weight:1.5,fillOpacity:.04,interactive:false}).addTo(map);
   map.invalidateSize();map.fitBounds(areaCircle.getBounds(),{padding:[10,10]});
   const res=await Promise.allSettled([fromOSM(R),fromWiki(R,LANG),fromTM(R)]);if(my!==loadId)return;
+  if(res[0].status==='rejected'){const a=savedArea();
+    if(a){$('#radius').value=a.R;S.items=a.items.map(x=>(x.dc=dist(S.center.lat,S.center.lon,x.lat,x.lon),x));S.items.forEach(i=>REG.set(i.id,i));S.hasTM=false;
+      areaCircle.setRadius(a.R);map.fitBounds(areaCircle.getBounds(),{padding:[10,10]});
+      S.note=t('offlineSaved',fmtTs(a.ts));status('');$('#routeBtn').hidden=S.items.length<2;renderChips();render();return}
+    if(!navigator.onLine&&res[1].status==='rejected'){status(`<h3>${esc(t('offline'))}</h3><p>${esc(t('offlineNone'))}</p>${recentHTML()}`);return}}
   let [osm,wiki,ev]=res.map(r=>r.status==='fulfilled'?r.value:[]);osm=osm||[];wiki=wiki||[];
   if(wiki.length<5){try{wiki=wiki.concat(await fromWiki(R,LANG==='tr'?'en':'tr'))}catch{}}
   if(my!==loadId)return;
@@ -187,6 +205,7 @@ async function load(note){
   if(S.items.filter(i=>i.cat!=='event').length<5&&nx&&res[0].status==='fulfilled'){$('#radius').value=nx;return load(t('widened',fmtD(R),fmtD(nx)))}
   S.note=[note,res[0].status==='rejected'?t('osmFail'):'',S.me&&!fromMe()?t('distFromYou'):''].filter(Boolean).join(' ');
   status(S.items.length?'':`<h3>${esc(t('empty'))}</h3><p>${esc(t('emptyD'))}</p>`);
+  if(res[0].status==='fulfilled'&&S.items.length)saveArea(R);
   $('#routeBtn').hidden=S.items.filter(i=>i.cat!=='event').length<2;
   renderChips();render();
 }
@@ -429,6 +448,7 @@ document.addEventListener('click',async e=>{
   const vs=T.closest('[data-vis]');if(vs)return toggleVis(vs.dataset.vis);
   const sh=T.closest('[data-share]');if(sh)return share(REG.get(sh.dataset.share));
   const op=T.closest('[data-open]');if(op)return openItem(op.dataset.open);
+  const ar=T.closest('[data-area]');if(ar){const a=AREAS[+ar.dataset.area];if(a)return goTo(a.lat,a.lon,a.place)}
   const mv=T.closest('[data-mv]');if(mv){const k=+mv.dataset.mv,j=k+(+mv.dataset.dir);[FAVS[k],FAVS[j]]=[FAVS[j],FAVS[k]];saveFavs();return renderFavs()}
   const rm=T.closest('[data-rm]');if(rm){FAVS=FAVS.filter(f=>f.id!==rm.dataset.rm);saveFavs();return refreshViews()}
   if(T.id==='routeClear')return clearRoute();
