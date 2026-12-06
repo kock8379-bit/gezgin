@@ -261,10 +261,20 @@ ul.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .ib{width:40px;height:40px;border-radius:20px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;font-size:16px}
 .ib:disabled{opacity:.3}
 .lacts{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.pr-only,#printHead{display:none}
+.shl li{padding:6px 0}
+@media print{
+  body{background:#fff!important}body>*:not(#listem){display:none!important}
+  #listem{padding:0}#listem .sec-h,#vcount,.fav .ops,.lacts,.note{display:none!important}
+  #printHead{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #000;padding-bottom:6px;margin-bottom:12px;font-size:14px}
+  .fav{break-inside:avoid;border-color:#bbb;background:#fff}.fav::before{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .pr-only{display:block;font-size:12px;color:#444;margin-top:2px}
+}
 footer{background:var(--night);color:var(--cream);padding:28px 0 calc(28px + env(safe-area-inset-bottom));font-size:14px}
 footer a{color:#f3c38f}
 </style>
 <section id="listem"><div class="wrap">
+  <div id="printHead"></div>
   <div class="sec-h"><div><h2 data-i="lTitle">Gezi listem</h2><p data-i="lSub">Beğendiğin yerler bu cihazda saklanır. Sırayı değiştir, rotayı Google Haritalar'da aç.</p></div></div>
   <p class="vcount" id="vcount"></p>
   <div id="favBox"></div>
@@ -272,6 +282,7 @@ footer a{color:#f3c38f}
 
 <footer><div class="wrap">
   <p><b>Gezgin</b> · <span data-i="credits">Veriler: OpenStreetMap katkıcıları, Vikipedi, Ticketmaster ve Open-Meteo (hava durumu). Açıklamalar Vikipedi özetlerinden alınır; ziyaret saatlerini gitmeden önce doğrulayın.</span></p>
+  <p class="cities"><span data-i="gTitle">Şehir rehberleri</span>: <!-- sehir-linkleri --><a href="istanbul/">İstanbul</a> · <a href="kapadokya/">Kapadokya</a> · <a href="efes/">İzmir &amp; Efes</a> · <a href="ankara/">Ankara</a> · <a href="mardin/">Mardin</a> · <a href="safranbolu/">Safranbolu</a> · <a href="bursa/">Bursa</a> · <a href="konya/">Konya</a> · <a href="trabzon/">Trabzon</a> · <a href="antalya/">Antalya</a> · <a href="edirne/">Edirne</a> · <a href="gaziantep/">Gaziantep</a> · <a href="sanliurfa/">Şanlıurfa</a> · <a href="canakkale/">Çanakkale</a> · <a href="pamukkale/">Pamukkale</a> · <a href="van/">Van</a> · <a href="bodrum/">Bodrum</a><!-- /sehir-linkleri --></p>
   <p><button class="btn sec" id="setBtn" type="button" data-i="settings">Ayarlar</button></p>
 </div></footer>
 
