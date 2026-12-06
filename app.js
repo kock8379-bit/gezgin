@@ -350,14 +350,15 @@ function renderGuides(){
   const f=norm($('#gfilter').value);
   $('#guides').innerHTML=GUIDES.map((g,k)=>({g,k})).filter(({g})=>!f||norm(g.n[0]).includes(f)||norm(g.n[1]).includes(f)||g.p.some(p=>norm(p[0]).includes(f))).map(({g,k})=>{
     const items=GP(g),v=items.filter(i=>VIS.has(i.id)).length;
-    return `<button class="gcard" data-guide="${g.id}" style="background:${g.col}">
+    const cov=window.Covers?.cardHTML(g.id,LANG)||'';
+    return `<button class="gcard${cov?' hasimg':''}" data-guide="${g.id}" style="background:${g.col}">${cov}
    <svg class="bgs" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><path d="${ART[k%3]}"/></svg>
    <span class="cnt">${esc(v?t('progress',v,items.length):t('places',items.length))}</span><h3>${esc(L2(g.n))}</h3><p>${esc(L2(g.r))}</p>
    ${v?`<span class="prog"><i style="width:${Math.round(v/items.length*100)}%"></i></span>`:''}</button>`}).join('');
 }
 function openGuide(id){
   const g=GUIDES.find(x=>x.id===id);if(!g)return;const items=GP(g),v=items.filter(i=>VIS.has(i.id)).length;
-  $('#sheetBody').innerHTML=`<div class="sb"><span class="tag" style="background:${g.col}">${esc(L2(g.r))}</span><h2>${esc(L2(g.n))}</h2>
+  $('#sheetBody').innerHTML=`${window.Covers?.heroHTML(g.id,LANG)||''}<div class="sb"><span class="tag" style="background:${g.col}">${esc(L2(g.r))}</span><h2>${esc(L2(g.n))}</h2>
    <div class="meta">${esc(t('progress',v,items.length))}</div>
    <div class="actions" style="margin:8px 0 4px"><button data-goguide="${g.id}">${esc(t('showMap'))}</button><button class="sec" data-close>${esc(t('close'))}</button></div>
    <ul class="gl">${items.map(rowHTML).join('')}</ul></div>`;
@@ -433,6 +434,7 @@ document.addEventListener('click',async e=>{
   if(T.id==='saveSet'){store.set('tmKey',$('#tm').value.trim());closeSheet();if(S.center)load()}
 });
 applyI18n();
+window.Covers?.load().then(()=>renderGuides());
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 const q0=new URLSearchParams(location.search).get('q');
 if(q0){$('#heroQ').value=q0;search(q0)}
