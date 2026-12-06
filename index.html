@@ -238,6 +238,11 @@ ul.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .gcard svg.bgs{position:absolute;right:-6px;top:8px;width:58%;height:70%;opacity:.25}
 .gfilter{width:100%;max-width:360px;min-height:44px;border-radius:22px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:0 16px;font-size:16px;margin-bottom:14px}
 .prog{position:relative;height:5px;border-radius:3px;background:rgba(255,255,255,.3);margin-top:10px;overflow:hidden}.prog i{position:absolute;inset:0 auto 0 0;background:#fff;border-radius:3px}
+.gcard .gimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.gcard.hasimg::after{content:'';position:absolute;inset:0;z-index:0;background:linear-gradient(to top,rgba(0,0,0,.78) 0%,rgba(0,0,0,.35) 55%,rgba(0,0,0,.15) 100%)}
+.gcard.hasimg>:not(.gimg){z-index:1}.gcard.hasimg svg.bgs{display:none}.gcard.hasimg{min-height:200px}
+.gcard .gcred{position:absolute;right:10px;bottom:6px;max-width:70%;font-size:10.5px;line-height:1.3;opacity:.85;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gcard.hasimg p{margin-bottom:12px}
 .gcard .cnt{position:absolute;top:12px;left:14px;font-size:13px;font-weight:700;background:rgba(0,0,0,.25);padding:2px 10px;border-radius:12px}
 </style>
 <section id="rehberler"><div class="wrap">
@@ -290,6 +295,8 @@ footer a{color:#f3c38f}
 .grab{width:44px;height:5px;border-radius:3px;background:var(--line);margin:10px auto}
 .hero-img{width:100%;max-height:260px;object-fit:cover;display:block}
 .sb{padding:14px 20px 0}
+.ghero{margin:4px 14px 0;position:relative}.ghero img{display:block;width:100%;aspect-ratio:16/9;max-height:280px;object-fit:cover;border-radius:16px;background:var(--line)}
+.ghero figcaption{font-size:12px;color:var(--mute);padding:6px 6px 0;line-height:1.4}.ghero figcaption a{color:inherit}
 .sb h2{font-size:27px;margin:6px 0 4px}
 .tag{display:inline-block;font-size:13px;font-weight:700;color:#fff;padding:3px 10px;border-radius:12px}
 .meta{color:var(--mute);font-size:14px;margin:6px 0 12px}
@@ -320,6 +327,7 @@ footer a{color:#f3c38f}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
 <script src="data.js"></script>
+<script src="covers.js"></script>
 <script src="hours.js"></script>
 <script src="app.js"></script>
 </body>
