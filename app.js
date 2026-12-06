@@ -29,6 +29,17 @@ let VIS=new Set();try{VIS=new Set(JSON.parse(store.get('gz-visited','[]'))||[])}
 const saveFavs=()=>{store.set('gz-favs',JSON.stringify(FAVS));$('#favCount').textContent=FAVS.length};
 const saveVis=()=>store.set('gz-visited',JSON.stringify([...VIS]));
 const isFav=id=>FAVS.some(f=>f.id===id);
+/* son bakılan bölgeler: internet yokken gösterebilmek için bu cihazda saklanır */
+let AREAS=[];try{AREAS=JSON.parse(store.get('gz-areas','[]'))||[]}catch{AREAS=[]}
+const slimArea=i=>{const o={id:i.id,cat:i.cat,name:i.name,lat:i.lat,lon:i.lon,kind:i.kind,kindKey:i.kindKey,thumb:i.thumb,wiki:i.wiki,wd:i.wd,url:i.url,date:i.date,venue:i.venue};
+  if(i.tags){o.tags={};for(const k of['website','contact:website','opening_hours','heritage','fee','charge','wheelchair','start_date','construction_date','historic:civilization','historic:period','architect','description','addr:street','addr:housenumber','addr:district','addr:suburb','phone','contact:phone'])if(i.tags[k])o.tags[k]=i.tags[k]}
+  return o};
+function saveArea(R){const a={lat:S.center.lat,lon:S.center.lon,place:S.place,R,lang:LANG,ts:Date.now(),items:S.items.filter(i=>i.cat!=='event').map(slimArea)};
+  AREAS=[a,...AREAS.filter(x=>dist(x.lat,x.lon,a.lat,a.lon)>300)].slice(0,6);
+  while(AREAS.length){try{localStorage.setItem('gz-areas',JSON.stringify(AREAS));break}catch{AREAS.pop()}}}
+const savedArea=()=>AREAS.filter(a=>dist(a.lat,a.lon,S.center.lat,S.center.lon)<Math.max(1500,a.R/2)).sort((a,b)=>(a.lang===LANG?0:1)-(b.lang===LANG?0:1))[0];
+const fmtTs=ts=>new Date(ts).toLocaleString(LANG==='tr'?'tr-TR':'en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+const recentHTML=()=>AREAS.length?`<p>${esc(t('recentAreas'))}</p><div class="links">${AREAS.map((a,k)=>`<button class="btn sec" data-area="${k}">${esc(a.place)}</button>`).join('')}</div>`:'';
 
 /* ---------- harita ---------- */
 const map=L.map('map').setView([39,35],5);
@@ -99,7 +110,9 @@ async function search(q){
   status(`<div class="spin"></div><p>“${esc(q)}” ${esc(t('searching'))}</p>`);
   try{const r=await getJSON(`https://nominatim.openstreetmap.org/search?format=json&limit=1&addressdetails=1&accept-language=${LANG}&q=${encodeURIComponent(q)}`);
     if(!r.length)throw 0;S.center={lat:+r[0].lat,lon:+r[0].lon};S.place=placeName(r[0]);setURL(q);load()}
-  catch{status(`<h3>${esc(t('notFound'))}</h3><p>${esc(t('notFoundD'))}</p>`)}
+  catch{const a=AREAS.find(a=>norm(a.place).includes(norm(q)));if(a&&norm(q))return goTo(a.lat,a.lon,a.place);
+    if(!navigator.onLine)return status(`<h3>${esc(t('offline'))}</h3><p>${esc(t('offlineSearch'))}</p>${recentHTML()}`);
+    status(`<h3>${esc(t('notFound'))}</h3><p>${esc(t('notFoundD'))}</p>`)}
 }
 function goTo(lat,lon,place,q){S.started=true;S.center={lat,lon};S.place=place;hideSug();goExplore();setURL(q||place);load()}
 
@@ -146,8 +159,16 @@ async function fromWiki(R,lang){
   return Object.values(d.query?.pages||{}).filter(p=>p.coordinates).map(p=>{const cat=wikiCat((p.description||'')+' '+p.title);if(!cat)return null;
     return{id:'w'+lang+p.pageid,cat,kind:p.description||'',kindKey:p.description?null:(cat==='museum'?'museumK':'histPlace'),name:p.title,lat:p.coordinates[0].lat,lon:p.coordinates[0].lon,thumb:p.thumbnail?.source,wiki:lang+':'+p.title}}).filter(Boolean);
 }
+let EVJ=null;   // günlük konser listesi (events.json), GitHub Actions her gün yeniler
+async function fromList(R){
+  EVJ=EVJ||getJSON('./events.json',{cache:'no-cache'}).catch(e=>{EVJ=null;throw e});
+  const d=await EVJ;if(!d.updated)return null;
+  const day=$('#date').value||today();
+  return (d.events||[]).filter(e=>e.ld===day&&dist(S.center.lat,S.center.lon,e.lat,e.lon)<=R*1.05).map(e=>({id:'t'+e.id,cat:'event',kind:e.g,kindKey:e.g?null:'concert',
+    name:e.n,lat:e.lat,lon:e.lon,thumb:e.img,url:e.u,date:e.d,venue:e.v,info:''}));
+}
 async function fromTM(R){
-  const key=store.get('tmKey','');if(!key)return null;
+  const key=store.get('tmKey','');if(!key)return fromList(R);
   const day=$('#date').value||today();
   const d=await getJSON(`https://app.ticketmaster.com/discovery/v2/events.json?apikey=${encodeURIComponent(key)}&latlong=${S.center.lat},${S.center.lon}&radius=${Math.max(5,Math.ceil(R/1000))}&unit=km&classificationName=music&startDateTime=${day}T00:00:00Z&endDateTime=${day}T23:59:59Z&size=100&sort=date,asc&locale=*`);
   return (d._embedded?.events||[]).map(e=>{const v=e._embedded?.venues?.[0]||{};const lat=+v.location?.latitude,lon=+v.location?.longitude;if(!lat)return null;
@@ -166,6 +187,11 @@ async function load(note){
   areaCircle=L.circle([S.center.lat,S.center.lon],{radius:R,color:'#7a2e1d',weight:1.5,fillOpacity:.04,interactive:false}).addTo(map);
   map.invalidateSize();map.fitBounds(areaCircle.getBounds(),{padding:[10,10]});
   const res=await Promise.allSettled([fromOSM(R),fromWiki(R,LANG),fromTM(R)]);if(my!==loadId)return;
+  if(res[0].status==='rejected'){const a=savedArea();
+    if(a){$('#radius').value=a.R;S.items=a.items.map(x=>(x.dc=dist(S.center.lat,S.center.lon,x.lat,x.lon),x));S.items.forEach(i=>REG.set(i.id,i));S.hasTM=false;
+      areaCircle.setRadius(a.R);map.fitBounds(areaCircle.getBounds(),{padding:[10,10]});
+      S.note=t('offlineSaved',fmtTs(a.ts));status('');$('#routeBtn').hidden=S.items.length<2;renderChips();render();return}
+    if(!navigator.onLine&&res[1].status==='rejected'){status(`<h3>${esc(t('offline'))}</h3><p>${esc(t('offlineNone'))}</p>${recentHTML()}`);return}}
   let [osm,wiki,ev]=res.map(r=>r.status==='fulfilled'?r.value:[]);osm=osm||[];wiki=wiki||[];
   if(wiki.length<5){try{wiki=wiki.concat(await fromWiki(R,LANG==='tr'?'en':'tr'))}catch{}}
   if(my!==loadId)return;
@@ -179,6 +205,7 @@ async function load(note){
   if(S.items.filter(i=>i.cat!=='event').length<5&&nx&&res[0].status==='fulfilled'){$('#radius').value=nx;return load(t('widened',fmtD(R),fmtD(nx)))}
   S.note=[note,res[0].status==='rejected'?t('osmFail'):'',S.me&&!fromMe()?t('distFromYou'):''].filter(Boolean).join(' ');
   status(S.items.length?'':`<h3>${esc(t('empty'))}</h3><p>${esc(t('emptyD'))}</p>`);
+  if(res[0].status==='fulfilled'&&S.items.length)saveArea(R);
   $('#routeBtn').hidden=S.items.filter(i=>i.cat!=='event').length<2;
   renderChips();render();
 }
@@ -394,11 +421,12 @@ function renderFavs(){
   $('#vcount').textContent=VIS.size?t('visitedCount',VIS.size):'';
   if(!FAVS.length){$('#favBox').innerHTML=`<div class="status"><p>${esc(t('emptyList'))}</p></div>`;return}
   $('#favBox').innerHTML=`<ol class="favs">${FAVS.map((f,k)=>{const d=dFrom(f);return `<li class="fav"><div><button class="nm" data-open="${esc(f.id)}">${VIS.has(f.id)?'✓ ':''}${esc(nameOf(f))}</button>
-   <span class="s">${esc(kindOf(f))}${d!=null?` · ${fmtD(d)}`:''}</span></div>
+   <span class="s">${esc(kindOf(f))}${d!=null?` · ${fmtD(d)}`:''}</span><span class="pr-only">${(+f.lat).toFixed(5)}, ${(+f.lon).toFixed(5)}${f.note?` · ${esc(L2(f.note))}`:''}</span></div>
    <div class="ops"><button class="ib" data-mv="${k}" data-dir="-1" aria-label="${esc(t('up'))}" ${k===0?'disabled':''}>↑</button>
    <button class="ib" data-mv="${k}" data-dir="1" aria-label="${esc(t('down'))}" ${k===FAVS.length-1?'disabled':''}>↓</button>
    <button class="ib" data-rm="${esc(f.id)}" aria-label="${esc(t('remove'))}">✕</button></div></li>`}).join('')}</ol>
    <div class="lacts"><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="${routeURL()}" target="_blank" rel="noopener">${esc(t('openRoute'))}</a>
+   <button class="btn sec" id="shareList">${esc(t('shareList'))}</button><button class="btn sec" id="printList">${esc(t('printList'))}</button>
    <button class="btn sec" id="copyList">${esc(t('copyList'))}</button><button class="btn sec" id="clearList">${esc(t('clear'))}</button></div>
    ${FAVS.length>(S.me?9:10)?`<p class="note">${esc(t('routeLimit'))}</p>`:''}`;
 }
@@ -406,6 +434,61 @@ function routeURL(){
   const pts=FAVS.slice(0,S.me?9:10).map(f=>`${f.lat},${f.lon}`);if(!pts.length)return'#';
   const dest=pts.pop(),o=S.me?`${S.me.lat},${S.me.lon}`:pts.shift();
   return `https://www.google.com/maps/dir/?api=1${o?`&origin=${o}`:''}&destination=${dest}${pts.length?`&waypoints=${encodeURIComponent(pts.join('|'))}`:''}`;
+}
+
+/* ---------- listeyi paylaş / içe al / PDF ---------- */
+const b64e=u8=>{let s='';for(const b of u8)s+=String.fromCharCode(b);return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
+const b64d=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+const zpipe=async(u8,T)=>new Uint8Array(await new Response(new Blob([u8]).stream().pipeThrough(T)).arrayBuffer());
+const r5=v=>Math.round(+v*1e5)/1e5;
+/* Rehber yerleri yalnızca kimliğiyle (g-istanbul-3), diğerleri kısa bir diziyle kodlanır. */
+const packItem=f=>/^g-/.test(f.id)&&f.guide?f.id:[f.id,f.cat,f.name,r5(f.lat),r5(f.lon),f.kindKey||0,f.kindKey?0:f.kind||0,f.wiki||0,f.wd||0,f.date||0,f.venue||0,f.url||0];
+function unpackItem(x){
+  if(typeof x==='string'){const m=x.match(/^g-(.+)-(\d+)$/),g=m&&GUIDES.find(g=>g.id===m[1]);return g?GP(g)[+m[2]]||null:null}
+  if(!Array.isArray(x))return null;
+  const [id,cat,name,lat,lon,kindKey,kind,wiki,wd,date,venue,url]=x;
+  if(typeof id!=='string'||!CAT[cat]||!isFinite(lat)||!isFinite(lon)||!(typeof name==='string'||Array.isArray(name)))return null;
+  const i={id,cat,name,lat:+lat,lon:+lon};
+  Object.entries({kindKey,kind,wiki,wd,date,venue,url}).forEach(([k,v])=>{if(v)i[k]=v});
+  if(i.url&&!/^https?:\/\//.test(i.url))delete i.url;
+  return i;
+}
+async function listLink(){
+  let raw=new TextEncoder().encode(JSON.stringify(FAVS.map(packItem))),pre='j';
+  if(window.CompressionStream){try{raw=await zpipe(raw,new CompressionStream('deflate-raw'));pre='z'}catch{}}
+  return `${location.origin}${location.pathname}?liste=${pre}${b64e(raw)}`;
+}
+async function readListParam(v){
+  let u8=b64d(v.slice(1));
+  if(v[0]==='z')u8=await zpipe(u8,new DecompressionStream('deflate-raw'));
+  const arr=JSON.parse(new TextDecoder().decode(u8));
+  return Array.isArray(arr)?arr.slice(0,100).map(unpackItem).filter(Boolean):[];
+}
+async function shareList(){
+  if(!FAVS.length)return;
+  const url=await listLink();
+  try{if(navigator.share){await navigator.share({title:t('listShareTitle'),text:t('listShareText',FAVS.length),url});return}}catch(e){if(e?.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(url);toast(t('listLinkCopied'))}catch{prompt(t('listLinkCopied'),url)}
+}
+let INCOMING=[];
+function openIncoming(items){
+  INCOMING=items;
+  const fresh=items.filter(i=>!isFav(i.id)).length;
+  $('#sheetBody').innerHTML=`<div class="sb"><h2>${esc(t('sharedListT'))}</h2>
+   <div class="meta">${esc(t('sharedListD',items.length,fresh))}</div>
+   <ol class="gl shl">${items.map(i=>`<li><b>${esc(nameOf(i))}</b> <span class="s">${esc(kindOf(i))}</span></li>`).join('')}</ol>
+   <div class="actions">${fresh?`<button id="impAdd">${esc(t('sharedAdd'))}</button>`:''}${FAVS.length?`<button class="sec" id="impReplace">${esc(t('sharedReplace'))}</button>`:''}<button class="sec" data-close>${esc(t('close'))}</button></div></div>`;
+  openSheet('import');$('#sheet').scrollTop=0;
+}
+function importList(replace){
+  if(replace)FAVS=[];
+  INCOMING.forEach(i=>{REG.set(i.id,i);if(!isFav(i.id))FAVS.push(slim(i))});
+  INCOMING=[];saveFavs();closeSheet();refreshViews();toast(t('sharedDone'));
+  $('#listem').scrollIntoView({behavior:RM?'auto':'smooth'});
+}
+function printList(){
+  $('#printHead').innerHTML=`<b>Gezgin · ${esc(t('lTitle'))}</b><span>${esc(new Date().toLocaleDateString(LANG==='tr'?'tr-TR':'en-GB',{day:'numeric',month:'long',year:'numeric'}))} · ${esc(t('places',FAVS.length))}</span>`;
+  window.print();
 }
 
 /* ---------- ayarlar ---------- */
@@ -446,12 +529,17 @@ document.addEventListener('click',async e=>{
   const sp=T.closest('[data-speak]');if(sp){const i=REG.get(sp.dataset.speak);return i?._say&&speak(i.id,i._say)}
   const sh=T.closest('[data-share]');if(sh)return share(REG.get(sh.dataset.share));
   const op=T.closest('[data-open]');if(op)return openItem(op.dataset.open);
+  const ar=T.closest('[data-area]');if(ar){const a=AREAS[+ar.dataset.area];if(a)return goTo(a.lat,a.lon,a.place)}
   const mv=T.closest('[data-mv]');if(mv){const k=+mv.dataset.mv,j=k+(+mv.dataset.dir);[FAVS[k],FAVS[j]]=[FAVS[j],FAVS[k]];saveFavs();return renderFavs()}
   const rm=T.closest('[data-rm]');if(rm){FAVS=FAVS.filter(f=>f.id!==rm.dataset.rm);saveFavs();return refreshViews()}
   if(T.id==='routeClear')return clearRoute();
   if(T.id==='routeAdd'&&S.route){S.route.stops.forEach(s=>{if(!isFav(s.id))FAVS.push(slim(s))});saveFavs();refreshViews();return toast(t('allAdded'))}
   if(T.id==='clearList'){if(!clearArmed){clearArmed=true;T.textContent=t('confirmClear');setTimeout(()=>{clearArmed=false;const b=$('#clearList');if(b)b.textContent=t('clear')},3000);return}
     FAVS=[];saveFavs();return refreshViews()}
+  if(T.id==='shareList')return shareList();
+  if(T.id==='printList')return printList();
+  if(T.id==='impAdd')return importList(false);
+  if(T.id==='impReplace')return importList(true);
   if(T.id==='copyList'){const txt=FAVS.map((f,k)=>`${k+1}. ${nameOf(f)} – https://www.google.com/maps/search/?api=1&query=${f.lat},${f.lon}`).join('\n');
     try{await navigator.clipboard.writeText(txt);toast(t('copied'))}catch{toast(t('copyFail'))}return}
   if(T.closest('[data-close]'))return closeSheet();
@@ -461,6 +549,9 @@ applyI18n();
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 const q0=new URLSearchParams(location.search).get('q');
 if(q0){$('#heroQ').value=q0;search(q0)}
+const l0=new URLSearchParams(location.search).get('liste');
+if(l0){try{history.replaceState(null,'',location.pathname+location.hash)}catch{}
+  readListParam(l0).then(a=>a.length?openIncoming(a):toast(t('sharedBad'))).catch(()=>toast(t('sharedBad')))}
 navigator.permissions?.query({name:'geolocation'}).then(p=>{if(p.state==='granted'){
   navigator.geolocation.getCurrentPosition(p=>{S.me={lat:p.coords.latitude,lon:p.coords.longitude};setMe();renderFavs();if(S.started)render()},()=>{})}}).catch(()=>{});
 }
