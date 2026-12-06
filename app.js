@@ -436,6 +436,8 @@ applyI18n();
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 const q0=new URLSearchParams(location.search).get('q');
 if(q0){$('#heroQ').value=q0;search(q0)}
+const g0=new URLSearchParams(location.search).get('g');
+if(g0&&GUIDES.some(g=>g.id===g0)){document.getElementById('rehberler').scrollIntoView();openGuide(g0)}
 navigator.permissions?.query({name:'geolocation'}).then(p=>{if(p.state==='granted'){
   navigator.geolocation.getCurrentPosition(p=>{S.me={lat:p.coords.latitude,lon:p.coords.longitude};setMe();renderFavs();if(S.started)render()},()=>{})}}).catch(()=>{});
 }
