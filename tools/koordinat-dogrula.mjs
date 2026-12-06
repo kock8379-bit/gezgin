@@ -14,6 +14,8 @@ const MIN_FARK = 150;      // m: bundan küçük farkları olduğu gibi bırak
 const IL_YARICAP = 150e3;  // m: bulunan konum rehberin merkezine bundan uzaksa yanlış madde say
 const MAX_FARK = 15e3;     // m: bundan büyük farkları otomatik düzeltme, elle kontrole bırak
 
+const KILIT = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools', 'koordinat-kilit.json'), 'utf8'));
+const YANLIS = /baraj|\bdam\b|anlam ayrımı|disambiguation|ilçe|district|province|\(il\)|mahalle|neighbourhood|istasyon|station/i;
 const ctx = { window: {} };
 vm.runInNewContext(fs.readFileSync(DATA, 'utf8'), ctx);
 const GUIDES = ctx.window.GUIDES;
@@ -43,9 +45,29 @@ async function ara(lang, q) {
   return [];
 }
 
+// Vikidata: ada göre öğe ara, P625 (koordinat) al
+async function vikidata(ad, merkez) {
+  const g = async u => { const r = await fetch(u, { headers: { 'User-Agent': UA } }); if (!r.ok) throw new Error(r.status); return r.json(); };
+  for (const lang of ['tr', 'en']) {
+    const s = await g('https://www.wikidata.org/w/api.php?' + new URLSearchParams({ action: 'wbsearchentities', search: ad, language: lang, uselang: lang, limit: '5', format: 'json' }));
+    const ids = (s.search || []).filter(x => !YANLIS.test(x.label + ' ' + (x.description || ''))).map(x => x.id);
+    if (!ids.length) continue;
+    const e = await g('https://www.wikidata.org/w/api.php?' + new URLSearchParams({ action: 'wbgetentities', ids: ids.join('|'), props: 'claims|labels', languages: 'tr|en', format: 'json' }));
+    const n = norm(ad);
+    for (const id of ids) {
+      const ent = e.entities?.[id]; const c = ent?.claims?.P625?.[0]?.mainsnak?.datavalue?.value;
+      if (!c || dist(merkez[0], merkez[1], c.latitude, c.longitude) > IL_YARICAP) continue;
+      const lb = norm(ent.labels?.[lang]?.value || ent.labels?.tr?.value || ent.labels?.en?.value);
+      if (lb === n || lb.includes(n) || (n.includes(lb) && lb.length >= n.length * 0.7))
+        return { title: 'wd:' + id, coordinates: [{ lat: c.latitude, lon: c.longitude }] };
+    }
+  }
+  return null;
+}
+
 // En iyi adayı seç: koordinatı olan, rehberin bölgesinde kalan; adı benzeyen önce
 function sec(pages, ad, merkez) {
-  const aday = pages.filter(p => p.coordinates?.[0] && dist(merkez[0], merkez[1], p.coordinates[0].lat, p.coordinates[0].lon) < IL_YARICAP);
+  const aday = pages.filter(p => !YANLIS.test(p.title) && p.coordinates?.[0] && dist(merkez[0], merkez[1], p.coordinates[0].lat, p.coordinates[0].lon) < IL_YARICAP);
   const n = norm(ad);
   return aday.find(p => norm(p.title) === n) || aday.find(p => { const t = norm(p.title); return t.includes(n) || (n.includes(t) && t.length >= n.length * 0.7); }) || null;
 }
@@ -59,17 +81,23 @@ for (const g of GUIDES) {
   for (const p of g.p) {
     const [tr, en, , lat, lon] = p;
     let hit = null, kaynak = '';
-    try {
+    if (KILIT[tr]) {
+      const [kl, ko] = KILIT[tr];
+      if (dist(lat, lon, kl, ko) < 5) { ayni++; continue; }
+      hit = { title: 'elle doğrulandı', coordinates: [{ lat: kl, lon: ko }] }; kaynak = 'elle';
+    }
+    if (!hit) try {
       hit = sec(await ara('tr', `${tr} ${g.il || g.n[0]}`), tr, g.c) || sec(await ara('tr', tr), tr, g.c);
       if (hit) kaynak = 'tr:' + hit.title;
       else { hit = sec(await ara('en', en), en, g.c); if (hit) kaynak = 'en:' + hit.title; }
+      if (!hit) { hit = await vikidata(tr, g.c) || await vikidata(en, g.c); if (hit) kaynak = hit.title; }
     } catch (e) { bulunamayan.push(`${g.n[0]} – ${tr} (hata: ${e.message})`); continue; }
     await sleep(120);
     if (!hit) { bulunamayan.push(`${g.n[0]} – ${tr}`); continue; }
     const yl = +hit.coordinates[0].lat.toFixed(4), yo = +hit.coordinates[0].lon.toFixed(4);
     const fark = dist(lat, lon, yl, yo);
     if (fark < MIN_FARK) { ayni++; continue; }
-    if (fark > MAX_FARK) { supheli.push(`${g.n[0]} – ${tr}: Vikipedi ${kaynak} → ${yl}, ${yo} (${Math.round(fark / 1000)} km uzak)`); continue; }
+    if (fark > MAX_FARK && kaynak !== 'elle') { supheli.push(`${g.n[0]} – ${tr}: Vikipedi ${kaynak} → ${yl}, ${yo} (${Math.round(fark / 1000)} km uzak)`); continue; }
     // data.js içinde bu yerin satırındaki iki sayıyı değiştir (tek ya da çift tırnaklı)
     const re = new RegExp(`(\\[\\s*['"]${esc(tr)}['"]\\s*,\\s*['"][^'"]*['"]\\s*,\\s*['"](?:hist|museum)['"]\\s*,\\s*)(-?[\\d.]+)\\s*,\\s*(-?[\\d.]+)`);
     if (!re.test(src)) { bulunamayan.push(`${g.n[0]} – ${tr} (satır bulunamadı)`); continue; }

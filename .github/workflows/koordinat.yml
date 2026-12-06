@@ -5,6 +5,7 @@ on:
     paths:
       - data.js
       - tools/koordinat-dogrula.mjs
+      - tools/koordinat-kilit.json
   workflow_dispatch:
 permissions:
   contents: write
