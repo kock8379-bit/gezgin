@@ -1,0 +1,41 @@
+name: Rehber koordinatlarını doğrula
+on:
+  push:
+    branches: [main]
+    paths:
+      - data.js
+      - tools/koordinat-dogrula.mjs
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: koordinat
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Koordinatları Vikipedi'den kontrol et
+        run: node tools/koordinat-dogrula.mjs
+      - name: Şehir sayfalarını yeniden üret
+        run: node tools/sehir-sayfalari.mjs
+      - name: Değiştiyse kaydet
+        run: |
+          git add -A data.js tools/koordinat-raporu.md sitemap.xml
+          git add -A -- */index.html
+          if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
+          git config user.name "gezgin-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rehber koordinatları Vikipedi'den doğrulandı"
+          git pull --rebase origin main
+          git push
+      - name: Siteyi yeniden yayınla
+        if: success()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

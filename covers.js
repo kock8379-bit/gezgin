@@ -21,15 +21,88 @@ const SPOTS={
  canakkale:[['Troy','Troya','Troy'],['Çanakkale','Çanakkale','Çanakkale']],
  pamukkale:[['Pamukkale','Pamukkale travertenleri','Pamukkale travertines'],['Hierapolis','Hierapolis','Hierapolis']],
  van:[['Akdamar Island','Akdamar Adası','Akdamar Island'],['Van Fortress','Van Kalesi','Van Fortress']],
- bodrum:[['Bodrum Castle','Bodrum Kalesi','Bodrum Castle'],['Bodrum','Bodrum','Bodrum']]
+ bodrum:[['Bodrum Castle','Bodrum Kalesi','Bodrum Castle'],['Bodrum','Bodrum','Bodrum']],
+ adana:[["Taşköprü (Adana)","Taşköprü","Taşköprü (Adana)"],["Adana Province","Adana","Adana"]],
+ adiyaman:[["Mount Nemrut","Nemrut Dağı","Mount Nemrut"],["Adıyaman Province","Adıyaman","Adıyaman"]],
+ afyon:[["Afyonkarahisar Castle","Afyonkarahisar Kalesi","Afyonkarahisar Castle"],["Afyonkarahisar Province","Afyonkarahisar","Afyonkarahisar"]],
+ agri:[["Ishak Pasha Palace","İshak Paşa Sarayı","Ishak Pasha Palace"],["Ağrı Province","Ağrı","Ağrı"]],
+ amasya:[["Tombs of the Pontic Kings","Kral Kaya Mezarları","Tombs of the Pontic Kings"],["Amasya Province","Amasya","Amasya"]],
+ artvin:[["Ishan Monastery","İşhan Manastırı","Ishan Monastery"],["Artvin Province","Artvin","Artvin"]],
+ aydin:[["Aphrodisias","Afrodisias","Aphrodisias"],["Aydın Province","Aydın","Aydın"]],
+ balikesir:[["Taxiarchis Church (Cunda)","Taksiyarhis Anıt Müzesi","Taxiarchis Church (Cunda)"],["Balıkesir Province","Balıkesir","Balıkesir"]],
+ bilecik:[["Tomb of Ertuğrul","Ertuğrul Gazi Türbesi","Tomb of Ertuğrul"],["Bilecik Province","Bilecik","Bilecik"]],
+ bingol:[["Bingöl Museum","Bingöl Müzesi","Bingöl Museum"],["Bingöl Province","Bingöl","Bingöl"]],
+ bitlis:[["Ahlat Seljuk Cemetery","Ahlat Selçuklu Meydan Mezarlığı","Ahlat Seljuk Cemetery"],["Bitlis Province","Bitlis","Bitlis"]],
+ bolu:[["Mudurnu","Mudurnu","Mudurnu"],["Bolu Province","Bolu","Bolu"]],
+ burdur:[["Sagalassos","Sagalassos","Sagalassos"],["Burdur Province","Burdur","Burdur"]],
+ cankiri:[["Çankırı Salt Cave","Çankırı Tuz Mağarası","Çankırı Salt Cave"],["Çankırı Province","Çankırı","Çankırı"]],
+ corum:[["Hattusa","Hattuşa","Hattusa"],["Çorum Province","Çorum","Çorum"]],
+ diyarbakir:[["Walls of Diyarbakır","Diyarbakır Surları","Walls of Diyarbakır"],["Diyarbakır Province","Diyarbakır","Diyarbakır"]],
+ elazig:[["Harput Castle","Harput Kalesi","Harput Castle"],["Elazığ Province","Elazığ","Elazığ"]],
+ erzincan:[["Altıntepe","Altıntepe","Altıntepe"],["Erzincan Province","Erzincan","Erzincan"]],
+ erzurum:[["Double Minaret Madrasa (Erzurum)","Çifte Minareli Medrese (Erzurum)","Double Minaret Madrasa (Erzurum)"],["Erzurum Province","Erzurum","Erzurum"]],
+ eskisehir:[["Odunpazarı","Odunpazarı","Odunpazarı"],["Eskişehir Province","Eskişehir","Eskişehir"]],
+ giresun:[["Giresun Castle","Giresun Kalesi","Giresun Castle"],["Giresun Province","Giresun","Giresun"]],
+ gumushane:[["Santa ruins","Santa Harabeleri","Santa ruins"],["Gümüşhane Province","Gümüşhane","Gümüşhane"]],
+ hakkari:[["Meydan Madrasa","Meydan Medresesi","Meydan Madrasa"],["Hakkari Province","Hakkari","Hakkari"]],
+ hatay:[["Hatay Archaeology Museum","Hatay Arkeoloji Müzesi","Hatay Archaeology Museum"],["Hatay Province","Hatay","Hatay"]],
+ isparta:[["Antioch of Pisidia","Pisidia Antiokheia","Antioch of Pisidia"],["Isparta Province","Isparta","Isparta"]],
+ mersin:[["Maiden’s Castle","Kızkalesi","Maiden’s Castle"],["Mersin Province","Mersin","Mersin"]],
+ kars:[["Ani","Ani Örenyeri","Ani"],["Kars Province","Kars","Kars"]],
+ kastamonu:[["Kastamonu Castle","Kastamonu Kalesi","Kastamonu Castle"],["Kastamonu Province","Kastamonu","Kastamonu"]],
+ kayseri:[["Kayseri Castle","Kayseri Kalesi","Kayseri Castle"],["Kayseri Province","Kayseri","Kayseri"]],
+ kirklareli:[["Hızırbey Complex","Hızırbey Külliyesi","Hızırbey Complex"],["Kırklareli Province","Kırklareli","Kırklareli"]],
+ kirsehir:[["Cacabey Madrasa","Cacabey Medresesi","Cacabey Madrasa"],["Kırşehir Province","Kırşehir","Kırşehir"]],
+ kocaeli:[["İzmit Clock Tower","İzmit Saat Kulesi","İzmit Clock Tower"],["Kocaeli Province","Kocaeli","Kocaeli"]],
+ kutahya:[["Aizanoi","Aizanoi","Aizanoi"],["Kütahya Province","Kütahya","Kütahya"]],
+ malatya:[["Arslantepe","Arslantepe","Arslantepe"],["Malatya Province","Malatya","Malatya"]],
+ manisa:[["Sardis","Sardes","Sardis"],["Manisa Province","Manisa","Manisa"]],
+ kmaras:[["Kahramanmaraş Castle","Kahramanmaraş Kalesi","Kahramanmaraş Castle"],["Kahramanmaraş Province","Kahramanmaraş","Kahramanmaraş"]],
+ nigde:[["Gümüşler Monastery","Gümüşler Manastırı","Gümüşler Monastery"],["Niğde Province","Niğde","Niğde"]],
+ ordu:[["Paşaoğlu Mansion","Paşaoğlu Konağı","Paşaoğlu Mansion"],["Ordu Province","Ordu","Ordu"]],
+ rize:[["Zil Castle","Zilkale","Zil Castle"],["Rize Province","Rize","Rize"]],
+ sakarya:[["Sangarius Bridge","Justinianus Köprüsü","Sangarius Bridge"],["Sakarya Province","Sakarya","Sakarya"]],
+ samsun:[["Bandırma Ship Museum","Bandırma Gemi Müzesi","Bandırma Ship Museum"],["Samsun Province","Samsun","Samsun"]],
+ siirt:[["Great Mosque of Siirt","Siirt Ulu Camii","Great Mosque of Siirt"],["Siirt Province","Siirt","Siirt"]],
+ sinop:[["Sinop Fortress Prison","Sinop Tarihi Cezaevi","Sinop Fortress Prison"],["Sinop Province","Sinop","Sinop"]],
+ sivas:[["Double Minaret Madrasa (Sivas)","Çifte Minareli Medrese (Sivas)","Double Minaret Madrasa (Sivas)"],["Sivas Province","Sivas","Sivas"]],
+ tekirdag:[["Rákóczi Museum","Rakoczi Müzesi","Rákóczi Museum"],["Tekirdağ Province","Tekirdağ","Tekirdağ"]],
+ tokat:[["Gök Madrasa (Tokat)","Gök Medrese (Tokat)","Gök Madrasa (Tokat)"],["Tokat Province","Tokat","Tokat"]],
+ tunceli:[["Pertek Castle","Pertek Kalesi","Pertek Castle"],["Tunceli Province","Tunceli","Tunceli"]],
+ usak:[["Uşak Archaeology Museum","Uşak Arkeoloji Müzesi","Uşak Archaeology Museum"],["Uşak Province","Uşak","Uşak"]],
+ yozgat:[["Kerkenes","Kerkenes","Kerkenes"],["Yozgat Province","Yozgat","Yozgat"]],
+ zonguldak:[["Tios","Tios Antik Kenti","Tios"],["Zonguldak Province","Zonguldak","Zonguldak"]],
+ aksaray:[["Ihlara Valley","Ihlara Vadisi","Ihlara Valley"],["Aksaray Province","Aksaray","Aksaray"]],
+ bayburt:[["Bayburt Castle","Bayburt Kalesi","Bayburt Castle"],["Bayburt Province","Bayburt","Bayburt"]],
+ karaman:[["Karaman Castle","Karaman Kalesi","Karaman Castle"],["Karaman Province","Karaman","Karaman"]],
+ kirikkale:[["Çeşnigir Bridge","Çeşnigir Köprüsü","Çeşnigir Bridge"],["Kırıkkale Province","Kırıkkale","Kırıkkale"]],
+ batman:[["Hasankeyf","Hasankeyf","Hasankeyf"],["Batman Province","Batman","Batman"]],
+ sirnak:[["Red Madrasa","Kırmızı Medrese","Red Madrasa"],["Şırnak Province","Şırnak","Şırnak"]],
+ bartin:[["Amasra Castle","Amasra Kalesi","Amasra Castle"],["Bartın Province","Bartın","Bartın"]],
+ ardahan:[["Ardahan Castle","Ardahan Kalesi","Ardahan Castle"],["Ardahan Province","Ardahan","Ardahan"]],
+ igdir:[["Iğdır Genocide Memorial and Museum","Iğdır Soykırım Anıtı ve Müzesi","Iğdır Genocide Memorial and Museum"],["Iğdır Province","Iğdır","Iğdır"]],
+ yalova:[["Atatürk Mansion (Termal)","Termal Atatürk Köşkü","Atatürk Mansion (Termal)"],["Yalova Province","Yalova","Yalova"]],
+ kilis:[["Ravanda Castle","Ravanda Kalesi","Ravanda Castle"],["Kilis Province","Kilis","Kilis"]],
+ osmaniye:[["Karatepe","Karatepe-Aslantaş","Karatepe"],["Osmaniye Province","Osmaniye","Osmaniye"]],
+ duzce:[["Prusias ad Hypium","Prusias ad Hypium","Prusias ad Hypium"],["Düzce Province","Düzce","Düzce"]],
+ mus:[["Malazgirt Castle","Malazgirt Kalesi","Malazgirt Castle"],["Muş Province","Muş","Muş"]]
 };
-const KEY='gezgin-covers-v1',TTL=7*864e5,W=640;
+const KEY='gezgin-covers-v2',TTL=7*864e5,W=640;
 const LBL={tr:{photo:'Fotoğraf',src:'Wikimedia Commons'},en:{photo:'Photo',src:'Wikimedia Commons'}};
 let DATA={};
 try{const c=JSON.parse(localStorage.getItem(KEY)||'null');if(c&&Date.now()-c.t<TTL)DATA=c.d||{}}catch{}
 
-const api=(host,params)=>fetch(`https://${host}/w/api.php?`+new URLSearchParams({action:'query',format:'json',formatversion:'2',origin:'*',...params}))
+const api1=(host,params)=>fetch(`https://${host}/w/api.php?`+new URLSearchParams({action:'query',format:'json',formatversion:'2',origin:'*',...params}))
   .then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
+// 50'den fazla başlığı parçalara bölüp sonuçları birleştir
+async function api(host,params){
+  const all=params.titles.split('|'),q={normalized:[],redirects:[],pages:[]};
+  for(let i=0;i<all.length;i+=50){
+    const r=await api1(host,{...params,titles:all.slice(i,i+50).join('|')}),x=r.query||{};
+    q.normalized.push(...(x.normalized||[]));q.redirects.push(...(x.redirects||[]));q.pages.push(...(x.pages||[]));
+  }
+  return {query:q};
+}
 // HTML'li yazar alanını düz metne çevir
 const plain=h=>{if(!h)return'';const d=document.createElement('div');d.innerHTML=String(h);return d.textContent.replace(/\s+/g,' ').trim()};
 const clip=(s,n)=>s.length>n?s.slice(0,n-1).trimEnd()+'…':s;

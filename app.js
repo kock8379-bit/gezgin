@@ -426,14 +426,19 @@ async function share(i){
 const GPC=new Map();
 const GP=g=>{if(GPC.has(g.id))return GPC.get(g.id);const a=g.p.map((p,k)=>{const it={id:`g-${g.id}-${k}`,guide:g.id,name:[p[0],p[1]],cat:p[2],lat:p[3],lon:p[4],note:[p[5],p[6]],kindKey:p[2]==='museum'?'museumK':'histPlace'};REG.set(it.id,it);return it});GPC.set(g.id,a);return a};
 const ART=['M10 90h80M20 90V60h60v30M30 60a20 20 0 0 1 40 0M15 90V35M85 90V35','M15 90c4-30 8-45 14-48c6 3 10 18 14 48M55 90c4-35 9-52 16-55c7 3 12 20 16 55','M10 90h80M18 90V45h64v45M14 45h72L50 22zM28 50v35M42 50v35M58 50v35M72 50v35'];
+const FEATURED=17;let showAllG=false;
+const GORDER=GUIDES.map((g,k)=>({g,k})).sort((a,b)=>a.k<FEATURED||b.k<FEATURED?a.k-b.k:a.g.il.localeCompare(b.g.il,'tr'));
 function renderGuides(){
   const f=norm($('#gfilter').value);
-  $('#guides').innerHTML=GUIDES.map((g,k)=>({g,k})).filter(({g})=>!f||norm(g.n[0]).includes(f)||norm(g.n[1]).includes(f)||g.p.some(p=>norm(p[0]).includes(f))).map(({g,k})=>{
+  let list=GORDER.filter(({g})=>!f||norm(g.n[0]).includes(f)||norm(g.n[1]).includes(f)||norm(g.il).includes(f)||g.p.some(p=>norm(p[0]).includes(f)));
+  const total=list.length,cut=!f&&!showAllG?12:total;
+  $('#gmore').innerHTML=!f&&total>12?`<button class="btn sec" id="gmoreBtn" type="button">${esc(showAllG?t('fewerGuides'):t('allGuides',total-12))}</button>`:'';
+  $('#guides').innerHTML=list.slice(0,cut).map(({g,k})=>{
     const items=GP(g),v=items.filter(i=>VIS.has(i.id)).length;
     const cov=window.Covers?.cardHTML(g.id,LANG)||'';
     return `<button class="gcard${cov?' hasimg':''}" data-guide="${g.id}" style="background:${g.col}">${cov}
    <svg class="bgs" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><path d="${ART[k%3]}"/></svg>
-   <span class="cnt">${esc(v?t('progress',v,items.length):t('places',items.length))}</span><h3>${esc(L2(g.n))}</h3><p>${esc(L2(g.r))}</p>
+   <span class="cnt">${esc(v?t('progress',v,items.length):t('places',items.length))}</span><h3>${esc(L2(g.n))}</h3><p>${esc(g.il&&g.il!==g.n[0]?`${g.il} · ${L2(g.r)}`:L2(g.r))}</p>
    ${v?`<span class="prog"><i style="width:${Math.round(v/items.length*100)}%"></i></span>`:''}</button>`}).join('');
 }
 function openGuide(id){
@@ -579,6 +584,7 @@ document.addEventListener('click',async e=>{
   const mv=T.closest('[data-mv]');if(mv){const k=+mv.dataset.mv,j=k+(+mv.dataset.dir);[FAVS[k],FAVS[j]]=[FAVS[j],FAVS[k]];saveFavs();return renderFavs()}
   const rm=T.closest('[data-rm]');if(rm){FAVS=FAVS.filter(f=>f.id!==rm.dataset.rm);saveFavs();return refreshViews()}
   if(T.id==='wxToggle'){S.wxOff=!S.wxOff;renderWx();return render()}
+  if(T.id==='gmoreBtn'){showAllG=!showAllG;renderGuides();if(!showAllG)document.getElementById('rehberler').scrollIntoView({behavior:RM?'auto':'smooth'});return}
   if(T.id==='routeClear')return clearRoute();
   if(T.id==='routeAdd'&&S.route){S.route.stops.forEach(s=>{if(!isFav(s.id))FAVS.push(slim(s))});saveFavs();refreshViews();return toast(t('allAdded'))}
   if(T.id==='clearList'){if(!clearArmed){clearArmed=true;T.textContent=t('confirmClear');setTimeout(()=>{clearArmed=false;const b=$('#clearList');if(b)b.textContent=t('clear')},3000);return}
