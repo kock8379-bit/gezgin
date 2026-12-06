@@ -31,10 +31,10 @@ async function sparql(q) {
         headers: { 'User-Agent': UA, 'Accept': 'application/sparql-results+json', 'Content-Type': 'application/x-www-form-urlencoded' },
         body: new URLSearchParams({ query: q })
       });
-      if (r.status === 429 || r.status >= 500) { await sleep(5000 * (k + 1)); continue; }
-      if (!r.ok) throw new Error(`${r.status} ${(await r.text()).slice(0, 200)}`);
+      if (r.status === 429) { await sleep(5000 * (k + 1)); continue; }
+      if (!r.ok) { const t = (await r.text()).slice(0, 300); const e = new Error(`${r.status} ${t}`); e.timeout = /timeout|TimeoutException/i.test(t) || r.status === 500; throw e; }
       return (await r.json()).results.bindings;
-    } catch (e) { if (k === 3) throw e; await sleep(4000); }
+    } catch (e) { if (k === 3 || e.timeout) throw e; await sleep(4000); }
   }
   return [];
 }
@@ -56,25 +56,25 @@ const IL_VALUES = Object.keys(IL).map(q => 'wd:' + q).join(' ');
 
 // 2) Gruplar: [kategori, sınıf yolu, en az Vikipedi bağlantısı, ek koşul]
 const GRUPLAR = [
-  ['museum', 'wdt:P31/wdt:P279* wd:Q33506', 0, ''],                                   // müze
-  ['hist', 'wdt:P31/wdt:P279* wd:Q839954', 1, ''],                                    // arkeolojik alan
-  ['hist', 'wdt:P31/wdt:P279* wd:Q15661340', 1, ''],                                  // antik kent
-  ['hist', 'wdt:P31/wdt:P279* wd:Q23413', 1, ''],                                     // kale
-  ['hist', 'wdt:P31/wdt:P279* wd:Q57821', 1, ''],                                     // tahkimat, sur
-  ['hist', 'wdt:P31/wdt:P279* wd:Q16560', 1, ''],                                     // saray
-  ['hist', 'wdt:P31/wdt:P279* wd:Q162875', 1, ''],                                    // türbe, anıt mezar
-  ['hist', 'wdt:P31/wdt:P279* wd:Q132834', 1, ''],                                    // medrese
-  ['hist', 'wdt:P31/wdt:P279* wd:Q4989906', 1, ''],                                   // anıt
-  ['hist', 'wdt:P31/wdt:P279* wd:Q32815', 3, 'OPTIONAL { ?item wdt:P571 ?t } FILTER(!BOUND(?t) || YEAR(?t) < 1923)'], // cami
-  ['hist', 'wdt:P31/wdt:P279* wd:Q16970', 2, 'OPTIONAL { ?item wdt:P571 ?t } FILTER(!BOUND(?t) || YEAR(?t) < 1923)'], // kilise
-  ['hist', 'wdt:P31/wdt:P279* wd:Q12280', 2, '?item wdt:P571 ?t FILTER(YEAR(?t) < 1900)'],                           // köprü (1900 öncesi)
+  ['museum', 'wdt:P31/wdt:P279? wd:Q33506', 0, ''],                                   // müze
+  ['hist', 'wdt:P31/wdt:P279? wd:Q839954', 1, ''],                                    // arkeolojik alan
+  ['hist', 'wdt:P31/wdt:P279? wd:Q15661340', 1, ''],                                  // antik kent
+  ['hist', 'wdt:P31/wdt:P279? wd:Q23413', 1, ''],                                     // kale
+  ['hist', 'wdt:P31/wdt:P279? wd:Q57821', 1, ''],                                     // tahkimat, sur
+  ['hist', 'wdt:P31/wdt:P279? wd:Q16560', 1, ''],                                     // saray
+  ['hist', 'wdt:P31/wdt:P279? wd:Q162875', 1, ''],                                    // türbe, anıt mezar
+  ['hist', 'wdt:P31/wdt:P279? wd:Q132834', 1, ''],                                    // medrese
+  ['hist', 'wdt:P31/wdt:P279? wd:Q4989906', 1, ''],                                   // anıt
+  ['hist', 'wdt:P31/wdt:P279? wd:Q32815', 3, 'OPTIONAL { ?item wdt:P571 ?t } FILTER(!BOUND(?t) || YEAR(?t) < 1923)'], // cami
+  ['hist', 'wdt:P31/wdt:P279? wd:Q16970', 2, 'OPTIONAL { ?item wdt:P571 ?t } FILTER(!BOUND(?t) || YEAR(?t) < 1923)'], // kilise
+  ['hist', 'wdt:P31/wdt:P279? wd:Q12280', 2, '?item wdt:P571 ?t FILTER(YEAR(?t) < 1900)'],                           // köprü (1900 öncesi)
 ];
 
 const sorgu = (yol, min, ek, ilYolu) => `
 SELECT ?item ?tr ?en ?dtr ?den ?c ?sl ?il ?trw WHERE {
   ?item ${yol} ; wdt:P17 wd:Q43 ; wdt:P625 ?c ; wikibase:sitelinks ?sl .
   FILTER(?sl >= ${min})
-  ${ilYolu ? `?item wdt:P131* ?il . VALUES ?il { ${IL_VALUES} }` : ''}
+  ${ilYolu ? `VALUES ?il { ${IL_VALUES} } ?item wdt:P131/wdt:P131?/wdt:P131? ?il .` : ''}
   FILTER NOT EXISTS { ?item wdt:P576 [] }
   FILTER NOT EXISTS { ?item wdt:P5817 wd:Q56556915 }
   ${ek}
