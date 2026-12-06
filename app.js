@@ -23,7 +23,7 @@ const WGOOD=[[/museum|müze/i,'museum'],
 const wikiCat=s=>{if(BAD.test(s))return null;for(const[r,c]of WGOOD)if(r.test(s))return c;return null};
 
 const REG=new Map();
-let S={me:null,center:null,place:'',items:[],filter:'all',sort:store.get('gz-sort','dist'),note:'',hasTM:false,started:false,route:null};
+let S={me:null,center:null,place:'',items:[],filter:'all',wx:null,wxOff:false,sort:store.get('gz-sort','dist'),note:'',hasTM:false,started:false,route:null};
 let FAVS=[];try{FAVS=JSON.parse(store.get('gz-favs','[]'))||[]}catch{FAVS=[]}
 let VIS=new Set();try{VIS=new Set(JSON.parse(store.get('gz-visited','[]'))||[])}catch{}
 const saveFavs=()=>{store.set('gz-favs',JSON.stringify(FAVS));$('#favCount').textContent=FAVS.length};
@@ -92,7 +92,7 @@ function applyI18n(){
   $('#langBtn').textContent=LANG==='tr'?'EN':'TR';
   $('#sort').value=S.sort;
   renderGuides();renderFavs();
-  if(S.started){renderWhere();renderChips();render();renderRoute()}
+  if(S.started){renderWhere();renderWx();renderChips();render();renderRoute()}
 }
 
 /* ---------- konum & arama ---------- */
@@ -187,7 +187,7 @@ let loadId=0;
 async function load(note){
   const my=++loadId;S.started=true;clearRoute(true);$('#areaBtn').hidden=true;
   status(`<div class="spin"></div><p>${esc(S.place)} ${esc(t('around'))}</p>`);$('#list').innerHTML='';layer.clearLayers();$('#chips').innerHTML='';$('#routeBtn').hidden=true;
-  renderWhere();
+  renderWhere();loadWeather();
   const R=+$('#radius').value;
   if(areaCircle)areaCircle.remove();
   areaCircle=L.circle([S.center.lat,S.center.lon],{radius:R,color:'#7a2e1d',weight:1.5,fillOpacity:.04,interactive:false}).addTo(map);
@@ -216,6 +216,28 @@ async function load(note){
   renderChips();render();
 }
 
+/* ---------- hava durumu (Open-Meteo, anahtarsız) ---------- */
+const WX=[[[0],'☀️','wxClear'],[[1,2],'🌤️','wxPartly'],[[3],'☁️','wxCloudy'],[[45,48],'🌫️','wxFog'],[[51,53,55,56,57],'🌦️','wxDrizzle'],
+ [[61,63,65,66,67,80,81,82],'🌧️','wxRain'],[[71,73,75,77,85,86],'❄️','wxSnow'],[[95,96,99],'⛈️','wxStorm']];
+const wxInfo=c=>{const r=WX.find(([cs])=>cs.includes(c));return r?{ico:r[1],key:r[2]}:{ico:'🌡️',key:''}};
+let wxId=0;
+async function loadWeather(){
+  const my=++wxId,o=S.center;S.wx=null;S.wxOff=false;renderWx();
+  try{const d=await getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${o.lat.toFixed(3)}&longitude=${o.lon.toFixed(3)}&current=temperature_2m,weather_code,precipitation&hourly=precipitation_probability&forecast_hours=3&timezone=auto`);
+    if(my!==wxId)return;const c=d.current||{},code=+c.weather_code,pp=Math.max(0,...(d.hourly?.precipitation_probability||[]).filter(Number.isFinite));
+    S.wx={temp:Math.round(c.temperature_2m),code,pp,wet:code>=51||c.precipitation>0.1||pp>=60};
+    renderWx();if(S.wx.wet&&S.items.length)render()}
+  catch{if(my===wxId){S.wx=null;renderWx()}}
+}
+const wetNow=()=>!!S.wx?.wet&&!S.wxOff;
+function renderWx(){
+  const box=$('#wx'),w=S.wx;if(!w){box.hidden=true;box.innerHTML='';return}
+  const i=wxInfo(w.code),where=S.me&&fromMe()?t('wxHere'):S.place;
+  const msg=w.wet?(S.wxOff?t('wxWetOff'):t('wxWet')):t('wxDry');
+  box.className='wx'+(w.wet?' wet':'');box.hidden=false;
+  box.innerHTML=`<span class="wi" aria-hidden="true">${i.ico}</span><span><b>${esc(w.temp)}°</b> ${esc(i.key?t(i.key):'')}<small>${esc(where)}${w.pp?` · ${esc(t('wxPP',w.pp))}`:''}</small></span><span class="wm">${esc(msg)}</span>${w.wet?`<button class="sec" id="wxToggle">${esc(S.wxOff?t('wxMuseumsFirst'):t('wxNormal'))}</button>`:''}`;
+}
+
 /* ---------- keşif listesi ---------- */
 function renderWhere(){if(S.center)$('#where').textContent=`${S.me&&fromMe()?t('youAt'):t('searched')} ${S.place}`}
 function renderChips(){
@@ -225,7 +247,8 @@ function renderChips(){
 const rowHTML=i=>{const c=CAT[i.cat],d=dFrom(i);const sub=i.cat==='event'?[fmtDate(i.date),i.venue].filter(Boolean).join(' · '):kindOf(i);
   return `<li><button class="item" data-id="${esc(i.id)}"><span class="ic" style="background:${c.c}">${i.thumb?`<img loading="lazy" alt="" src="${esc(i.thumb)}">`:svg(c.p)}${isFav(i.id)?'<span class="fav-dot">♥</span>':''}${VIS.has(i.id)?'<span class="ok-dot">✓</span>':''}</span>
   <span><span class="t">${esc(nameOf(i))}</span><span class="s">${esc(sub)}</span>${ohBadge(i)}</span>${d==null?'<span></span>':`<span class="d">${fmtD(d)}<small>${esc(howLong(d))}</small></span>`}</button></li>`};
-const sorted=list=>list.sort(S.sort==='top'?(a,b)=>score(b)-score(a)||dFrom(a)-dFrom(b):(a,b)=>dFrom(a)-dFrom(b));
+const indoor=(a,b)=>wetNow()?(b.cat==='museum')-(a.cat==='museum'):0;
+const sorted=list=>list.sort(S.sort==='top'?(a,b)=>indoor(a,b)||score(b)-score(a)||dFrom(a)-dFrom(b):(a,b)=>indoor(a,b)||dFrom(a)-dFrom(b));
 function render(){
   const list=sorted(S.items.filter(i=>S.filter==='all'||i.cat===S.filter));
   layer.clearLayers();
@@ -255,7 +278,7 @@ function buildRoute(){
   const R=+$('#radius').value,reach=Math.max(1500,Math.min(R,4000));
   let pool=S.items.filter(i=>i.cat!=='event'&&!VIS.has(i.id)&&dd(o,i)<=reach);
   if(pool.length<2)pool=S.items.filter(i=>i.cat!=='event'&&dd(o,i)<=reach);
-  pool=pool.sort((a,b)=>score(b)-score(a)||dd(o,a)-dd(o,b)).slice(0,8);
+  pool=pool.sort((a,b)=>indoor(a,b)||score(b)-score(a)||dd(o,a)-dd(o,b)).slice(0,8);
   if(pool.length<2){toast(t('routeNone'));return}
   const path=[];let cur=o,left=[...pool];
   while(left.length){left.sort((a,b)=>dd(cur,a)-dd(cur,b));cur=left.shift();path.push(cur)}
@@ -407,14 +430,15 @@ function renderGuides(){
   const f=norm($('#gfilter').value);
   $('#guides').innerHTML=GUIDES.map((g,k)=>({g,k})).filter(({g})=>!f||norm(g.n[0]).includes(f)||norm(g.n[1]).includes(f)||g.p.some(p=>norm(p[0]).includes(f))).map(({g,k})=>{
     const items=GP(g),v=items.filter(i=>VIS.has(i.id)).length;
-    return `<button class="gcard" data-guide="${g.id}" style="background:${g.col}">
+    const cov=window.Covers?.cardHTML(g.id,LANG)||'';
+    return `<button class="gcard${cov?' hasimg':''}" data-guide="${g.id}" style="background:${g.col}">${cov}
    <svg class="bgs" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><path d="${ART[k%3]}"/></svg>
    <span class="cnt">${esc(v?t('progress',v,items.length):t('places',items.length))}</span><h3>${esc(L2(g.n))}</h3><p>${esc(L2(g.r))}</p>
    ${v?`<span class="prog"><i style="width:${Math.round(v/items.length*100)}%"></i></span>`:''}</button>`}).join('');
 }
 function openGuide(id){
   const g=GUIDES.find(x=>x.id===id);if(!g)return;const items=GP(g),v=items.filter(i=>VIS.has(i.id)).length;
-  $('#sheetBody').innerHTML=`<div class="sb"><span class="tag" style="background:${g.col}">${esc(L2(g.r))}</span><h2>${esc(L2(g.n))}</h2>
+  $('#sheetBody').innerHTML=`${window.Covers?.heroHTML(g.id,LANG)||''}<div class="sb"><span class="tag" style="background:${g.col}">${esc(L2(g.r))}</span><h2>${esc(L2(g.n))}</h2>
    <div class="meta">${esc(t('progress',v,items.length))}</div>
    <div class="actions" style="margin:8px 0 4px"><button data-goguide="${g.id}">${esc(t('showMap'))}</button><button class="sec" data-close>${esc(t('close'))}</button></div>
    <ul class="gl">${items.map(rowHTML).join('')}</ul></div>`;
@@ -554,6 +578,7 @@ document.addEventListener('click',async e=>{
   const ar=T.closest('[data-area]');if(ar){const a=AREAS[+ar.dataset.area];if(a)return goTo(a.lat,a.lon,a.place)}
   const mv=T.closest('[data-mv]');if(mv){const k=+mv.dataset.mv,j=k+(+mv.dataset.dir);[FAVS[k],FAVS[j]]=[FAVS[j],FAVS[k]];saveFavs();return renderFavs()}
   const rm=T.closest('[data-rm]');if(rm){FAVS=FAVS.filter(f=>f.id!==rm.dataset.rm);saveFavs();return refreshViews()}
+  if(T.id==='wxToggle'){S.wxOff=!S.wxOff;renderWx();return render()}
   if(T.id==='routeClear')return clearRoute();
   if(T.id==='routeAdd'&&S.route){S.route.stops.forEach(s=>{if(!isFav(s.id))FAVS.push(slim(s))});saveFavs();refreshViews();return toast(t('allAdded'))}
   if(T.id==='clearList'){if(!clearArmed){clearArmed=true;T.textContent=t('confirmClear');setTimeout(()=>{clearArmed=false;const b=$('#clearList');if(b)b.textContent=t('clear')},3000);return}
@@ -568,6 +593,7 @@ document.addEventListener('click',async e=>{
   if(T.id==='saveSet'){store.set('tmKey',$('#tm').value.trim());closeSheet();if(S.center)load()}
 });
 applyI18n();
+window.Covers?.load().then(()=>renderGuides());
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 const q0=new URLSearchParams(location.search).get('q');
 if(q0){$('#heroQ').value=q0;search(q0)}
