@@ -1,6 +1,6 @@
 /* Gezgin service worker – uygulamanın internetsiz açılması için */
-const V='gezgin-v7',SHELL_C=V+'-shell',LIB_C=V+'-lib',TILE_C='gezgin-tiles',DATA_C='gezgin-data',IMG_C='gezgin-img';
-const SHELL=['./','./index.html','./data.js','./covers.js','./app.js','./manifest.json','./icon.svg','./icon-192.png','./icon-512.png'];
+const V='gezgin-v8',SHELL_C=V+'-shell',LIB_C=V+'-lib',TILE_C='gezgin-tiles',DATA_C='gezgin-data',IMG_C='gezgin-img';
+const SHELL=['./','./index.html','./data.js','./covers.js','./hours.js','./app.js','./manifest.json','./icon.svg','./icon-192.png','./icon-512.png'];
 const LIBS=['https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css','https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js',
   'https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.min.css','https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js',
   'https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Figtree:wght@400;600;700&display=swap'];

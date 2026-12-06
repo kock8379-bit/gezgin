@@ -73,6 +73,12 @@ const fromMe=()=>!!S.me&&!!S.center&&dd(S.me,S.center)<30000;
 const dFrom=i=>{const o=S.me||(S.center&&S.items.includes(i)?S.center:null);return o?dd(o,i):null};
 const kindOf=i=>i.kindKey?(i.kindKey.startsWith('h:')?L2(HIST[i.kindKey.slice(2)]):t(i.kindKey)):L2(i.kind)||'';
 const nameOf=i=>L2(i.name);
+/* müze açık mı: OSM opening_hours → "Şu an açık / Kapalı" etiketi */
+const ohState=i=>i.cat==='museum'&&i.tags?.opening_hours&&window.OH?OH.state(i.tags.opening_hours,new Date(),i.guide?'Europe/Istanbul':undefined):null;
+const ohBadge=i=>{const s=ohState(i);if(!s)return'';
+  const more=s.open?(s.closes?t('ohCloses',s.closes):t('ohAllDay')):(s.opens?t('ohOpens',s.inDays===0?'':s.inDays===1?t('ohTmrw'):t('ohWd')[s.wd],s.opens):'');
+  return `<span class="oh ${s.open?'on':'off'}" data-oh="${esc(i.id)}" title="${esc(t('ohNote'))}">${esc(s.open?t('ohOpen'):t('ohClosed'))}${more?' · '+esc(more):''}</span>`};
+setInterval(()=>$$('[data-oh]').forEach(el=>{const i=REG.get(el.dataset.oh)||FAVS.find(f=>f.id===el.dataset.oh);if(i)el.outerHTML=ohBadge(i)||''}),60000);
 const score=i=>(i.wd||i.wiki||i.guide?2:0)+(i.thumb?1:0)+(i.tags?.heritage?1:0)+(i.cat==='museum'?.5:0);
 function toast(msg){const e=$('#toast');e.textContent=msg;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),1900)}
 const goExplore=()=>document.getElementById('kesfet').scrollIntoView({behavior:RM?'auto':'smooth'});
@@ -240,7 +246,7 @@ function renderChips(){
 }
 const rowHTML=i=>{const c=CAT[i.cat],d=dFrom(i);const sub=i.cat==='event'?[fmtDate(i.date),i.venue].filter(Boolean).join(' · '):kindOf(i);
   return `<li><button class="item" data-id="${esc(i.id)}"><span class="ic" style="background:${c.c}">${i.thumb?`<img loading="lazy" alt="" src="${esc(i.thumb)}">`:svg(c.p)}${isFav(i.id)?'<span class="fav-dot">♥</span>':''}${VIS.has(i.id)?'<span class="ok-dot">✓</span>':''}</span>
-  <span><span class="t">${esc(nameOf(i))}</span><span class="s">${esc(sub)}</span></span>${d==null?'<span></span>':`<span class="d">${fmtD(d)}<small>${esc(howLong(d))}</small></span>`}</button></li>`};
+  <span><span class="t">${esc(nameOf(i))}</span><span class="s">${esc(sub)}</span>${ohBadge(i)}</span>${d==null?'<span></span>':`<span class="d">${fmtD(d)}<small>${esc(howLong(d))}</small></span>`}</button></li>`};
 const indoor=(a,b)=>wetNow()?(b.cat==='museum')-(a.cat==='museum'):0;
 const sorted=list=>list.sort(S.sort==='top'?(a,b)=>indoor(a,b)||score(b)-score(a)||dFrom(a)-dFrom(b):(a,b)=>indoor(a,b)||dFrom(a)-dFrom(b));
 function render(){
@@ -367,7 +373,7 @@ async function openItem(id){
   const i=REG.get(id)||FAVS.find(f=>f.id===id);if(!i)return;REG.set(i.id,i);
   const c=CAT[i.cat],d=dFrom(i);
   if(!i.guide&&S.started)map.setView([i.lat,i.lon],Math.max(map.getZoom(),15),{animate:!RM});
-  const head=`<div class="sb"><span class="tag" style="background:${c.c}">${esc(t(i.cat))}</span><h2>${esc(nameOf(i))}</h2><div class="meta">${esc(kindOf(i))}${d!=null?` · ${fmtD(d)} ${esc(t('away'))}`:''}</div>`;
+  const head=`<div class="sb"><span class="tag" style="background:${c.c}">${esc(t(i.cat))}</span><h2>${esc(nameOf(i))}</h2><div class="meta">${esc(kindOf(i))}${d!=null?` · ${fmtD(d)} ${esc(t('away'))}`:''}</div>${ohBadge(i)}`;
   $('#sheetBody').innerHTML=head+`<div class="spin" style="margin:20px auto"></div></div>`;openSheet('item:'+i.id);$('#sheet').scrollTop=0;
   const {w,desc:wdDesc}=await summaryFor(i);
   if($('#sheet').dataset.cur!=='item:'+i.id)return;
@@ -437,6 +443,22 @@ function openGuide(id){
    <div class="actions" style="margin:8px 0 4px"><button data-goguide="${g.id}">${esc(t('showMap'))}</button><button class="sec" data-close>${esc(t('close'))}</button></div>
    <ul class="gl">${items.map(rowHTML).join('')}</ul></div>`;
   openSheet('guide:'+id);$('#sheet').scrollTop=0;
+  guideHours(g).then(ch=>{if(ch&&$('#sheet').dataset.cur==='guide:'+id)$('#sheetBody .gl').innerHTML=items.map(rowHTML).join('')});
+}
+/* rehberdeki müzelerin ziyaret saatlerini OSM'den bir kez çek, 7 gün sakla */
+async function guideHours(g){
+  const items=GP(g).filter(i=>i.cat==='museum'),key='gz-oh-'+g.id;if(!items.length)return false;
+  const put=h=>{let ch=false;items.forEach(i=>{const v=h[i.id.split('-').pop()];if(v&&i.tags?.opening_hours!==v){i.tags={...i.tags,opening_hours:v};ch=true}});return ch};
+  try{const c=JSON.parse(store.get(key,'null'));if(c&&Date.now()-c.ts<7*864e5)return put(c.h)}catch{}
+  try{
+    const d=await overpass(`[out:json][timeout:25];(${items.map(i=>`nwr[opening_hours][tourism=museum](around:300,${i.lat},${i.lon});`).join('')});out center tags;`);
+    const els=(d.elements||[]).map(e=>({oh:e.tags.opening_hours,n:[e.tags.name,e.tags['name:tr'],e.tags['name:en']].map(norm).filter(Boolean),lat:e.lat??e.center?.lat,lon:e.lon??e.center?.lon})).filter(e=>e.lat!=null);
+    const h={};
+    for(const i of items){const nn=i.name.map(norm);
+      const c=els.map(e=>({e,d:dd(i,e),m:e.n.some(n=>nn.some(x=>n.includes(x)||x.includes(n)))})).filter(o=>o.m?o.d<300:o.d<120).sort((a,b)=>b.m-a.m||a.d-b.d)[0];
+      if(c)h[i.id.split('-').pop()]=c.e.oh}
+    store.set(key,JSON.stringify({ts:Date.now(),h}));return put(h)}
+  catch{return false}
 }
 
 /* ---------- gezi listem ---------- */
@@ -445,7 +467,7 @@ function renderFavs(){
   $('#vcount').textContent=VIS.size?t('visitedCount',VIS.size):'';
   if(!FAVS.length){$('#favBox').innerHTML=`<div class="status"><p>${esc(t('emptyList'))}</p></div>`;return}
   $('#favBox').innerHTML=`<ol class="favs">${FAVS.map((f,k)=>{const d=dFrom(f);return `<li class="fav"><div><button class="nm" data-open="${esc(f.id)}">${VIS.has(f.id)?'✓ ':''}${esc(nameOf(f))}</button>
-   <span class="s">${esc(kindOf(f))}${d!=null?` · ${fmtD(d)}`:''}</span><span class="pr-only">${(+f.lat).toFixed(5)}, ${(+f.lon).toFixed(5)}${f.note?` · ${esc(L2(f.note))}`:''}</span></div>
+   <span class="s">${esc(kindOf(f))}${d!=null?` · ${fmtD(d)}`:''}</span><span class="pr-only">${(+f.lat).toFixed(5)}, ${(+f.lon).toFixed(5)}${f.note?` · ${esc(L2(f.note))}`:''}</span>${ohBadge(f)}</div>
    <div class="ops"><button class="ib" data-mv="${k}" data-dir="-1" aria-label="${esc(t('up'))}" ${k===0?'disabled':''}>↑</button>
    <button class="ib" data-mv="${k}" data-dir="1" aria-label="${esc(t('down'))}" ${k===FAVS.length-1?'disabled':''}>↓</button>
    <button class="ib" data-rm="${esc(f.id)}" aria-label="${esc(t('remove'))}">✕</button></div></li>`}).join('')}</ol>
