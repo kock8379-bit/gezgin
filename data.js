@@ -45,8 +45,8 @@ window.GUIDES=[
  ['Hacı Bayram Camii','Hacı Bayram Mosque','hist',39.9448,32.8572,'15. yüzyıldan kalma cami; Augustus Tapınağı’nın hemen yanında.','15th-century mosque right beside the Temple of Augustus.']]},
 {id:'mardin',il:'Mardin',n:['Mardin','Mardin'],r:['Eski şehir','Old town'],c:[37.3130,40.7360],col:'#8a5a1f',p:[
  ['Zinciriye Medresesi','Zinciriye Madrasa','hist',37.3142,40.7397,'1385’te Artuklular döneminde yapılan medrese; teras manzarası çok güzel.','Artuqid madrasa built in 1385, with a beautiful terrace view.'],
- ['Kasımiye Medresesi','Kasımiye Madrasa','hist',37.3060,40.7380,'Akkoyunlular döneminde tamamlanan, avlulu ve havuzlu medrese.','Madrasa completed under the Aq Qoyunlu, with a courtyard and pool.'],
- ['Deyrulzafaran Manastırı','Deyrulzafaran Monastery','hist',37.2980,40.7810,'Süryani Ortodoks manastırı; yüzyıllarca patrikhane merkezi oldu.','Syriac Orthodox monastery that served for centuries as the patriarchal seat.'],
+ ['Kasımiye Medresesi','Kasımiye Madrasa','hist',37.3076,40.7201,'Akkoyunlular döneminde tamamlanan, avlulu ve havuzlu medrese.','Madrasa completed under the Aq Qoyunlu, with a courtyard and pool.'],
+ ['Deyrulzafaran Manastırı','Deyrulzafaran Monastery','hist',37.2994,40.7926,'Süryani Ortodoks manastırı; yüzyıllarca patrikhane merkezi oldu.','Syriac Orthodox monastery that served for centuries as the patriarchal seat.'],
  ['Mardin Ulu Camii','Great Mosque of Mardin','hist',37.3127,40.7380,'12. yüzyıl Artuklu yapısı; kabartmalı minaresi şehrin silüetinde öne çıkar.','12th-century Artuqid mosque whose carved minaret stands out on the skyline.'],
  ['Mardin Müzesi','Mardin Museum','museum',37.3133,40.7360,'19. yüzyıl sonundan kalma eski Süryani Katolik patrikhanesi binasında.','Housed in a late-19th-century former Syriac Catholic patriarchate building.'],
  ['Dara Antik Kenti','Dara','hist',37.1770,40.9450,'Doğu Roma garnizon şehri; kaya mezarları ve dev sarnıçlarıyla.','Eastern Roman garrison city with rock tombs and huge cisterns.']]},
@@ -62,23 +62,23 @@ window.GUIDES=[
  ['Yeşil Camii','Green Mosque','hist',40.1822,29.0755,'Çelebi Mehmed döneminde yapılan, yeşil-mavi çinileriyle erken Osmanlı şaheseri.','Built under Mehmed I; an early Ottoman masterpiece of green-blue tiles.'],
  ['Yeşil Türbe','Green Tomb','hist',40.1817,29.0738,'Çelebi Mehmed’in turkuaz çinilerle kaplı türbesi.','The turquoise-tiled tomb of Sultan Mehmed I.'],
  ['Koza Han','Koza Han','hist',40.1836,29.0632,'15. yüzyıl sonunda yapılan han; asırlardır ipek ticaretinin merkezi.','Late-15th-century inn that has been the centre of the silk trade for centuries.'],
- ['Osman Gazi Türbesi','Tomb of Osman I','hist',40.1880,29.0560,'Osmanlı Devleti’nin kurucusu Osman Gazi’nin türbesi, Tophane’de.','Tomb of Osman I, founder of the Ottoman state, at Tophane.'],
+ ['Osman Gazi Türbesi','Tomb of Osman I','hist',40.1868,29.0573,'Osmanlı Devleti’nin kurucusu Osman Gazi’nin türbesi, Tophane’de.','Tomb of Osman I, founder of the Ottoman state, at Tophane.'],
  ['Cumalıkızık','Cumalıkızık','hist',40.1745,29.1735,'Osmanlı dönemi evleriyle korunmuş köy; UNESCO listesinde.','A village of preserved Ottoman-era houses; UNESCO-listed.']]},
 {id:'konya',il:'Konya',n:['Konya','Konya'],r:['Selçuklu başkenti','Seljuk capital'],c:[37.8720,32.4950],col:'#2b5d6e',p:[
  ['Mevlana Müzesi','Mevlana Museum','museum',37.8705,32.5048,'Mevlana Celaleddin Rumi’nin türbesi ve dergâhı; yeşil kubbesiyle şehrin simgesi.','Tomb and lodge of Rumi; its green dome is the city’s symbol.'],
  ['Alaeddin Camii','Alaeddin Mosque','hist',37.8740,32.4930,'Alaeddin Tepesi’ndeki Anadolu Selçuklu dönemi camisi.','Anatolian Seljuk-era mosque on Alaeddin Hill.'],
- ['Karatay Medresesi','Karatay Madrasa','museum',37.8756,32.4953,'13. yüzyıl Selçuklu medresesi; bugün çini eserleri müzesi.','13th-century Seljuk madrasa, now a museum of tiles.'],
+ ['Karatay Medresesi','Karatay Madrasa','museum',37.875,32.4929,'13. yüzyıl Selçuklu medresesi; bugün çini eserleri müzesi.','13th-century Seljuk madrasa, now a museum of tiles.'],
  ['İnce Minareli Medrese','İnce Minareli Madrasa','museum',37.8728,32.4906,'Taş işçiliğiyle ünlü taç kapısı olan Selçuklu medresesi; taş ve ahşap eserler müzesi.','Seljuk madrasa famed for its carved stone portal; now a stone and wood museum.'],
  ['Çatalhöyük','Çatalhöyük','hist',37.6666,32.8282,'Dünyanın bilinen en eski yerleşimlerinden Neolitik köy; UNESCO Dünya Mirası.','One of the world’s oldest known Neolithic settlements; UNESCO World Heritage.'],
- ['Sille','Sille','hist',37.9264,32.4003,'Taş evleri ve Aya Elenia Kilisesi’yle tarihi köy.','Historic village of stone houses and the Church of St Helena.']]},
+ ['Sille','Sille','hist',37.9993,32.418,'Taş evleri ve Aya Elenia Kilisesi’yle tarihi köy.','Historic village of stone houses and the Church of St Helena.']]},
 {id:'trabzon',il:'Trabzon',n:['Trabzon','Trabzon'],r:['Karadeniz','Black Sea'],c:[41.0040,39.7200],col:'#2f5f4f',p:[
  ['Sümela Manastırı','Sümela Monastery','hist',40.6900,39.6584,'Altındere Vadisi’nde sarp kayalığa kurulmuş, freskli Rum Ortodoks manastırı.','Greek Orthodox monastery with frescoes, set into a cliff in the Altındere Valley.'],
- ['Trabzon Ayasofya Camii','Hagia Sophia of Trabzon','hist',41.0050,39.6957,'13. yüzyıl Trabzon İmparatorluğu dönemi yapısı; zengin freskleriyle ünlü.','13th-century building of the Empire of Trebizond, famed for its frescoes.'],
- ['Atatürk Köşkü','Atatürk Pavilion','museum',40.9927,39.6826,'Bahçeler içinde 20. yüzyıl başı köşk; Atatürk burada kaldı, bugün müze.','Early-20th-century villa in gardens where Atatürk stayed; now a museum.'],
+ ['Trabzon Ayasofya Camii','Hagia Sophia of Trabzon','hist',41.0028,39.6959,'13. yüzyıl Trabzon İmparatorluğu dönemi yapısı; zengin freskleriyle ünlü.','13th-century building of the Empire of Trebizond, famed for its frescoes.'],
+ ['Atatürk Köşkü','Atatürk Pavilion','museum',40.9798,39.6975,'Bahçeler içinde 20. yüzyıl başı köşk; Atatürk burada kaldı, bugün müze.','Early-20th-century villa in gardens where Atatürk stayed; now a museum.'],
  ['Gülbahar Hatun Camii','Gülbahar Hatun Mosque','hist',41.0033,39.7161,'Yavuz Sultan Selim’in annesi Gülbahar Hatun adına yapılan cami ve türbe.','Mosque and tomb built in honour of Gülbahar Hatun, mother of Selim I.'],
  ['Trabzon Müzesi','Trabzon Museum','museum',41.005,39.7267,'Kostaki Konağı’nda; bölgenin arkeolojik ve etnografik eserleri.','In the Kostaki Mansion; archaeological and ethnographic finds from the region.']]},
 {id:'antalya',il:'Antalya',n:['Antalya','Antalya'],r:['Kaleiçi ve antik kentler','Old town & ancient cities'],c:[36.8850,30.7050],col:'#1f6f8b',p:[
- ['Kaleiçi','Kaleiçi','hist',36.8841,30.7056,'Dar sokakları ve eski evleriyle Antalya’nın tarihi limanı ve surlar içi.','Antalya’s historic harbour and walled old town of narrow lanes.'],
+ ['Kaleiçi','Kaleiçi','hist',36.881,30.7037,'Dar sokakları ve eski evleriyle Antalya’nın tarihi limanı ve surlar içi.','Antalya’s historic harbour and walled old town of narrow lanes.'],
  ['Hadrian Kapısı','Hadrian’s Gate','hist',36.8853,30.7085,'İmparator Hadrianus’un ziyareti için 2. yüzyılda yapılan üç kemerli kapı.','Triple-arched gate built in the 2nd century for Emperor Hadrian’s visit.'],
  ['Yivli Minare','Yivli Minaret','hist',36.8869,30.7046,'Selçuklu dönemine ait, yivli gövdesiyle şehrin simgesi minare.','Seljuk-era fluted minaret, a symbol of the city.'],
  ['Antalya Müzesi','Antalya Museum','museum',36.8853,30.6806,'Perge heykelleriyle ünlü, Türkiye’nin en büyük müzelerinden biri.','One of Turkey’s largest museums, famed for its statues from Perge.'],
@@ -89,14 +89,14 @@ window.GUIDES=[
  ['Eski Cami','Old Mosque','hist',41.6768,26.5550,'15. yüzyıl başında tamamlanan, dev hat yazılarıyla ünlü cami.','Early-15th-century mosque famed for its giant calligraphy.'],
  ['Üç Şerefeli Cami','Üç Şerefeli Mosque','hist',41.6788,26.5541,'15. yüzyıl ortasında yapıldı; üç şerefeli minaresiyle adını aldı.','Mid-15th-century mosque named for its minaret with three balconies.'],
  ['Rüstem Paşa Kervansarayı','Rüstem Pasha Caravanserai','hist',41.6755,26.5545,'Mimar Sinan’ın yaptığı kervansaray; bugün otel olarak kullanılıyor.','Caravanserai by Mimar Sinan, now used as a hotel.'],
- ['Sultan II. Bayezid Külliyesi Sağlık Müzesi','Bayezid II Complex Health Museum','museum',41.6880,26.5460,'Osmanlı darüşşifasında müzik ve su sesiyle tedavinin anlatıldığı müze.','A museum in an Ottoman hospital that shows treatment with music and water.'],
+ ['Sultan II. Bayezid Külliyesi Sağlık Müzesi','Bayezid II Complex Health Museum','museum',41.6858,26.5436,'Osmanlı darüşşifasında müzik ve su sesiyle tedavinin anlatıldığı müze.','A museum in an Ottoman hospital that shows treatment with music and water.'],
  ['Meriç Köprüsü','Meriç Bridge','hist',41.6636,26.5522,'19. yüzyıl ortasında yapılan taş köprü; gün batımı manzarasıyla ünlü.','Mid-19th-century stone bridge, famous for its sunsets.']]},
 {id:'gaziantep',il:'Gaziantep',n:['Gaziantep','Gaziantep'],r:['Mozaikler ve çarşılar','Mosaics & bazaars'],c:[37.0660,37.3830],col:'#9a4a1c',p:[
  ['Zeugma Mozaik Müzesi','Zeugma Mosaic Museum','museum',37.075,37.3861,'Zeugma antik kentinden mozaikler; ünlü “Çingene Kızı” burada.','Mosaics from ancient Zeugma, including the famous “Gypsy Girl”.'],
  ['Gaziantep Kalesi','Gaziantep Castle','hist',37.0660,37.3830,'Şehrin ortasındaki höyük üzerinde yükselen tarihi kale.','Historic castle rising on a mound in the city centre.'],
  ['Zincirli Bedesten','Zincirli Bedesten','hist',37.0645,37.3817,'18. yüzyıl sonunda yapılan kapalı çarşı.','A covered market built in the late 18th century.'],
- ['Tahmis Kahvesi','Tahmis Coffee House','hist',37.0640,37.3810,'17. yüzyıldan kalma tarihi kahvehane.','A historic coffee house dating from the 17th century.'],
- ['Bakırcılar Çarşısı','Coppersmiths’ Bazaar','hist',37.0640,37.3820,'Bakır ustalarının hâlâ çalıştığı tarihi çarşı.','Historic bazaar where coppersmiths still work.'],
+ ['Tahmis Kahvesi','Tahmis Coffee House','hist',37.0621,37.3879,'17. yüzyıldan kalma tarihi kahvehane.','A historic coffee house dating from the 17th century.'],
+ ['Bakırcılar Çarşısı','Coppersmiths’ Bazaar','hist',37.0628,37.3868,'Bakır ustalarının hâlâ çalıştığı tarihi çarşı.','Historic bazaar where coppersmiths still work.'],
  ['Zeugma Antik Kenti','Zeugma','hist',37.0586,37.8658,'Fırat kıyısında Roma dönemi kenti; villaları mozaikleriyle ünlü.','Roman-era city on the Euphrates, known for its mosaic-filled villas.']]},
 {id:'sanliurfa',il:'Şanlıurfa',n:['Şanlıurfa','Şanlıurfa'],r:['Göbeklitepe ve Harran','Göbeklitepe & Harran'],c:[37.1490,38.7860],col:'#8c5a2b',p:[
  ['Göbeklitepe','Göbekli Tepe','hist',37.2232,38.9224,'Yaklaşık 12.000 yıllık dikilitaşlı tapınak alanı; UNESCO Dünya Mirası.','A sanctuary of carved pillars about 12,000 years old; UNESCO World Heritage.'],
@@ -108,12 +108,12 @@ window.GUIDES=[
  ['Troya Antik Kenti','Troy','hist',39.9575,26.2390,'Binlerce yıllık katmanlarıyla efsanevi Troya; UNESCO Dünya Mirası.','Legendary Troy with millennia of layers; UNESCO World Heritage.'],
  ['Troya Müzesi','Troy Museum','museum',39.9550,26.2490,'Troya ve çevresinden buluntuların sergilendiği modern müze.','Modern museum displaying finds from Troy and its region.'],
  ['Çanakkale Şehitler Abidesi','Çanakkale Martyrs’ Memorial','hist',40.0497,26.2183,'Gelibolu Yarımadası’nda 1915 Çanakkale Savaşı şehitleri anıtı.','Memorial on the Gallipoli Peninsula to those who fell in 1915.'],
- ['Çimenlik Kalesi','Çimenlik Castle','hist',40.1460,26.4020,'Fatih Sultan Mehmed döneminde boğazı korumak için yapılan kale.','Castle built under Mehmed II to guard the strait.'],
+ ['Çimenlik Kalesi','Çimenlik Castle','hist',40.1467,26.3993,'Fatih Sultan Mehmed döneminde boğazı korumak için yapılan kale.','Castle built under Mehmed II to guard the strait.'],
  ['Kilitbahir Kalesi','Kilitbahir Castle','hist',40.1478,26.3794,'Boğazın Avrupa yakasında, yonca biçimli iç kalesiyle Osmanlı kalesi.','Ottoman fortress on the European shore with a clover-shaped keep.'],
  ['Assos','Assos','hist',39.4906,26.3367,'Athena Tapınağı ile denize bakan antik kent.','Ancient city overlooking the sea, crowned by the Temple of Athena.']]},
 {id:'pamukkale',il:'Denizli',n:['Pamukkale','Pamukkale'],r:['Denizli · Hierapolis','Denizli · Hierapolis'],c:[37.9240,29.1250],col:'#4a7aa0',p:[
  ['Hierapolis','Hierapolis','hist',37.9255,29.1260,'Travertenlerin üstündeki antik şifa kenti; Pamukkale ile birlikte UNESCO listesinde.','Ancient spa city above the travertines; UNESCO-listed with Pamukkale.'],
- ['Hierapolis Tiyatrosu','Theatre of Hierapolis','hist',37.9283,29.1290,'Kabartmalarıyla ünlü, iyi korunmuş Roma tiyatrosu.','Well-preserved Roman theatre famous for its reliefs.'],
+ ['Hierapolis Tiyatrosu','Theatre of Hierapolis','hist',37.9267,29.1292,'Kabartmalarıyla ünlü, iyi korunmuş Roma tiyatrosu.','Well-preserved Roman theatre famous for its reliefs.'],
  ['Antik Havuz','Antique Pool','hist',37.9246,29.1257,'Devrik antik sütunların arasında yüzülebilen termal havuz.','A thermal pool where you swim among fallen ancient columns.'],
  ['Hierapolis Arkeoloji Müzesi','Hierapolis Archaeology Museum','museum',37.9230,29.1250,'Antik Roma hamamında; Hierapolis heykel ve lahitleri.','In a Roman bath; statues and sarcophagi from Hierapolis.'],
  ['Laodikeia','Laodicea','hist',37.8350,29.1070,'Sütunlu caddeleri ve tiyatrolarıyla büyük antik kent.','Large ancient city with colonnaded streets and theatres.']]},
@@ -125,13 +125,13 @@ window.GUIDES=[
 {id:'bodrum',il:'Muğla',n:['Bodrum','Bodrum'],r:['Muğla','Muğla'],c:[37.0350,27.4290],col:'#1d5f7a',p:[
  ['Bodrum Kalesi','Bodrum Castle','museum',37.0320,27.4290,'Saint Jean Şövalyeleri’nin kalesi; içinde Sualtı Arkeoloji Müzesi var.','Castle of the Knights of St John, home to the Museum of Underwater Archaeology.'],
  ['Halikarnas Mozolesi','Mausoleum at Halicarnassus','hist',37.0380,27.4240,'Antik Dünyanın Yedi Harikası’ndan biri olan anıt mezarın kalıntıları.','Remains of the tomb that was one of the Seven Wonders of the Ancient World.'],
- ['Bodrum Antik Tiyatrosu','Bodrum Ancient Theatre','hist',37.0420,27.4220,'Şehre ve kaleye bakan antik tiyatro.','Ancient theatre overlooking the town and castle.'],
- ['Myndos Kapısı','Myndos Gate','hist',37.0400,27.4160,'Antik Halikarnas surlarının batı kapısı.','The western gate of ancient Halicarnassus’s walls.']]},
+ ['Bodrum Antik Tiyatrosu','Bodrum Ancient Theatre','hist',37.0401,27.4215,'Şehre ve kaleye bakan antik tiyatro.','Ancient theatre overlooking the town and castle.'],
+ ['Myndos Kapısı','Myndos Gate','hist',37.0377,27.4134,'Antik Halikarnas surlarının batı kapısı.','The western gate of ancient Halicarnassus’s walls.']]},
 {id:"adana",il:"Adana",n:["Adana", "Adana"],r:["Çukurova", "Çukurova"],c:[36.9904,35.4324],col:"#8a3b24",p:[
  ["Taşköprü","Taşköprü (Adana)","hist",36.9864,35.335,"Seyhan Nehri üzerindeki Roma dönemi taş köprü; dünyanın hâlâ kullanılan en eski köprülerinden.","Roman-era stone bridge over the Seyhan, among the oldest bridges still in use."],
  ["Büyük Saat Kulesi","Adana Clock Tower","hist",36.9862,35.326,"19. yüzyıl sonunda yapılan, şehrin simgesi saat kulesi.","Late-19th-century clock tower, a symbol of the city."],
  ["Ulu Cami (Adana)","Great Mosque of Adana","hist",36.985,35.3308,"Ramazanoğulları döneminde yapılan, çinileriyle ünlü cami.","Built under the Ramadanid dynasty, known for its tiles."],
- ["Yılanlıkale","Yılankale","hist",37.004,35.743,"Kayalık bir tepeye kurulmuş Ortaçağ Ermeni kalesi.","Medieval Armenian castle on a rocky hill."]]},
+ ["Yılanlıkale","Yılankale","hist",37.0144,35.7478,"Kayalık bir tepeye kurulmuş Ortaçağ Ermeni kalesi.","Medieval Armenian castle on a rocky hill."]]},
 {id:"adiyaman",il:"Adıyaman",n:["Adıyaman", "Adıyaman"],r:["Nemrut Dağı", "Mount Nemrut"],c:[37.9361,38.6512],col:"#7a4a2a",p:[
  ["Nemrut Dağı","Mount Nemrut","hist",37.9805,38.7408,"Kommagene Kralı I. Antiochos’un dev heykelli anıt mezarı; UNESCO Dünya Mirası.","Tomb-sanctuary of King Antiochus I of Commagene with colossal statues; UNESCO World Heritage."],
  ["Cendere Köprüsü","Severan Bridge","hist",37.9331,38.6086,"İmparator Septimius Severus adına yapılan Roma köprüsü.","Roman bridge dedicated to Emperor Septimius Severus."],
@@ -145,13 +145,13 @@ window.GUIDES=[
 {id:"agri",il:"Ağrı",n:["Ağrı", "Ağrı"],r:["Doğubayazıt", "Doğubayazıt"],c:[39.5218,44.13],col:"#6e3a2c",p:[
  ["İshak Paşa Sarayı","Ishak Pasha Palace","museum",39.521,44.129,"18. yüzyıl sonunda tamamlanan, Osmanlı, Selçuklu ve İran izlerini taşıyan saray.","Late-18th-century palace blending Ottoman, Seljuk and Persian styles."],
  ["Eski Bayezid Camii","Old Bayezid Mosque","hist",39.522,44.131,"İshak Paşa Sarayı yakınındaki eski Doğubayazıt’ın camisi.","Mosque of old Doğubayazıt near the palace."],
- ["Ahmed-i Hani Türbesi","Tomb of Ahmad Khani","hist",39.5225,44.13,"Mem û Zîn’in şairi Ahmed-i Hani’nin türbesi.","Tomb of Ahmad Khani, poet of Mem and Zin."]]},
+ ["Ahmed-i Hani Türbesi","Tomb of Ahmad Khani","hist",39.5202,44.1347,"Mem û Zîn’in şairi Ahmed-i Hani’nin türbesi.","Tomb of Ahmad Khani, poet of Mem and Zin."]]},
 {id:"amasya",il:"Amasya",n:["Amasya", "Amasya"],r:["Yeşilırmak kıyısı", "Yeşilırmak valley"],c:[40.6523,35.8364],col:"#2f5e4a",p:[
- ["Kral Kaya Mezarları","Tombs of the Pontic Kings","hist",40.653,35.834,"Pontus krallarının kayaya oyulmuş anıt mezarları.","Rock-cut tombs of the kings of Pontus."],
+ ["Kral Kaya Mezarları","Tombs of the Pontic Kings","hist",40.6536,35.8304,"Pontus krallarının kayaya oyulmuş anıt mezarları.","Rock-cut tombs of the kings of Pontus."],
  ["Amasya Kalesi","Amasya Castle","hist",40.6553,35.8267,"Harşena Dağı’ndaki, şehre bakan kale.","Castle on Mount Harşena overlooking the city."],
- ["Hazeranlar Konağı","Hazeranlar Mansion","museum",40.6515,35.834,"19. yüzyıl Osmanlı konağı; bugün etnografya müzesi.","19th-century Ottoman mansion, now an ethnography museum."],
+ ["Hazeranlar Konağı","Hazeranlar Mansion","museum",40.6523,35.8298,"19. yüzyıl Osmanlı konağı; bugün etnografya müzesi.","19th-century Ottoman mansion, now an ethnography museum."],
  ["Amasya Müzesi","Amasya Museum","museum",40.6506,35.8256,"Hitit’ten Osmanlı’ya buluntular ve İlhanlı mumyaları.","Finds from the Hittites to the Ottomans, plus Ilkhanid mummies."],
- ["II. Bayezid Külliyesi","Bayezid II Complex (Amasya)","hist",40.65,35.838,"15. yüzyıl sonu Osmanlı külliyesi.","Late-15th-century Ottoman complex."]]},
+ ["II. Bayezid Külliyesi","Bayezid II Complex (Amasya)","hist",40.65,35.8276,"15. yüzyıl sonu Osmanlı külliyesi.","Late-15th-century Ottoman complex."]]},
 {id:"artvin",il:"Artvin",n:["Artvin", "Artvin"],r:["Gürcü kiliseleri", "Georgian churches"],c:[41.0505,41.672],col:"#2c5a5a",p:[
  ["İşhan Manastırı","Ishan Monastery","hist",40.7856,41.7469,"Ortaçağ Gürcü manastır kilisesi; dağ köyünde.","Medieval Georgian monastery church in a mountain village."],
  ["Barhal Kilisesi","Parkhali Church","hist",40.984,41.45,"10. yüzyıl Gürcü kilisesi; Altıparmak’ta.","10th-century Georgian church in Altıparmak."],
@@ -165,7 +165,7 @@ window.GUIDES=[
  ["Nysa","Nysa on the Maeander","hist",37.9033,28.1456,"Vadinin iki yakasına kurulmuş antik kent ve kütüphanesi.","Ancient city spanning a ravine, with a library."]]},
 {id:"balikesir",il:"Balıkesir",n:["Balıkesir", "Balıkesir"],r:["Ayvalık ve Cunda", "Ayvalık & Cunda"],c:[39.67,27.2793],col:"#3a5f7a",p:[
  ["Taksiyarhis Anıt Müzesi","Taxiarchis Church (Cunda)","museum",39.326,26.655,"Cunda’daki 19. yüzyıl kilisesi; bugün müze.","19th-century church on Cunda island, now a museum."],
- ["Ayvalık Taksiyarhis Kilisesi","Taxiarchis Church (Ayvalık)","hist",39.3331,26.6581,"Ayvalık’ın ara sokaklarında 19. yüzyıl kilisesi.","19th-century church in Ayvalık’s back streets."],
+ ["Ayvalık Taksiyarhis Kilisesi","Taxiarchis Church (Ayvalık)","hist",39.318,26.695,"Ayvalık’ın ara sokaklarında 19. yüzyıl kilisesi.","19th-century church in Ayvalık’s back streets."],
  ["Zağnos Paşa Camii","Zağnos Pasha Mosque","hist",39.6486,27.8797,"15. yüzyıl Osmanlı camisi ve hamamı, Balıkesir merkezde.","15th-century Ottoman mosque and bath in central Balıkesir."],
  ["Kyzikos","Cyzicus","hist",40.3878,27.8706,"Kapıdağ’daki antik kent; dev Hadrian tapınağı kalıntıları.","Ancient city on Kapıdağ with remains of a vast Hadrianic temple."]]},
 {id:"bilecik",il:"Bilecik",n:["Bilecik", "Bilecik"],r:["Osmanlı’nın doğduğu yer", "Birthplace of the Ottomans"],c:[40.1013,30.0463],col:"#5a3a6e",p:[
@@ -179,7 +179,7 @@ window.GUIDES=[
  ["Ahlat Selçuklu Meydan Mezarlığı","Ahlat Seljuk Cemetery","hist",38.757,42.47,"Oymalı dev mezar taşlarıyla dünyanın en büyük Türk-İslam mezarlıklarından.","One of the largest Turkic-Islamic cemeteries, with towering carved headstones."],
  ["Emir Bayındır Kümbeti","Emir Bayındır Tomb","hist",38.7472,42.4589,"15. yüzyıl Akkoyunlu dönemi, sütunlu revaklı kümbet.","15th-century Aq Qoyunlu tomb with a columned porch."],
  ["Bitlis Kalesi","Bitlis Castle","hist",38.401,42.107,"Dar vadideki şehrin ortasında yükselen kale.","Castle rising in the middle of the narrow-valley town."],
- ["İhlasiye Medresesi","İhlasiye Madrasa","hist",38.399,42.11,"Bitlis’te 13. yüzyıl Selçuklu medresesi.","13th-century Seljuk madrasa in Bitlis."]]},
+ ["İhlasiye Medresesi","İhlasiye Madrasa","hist",38.4065,42.1065,"Bitlis’te 13. yüzyıl Selçuklu medresesi.","13th-century Seljuk madrasa in Bitlis."]]},
 {id:"bolu",il:"Bolu",n:["Bolu", "Bolu"],r:["Mudurnu ve Göynük", "Mudurnu & Göynük"],c:[40.583,31.301],col:"#2f5a3a",p:[
  ["Mudurnu","Mudurnu","hist",40.47,31.22,"Osmanlı konakları ve Yıldırım Bayezid Camii ile korunmuş ilçe.","Town of preserved Ottoman houses and the Bayezid I Mosque."],
  ["Göynük","Göynük","hist",40.3997,30.7853,"Ahşap evleri ve Akşemseddin Türbesi ile tarihi ilçe.","Historic town of wooden houses and the Tomb of Akşemseddin."],
@@ -190,9 +190,9 @@ window.GUIDES=[
  ["Kibyra","Cibyra","hist",37.1601,29.4892,"Mozaikli konser salonu (odeon) ve stadyumuyla antik kent.","Ancient city with a mosaic-floored odeon and a stadium."],
  ["Burdur Müzesi","Burdur Museum","museum",37.7194,30.2861,"Sagalassos ve Kibyra’dan heykeller.","Statues from Sagalassos and Cibyra."]]},
 {id:"cankiri",il:"Çankırı",n:["Çankırı", "Çankırı"],r:["Tuz mağarası", "Salt cave"],c:[40.609,33.6393],col:"#6a5a4a",p:[
- ["Çankırı Tuz Mağarası","Çankırı Salt Cave","hist",40.62,33.69,"Binlerce yıldır işletilen tuz ocağı; içinde müze ve heykeller var.","Salt mine worked for millennia, with a museum and salt sculptures."],
- ["Taş Mescit","Taş Mescit (Çankırı)","hist",40.604,33.615,"13. yüzyıl Selçuklu dönemi darüşşifa ve mescit.","13th-century Seljuk hospital and prayer hall."],
- ["Çankırı Kalesi","Çankırı Castle","hist",40.603,33.613,"Şehre hâkim tepedeki kale.","Hilltop castle above the town."]]},
+ ["Çankırı Tuz Mağarası","Çankırı Salt Cave","hist",40.5442,33.7596,"Binlerce yıldır işletilen tuz ocağı; içinde müze ve heykeller var.","Salt mine worked for millennia, with a museum and salt sculptures."],
+ ["Taş Mescit","Taş Mescit (Çankırı)","hist",40.6012,33.6032,"13. yüzyıl Selçuklu dönemi darüşşifa ve mescit.","13th-century Seljuk hospital and prayer hall."],
+ ["Çankırı Kalesi","Çankırı Castle","hist",40.6085,33.6149,"Şehre hâkim tepedeki kale.","Hilltop castle above the town."]]},
 {id:"corum",il:"Çorum",n:["Çorum", "Çorum"],r:["Hititlerin başkenti", "Hittite capital"],c:[40.2075,34.725],col:"#7a3a1a",p:[
  ["Hattuşa","Hattusa","hist",40.019,34.615,"Hitit İmparatorluğu’nun başkenti; Aslanlı Kapı ile UNESCO Dünya Mirası.","Capital of the Hittite Empire with its Lion Gate; UNESCO World Heritage."],
  ["Yazılıkaya","Yazılıkaya","hist",40.025,34.6328,"Hitit tanrılarının kabartmalarıyla açık hava tapınağı.","Open-air Hittite sanctuary with reliefs of the gods."],
@@ -215,23 +215,23 @@ window.GUIDES=[
  ["Mama Hatun Kümbeti","Mama Hatun Tomb","hist",39.779,40.388,"Tercan’da 13. yüzyıl Saltuklu kümbeti ve kervansarayı.","13th-century Saltukid tomb and caravanserai in Tercan."]]},
 {id:"erzurum",il:"Erzurum",n:["Erzurum", "Erzurum"],r:["Selçuklu şehri", "Seljuk city"],c:[39.9057,41.2767],col:"#3a4a5a",p:[
  ["Çifte Minareli Medrese (Erzurum)","Double Minaret Madrasa (Erzurum)","hist",39.905,41.277,"13. yüzyıl Selçuklu medresesi; çifte minaresiyle şehrin simgesi.","13th-century Seljuk madrasa whose twin minarets symbolise the city."],
- ["Yakutiye Medresesi","Yakutiye Madrasa","museum",39.907,41.274,"1310’da İlhanlı döneminde yapıldı; bugün müze.","Built in 1310 under the Ilkhanids; now a museum."],
+ ["Yakutiye Medresesi","Yakutiye Madrasa","museum",39.9064,41.272,"1310’da İlhanlı döneminde yapıldı; bugün müze.","Built in 1310 under the Ilkhanids; now a museum."],
  ["Erzurum Kalesi","Erzurum Castle","hist",39.907,41.277,"Saat kulesi olan tarihi iç kale.","Historic citadel with a clock tower."],
  ["Üç Kümbetler","Three Tombs","hist",39.904,41.279,"Selçuklu dönemi üç kümbet.","Three Seljuk-era tombs."]]},
 {id:"eskisehir",il:"Eskişehir",n:["Eskişehir", "Eskişehir"],r:["Odunpazarı ve Frigya", "Odunpazarı & Phrygia"],c:[39.6247,30.5685],col:"#7a5a3a",p:[
  ["Odunpazarı","Odunpazarı","hist",39.7589,30.5258,"Renkli Osmanlı evleriyle korunmuş tarihi mahalle.","Historic quarter of colourful Ottoman houses."],
  ["Kurşunlu Külliyesi","Kurşunlu Complex","hist",39.7628,30.5253,"16. yüzyıl Osmanlı külliyesi; içinde Lületaşı müzesi.","16th-century Ottoman complex with a meerschaum museum."],
  ["Odunpazarı Modern Müze","Odunpazarı Modern Museum","museum",39.7647,30.5225,"Kengo Kuma tasarımı çağdaş sanat müzesi.","Contemporary art museum designed by Kengo Kuma."],
- ["Midas Anıtı","Midas Monument","hist",39.201,30.703,"Yazılıkaya köyünde Frig dönemi anıtsal kaya cephesi.","Monumental Phrygian rock façade at Yazılıkaya village."]]},
+ ["Midas Anıtı","Midas Monument","hist",39.2005,30.7137,"Yazılıkaya köyünde Frig dönemi anıtsal kaya cephesi.","Monumental Phrygian rock façade at Yazılıkaya village."]]},
 {id:"giresun",il:"Giresun",n:["Giresun", "Giresun"],r:["Karadeniz", "Black Sea"],c:[40.924,38.4127],col:"#2a5a4a",p:[
- ["Giresun Kalesi","Giresun Castle","hist",40.92,38.39,"Şehre ve denize bakan tepedeki kale.","Hilltop castle overlooking the town and sea."],
+ ["Giresun Kalesi","Giresun Castle","hist",40.9215,38.3918,"Şehre ve denize bakan tepedeki kale.","Hilltop castle overlooking the town and sea."],
  ["Giresun Adası","Giresun Island","hist",40.9289,38.4361,"Karadeniz’in en büyük adası; antik tapınak kalıntıları.","The largest Black Sea island, with ancient temple remains."],
  ["Giresun Müzesi","Giresun Museum","museum",40.9194,38.3939,"Eski Gogora Kilisesi’nde arkeoloji ve etnografya.","Archaeology and ethnography in the former Gogora Church."]]},
 {id:"gumushane",il:"Gümüşhane",n:["Gümüşhane", "Gümüşhane"],r:["Santa", "Santa"],c:[40.2285,39.621],col:"#4a4a5a",p:[
  ["Santa Harabeleri","Santa ruins","hist",40.43,39.64,"Dağ yamacına dağılmış eski Rum köyü kalıntıları.","Ruins of old Greek villages scattered over a mountainside."],
  ["Satala","Satala","hist",40.05,39.6,"Kelkit’te Roma lejyon kalesi kalıntıları.","Remains of a Roman legionary fortress at Kelkit."]]},
 {id:"hakkari",il:"Hakkari",n:["Hakkari", "Hakkari"],r:["Dağlar", "Mountains"],c:[37.576,43.739],col:"#3a5a5a",p:[
- ["Meydan Medresesi","Meydan Madrasa","hist",37.576,43.738,"17. yüzyılda yapılan tarihi medrese.","Historic madrasa built in the 17th century."],
+ ["Meydan Medresesi","Meydan Madrasa","hist",37.5675,43.7439,"17. yüzyılda yapılan tarihi medrese.","Historic madrasa built in the 17th century."],
  ["Hakkari Müzesi","Hakkari Museum","museum",37.576,43.74,"Tunç Çağı’na ait taş insan stelleri.","Bronze Age carved stone stelae of human figures."]]},
 {id:"hatay",il:"Hatay",n:["Hatay", "Hatay"],r:["Antakya", "Antioch"],c:[36.1887,36.1095],col:"#6e2a2a",p:[
  ["Hatay Arkeoloji Müzesi","Hatay Archaeology Museum","museum",36.2019,36.16,"Dünyanın en zengin mozaik koleksiyonlarından biri. 2023 depremlerinde hasar gördü; ziyaret durumunu gitmeden kontrol edin.","One of the world’s richest mosaic collections. Damaged in the 2023 earthquakes; check access before visiting."],
@@ -241,7 +241,7 @@ window.GUIDES=[
 {id:"isparta",il:"Isparta",n:["Isparta", "Isparta"],r:["Göller ve Pisidia", "Lakes & Pisidia"],c:[38.014,31.0485],col:"#7a3a5a",p:[
  ["Pisidia Antiokheia","Antioch of Pisidia","hist",38.306,31.189,"Yalvaç’ta Roma kolonisi; Aziz Pavlus’un ziyaret ettiği kent.","Roman colony at Yalvaç, visited by St Paul."],
  ["Yalvaç Müzesi","Yalvaç Museum","museum",38.2981,31.1783,"Pisidia Antiokheia buluntuları.","Finds from Pisidian Antioch."],
- ["Eğirdir Kalesi","Eğirdir Castle","hist",37.877,30.845,"Göl kıyısındaki tarihi kale kalıntıları.","Historic castle remains on the lakeshore."],
+ ["Eğirdir Kalesi","Eğirdir Castle","hist",37.8758,30.8533,"Göl kıyısındaki tarihi kale kalıntıları.","Historic castle remains on the lakeshore."],
  ["Adada","Adada","hist",37.5752,30.9853,"Toros eteklerinde iyi korunmuş Pisidia kenti.","Well-preserved Pisidian city in the Taurus foothills."]]},
 {id:"mersin",il:"Mersin",n:["Mersin", "Mersin"],r:["Kilikya kıyıları", "Cilician coast"],c:[36.5025,34.0253],col:"#1f5a7a",p:[
  ["Kızkalesi","Maiden’s Castle","hist",36.4564,34.1481,"Denizin içindeki adacığa kurulmuş Ortaçağ kalesi.","Medieval castle on an islet just off the shore."],
@@ -249,23 +249,23 @@ window.GUIDES=[
  ["Uzuncaburç","Diocaesarea","hist",36.5812,33.9253,"Zeus Olbios Tapınağı ve kulesiyle antik kent.","Ancient city with the Temple of Zeus Olbios and a tower."],
  ["Kanlıdivane","Kanytelleis","hist",36.5256,34.1794,"Büyük bir obruğun çevresine kurulmuş antik kent.","Ancient city built around a great sinkhole."],
  ["Saint Paul Kuyusu","Well of St Paul","hist",36.915,34.893,"Tarsus’ta Aziz Pavlus’un evine ait olduğuna inanılan kuyu.","Well in Tarsus believed to belong to St Paul’s house."],
- ["Mamure Kalesi","Mamure Castle","hist",36.082,32.896,"Anamur’da denize sıfır, en iyi korunmuş kalelerden.","Seaside fortress at Anamur, one of the best preserved."]]},
+ ["Mamure Kalesi","Mamure Castle","hist",36.0808,32.8944,"Anamur’da denize sıfır, en iyi korunmuş kalelerden.","Seaside fortress at Anamur, one of the best preserved."]]},
 {id:"kars",il:"Kars",n:["Kars", "Kars"],r:["Ani", "Ani"],c:[40.5853,43.2172],col:"#5a3a2a",p:[
  ["Ani Örenyeri","Ani","hist",40.508,43.572,"Bin bir kilisesiyle ünlü Ortaçağ başkenti; UNESCO Dünya Mirası.","Medieval capital of “a thousand and one churches”; UNESCO World Heritage."],
- ["Kars Kalesi","Kars Castle","hist",40.61,43.093,"Şehre hâkim tepedeki kale.","Hilltop citadel above the city."],
- ["Kümbet Camii","Church of the Holy Apostles (Kars)","hist",40.608,43.094,"10. yüzyılda kilise olarak yapılan, kubbeli yapı.","Domed building built as a church in the 10th century."],
+ ["Kars Kalesi","Kars Castle","hist",40.6136,43.0897,"Şehre hâkim tepedeki kale.","Hilltop citadel above the city."],
+ ["Kümbet Camii","Church of the Holy Apostles (Kars)","hist",40.6097,43.0935,"10. yüzyılda kilise olarak yapılan, kubbeli yapı.","Domed building built as a church in the 10th century."],
  ["Kars Müzesi","Kars Museum","museum",40.6131,43.11,"Ani ve bölge buluntuları.","Finds from Ani and the region."]]},
 {id:"kastamonu",il:"Kastamonu",n:["Kastamonu", "Kastamonu"],r:["Konaklar ve ahşap camiler", "Mansions & wooden mosques"],c:[41.3985,33.779],col:"#4a3a2a",p:[
  ["Kastamonu Kalesi","Kastamonu Castle","hist",41.3744,33.7697,"Şehre bakan kayalık üzerindeki kale.","Castle on a rock overlooking the city."],
  ["Nasrullah Camii","Nasrullah Mosque","hist",41.377,33.776,"16. yüzyıl Osmanlı camisi ve meydanı.","16th-century Ottoman mosque and square."],
- ["İsmail Bey Külliyesi","İsmail Bey Complex","hist",41.374,33.778,"15. yüzyıl Candaroğulları külliyesi.","15th-century Candarid complex."],
+ ["İsmail Bey Külliyesi","İsmail Bey Complex","hist",41.3841,33.777,"15. yüzyıl Candaroğulları külliyesi.","15th-century Candarid complex."],
  ["Mahmut Bey Camii","Mahmut Bey Mosque","hist",41.4806,33.6881,"Kasaba köyünde, boyalı ahşap tavanıyla ünlü 14. yüzyıl camisi; UNESCO listesinde.","14th-century mosque in Kasaba village with a painted wooden ceiling; UNESCO-listed."]]},
 {id:"kayseri",il:"Kayseri",n:["Kayseri", "Kayseri"],r:["Selçuklu ve Kültepe", "Seljuks & Kültepe"],c:[38.7582,35.6124],col:"#5a4a6e",p:[
  ["Kayseri Kalesi","Kayseri Castle","hist",38.721,35.488,"Şehir merkezindeki siyah bazalt taşlı kale.","Black basalt citadel in the city centre."],
  ["Gevher Nesibe Şifahiyesi","Gevher Nesibe Medical Museum","museum",38.727,35.483,"1206’da açılan, Anadolu’nun ilk tıp okullarından; bugün tıp tarihi müzesi.","Opened in 1206, one of Anatolia’s first medical schools; now a medical history museum."],
  ["Döner Kümbet","Döner Kümbet","hist",38.714,35.497,"Kabartmalarıyla ünlü 13. yüzyıl Selçuklu kümbeti.","13th-century Seljuk tomb famed for its reliefs."],
  ["Kültepe","Kültepe","hist",38.849,35.634,"Kaniş-Karum; Anadolu’nun ilk yazılı belgelerinin bulunduğu höyük.","Kanesh-Karum, where Anatolia’s earliest written records were found."],
- ["Sultan Han (Kayseri)","Sultan Han (Kayseri)","hist",38.78,35.96,"13. yüzyıl Selçuklu kervansarayı.","13th-century Seljuk caravanserai."]]},
+ ["Sultan Han (Kayseri)","Sultan Han (Kayseri)","hist",38.9729,35.8953,"13. yüzyıl Selçuklu kervansarayı.","13th-century Seljuk caravanserai."]]},
 {id:"kirklareli",il:"Kırklareli",n:["Kırklareli", "Kırklareli"],r:["Trakya", "Thrace"],c:[41.6807,27.405],col:"#3a5a3a",p:[
  ["Hızırbey Külliyesi","Hızırbey Complex","hist",41.735,27.224,"15. yüzyıl Osmanlı külliyesi; cami, hamam ve arasta.","15th-century Ottoman complex with mosque, bath and bazaar."],
  ["Vize Küçük Ayasofya","Hagia Sophia of Vize","hist",41.573,27.766,"Bizans dönemi kilise, Vize’de.","Byzantine-era church in Vize."],
@@ -282,7 +282,7 @@ window.GUIDES=[
 {id:"kutahya",il:"Kütahya",n:["Kütahya", "Kütahya"],r:["Çini ve Aizanoi", "Tiles & Aizanoi"],c:[39.3457,29.8587],col:"#2a5a7a",p:[
  ["Aizanoi","Aizanoi","hist",39.2,29.6167,"Çok iyi korunmuş Zeus Tapınağı’yla antik kent.","Ancient city with a remarkably preserved Temple of Zeus."],
  ["Kütahya Kalesi","Kütahya Castle","hist",39.4194,29.9697,"Şehre hâkim tepedeki kale.","Hilltop castle above the city."],
- ["Kütahya Çini Müzesi","Kütahya Tile Museum","museum",39.417,29.985,"Kütahya çiniciliğinin örnekleri.","Examples of Kütahya’s tile-making tradition."]]},
+ ["Kütahya Çini Müzesi","Kütahya Tile Museum","museum",39.4172,29.9753,"Kütahya çiniciliğinin örnekleri.","Examples of Kütahya’s tile-making tradition."]]},
 {id:"malatya",il:"Malatya",n:["Malatya", "Malatya"],r:["Arslantepe", "Arslantepe"],c:[38.3977,38.3637],col:"#7a2a3a",p:[
  ["Arslantepe","Arslantepe","hist",38.382,38.361,"Binlerce yıllık höyük ve saray kalıntıları; UNESCO Dünya Mirası.","Millennia-old mound with palace remains; UNESCO World Heritage."],
  ["Battalgazi Ulu Camii","Great Mosque of Battalgazi","hist",38.406,38.365,"13. yüzyıl Selçuklu camisi. 2023 depremlerinde hasar gördü; ziyaret durumunu gitmeden kontrol edin.","13th-century Seljuk mosque. Damaged in the 2023 earthquakes; check access before visiting."],
@@ -300,7 +300,7 @@ window.GUIDES=[
  ["Niğde Alaeddin Camii","Alaeddin Mosque (Niğde)","hist",37.9664,34.6786,"1223’te yapılan Selçuklu camisi.","Seljuk mosque built in 1223."],
  ["Tyana","Tyana","hist",37.8481,34.6111,"Roma su kemeri kalıntılarıyla antik kent.","Ancient city with Roman aqueduct remains."]]},
 {id:"ordu",il:"Ordu",n:["Ordu", "Ordu"],r:["Karadeniz", "Black Sea"],c:[41.0263,37.8093],col:"#2a6a5a",p:[
- ["Paşaoğlu Konağı","Paşaoğlu Mansion","museum",40.984,37.877,"19. yüzyıl konağı; bugün etnografya müzesi.","19th-century mansion, now an ethnography museum."],
+ ["Paşaoğlu Konağı","Paşaoğlu Mansion","museum",40.9829,37.8752,"19. yüzyıl konağı; bugün etnografya müzesi.","19th-century mansion, now an ethnography museum."],
  ["Taşbaşı Kilisesi","Taşbaşı Church","hist",40.9919,37.8756,"19. yüzyıl kilisesi; bugün kültür merkezi.","19th-century church, now a cultural centre."],
  ["Yason Burnu Kilisesi","Cape Jason Church","hist",41.108,37.68,"Denize uzanan burunda küçük kilise; Argonotlar efsanesiyle anılır.","Small church on a headland linked to the Argonaut legend."]]},
 {id:"rize",il:"Rize",n:["Rize", "Rize"],r:["Fırtına Vadisi", "Fırtına Valley"],c:[40.989,40.6743],col:"#1f6a4a",p:[
@@ -340,12 +340,12 @@ window.GUIDES=[
  ["Latifoğlu Konağı","Latifoğlu Mansion","museum",40.31,36.556,"Süslemeleriyle 19. yüzyıl Osmanlı konağı.","Richly decorated 19th-century Ottoman mansion."]]},
 {id:"tunceli",il:"Tunceli",n:["Tunceli", "Tunceli"],r:["Munzur", "Munzur"],c:[38.9295,39.4745],col:"#3a5a4a",p:[
  ["Pertek Kalesi","Pertek Castle","hist",38.844,39.271,"Keban Baraj Gölü’nün ortasında kalan kale.","Castle now standing in the Keban reservoir."],
- ["Mazgirt Kalesi","Mazgirt Castle","hist",39.02,39.6,"Mazgirt’te Ortaçağ kalesi kalıntıları.","Remains of a medieval castle at Mazgirt."]]},
+ ["Mazgirt Kalesi","Mazgirt Castle","hist",39.0236,39.6007,"Mazgirt’te Ortaçağ kalesi kalıntıları.","Remains of a medieval castle at Mazgirt."]]},
 {id:"usak",il:"Uşak",n:["Uşak", "Uşak"],r:["Karun Hazinesi", "Croesus Treasure"],c:[38.6365,29.275],col:"#5a5a2a",p:[
  ["Uşak Arkeoloji Müzesi","Uşak Archaeology Museum","museum",38.6742,29.4033,"Yurda geri getirilen Karun Hazinesi burada.","Home of the repatriated Lydian “Croesus Treasure”."],
- ["Blaundos","Blaundos","hist",38.593,29.145,"Kanyon kenarındaki antik kent.","Ancient city on the edge of a canyon."]]},
+ ["Blaundos","Blaundos","hist",38.3569,29.2089,"Kanyon kenarındaki antik kent.","Ancient city on the edge of a canyon."]]},
 {id:"yozgat",il:"Yozgat",n:["Yozgat", "Yozgat"],r:["Bozok", "Bozok"],c:[39.7205,34.9002],col:"#4a5a3a",p:[
- ["Kerkenes","Kerkenes","hist",39.749,34.611,"Demir Çağı’na ait dev surlu kent kalıntısı.","Ruins of a huge walled Iron Age city."],
+ ["Kerkenes","Kerkenes","hist",39.75,35.0656,"Demir Çağı’na ait dev surlu kent kalıntısı.","Ruins of a huge walled Iron Age city."],
  ["Çapanoğlu Camii","Çapanoğlu Mosque","hist",39.8219,34.8056,"18. yüzyıl Osmanlı camisi.","18th-century Ottoman mosque."],
  ["Yozgat Müzesi","Yozgat Museum","museum",39.8233,34.805,"Nizamoğlu Konağı’nda etnografya ve arkeoloji.","Ethnography and archaeology in the Nizamoğlu Mansion."],
  ["Sarıkaya Roma Hamamı","Sarıkaya Roman Bath","hist",39.494,35.373,"Hâlâ termal su akan Roma hamamı.","Roman bath where thermal water still flows."]]},
@@ -354,18 +354,18 @@ window.GUIDES=[
  ["Cehennemağzı Mağaraları","Cehennemağzı Caves","hist",41.3169,31.4492,"Ereğli’de mitolojiyle anılan mağaralar.","Caves at Ereğli linked to Greek myth."]]},
 {id:"aksaray",il:"Aksaray",n:["Aksaray", "Aksaray"],r:["Ihlara", "Ihlara"],c:[38.286,34.087],col:"#7a4a3a",p:[
  ["Ihlara Vadisi","Ihlara Valley","hist",38.2611,34.2922,"Kayaya oyulmuş freskli kiliselerle dolu kanyon.","Canyon lined with rock-cut, frescoed churches."],
- ["Selime Katedrali","Selime Cathedral","hist",38.301,34.27,"Kayaya oyulmuş büyük manastır kompleksi.","Large rock-cut monastery complex."],
+ ["Selime Katedrali","Selime Cathedral","hist",38.3012,34.2594,"Kayaya oyulmuş büyük manastır kompleksi.","Large rock-cut monastery complex."],
  ["Sultanhanı Kervansarayı","Sultan Han (Aksaray)","hist",38.248,33.546,"1229’da yapılan, Anadolu’nun en büyük Selçuklu kervansaraylarından.","Built in 1229, one of Anatolia’s largest Seljuk caravanserais."],
  ["Aşıklı Höyük","Aşıklı Höyük","hist",38.348,34.229,"Neolitik dönemin en eski köylerinden.","One of the earliest Neolithic villages."]]},
 {id:"bayburt",il:"Bayburt",n:["Bayburt", "Bayburt"],r:["Çoruh kıyısı", "Çoruh valley"],c:[40.3665,40.2185],col:"#4a3a3a",p:[
  ["Bayburt Kalesi","Bayburt Castle","hist",40.2636,40.2294,"Çoruh kıyısında şehre hâkim kale.","Castle above the city on the Çoruh river."],
- ["Baksı Müzesi","Baksı Museum","museum",40.473,40.212,"Bir köyde kurulmuş çağdaş sanat ve gelenek müzesi.","Village museum of contemporary art and folk tradition."]]},
+ ["Baksı Müzesi","Baksı Museum","museum",40.3856,40.5664,"Bir köyde kurulmuş çağdaş sanat ve gelenek müzesi.","Village museum of contemporary art and folk tradition."]]},
 {id:"karaman",il:"Karaman",n:["Karaman", "Karaman"],r:["Karamanoğulları", "Karamanids"],c:[37.2737,33.223],col:"#6e5a4a",p:[
  ["Karaman Kalesi","Karaman Castle","hist",37.1819,33.2061,"Karamanoğulları döneminden kale.","Castle from the Karamanid era."],
  ["Hatuniye Medresesi","Hatuniye Madrasa","hist",37.1831,33.2114,"1382’de yapılan, taç kapısıyla ünlü medrese.","Madrasa built in 1382, famous for its portal."],
  ["Binbir Kilise","Binbirkilise","hist",37.4372,33.1442,"Karadağ eteklerinde onlarca Bizans kilisesinin kalıntısı.","Remains of dozens of Byzantine churches on Karadağ."]]},
 {id:"kirikkale",il:"Kırıkkale",n:["Kırıkkale", "Kırıkkale"],r:["Kızılırmak", "Kızılırmak"],c:[39.8835,33.6395],col:"#5a3a4a",p:[
- ["Çeşnigir Köprüsü","Çeşnigir Bridge","hist",39.747,33.529,"Kızılırmak üzerinde 13. yüzyıl Selçuklu köprüsü.","13th-century Seljuk bridge over the Kızılırmak."],
+ ["Çeşnigir Köprüsü","Çeşnigir Bridge","hist",39.5808,33.4294,"Kızılırmak üzerinde 13. yüzyıl Selçuklu köprüsü.","13th-century Seljuk bridge over the Kızılırmak."],
  ["Hasandede Türbesi","Tomb of Hasandede","hist",40.02,33.75,"Hasandede kasabasındaki türbe ve ziyaret yeri.","Tomb and pilgrimage site in the town of Hasandede."]]},
 {id:"batman",il:"Batman",n:["Batman", "Batman"],r:["Hasankeyf", "Hasankeyf"],c:[37.861,41.347],col:"#3a3a5a",p:[
  ["Hasankeyf","Hasankeyf","hist",37.714,41.413,"Dicle kıyısında binlerce yıllık kent; bazı anıtları yeni yerleşim alanına taşındı.","Millennia-old town on the Tigris; some monuments were moved to the new town."],
@@ -373,7 +373,7 @@ window.GUIDES=[
  ["Malabadi Köprüsü","Malabadi Bridge","hist",38.1536,41.2036,"12. yüzyıl Artuklu köprüsü; döneminin en geniş taş kemerlerinden.","12th-century Artuqid bridge with one of the widest stone arches of its time."]]},
 {id:"sirnak",il:"Şırnak",n:["Şırnak", "Şırnak"],r:["Cizre", "Cizre"],c:[37.327,42.1893],col:"#5a4a2a",p:[
  ["Kırmızı Medrese","Red Madrasa","hist",37.3253,42.1883,"Cizre’de tarihi medrese; Mem û Zîn ile anılır.","Historic madrasa in Cizre, linked to Mem and Zin."],
- ["Mem û Zin Türbesi","Tomb of Mem and Zin","hist",37.328,42.188,"Efsanevi aşıklar Mem ile Zin’e atfedilen türbe.","Tomb attributed to the legendary lovers Mem and Zin."],
+ ["Mem û Zin Türbesi","Tomb of Mem and Zin","hist",37.3219,42.1865,"Efsanevi aşıklar Mem ile Zin’e atfedilen türbe.","Tomb attributed to the legendary lovers Mem and Zin."],
  ["Cizre Kalesi","Cizre Castle","hist",37.3289,42.1928,"Dicle kıyısındaki tarihi kale.","Historic castle on the Tigris."]]},
 {id:"bartin",il:"Bartın",n:["Bartın", "Bartın"],r:["Amasra", "Amasra"],c:[41.747,32.386],col:"#2a5a6e",p:[
  ["Amasra Kalesi","Amasra Castle","hist",41.7497,32.3867,"Yarımadayı saran Bizans ve Ceneviz surları.","Byzantine and Genoese walls ringing the peninsula."],
@@ -381,7 +381,7 @@ window.GUIDES=[
  ["Kemere Köprüsü","Kemere Bridge","hist",41.7503,32.3847,"Kaleye geçişi sağlayan tarihi köprü.","Historic bridge leading to the citadel."]]},
 {id:"ardahan",il:"Ardahan",n:["Ardahan", "Ardahan"],r:["Kuzeydoğu", "Northeast"],c:[41.0725,42.8055],col:"#3a4a3a",p:[
  ["Ardahan Kalesi","Ardahan Castle","hist",41.1183,42.7031,"Kura Nehri kıyısında 16. yüzyıl Osmanlı kalesi.","16th-century Ottoman castle on the Kura river."],
- ["Şeytan Kalesi","Devil’s Castle","hist",41.036,42.906,"Kanyon kenarındaki sarp kayalıkta Ortaçağ kalesi.","Medieval castle on a sheer canyon edge."]]},
+ ["Şeytan Kalesi","Devil’s Castle","hist",41.1542,43.1314,"Kanyon kenarındaki sarp kayalıkta Ortaçağ kalesi.","Medieval castle on a sheer canyon edge."]]},
 {id:"igdir",il:"Iğdır",n:["Iğdır", "Iğdır"],r:["Ağrı Dağı eteği", "Foot of Mount Ararat"],c:[39.924,44.038],col:"#5a3a3a",p:[
  ["Iğdır Soykırım Anıtı ve Müzesi","Iğdır Genocide Memorial and Museum","museum",39.9369,44.0794,"Şehrin girişindeki anıt ve müze.","Memorial and museum at the city entrance."]]},
 {id:"yalova",il:"Yalova",n:["Yalova", "Yalova"],r:["Termal", "Termal"],c:[40.6355,29.2205],col:"#2a6a6e",p:[
@@ -398,6 +398,6 @@ window.GUIDES=[
  ["Prusias ad Hypium","Prusias ad Hypium","hist",40.9061,31.1481,"Konuralp’te antik tiyatro ve sur kalıntıları.","Ancient theatre and walls at Konuralp."],
  ["Konuralp Müzesi","Konuralp Museum","museum",40.905,31.153,"Antik kentin heykel ve mozaikleri.","Statues and mosaics from the ancient city."]]},
 {id:"mus",il:"Muş",n:["Muş", "Muş"],r:["Malazgirt", "Manzikert"],c:[38.9115,42.012],col:"#5a4a5a",p:[
- ["Malazgirt Kalesi","Malazgirt Castle","hist",39.145,42.534,"1071 Malazgirt Meydan Muharebesi’yle anılan kentin kalesi.","Castle of the town famed for the Battle of Manzikert in 1071."],
+ ["Malazgirt Kalesi","Malazgirt Castle","hist",39.1468,42.5449,"1071 Malazgirt Meydan Muharebesi’yle anılan kentin kalesi.","Castle of the town famed for the Battle of Manzikert in 1071."],
  ["Arak Manastırı","Arakelots Monastery","hist",38.6958,41.5195,"Muş Ovası’na bakan Ortaçağ Ermeni manastırı kalıntıları.","Ruins of a medieval Armenian monastery above the Muş plain."]]}
 ];
