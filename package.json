@@ -1,0 +1,11 @@
+{
+  "name": "gezgin",
+  "private": true,
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "leaflet": "1.9.4"
+  }
+}
