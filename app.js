@@ -87,9 +87,10 @@ const setURL=q=>{try{history.replaceState(null,'',q?`?q=${encodeURIComponent(q)}
 /* ---------- dil ---------- */
 function applyI18n(){
   document.documentElement.lang=LANG;
-  $$('[data-i]').forEach(e=>e.textContent=t(e.dataset.i));
-  $$('[data-ph]').forEach(e=>e.placeholder=t(e.dataset.ph));
-  $('#langBtn').textContent=LANG==='tr'?'EN':'TR';
+  /* yalnızca değişen metni yaz: aynı metni yeniden yazmak sayfayı boşuna yeniden çizer */
+  $$('[data-i]').forEach(e=>{const v=String(t(e.dataset.i));if(e.textContent!==v)e.textContent=v});
+  $$('[data-ph]').forEach(e=>{const v=t(e.dataset.ph);if(e.placeholder!==v)e.placeholder=v});
+  const lb=LANG==='tr'?'EN':'TR';if($('#langBtn').textContent!==lb)$('#langBtn').textContent=lb;$('#langBtn').lang=LANG==='tr'?'en':'tr';
   $('#sort').value=S.sort;
   renderGuides();renderFavs();
   if(S.started){renderWhere();renderWx();renderChips();render();renderRoute()}
@@ -399,8 +400,12 @@ async function openItem(id){
   if($('#sheet').dataset.cur!=='item:'+i.id||pics.length<2)return;
   $('#galBox').innerHTML=`<h4>${esc(t('photos'))}</h4><div class="gal" style="padding:0">${pics.map(u=>`<img loading="lazy" alt="" src="${esc(u)}" onerror="this.remove()">`).join('')}</div>`;
 }
-function openSheet(cur){$('#sheet').dataset.cur=cur||'';$('#sheet').classList.add('open');$('#bg').classList.add('open')}
-function closeSheet(){stopSpeak();$('#sheet').classList.remove('open');$('#bg').classList.remove('open');$('#sheet').dataset.cur=''}
+let sheetReturn=null;
+function openSheet(cur){const sh=$('#sheet');if(!sh.classList.contains('open'))sheetReturn=document.activeElement;
+  sh.dataset.cur=cur||'';sh.setAttribute('aria-label',sh.querySelector('h2')?.textContent.trim()||(LANG==='tr'?'Ayrıntılar':'Details'));
+  sh.classList.add('open');$('#bg').classList.add('open');sh.focus({preventScroll:true})}
+function closeSheet(){stopSpeak();const sh=$('#sheet'),was=sh.classList.contains('open');sh.classList.remove('open');$('#bg').classList.remove('open');sh.dataset.cur='';
+  if(was&&sheetReturn?.isConnected)sheetReturn.focus({preventScroll:true});sheetReturn=null}
 function refreshViews(){renderFavs();renderGuides();if(S.started)render()}
 function toggleFav(id){
   const i=REG.get(id)||FAVS.find(f=>f.id===id);if(!i)return;
