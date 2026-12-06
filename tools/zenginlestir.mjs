@@ -61,10 +61,10 @@ const GRUPLAR = [
   ['hist', 'wdt:P31/wdt:P279? wd:Q15661340', 1, ''],                                  // antik kent
   ['hist', 'wdt:P31/wdt:P279? wd:Q23413', 1, ''],                                     // kale
   ['hist', 'wdt:P31/wdt:P279? wd:Q57821', 1, ''],                                     // tahkimat, sur
-  ['hist', 'wdt:P31/wdt:P279? wd:Q16560', 1, ''],                                     // saray
+  ['hist', 'wdt:P31/wdt:P279? wd:Q16560', 1, 'OPTIONAL { ?item wdt:P571 ?t } FILTER(!BOUND(?t) || YEAR(?t) < 1923)'],                                     // saray
   ['hist', 'wdt:P31/wdt:P279? wd:Q162875', 1, ''],                                    // türbe, anıt mezar
   ['hist', 'wdt:P31/wdt:P279? wd:Q132834', 1, ''],                                    // medrese
-  ['hist', 'wdt:P31/wdt:P279? wd:Q4989906', 1, ''],                                   // anıt
+  ['hist', 'wdt:P31/wdt:P279? wd:Q4989906', 1, '?item wdt:P571 ?t FILTER(YEAR(?t) < 1923)'],                                   // anıt
   ['hist', 'wdt:P31/wdt:P279? wd:Q32815', 3, 'OPTIONAL { ?item wdt:P571 ?t } FILTER(!BOUND(?t) || YEAR(?t) < 1923)'], // cami
   ['hist', 'wdt:P31/wdt:P279? wd:Q16970', 2, 'OPTIONAL { ?item wdt:P571 ?t } FILTER(!BOUND(?t) || YEAR(?t) < 1923)'], // kilise
   ['hist', 'wdt:P31/wdt:P279? wd:Q12280', 2, '?item wdt:P571 ?t FILTER(YEAR(?t) < 1900)'],                           // köprü (1900 öncesi)
@@ -104,6 +104,7 @@ for (const [kat, yol, min, ek] of GRUPLAR) {
     const tr = v(b, 'tr'), en = v(b, 'en');
     if (!tr && !en) continue;
     if (/^Q\d+$/.test(tr || en)) continue;
+    if (GUIDES.some(x => norm(x.il) === norm(tr || en))) continue;   // ilin kendisi (ör. "Sivas")
     const eski = bulunan.get(id);
     if (eski) { if (kat === 'museum') eski.kat = 'museum'; continue; }
     bulunan.set(id, { id, g: il.g, kat, c, tr: tr || en, en: en || tr, dtr: v(b, 'dtr') || '', den: v(b, 'den') || '', sl: +v(b, 'sl'),

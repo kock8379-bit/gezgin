@@ -584,8 +584,8 @@ let clearArmed=false;
 document.addEventListener('click',async e=>{
   const T=e.target;
   const it=T.closest('.item');if(it)return openItem(it.dataset.id);
-  const ch=T.closest('.chip');if(ch){S.filter=ch.dataset.f;renderChips();render();return}
   const gf=T.closest('[data-gf]');if(gf){GF=gf.dataset.gf;const cur=$('#sheet').dataset.cur;if(cur.startsWith('guide:'))openGuide(cur.slice(6),true);return}
+  const ch=T.closest('.chip');if(ch){S.filter=ch.dataset.f;renderChips();render();return}
   const gc=T.closest('[data-guide]');if(gc)return openGuide(gc.dataset.guide);
   const gg=T.closest('[data-goguide]');if(gg){const g=GUIDES.find(x=>x.id===gg.dataset.goguide);closeSheet();return goTo(g.c[0],g.c[1],L2(g.n))}
   const fv=T.closest('[data-fav]');if(fv)return toggleFav(fv.dataset.fav);
