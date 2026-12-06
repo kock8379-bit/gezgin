@@ -4,6 +4,7 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{return localStorage.getItem(k)??d}catch{return d}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
 const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
 let LANG=store.get('gz-lang',(navigator.language||'tr').startsWith('tr')?'tr':'en');
 const t=(k,...a)=>{const v=I18N[LANG][k]??I18N.tr[k]??k;return typeof v==='function'?v(...a):v};
@@ -21,17 +22,19 @@ const WGOOD=[[/museum|müze/i,'museum'],
  [/mosque|cami|church|kilise|synagogue|sinagog|monaster|manastır|castle|kale|fortress|hisar|palace|saray|köşk|kasır|kasr|mansion|konak|yalı|tomb|türbe|mausoleum|külliye|madrasa|medrese|caravanserai|kervansaray|hamam|bath|aqueduct|su kemeri|cistern|sarnıç|fountain|çeşme|sebil|bridge|köprü|ruin|harabe|ören|ancient|antik|archaeolog|arkeolo|historic|tarihi|monument|anıt|city wall|surları|tower|kule|obelisk|dikilitaş|necropolis|nekropol|tekke|dergah|bedesten|ottoman|osmanlı|byzantine|bizans|roman |roma |hittite|hitit|urartu|seljuk|selçuklu/i,'hist']];
 const wikiCat=s=>{if(BAD.test(s))return null;for(const[r,c]of WGOOD)if(r.test(s))return c;return null};
 
-const REG=new Map();               // id -> yer
-let S={me:null,center:null,place:'',items:[],filter:'all',note:'',hasTM:false,started:false};
+const REG=new Map();
+let S={me:null,center:null,place:'',items:[],filter:'all',sort:store.get('gz-sort','dist'),note:'',hasTM:false,started:false,route:null};
 let FAVS=[];try{FAVS=JSON.parse(store.get('gz-favs','[]'))||[]}catch{FAVS=[]}
+let VIS=new Set();try{VIS=new Set(JSON.parse(store.get('gz-visited','[]'))||[])}catch{}
 const saveFavs=()=>{store.set('gz-favs',JSON.stringify(FAVS));$('#favCount').textContent=FAVS.length};
+const saveVis=()=>store.set('gz-visited',JSON.stringify([...VIS]));
 const isFav=id=>FAVS.some(f=>f.id===id);
 /* son bakılan bölgeler: internet yokken gösterebilmek için bu cihazda saklanır */
 let AREAS=[];try{AREAS=JSON.parse(store.get('gz-areas','[]'))||[]}catch{AREAS=[]}
-const slim=i=>{const o={id:i.id,cat:i.cat,name:i.name,lat:i.lat,lon:i.lon,kind:i.kind,kindKey:i.kindKey,thumb:i.thumb,wiki:i.wiki,wd:i.wd,url:i.url,date:i.date,venue:i.venue};
+const slimArea=i=>{const o={id:i.id,cat:i.cat,name:i.name,lat:i.lat,lon:i.lon,kind:i.kind,kindKey:i.kindKey,thumb:i.thumb,wiki:i.wiki,wd:i.wd,url:i.url,date:i.date,venue:i.venue};
   if(i.tags){o.tags={};for(const k of['website','contact:website','opening_hours','heritage','fee','charge','wheelchair','start_date','construction_date','historic:civilization','historic:period','architect','description','addr:street','addr:housenumber','addr:district','addr:suburb','phone','contact:phone'])if(i.tags[k])o.tags[k]=i.tags[k]}
   return o};
-function saveArea(R){const a={lat:S.center.lat,lon:S.center.lon,place:S.place,R,lang:LANG,ts:Date.now(),items:S.items.filter(i=>i.cat!=='event').map(slim)};
+function saveArea(R){const a={lat:S.center.lat,lon:S.center.lon,place:S.place,R,lang:LANG,ts:Date.now(),items:S.items.filter(i=>i.cat!=='event').map(slimArea)};
   AREAS=[a,...AREAS.filter(x=>dist(x.lat,x.lon,a.lat,a.lon)>300)].slice(0,6);
   while(AREAS.length){try{localStorage.setItem('gz-areas',JSON.stringify(AREAS));break}catch{AREAS.pop()}}}
 const savedArea=()=>AREAS.filter(a=>dist(a.lat,a.lon,S.center.lat,S.center.lon)<Math.max(1500,a.R/2)).sort((a,b)=>(a.lang===LANG?0:1)-(b.lang===LANG?0:1))[0];
@@ -40,24 +43,40 @@ const recentHTML=()=>AREAS.length?`<p>${esc(t('recentAreas'))}</p><div class="li
 
 /* ---------- harita ---------- */
 const map=L.map('map').setView([39,35],5);
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
-const layer=L.layerGroup().addTo(map);let meMarker=null,areaCircle=null;
-const pinIcon=c=>L.divIcon({className:'',html:`<div class="pin" style="background:${c}"></div>`,iconSize:[26,26],iconAnchor:[13,26]});
+const darkQ=matchMedia('(prefers-color-scheme: dark)');
+const isDark=()=>{const th=document.documentElement.dataset.theme;return th?th==='dark':darkQ.matches};
+let tiles=null;
+function setTiles(){
+  if(tiles)tiles.remove();
+  tiles=isDark()
+    ?L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{maxZoom:19,subdomains:'abcd',attribution:'© OpenStreetMap © CARTO'})
+    :L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'});
+  tiles.addTo(map);
+}
+setTiles();darkQ.addEventListener?.('change',setTiles);
+const layer=(L.markerClusterGroup?L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:42,spiderfyOnMaxZoom:true}):L.layerGroup()).addTo(map);
+const routeLayer=L.layerGroup().addTo(map);
+let meMarker=null,areaCircle=null;
+const pinIcon=(c,ok)=>L.divIcon({className:'',html:`<div class="pin" style="background:${c}${ok?';outline:3px solid #2f8a4e':''}"></div>`,iconSize:[26,26],iconAnchor:[13,26]});
+const meIcon=()=>L.divIcon({className:'',html:'<div class="me"></div>',iconSize:[18,18]});
+function setMe(){if(meMarker)meMarker.remove();meMarker=L.marker([S.me.lat,S.me.lon],{icon:meIcon(),zIndexOffset:1000}).addTo(map)}
 
 /* ---------- yardımcılar ---------- */
 function dist(a,b,c,d){const R=6371e3,r=Math.PI/180,x=(c-a)*r,y=(d-b)*r;const h=Math.sin(x/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
+const dd=(p,q)=>dist(p.lat,p.lon,q.lat,q.lon);
 const fmtD=m=>m<1000?`${Math.round(m/10)*10} m`:`${(m/1000).toFixed(m<10000?1:0).replace('.',LANG==='tr'?',':'.')} km`;
 const howLong=m=>{const w=Math.round(m/1000/4.8*60);if(w<=45)return t('walk',Math.max(1,w));if(m<300000)return t('drive',Math.max(5,Math.round(m/1000/40*60)));return t('driveH',(m/1000/80).toFixed(1))};
 const norm=s=>String(s||'').toLocaleLowerCase('tr').replace(/[^a-zçğıöşü0-9]/g,'');
 async function getJSON(url,opt){const r=await fetch(url,opt);if(!r.ok)throw new Error(r.status);return r.json()}
 function status(html){$('#status').innerHTML=html;$('#status').hidden=!html}
-const origin=()=>S.me||S.center;
-const fromMe=()=>!!S.me&&!!S.center&&dist(S.me.lat,S.me.lon,S.center.lat,S.center.lon)<30000;
-const dFrom=i=>{const o=S.me||(S.center&&S.items.includes(i)?S.center:null);return o?dist(o.lat,o.lon,i.lat,i.lon):null};
+const fromMe=()=>!!S.me&&!!S.center&&dd(S.me,S.center)<30000;
+const dFrom=i=>{const o=S.me||(S.center&&S.items.includes(i)?S.center:null);return o?dd(o,i):null};
 const kindOf=i=>i.kindKey?(i.kindKey.startsWith('h:')?L2(HIST[i.kindKey.slice(2)]):t(i.kindKey)):L2(i.kind)||'';
 const nameOf=i=>L2(i.name);
-function toast(msg){const e=$('#toast');e.textContent=msg;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),1800)}
-const goExplore=()=>document.getElementById('kesfet').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+const score=i=>(i.wd||i.wiki||i.guide?2:0)+(i.thumb?1:0)+(i.tags?.heritage?1:0)+(i.cat==='museum'?.5:0);
+function toast(msg){const e=$('#toast');e.textContent=msg;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),1900)}
+const goExplore=()=>document.getElementById('kesfet').scrollIntoView({behavior:RM?'auto':'smooth'});
+const setURL=q=>{try{history.replaceState(null,'',q?`?q=${encodeURIComponent(q)}${location.hash}`:location.pathname+location.hash)}catch{}};
 
 /* ---------- dil ---------- */
 function applyI18n(){
@@ -65,8 +84,9 @@ function applyI18n(){
   $$('[data-i]').forEach(e=>e.textContent=t(e.dataset.i));
   $$('[data-ph]').forEach(e=>e.placeholder=t(e.dataset.ph));
   $('#langBtn').textContent=LANG==='tr'?'EN':'TR';
+  $('#sort').value=S.sort;
   renderGuides();renderFavs();
-  if(S.started){renderWhere();renderChips();render()}
+  if(S.started){renderWhere();renderChips();render();renderRoute()}
 }
 
 /* ---------- konum & arama ---------- */
@@ -75,30 +95,47 @@ function locate(){
   if(!('geolocation' in navigator))return status(`<p>${esc(t('noGeo'))}</p>`);
   status(`<div class="spin"></div><p>${esc(t('locating'))}</p>`);
   navigator.geolocation.getCurrentPosition(async p=>{
-    S.me={lat:p.coords.latitude,lon:p.coords.longitude};S.center={...S.me};
-    if(meMarker)meMarker.remove();
-    meMarker=L.marker([S.me.lat,S.me.lon],{icon:L.divIcon({className:'',html:'<div class="me"></div>',iconSize:[18,18]}),zIndexOffset:1000}).addTo(map);
-    await reverse();load();renderFavs()},
+    S.me={lat:p.coords.latitude,lon:p.coords.longitude};S.center={...S.me};setMe();
+    await reverse();setURL('');load();renderFavs()},
    e=>status(`<p>${esc(e.code===1?t('locDenied'):t('locFail'))}</p>`),{enableHighAccuracy:true,timeout:15000,maximumAge:60000});
 }
 async function reverse(){
   try{const r=await getJSON(`https://nominatim.openstreetmap.org/reverse?format=json&zoom=14&accept-language=${LANG}&lat=${S.center.lat}&lon=${S.center.lon}`);
-    const a=r.address||{};S.place=[a.suburb||a.town||a.village||a.neighbourhood,a.city||a.province||a.state].filter(Boolean).join(', ')}
+    const a=r.address||{};S.place=[a.suburb||a.town||a.village||a.neighbourhood||a.city_district,a.city||a.province||a.state].filter((v,i,x)=>v&&x.indexOf(v)===i).join(', ')||t('hereYou')}
   catch{S.place=t('hereYou')}
 }
+const placeName=r=>{const a=r.address||{};return [r.name,a.city||a.town||a.province||a.state].filter((v,i,x)=>v&&x.indexOf(v)===i).join(', ')||r.display_name.split(',')[0]};
 async function search(q){
-  S.started=true;goExplore();$('#q').value=q;
+  S.started=true;goExplore();$('#q').value=q;hideSug();
   status(`<div class="spin"></div><p>“${esc(q)}” ${esc(t('searching'))}</p>`);
   try{const r=await getJSON(`https://nominatim.openstreetmap.org/search?format=json&limit=1&addressdetails=1&accept-language=${LANG}&q=${encodeURIComponent(q)}`);
-    if(!r.length)throw 0;const a=r[0].address||{};
-    S.center={lat:+r[0].lat,lon:+r[0].lon};
-    S.place=[r[0].name,a.city||a.province||a.state].filter((v,i,x)=>v&&x.indexOf(v)===i).join(', ')||r[0].display_name.split(',')[0];
-    load()}
+    if(!r.length)throw 0;S.center={lat:+r[0].lat,lon:+r[0].lon};S.place=placeName(r[0]);setURL(q);load()}
   catch{const a=AREAS.find(a=>norm(a.place).includes(norm(q)));if(a&&norm(q))return goTo(a.lat,a.lon,a.place);
     if(!navigator.onLine)return status(`<h3>${esc(t('offline'))}</h3><p>${esc(t('offlineSearch'))}</p>${recentHTML()}`);
     status(`<h3>${esc(t('notFound'))}</h3><p>${esc(t('notFoundD'))}</p>`)}
 }
-function goTo(lat,lon,place){S.started=true;S.center={lat,lon};S.place=place;goExplore();load()}
+function goTo(lat,lon,place,q){S.started=true;S.center={lat,lon};S.place=place;hideSug();goExplore();setURL(q||place);load()}
+
+/* ---------- arama önerileri ---------- */
+const SUG=[];let sugT,sugReq=0;
+function hideSug(){$$('.sugg').forEach(u=>{u.hidden=true;u.innerHTML=''});$$('[role=combobox]').forEach(i=>i.setAttribute('aria-expanded','false'))}
+function attachSuggest(inp,list){
+  let items=[],sel=-1;
+  const draw=()=>{list.innerHTML=items.length?items.map((r,k)=>`<li role="option" id="${list.id}-${k}" aria-selected="${k===sel}" data-k="${k}">${esc(placeName(r))}<small>${esc(r.display_name)}</small></li>`).join(''):'';
+    list.hidden=!items.length;inp.setAttribute('aria-expanded',String(!!items.length));if(sel>=0)inp.setAttribute('aria-activedescendant',`${list.id}-${sel}`)};
+  const pick=k=>{const r=items[k];if(!r)return;inp.value=placeName(r);items=[];draw();goTo(+r.lat,+r.lon,placeName(r),inp.value)};
+  inp.addEventListener('input',()=>{clearTimeout(sugT);const q=inp.value.trim();if(q.length<2){items=[];return draw()}
+    sugT=setTimeout(async()=>{const my=++sugReq;
+      try{const r=await getJSON(`https://nominatim.openstreetmap.org/search?format=json&limit=5&addressdetails=1&accept-language=${LANG}&q=${encodeURIComponent(q)}`);
+        if(my!==sugReq||document.activeElement!==inp)return;items=r;sel=-1;draw()}catch{}},380)});
+  inp.addEventListener('keydown',e=>{if(list.hidden)return;
+    if(e.key==='ArrowDown'){e.preventDefault();sel=(sel+1)%items.length;draw()}
+    else if(e.key==='ArrowUp'){e.preventDefault();sel=(sel-1+items.length)%items.length;draw()}
+    else if(e.key==='Enter'&&sel>=0){e.preventDefault();pick(sel)}
+    else if(e.key==='Escape'){items=[];draw()}});
+  inp.addEventListener('blur',()=>setTimeout(()=>{items=[];draw()},180));
+  list.addEventListener('mousedown',e=>{const li=e.target.closest('li');if(li){e.preventDefault();pick(+li.dataset.k)}});
+}
 
 /* ---------- veri kaynakları ---------- */
 const OVP=['https://overpass-api.de/api/interpreter','https://overpass.private.coffee/api/interpreter','https://maps.mail.ru/osm/tools/overpass/api/interpreter','https://overpass.kumi.systems/api/interpreter'];
@@ -134,21 +171,22 @@ async function fromTM(R){
 
 let loadId=0;
 async function load(note){
-  const my=++loadId;S.started=true;
-  status(`<div class="spin"></div><p>${esc(S.place)} ${esc(t('around'))}</p>`);$('#list').innerHTML='';layer.clearLayers();$('#chips').innerHTML='';
+  const my=++loadId;S.started=true;clearRoute(true);$('#areaBtn').hidden=true;
+  status(`<div class="spin"></div><p>${esc(S.place)} ${esc(t('around'))}</p>`);$('#list').innerHTML='';layer.clearLayers();$('#chips').innerHTML='';$('#routeBtn').hidden=true;
   renderWhere();
   const R=+$('#radius').value;
   if(areaCircle)areaCircle.remove();
-  areaCircle=L.circle([S.center.lat,S.center.lon],{radius:R,color:'#7a2e1d',weight:1.5,fillOpacity:.04}).addTo(map);
+  areaCircle=L.circle([S.center.lat,S.center.lon],{radius:R,color:'#7a2e1d',weight:1.5,fillOpacity:.04,interactive:false}).addTo(map);
   map.invalidateSize();map.fitBounds(areaCircle.getBounds(),{padding:[10,10]});
   const res=await Promise.allSettled([fromOSM(R),fromWiki(R,LANG),fromTM(R)]);if(my!==loadId)return;
   if(res[0].status==='rejected'){const a=savedArea();
     if(a){$('#radius').value=a.R;S.items=a.items.map(x=>(x.dc=dist(S.center.lat,S.center.lon,x.lat,x.lon),x));S.items.forEach(i=>REG.set(i.id,i));S.hasTM=false;
       areaCircle.setRadius(a.R);map.fitBounds(areaCircle.getBounds(),{padding:[10,10]});
-      S.note=t('offlineSaved',fmtTs(a.ts));status('');renderChips();render();return}
+      S.note=t('offlineSaved',fmtTs(a.ts));status('');$('#routeBtn').hidden=S.items.length<2;renderChips();render();return}
     if(!navigator.onLine&&res[1].status==='rejected'){status(`<h3>${esc(t('offline'))}</h3><p>${esc(t('offlineNone'))}</p>${recentHTML()}`);return}}
   let [osm,wiki,ev]=res.map(r=>r.status==='fulfilled'?r.value:[]);osm=osm||[];wiki=wiki||[];
   if(wiki.length<5){try{wiki=wiki.concat(await fromWiki(R,LANG==='tr'?'en':'tr'))}catch{}}
+  if(my!==loadId)return;
   const seenW=new Set(osm.map(o=>o.wiki&&o.wiki.toLowerCase())),seenN=new Set(osm.flatMap(o=>o.name.map(norm)));
   for(const w of wiki){const o=osm.find(o=>o.name.some(n=>norm(n)===norm(w.name)));if(o&&!o.thumb)o.thumb=w.thumb}
   wiki=wiki.filter((w,i,a)=>!seenW.has(w.wiki.toLowerCase())&&!seenN.has(norm(w.name))&&a.findIndex(x=>norm(x.name)===norm(w.name))===i);
@@ -160,6 +198,7 @@ async function load(note){
   S.note=[note,res[0].status==='rejected'?t('osmFail'):'',S.me&&!fromMe()?t('distFromYou'):''].filter(Boolean).join(' ');
   status(S.items.length?'':`<h3>${esc(t('empty'))}</h3><p>${esc(t('emptyD'))}</p>`);
   if(res[0].status==='fulfilled'&&S.items.length)saveArea(R);
+  $('#routeBtn').hidden=S.items.filter(i=>i.cat!=='event').length<2;
   renderChips();render();
 }
 
@@ -170,17 +209,19 @@ function renderChips(){
   $('#chips').innerHTML=['all','hist','museum','event'].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${S.filter===k}">${k==='all'?'':`<i style="background:${CAT[k].c}"></i>`}${esc(t(k))} <b>${k==='all'?S.items.length:cnt[k]||0}</b></button>`).join('');
 }
 const rowHTML=i=>{const c=CAT[i.cat],d=dFrom(i);const sub=i.cat==='event'?[fmtDate(i.date),i.venue].filter(Boolean).join(' · '):kindOf(i);
-  return `<li><button class="item" data-id="${esc(i.id)}"><span class="ic" style="background:${c.c}">${i.thumb?`<img loading="lazy" alt="" src="${esc(i.thumb)}">`:svg(c.p)}${isFav(i.id)?'<span class="fav-dot">♥</span>':''}</span>
+  return `<li><button class="item" data-id="${esc(i.id)}"><span class="ic" style="background:${c.c}">${i.thumb?`<img loading="lazy" alt="" src="${esc(i.thumb)}">`:svg(c.p)}${isFav(i.id)?'<span class="fav-dot">♥</span>':''}${VIS.has(i.id)?'<span class="ok-dot">✓</span>':''}</span>
   <span><span class="t">${esc(nameOf(i))}</span><span class="s">${esc(sub)}</span></span>${d==null?'<span></span>':`<span class="d">${fmtD(d)}<small>${esc(howLong(d))}</small></span>`}</button></li>`};
+const sorted=list=>list.sort(S.sort==='top'?(a,b)=>score(b)-score(a)||dFrom(a)-dFrom(b):(a,b)=>dFrom(a)-dFrom(b));
 function render(){
-  const list=S.items.filter(i=>S.filter==='all'||i.cat===S.filter).sort((a,b)=>dFrom(a)-dFrom(b));
+  const list=sorted(S.items.filter(i=>S.filter==='all'||i.cat===S.filter));
   layer.clearLayers();
-  list.forEach(i=>L.marker([i.lat,i.lon],{icon:pinIcon(CAT[i.cat].c),title:nameOf(i)}).on('click',()=>openItem(i.id)).addTo(layer));
+  layer.addLayers?layer.addLayers(list.map(mk)):list.forEach(i=>layer.addLayer(mk(i)));
   let html=S.note?`<li class="note">${esc(S.note)}</li>`:'';
   if(S.items.length&&(S.filter==='event'||S.filter==='all')&&!S.items.some(i=>i.cat==='event'))html+=eventHelp(S.filter==='all');
   html+=list.slice(0,250).map(rowHTML).join('');
   $('#list').innerHTML=html;
 }
+const mk=i=>L.marker([i.lat,i.lon],{icon:pinIcon(CAT[i.cat].c,VIS.has(i.id)),title:nameOf(i)}).on('click',()=>openItem(i.id));
 function fmtDate(s){if(!s)return'';const d=new Date(s.length===10?s+'T12:00':s);
   return d.toLocaleString(LANG==='tr'?'tr-TR':'en-GB',{day:'numeric',month:'long',weekday:'short',...(s.length>10?{hour:'2-digit',minute:'2-digit'}:{})})}
 function eventHelp(compact){
@@ -194,9 +235,44 @@ function eventHelp(compact){
   <a href="https://www.google.com/search?q=${encodeURIComponent(city+(LANG==='tr'?' konser ':' concerts ')+dTxt)}" target="_blank" rel="noopener">Google · ${esc(city)} ${esc(dTxt)}</a></div></li>`;
 }
 
+/* ---------- otomatik rota ---------- */
+function buildRoute(){
+  const o=S.me&&fromMe()?S.me:S.center;
+  const R=+$('#radius').value,reach=Math.max(1500,Math.min(R,4000));
+  let pool=S.items.filter(i=>i.cat!=='event'&&!VIS.has(i.id)&&dd(o,i)<=reach);
+  if(pool.length<2)pool=S.items.filter(i=>i.cat!=='event'&&dd(o,i)<=reach);
+  pool=pool.sort((a,b)=>score(b)-score(a)||dd(o,a)-dd(o,b)).slice(0,8);
+  if(pool.length<2){toast(t('routeNone'));return}
+  const path=[];let cur=o,left=[...pool];
+  while(left.length){left.sort((a,b)=>dd(cur,a)-dd(cur,b));cur=left.shift();path.push(cur)}
+  // 2-opt iyileştirme
+  const len=p=>p.reduce((s,x,k)=>s+dd(k?p[k-1]:o,x),0);let best=path,improved=true;
+  while(improved){improved=false;for(let a=0;a<best.length-1;a++)for(let b=a+1;b<best.length;b++){const n=[...best.slice(0,a),...best.slice(a,b+1).reverse(),...best.slice(b+1)];if(len(n)+1<len(best)){best=n;improved=true}}}
+  const m=len(best)*1.25,visit=best.reduce((s,x)=>s+(x.cat==='museum'?45:15),0),mins=Math.round(m/1000/4.5*60+visit);
+  S.route={o,stops:best,m,mins};drawRoute();renderRoute();
+  document.getElementById('routeBox').scrollIntoView({behavior:RM?'auto':'smooth',block:'nearest'});
+}
+function drawRoute(){
+  routeLayer.clearLayers();if(!S.route)return;const {o,stops}=S.route;
+  const pts=[[o.lat,o.lon],...stops.map(s=>[s.lat,s.lon])];
+  L.polyline(pts,{color:'#7a2e1d',weight:5,opacity:.85,dashArray:'2 10',lineCap:'round'}).addTo(routeLayer);
+  stops.forEach((s,k)=>L.marker([s.lat,s.lon],{icon:L.divIcon({className:'',html:`<div class="rnum">${k+1}</div>`,iconSize:[28,28],iconAnchor:[14,14]}),zIndexOffset:900}).on('click',()=>openItem(s.id)).addTo(routeLayer));
+  map.fitBounds(L.latLngBounds(pts),{padding:[30,30]});
+}
+function clearRoute(silent){S.route=null;routeLayer.clearLayers();if(!silent)renderRoute();else $('#routeBox').innerHTML=''}
+function renderRoute(){
+  const box=$('#routeBox');if(!S.route){box.innerHTML='';return}
+  const {o,stops,m,mins}=S.route;
+  const url=`https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=${o.lat},${o.lon}&destination=${stops.at(-1).lat},${stops.at(-1).lon}${stops.length>1?`&waypoints=${encodeURIComponent(stops.slice(0,-1).map(s=>`${s.lat},${s.lon}`).join('|'))}`:''}`;
+  let prev=o;
+  box.innerHTML=`<div class="rbox"><h3>${esc(t('routeT'))}</h3><p class="sum">${esc(t('routeSum',stops.length,fmtD(m),t('hrs',Math.floor(mins/60),mins%60)))}</p><p class="hint">${esc(t('routeHint'))}</p>
+   <ol>${stops.map(s=>{const leg=dd(prev,s)*1.25;prev=s;return `<li><button data-open="${esc(s.id)}">${esc(nameOf(s))}<small>+${fmtD(leg)}</small></button></li>`}).join('')}</ol>
+   <div class="actions" style="margin-top:0"><a href="${url}" target="_blank" rel="noopener">${esc(t('routeOpen'))}</a><button class="sec" id="routeAdd">${esc(t('routeAddAll'))}</button><button class="sec" id="routeClear">${esc(t('routeClear'))}</button></div></div>`;
+}
+
 /* ---------- Vikipedi ---------- */
 async function wikiSummary(lang,title){
-  try{return await getJSON(`https://${lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title.replace(/ /g,'_'))}`)}catch{return null}}
+  try{const w=await getJSON(`https://${lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title.replace(/ /g,'_'))}`);w._lang=lang;return w}catch{return null}}
 async function wikiFind(lang,q){
   try{const d=await getJSON(`https://${lang}.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(q)}&srlimit=1&format=json&origin=*`);
     const h=d.query?.search?.[0];return h?wikiSummary(lang,h.title):null}catch{return null}}
@@ -208,6 +284,12 @@ async function summaryFor(i){
   if(i.wd){const l=await wikidataLinks(i.wd);if(l){if(l[LANG]){lang=LANG;title=l[LANG]}else if(l.tr||l.en){lang=l.tr?'tr':'en';title=l.tr||l.en}desc=l.desc||''}}
   if(!title&&i.wiki){const m=/^([a-z-]+):(.+)$/.exec(i.wiki);if(m){lang=m[1];title=m[2]}}
   const w=title?await wikiSummary(lang,title):null;return{w,desc};
+}
+async function gallery(w){
+  const title=w?.titles?.canonical;if(!title)return[];
+  try{const d=await getJSON(`https://${w._lang||LANG}.wikipedia.org/api/rest_v1/page/media-list/${encodeURIComponent(title)}`);
+    return (d.items||[]).filter(x=>x.type==='image'&&x.srcset?.length&&!/\.svg/i.test(x.title||'')&&!/logo|icon|map|harita|flag|bayrak|locator/i.test(x.title||''))
+      .map(x=>{const u=x.srcset[0].src;return u.startsWith('//')?'https:'+u:u}).slice(0,8)}catch{return[]}
 }
 
 /* ---------- detay kartı ---------- */
@@ -222,64 +304,96 @@ function notesFrom(i){const g=i.tags||{},n=[],add=(k,v)=>v&&n.push([t(k),v]);con
   add('address',[g['addr:street'],g['addr:housenumber'],g['addr:district']||g['addr:suburb']].filter(Boolean).join(' '));add('phone',g.phone||g['contact:phone']);
   return n}
 const favBtn=i=>`<button class="${isFav(i.id)?'on':'sec'}" data-fav="${esc(i.id)}">${esc(isFav(i.id)?t('inFav'):t('addFav'))}</button>`;
+const visBtn=i=>`<button class="${VIS.has(i.id)?'ok':'sec'}" data-vis="${esc(i.id)}">${esc(VIS.has(i.id)?t('visitedOn'):t('visitedOff'))}</button>`;
+function nearbyOf(i){
+  const pool=i.guide?GP(GUIDES.find(g=>g.id===i.guide)):S.items;
+  return pool.filter(x=>x.id!==i.id&&x.cat!=='event').map(x=>({x,d:dd(i,x)})).filter(o=>o.d<5000).sort((a,b)=>a.d-b.d).slice(0,6);
+}
 async function openItem(id){
   const i=REG.get(id)||FAVS.find(f=>f.id===id);if(!i)return;REG.set(i.id,i);
   const c=CAT[i.cat],d=dFrom(i);
-  if(!i.guide&&S.started)map.setView([i.lat,i.lon],Math.max(map.getZoom(),15));
+  if(!i.guide&&S.started)map.setView([i.lat,i.lon],Math.max(map.getZoom(),15),{animate:!RM});
   const head=`<div class="sb"><span class="tag" style="background:${c.c}">${esc(t(i.cat))}</span><h2>${esc(nameOf(i))}</h2><div class="meta">${esc(kindOf(i))}${d!=null?` · ${fmtD(d)} ${esc(t('away'))}`:''}</div>`;
-  $('#sheetBody').innerHTML=head+`<div class="spin" style="margin:20px auto"></div></div>`;openSheet(nameOf(i));
+  $('#sheetBody').innerHTML=head+`<div class="spin" style="margin:20px auto"></div></div>`;openSheet('item:'+i.id);$('#sheet').scrollTop=0;
   const {w,desc:wdDesc}=await summaryFor(i);
-  if(!$('#sheet').classList.contains('open')||$('#sheet').dataset.cur!==nameOf(i))return;
+  if($('#sheet').dataset.cur!=='item:'+i.id)return;
   let desc=i.info||i.tags?.description||(i.guide?'':wdDesc)||'';
   if(w?.extract)desc=w.extract.length>750?w.extract.slice(0,750).replace(/\s\S*$/,'')+'…':w.extract;
   if(!desc&&i.guide)desc=L2(i.note);
   const img=w?.thumbnail?.source?w.thumbnail.source.replace(/\/\d+px-/,'/640px-'):i.thumb;
-  if(img&&!i.thumb){i.thumb=w.thumbnail.source;const f=FAVS.find(x=>x.id===i.id);if(f){f.thumb=i.thumb;saveFavs()}}
+  if(w?.thumbnail?.source&&!i.thumb){i.thumb=w.thumbnail.source;const f=FAVS.find(x=>x.id===i.id);if(f){f.thumb=i.thumb;saveFavs()}}
   const web=i.url||i.tags?.website||i.tags?.['contact:website'],wurl=w?.content_urls?.mobile?.page;
+  const near=nearbyOf(i);
   $('#sheetBody').innerHTML=`${img?`<img class="hero-img" alt="" src="${esc(img)}" onerror="this.remove()">`:''}${head}
   <p>${desc?esc(desc):`<span style="color:var(--mute)">${esc(t('noDesc'))}</span>`}</p>
   <dl class="notes">${notesFrom(i).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
-  <div class="actions">${favBtn(i)}<a href="https://www.google.com/maps/dir/?api=1&destination=${i.lat},${i.lon}" target="_blank" rel="noopener">${esc(t('route'))}</a>
+  <div class="actions">${favBtn(i)}${i.cat!=='event'?visBtn(i):''}<a href="https://www.google.com/maps/dir/?api=1&destination=${i.lat},${i.lon}" target="_blank" rel="noopener">${esc(t('route'))}</a>
+  <button class="sec" data-share="${esc(i.id)}">${esc(t('share'))}</button>
   ${wurl?`<a class="sec" href="${esc(wurl)}" target="_blank" rel="noopener">${esc(t('readWiki'))}</a>`:''}
   ${web&&/^https?:/.test(web)?`<a class="sec" href="${esc(web)}" target="_blank" rel="noopener">${esc(i.cat==='event'?t('ticket'):t('site'))}</a>`:''}
-  <button class="sec" data-close>${esc(t('close'))}</button></div></div>`;
+  <button class="sec" data-close>${esc(t('close'))}</button></div>
+  <div id="galBox"></div>
+  ${near.length?`<h4>${esc(t('nearby'))}</h4><div class="near">${near.map(o=>`<button data-open="${esc(o.x.id)}">${esc(nameOf(o.x))} · ${fmtD(o.d)}</button>`).join('')}</div>`:''}</div>`;
+  const pics=(await gallery(w)).filter(u=>!img||u.split('/').pop().replace(/^\d+px-/,'')!==img.split('/').pop().replace(/^\d+px-/,''));
+  if($('#sheet').dataset.cur!=='item:'+i.id||pics.length<2)return;
+  $('#galBox').innerHTML=`<h4>${esc(t('photos'))}</h4><div class="gal" style="padding:0">${pics.map(u=>`<img loading="lazy" alt="" src="${esc(u)}" onerror="this.remove()">`).join('')}</div>`;
 }
 function openSheet(cur){$('#sheet').dataset.cur=cur||'';$('#sheet').classList.add('open');$('#bg').classList.add('open')}
 function closeSheet(){$('#sheet').classList.remove('open');$('#bg').classList.remove('open');$('#sheet').dataset.cur=''}
+function refreshViews(){renderFavs();renderGuides();if(S.started)render()}
 function toggleFav(id){
   const i=REG.get(id)||FAVS.find(f=>f.id===id);if(!i)return;
   if(isFav(id)){FAVS=FAVS.filter(f=>f.id!==id);toast(t('removed'))}
-  else{FAVS.push({id:i.id,cat:i.cat,name:i.name,lat:i.lat,lon:i.lon,kind:i.kind,kindKey:i.kindKey,thumb:i.thumb,wiki:i.wiki,wd:i.wd,guide:i.guide,note:i.note,url:i.url,date:i.date,venue:i.venue,tags:i.tags?{website:i.tags.website,opening_hours:i.tags.opening_hours,heritage:i.tags.heritage,fee:i.tags.fee}:undefined});toast(t('added'))}
+  else{FAVS.push(slim(i));toast(t('added'))}
   saveFavs();$$(`[data-fav="${CSS.escape(id)}"]`).forEach(b=>{b.className=isFav(id)?'on':'sec';b.textContent=isFav(id)?t('inFav'):t('addFav')});
-  renderFavs();if(S.started)render();
+  refreshViews();
+}
+const slim=i=>({id:i.id,cat:i.cat,name:i.name,lat:i.lat,lon:i.lon,kind:i.kind,kindKey:i.kindKey,thumb:i.thumb,wiki:i.wiki,wd:i.wd,guide:i.guide,note:i.note,url:i.url,date:i.date,venue:i.venue,tags:i.tags?{website:i.tags.website,opening_hours:i.tags.opening_hours,heritage:i.tags.heritage,fee:i.tags.fee}:undefined});
+function toggleVis(id){
+  VIS.has(id)?VIS.delete(id):VIS.add(id);saveVis();
+  $$(`[data-vis="${CSS.escape(id)}"]`).forEach(b=>{b.className=VIS.has(id)?'ok':'sec';b.textContent=VIS.has(id)?t('visitedOn'):t('visitedOff')});
+  refreshViews();
+}
+async function share(i){
+  const url=`${location.origin}${location.pathname}?q=${encodeURIComponent(nameOf(i))}`;
+  const data={title:`${nameOf(i)} · Gezgin`,text:`${nameOf(i)} – ${kindOf(i)}`,url};
+  try{if(navigator.share){await navigator.share(data);return}}catch(e){if(e?.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(url);toast(t('shared'))}catch{toast(url)}
 }
 
 /* ---------- rehberler ---------- */
-const GP=g=>g.p.map((p,k)=>{const it={id:`g-${g.id}-${k}`,guide:g.id,name:[p[0],p[1]],cat:p[2],lat:p[3],lon:p[4],note:[p[5],p[6]],kindKey:p[2]==='museum'?'museumK':'histPlace'};REG.set(it.id,it);return it});
+const GPC=new Map();
+const GP=g=>{if(GPC.has(g.id))return GPC.get(g.id);const a=g.p.map((p,k)=>{const it={id:`g-${g.id}-${k}`,guide:g.id,name:[p[0],p[1]],cat:p[2],lat:p[3],lon:p[4],note:[p[5],p[6]],kindKey:p[2]==='museum'?'museumK':'histPlace'};REG.set(it.id,it);return it});GPC.set(g.id,a);return a};
 const ART=['M10 90h80M20 90V60h60v30M30 60a20 20 0 0 1 40 0M15 90V35M85 90V35','M15 90c4-30 8-45 14-48c6 3 10 18 14 48M55 90c4-35 9-52 16-55c7 3 12 20 16 55','M10 90h80M18 90V45h64v45M14 45h72L50 22zM28 50v35M42 50v35M58 50v35M72 50v35'];
 function renderGuides(){
-  $('#guides').innerHTML=GUIDES.map((g,k)=>`<button class="gcard" data-guide="${g.id}" style="background:${g.col}">
+  const f=norm($('#gfilter').value);
+  $('#guides').innerHTML=GUIDES.map((g,k)=>({g,k})).filter(({g})=>!f||norm(g.n[0]).includes(f)||norm(g.n[1]).includes(f)||g.p.some(p=>norm(p[0]).includes(f))).map(({g,k})=>{
+    const items=GP(g),v=items.filter(i=>VIS.has(i.id)).length;
+    return `<button class="gcard" data-guide="${g.id}" style="background:${g.col}">
    <svg class="bgs" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><path d="${ART[k%3]}"/></svg>
-   <span class="cnt">${esc(t('places',g.p.length))}</span><h3>${esc(L2(g.n))}</h3><p>${esc(L2(g.r))}</p></button>`).join('');
+   <span class="cnt">${esc(v?t('progress',v,items.length):t('places',items.length))}</span><h3>${esc(L2(g.n))}</h3><p>${esc(L2(g.r))}</p>
+   ${v?`<span class="prog"><i style="width:${Math.round(v/items.length*100)}%"></i></span>`:''}</button>`}).join('');
 }
 function openGuide(id){
-  const g=GUIDES.find(x=>x.id===id);if(!g)return;const items=GP(g);
+  const g=GUIDES.find(x=>x.id===id);if(!g)return;const items=GP(g),v=items.filter(i=>VIS.has(i.id)).length;
   $('#sheetBody').innerHTML=`<div class="sb"><span class="tag" style="background:${g.col}">${esc(L2(g.r))}</span><h2>${esc(L2(g.n))}</h2>
+   <div class="meta">${esc(t('progress',v,items.length))}</div>
    <div class="actions" style="margin:8px 0 4px"><button data-goguide="${g.id}">${esc(t('showMap'))}</button><button class="sec" data-close>${esc(t('close'))}</button></div>
    <ul class="gl">${items.map(rowHTML).join('')}</ul></div>`;
-  openSheet('guide:'+id);
+  openSheet('guide:'+id);$('#sheet').scrollTop=0;
 }
 
 /* ---------- gezi listem ---------- */
 function renderFavs(){
   $('#favCount').textContent=FAVS.length;
+  $('#vcount').textContent=VIS.size?t('visitedCount',VIS.size):'';
   if(!FAVS.length){$('#favBox').innerHTML=`<div class="status"><p>${esc(t('emptyList'))}</p></div>`;return}
-  $('#favBox').innerHTML=`<ol class="favs">${FAVS.map((f,k)=>{const d=dFrom(f);return `<li class="fav"><div><button class="nm" data-open="${esc(f.id)}">${esc(nameOf(f))}</button>
+  $('#favBox').innerHTML=`<ol class="favs">${FAVS.map((f,k)=>{const d=dFrom(f);return `<li class="fav"><div><button class="nm" data-open="${esc(f.id)}">${VIS.has(f.id)?'✓ ':''}${esc(nameOf(f))}</button>
    <span class="s">${esc(kindOf(f))}${d!=null?` · ${fmtD(d)}`:''}</span></div>
    <div class="ops"><button class="ib" data-mv="${k}" data-dir="-1" aria-label="${esc(t('up'))}" ${k===0?'disabled':''}>↑</button>
    <button class="ib" data-mv="${k}" data-dir="1" aria-label="${esc(t('down'))}" ${k===FAVS.length-1?'disabled':''}>↓</button>
    <button class="ib" data-rm="${esc(f.id)}" aria-label="${esc(t('remove'))}">✕</button></div></li>`}).join('')}</ol>
-   <div class="lacts"><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="${routeURL()}" target="_blank" rel="noopener" id="routeLink">${esc(t('openRoute'))}</a>
+   <div class="lacts"><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="${routeURL()}" target="_blank" rel="noopener">${esc(t('openRoute'))}</a>
    <button class="btn sec" id="copyList">${esc(t('copyList'))}</button><button class="btn sec" id="clearList">${esc(t('clear'))}</button></div>
    ${FAVS.length>(S.me?9:10)?`<p class="note">${esc(t('routeLimit'))}</p>`:''}`;
 }
@@ -300,14 +414,20 @@ function openSettings(){
 /* ---------- olaylar ---------- */
 $('#date').value=today();$('#date').min=today();
 $('#radius').value=store.get('gz-radius','5000');
+attachSuggest($('#heroQ'),$('#heroSug'));attachSuggest($('#q'),$('#qSug'));
 $('#heroForm').addEventListener('submit',e=>{e.preventDefault();const q=$('#heroQ').value.trim();if(q){$('#heroQ').blur();search(q)}});
 $('#searchForm').addEventListener('submit',e=>{e.preventDefault();const q=$('#q').value.trim();if(q){$('#q').blur();search(q)}});
 $('#heroLoc').addEventListener('click',locate);$('#locBtn').addEventListener('click',locate);
 $('#setBtn').addEventListener('click',openSettings);
+$('#routeBtn').addEventListener('click',buildRoute);
+$('#gfilter').addEventListener('input',renderGuides);
+$('#sort').addEventListener('change',()=>{S.sort=$('#sort').value;store.set('gz-sort',S.sort);if(S.started)render()});
 $('#langBtn').addEventListener('click',()=>{LANG=LANG==='tr'?'en':'tr';store.set('gz-lang',LANG);closeSheet();applyI18n();if(S.center)load()});
 $('#radius').addEventListener('change',()=>{store.set('gz-radius',$('#radius').value);if(S.center)load()});
 $('#date').addEventListener('change',()=>{if(S.center)load()});
 $('#bg').addEventListener('click',closeSheet);
+map.on('dragend',()=>{if(!S.center)return;const c=map.getCenter();$('#areaBtn').hidden=dist(c.lat,c.lng,S.center.lat,S.center.lon)<(+$('#radius').value)*.45});
+$('#areaBtn').addEventListener('click',async()=>{const c=map.getCenter();S.center={lat:c.lat,lon:c.lng};$('#areaBtn').hidden=true;await reverse();setURL(S.place);load()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
 let clearArmed=false;
 document.addEventListener('click',async e=>{
@@ -317,12 +437,16 @@ document.addEventListener('click',async e=>{
   const gc=T.closest('[data-guide]');if(gc)return openGuide(gc.dataset.guide);
   const gg=T.closest('[data-goguide]');if(gg){const g=GUIDES.find(x=>x.id===gg.dataset.goguide);closeSheet();return goTo(g.c[0],g.c[1],L2(g.n))}
   const fv=T.closest('[data-fav]');if(fv)return toggleFav(fv.dataset.fav);
+  const vs=T.closest('[data-vis]');if(vs)return toggleVis(vs.dataset.vis);
+  const sh=T.closest('[data-share]');if(sh)return share(REG.get(sh.dataset.share));
   const op=T.closest('[data-open]');if(op)return openItem(op.dataset.open);
   const ar=T.closest('[data-area]');if(ar){const a=AREAS[+ar.dataset.area];if(a)return goTo(a.lat,a.lon,a.place)}
   const mv=T.closest('[data-mv]');if(mv){const k=+mv.dataset.mv,j=k+(+mv.dataset.dir);[FAVS[k],FAVS[j]]=[FAVS[j],FAVS[k]];saveFavs();return renderFavs()}
-  const rm=T.closest('[data-rm]');if(rm){FAVS=FAVS.filter(f=>f.id!==rm.dataset.rm);saveFavs();renderFavs();if(S.started)render();return}
+  const rm=T.closest('[data-rm]');if(rm){FAVS=FAVS.filter(f=>f.id!==rm.dataset.rm);saveFavs();return refreshViews()}
+  if(T.id==='routeClear')return clearRoute();
+  if(T.id==='routeAdd'&&S.route){S.route.stops.forEach(s=>{if(!isFav(s.id))FAVS.push(slim(s))});saveFavs();refreshViews();return toast(t('allAdded'))}
   if(T.id==='clearList'){if(!clearArmed){clearArmed=true;T.textContent=t('confirmClear');setTimeout(()=>{clearArmed=false;const b=$('#clearList');if(b)b.textContent=t('clear')},3000);return}
-    FAVS=[];saveFavs();renderFavs();if(S.started)render();return}
+    FAVS=[];saveFavs();return refreshViews()}
   if(T.id==='copyList'){const txt=FAVS.map((f,k)=>`${k+1}. ${nameOf(f)} – https://www.google.com/maps/search/?api=1&query=${f.lat},${f.lon}`).join('\n');
     try{await navigator.clipboard.writeText(txt);toast(t('copied'))}catch{toast(t('copyFail'))}return}
   if(T.closest('[data-close]'))return closeSheet();
@@ -330,7 +454,8 @@ document.addEventListener('click',async e=>{
 });
 applyI18n();
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+const q0=new URLSearchParams(location.search).get('q');
+if(q0){$('#heroQ').value=q0;search(q0)}
 navigator.permissions?.query({name:'geolocation'}).then(p=>{if(p.state==='granted'){
-  navigator.geolocation.getCurrentPosition(p=>{S.me={lat:p.coords.latitude,lon:p.coords.longitude};renderFavs();
-    meMarker=L.marker([S.me.lat,S.me.lon],{icon:L.divIcon({className:'',html:'<div class="me"></div>',iconSize:[18,18]}),zIndexOffset:1000}).addTo(map)},()=>{})}}).catch(()=>{});
+  navigator.geolocation.getCurrentPosition(p=>{S.me={lat:p.coords.latitude,lon:p.coords.longitude};setMe();renderFavs();if(S.started)render()},()=>{})}}).catch(()=>{});
 }
