@@ -10,4 +10,30 @@ Bulunduğun ya da gideceğin yerdeki tarihi yerleri, müzeleri ve konserleri har
 - Gezi listesi ve Google Haritalar rotası
 - Türkçe / English
 
-Veriler: OpenStreetMap, Vikipedi, Ticketmaster (isteğe bağlı).
+Veriler: OpenStreetMap, Vikipedi, Ticketmaster.
+
+## Konser listesi
+
+Konserler `events.json` dosyasından gelir. Bu dosyayı GitHub Actions (`.github/workflows/concerts.yml`) her gün Ticketmaster'dan yeniler; ziyaretçilerin anahtar girmesi gerekmez.
+
+Kurulum: developer.ticketmaster.com'dan ücretsiz bir anahtar al, depoda **Settings → Secrets and variables → Actions → New repository secret** ile `TM_KEY` adıyla kaydet, sonra **Actions → Konser listesini güncelle → Run workflow** ile ilk listeyi oluştur.
+
+## Testler
+
+Sayfanın açıldığını ve aramanın çalıştığını kontrol eden tarayıcı testleri `tests/` klasöründedir. Dış servisler (Nominatim, Overpass, Vikipedi) sahte yanıtlarla değiştirilir, bu yüzden internet bağlantısına bağlı değildir. Her push ve pull request'te GitHub Actions'ta otomatik çalışır.
+
+Yerelde çalıştırmak için (Node.js ve Python 3 gerekir):
+
+```
+npm ci
+npx playwright install chromium
+npm test
+```
+
+## Şehir sayfaları
+
+Her şehir rehberinin arama motorları için ayrı bir sayfası var (ör. `/istanbul/`). Bu sayfalar, `sitemap.xml` ve ana sayfanın altındaki şehir bağlantıları `data.js`'teki rehber verisinden üretilir. Rehberleri değiştirdikten sonra şunu çalıştırıp çıkan dosyaları commit edin:
+
+```
+node tools/sehir-sayfalari.mjs
+```
