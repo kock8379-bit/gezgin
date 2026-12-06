@@ -1,6 +1,8 @@
 /* Gezgin – metinler ve şehir rehberleri */
 window.I18N={
 tr:{
+ wxHere:'Bulunduğun yerde',wxPP:p=>`yağış ihtimali %${p}`,wxWet:'Hava yağışlı, müzeler öne alındı.',wxWetOff:'Hava yağışlı.',wxDry:'Gezmek için güzel bir hava.',wxNormal:'Normal sırala',wxMuseumsFirst:'Müzeleri öne al',
+ wxClear:'Açık',wxPartly:'Parçalı bulutlu',wxCloudy:'Bulutlu',wxFog:'Sisli',wxDrizzle:'Çiseleme',wxRain:'Yağmurlu',wxSnow:'Karlı',wxStorm:'Gök gürültülü fırtına',
  routeBtn:'Bana rota yap',routeT:'Senin için yürüyüş rotası',routeSum:(n,km,t)=>`${n} durak · ${km} · yaklaşık ${t}`,routeAddAll:'Hepsini listeme ekle',routeOpen:'Google Haritalar’da aç',routeClear:'Rotayı kaldır',
  routeNone:'Rota için bu alanda yeterli yer yok. Alanı büyütmeyi dene.',routeHint:'Yürüme mesafesindeki en ilgi çekici yerler, en kısa sırayla.',hrs:(h,m)=>h?`${h} sa ${m} dk`:`${m} dk`,
  sort:'Sırala',sortDist:'En yakın',sortTop:'Öne çıkanlar',searchArea:'Bu alanda ara',share:'Paylaş',shared:'Link kopyalandı',
@@ -16,7 +18,7 @@ tr:{
  readyT:'Nereyi geziyoruz?',readyD:'Yukarıdan bir yer ara ya da konumunu kullan. Sonuçlar haritada ve burada listelenecek.',
  gTitle:'Şehir rehberleri',gSub:'Her şehir için seçilmiş “mutlaka gör” listeleri. Dokun, oku, listene ekle.',
  lTitle:'Gezi listem',lSub:'Beğendiğin yerler bu cihazda saklanır. Sırayı değiştir, rotayı Google Haritalar’da aç.',
- credits:'Veriler: OpenStreetMap katkıcıları, Vikipedi ve Ticketmaster. Açıklamalar Vikipedi özetlerinden alınır; ziyaret saatlerini gitmeden önce doğrulayın.',
+ credits:'Veriler: OpenStreetMap katkıcıları, Vikipedi, Ticketmaster ve Open-Meteo (hava durumu). Açıklamalar Vikipedi özetlerinden alınır; ziyaret saatlerini gitmeden önce doğrulayın.',
  settings:'Ayarlar',all:'Tümü',hist:'Tarihi yerler',museum:'Müzeler',event:'Konserler',
  locating:'Konum alınıyor…',searching:'aranıyor…',around:'çevresinde aranıyor…',notFound:'Bulunamadı',notFoundD:'Bu ad için bir yer bulamadım. Şehir ya da semt adıyla tekrar dene.',
  locDenied:'Konum izni verilmedi. iPhone’da Ayarlar → Gizlilik → Konum Servisleri → Safari Web Siteleri’nden açabilirsin. Ya da yer adı yazarak ara.',
@@ -45,6 +47,8 @@ tr:{
  mosque:'Cami',church:'Kilise',synagogue:'Sinagog',worship:'Tarihi ibadethane',histPlace:'Tarihi yer',museumK:'Müze',concert:'Konser',
  routeLimit:'Google Haritalar en fazla 10 durak alır; ilk 10 yer kullanıldı.'},
 en:{
+ wxHere:'Where you are',wxPP:p=>`${p}% chance of rain`,wxWet:'It’s wet out, so museums come first.',wxWetOff:'It’s wet out.',wxDry:'Good weather for walking around.',wxNormal:'Normal order',wxMuseumsFirst:'Museums first',
+ wxClear:'Clear',wxPartly:'Partly cloudy',wxCloudy:'Cloudy',wxFog:'Foggy',wxDrizzle:'Drizzle',wxRain:'Rain',wxSnow:'Snow',wxStorm:'Thunderstorm',
  routeBtn:'Plan me a route',routeT:'Your walking route',routeSum:(n,km,t)=>`${n} stops · ${km} · about ${t}`,routeAddAll:'Add all to my list',routeOpen:'Open in Google Maps',routeClear:'Clear route',
  routeNone:'Not enough places here for a route. Try a larger area.',routeHint:'The most interesting places within walking distance, in the shortest order.',hrs:(h,m)=>h?`${h} h ${m} min`:`${m} min`,
  sort:'Sort',sortDist:'Nearest',sortTop:'Highlights',searchArea:'Search this area',share:'Share',shared:'Link copied',
@@ -60,7 +64,7 @@ en:{
  readyT:'Where are we going?',readyD:'Search a place above or use your location. Results appear on the map and here.',
  gTitle:'City guides',gSub:'Hand-picked must-see lists for each city. Tap, read, add to your list.',
  lTitle:'My trip list',lSub:'Saved places stay on this device. Reorder them and open the route in Google Maps.',
- credits:'Data: OpenStreetMap contributors, Wikipedia and Ticketmaster. Descriptions come from Wikipedia summaries; check opening hours before you go.',
+ credits:'Data: OpenStreetMap contributors, Wikipedia, Ticketmaster and Open-Meteo (weather). Descriptions come from Wikipedia summaries; check opening hours before you go.',
  settings:'Settings',all:'All',hist:'Historic sites',museum:'Museums',event:'Concerts',
  locating:'Getting your location…',searching:'searching…',around:'searching nearby…',notFound:'Not found',notFoundD:'I couldn’t find a place with that name. Try a city or district.',
  locDenied:'Location permission was denied. On iPhone: Settings → Privacy → Location Services → Safari Websites. Or search by place name.',
