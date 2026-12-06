@@ -41,5 +41,5 @@ self.addEventListener('fetch',e=>{const req=e.request;if(req.method!=='GET')retu
   if(h==='fonts.googleapis.com')return e.respondWith(staleWhileRevalidate(e,LIB_C));
   if(/(^|\.)tile\.openstreetmap\.org$|\.basemaps\.cartocdn\.com$/.test(h))return e.respondWith(cacheFirst(req,TILE_C));
   if(h==='upload.wikimedia.org')return e.respondWith(cacheFirst(req,IMG_C));
-  if(/\.wikipedia\.org$/.test(h)||h==='www.wikidata.org'||h==='nominatim.openstreetmap.org')return e.respondWith(networkFirst(req,DATA_C));
+  if(/\.wikipedia\.org$/.test(h)||h==='www.wikidata.org'||h==='commons.wikimedia.org'||h==='nominatim.openstreetmap.org')return e.respondWith(networkFirst(req,DATA_C));
 });
