@@ -1,0 +1,89 @@
+// Sayfa açılıyor mu, arama çalışıyor mu? Dış servisler (Nominatim, Overpass,
+// Vikipedi) sahte yanıtlarla değiştirilir; böylece test hızlı ve kararlı kalır.
+const path = require('path');
+const { test, expect } = require('@playwright/test');
+
+// Leaflet, sayfadaki CDN sürümüyle aynı (1.9.4); CDN'e bağımlı olmamak için yerelden verilir.
+const LEAFLET = path.dirname(require.resolve('leaflet/dist/leaflet.js'));
+
+const CENTER = { lat: 41.2536, lon: 32.6915 };
+const near = (i) => ({ lat: CENTER.lat + i * 0.001, lon: CENTER.lon + i * 0.001 });
+
+const OSM = {
+  elements: [
+    { type: 'node', id: 1, ...near(1), tags: { historic: 'castle', name: 'Test Kalesi', wikidata: 'Q1' } },
+    { type: 'node', id: 2, ...near(2), tags: { historic: 'bridge', name: 'Test Köprüsü', heritage: '2' } },
+    { type: 'node', id: 3, ...near(3), tags: { historic: 'tomb', name: 'Test Türbesi' } },
+    { type: 'node', id: 4, ...near(4), tags: { tourism: 'museum', name: 'Test Kent Müzesi' } },
+    { type: 'way', id: 5, center: near(5), tags: { historic: 'city_gate', name: 'Test Kapısı' } },
+  ],
+};
+const WIKI = {
+  query: {
+    pages: {
+      10: { pageid: 10, title: 'Test Camii', description: 'Osmanlı dönemi cami', coordinates: [near(6)] },
+    },
+  },
+};
+
+async function mockApis(page, { place = true } = {}) {
+  await page.route(/cdnjs\.cloudflare\.com\/ajax\/libs\/leaflet\/1\.9\.4\/leaflet\.min\.(js|css)$/, (r) =>
+    r.fulfill({ path: path.join(LEAFLET, r.request().url().endsWith('.js') ? 'leaflet.js' : 'leaflet.css') })
+  );
+  // Harita karoları ve yazı tipleri testte gereksiz.
+  await page.route(/tile\.openstreetmap|basemaps|arcgisonline|fonts\.(googleapis|gstatic)/, (r) => r.abort());
+  await page.route(/nominatim\.openstreetmap\.org\/search/, (r) =>
+    r.fulfill({
+      json: place
+        ? [{ lat: String(CENTER.lat), lon: String(CENTER.lon), name: 'Safranbolu', display_name: 'Safranbolu, Karabük, Türkiye', address: { province: 'Karabük' } }]
+        : [],
+    })
+  );
+  await page.route(/\/api\/interpreter/, (r) => r.fulfill({ json: OSM }));
+  await page.route(/wikipedia\.org\/w\/api\.php/, (r) => r.fulfill({ json: WIKI }));
+}
+
+function trackErrors(page) {
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  return errors;
+}
+
+test('ana sayfa hatasız açılıyor', async ({ page }) => {
+  const errors = trackErrors(page);
+  await mockApis(page);
+  await page.goto('/');
+  await expect(page).toHaveTitle(/Gezgin/);
+  await expect(page.locator('#heroQ')).toBeVisible();
+  await expect(page.locator('#status')).toContainText('Nereyi geziyoruz?');
+  expect(errors).toEqual([]);
+});
+
+test('arama sonuçları listede ve haritada gösteriliyor', async ({ page }) => {
+  const errors = trackErrors(page);
+  await mockApis(page);
+  await page.goto('/');
+  await page.fill('#heroQ', 'Safranbolu');
+  await page.press('#heroQ', 'Enter');
+
+  await expect(page.locator('#where')).toContainText('Safranbolu');
+  const items = page.locator('#list .item');
+  await expect(items).toHaveCount(6);
+  await expect(page.locator('#list')).toContainText('Test Kalesi');
+  await expect(page.locator('#list')).toContainText('Test Camii');
+  await expect(page.locator('.leaflet-marker-icon')).toHaveCount(6);
+
+  // Müzeler filtresi yalnızca müzeyi bırakmalı.
+  await page.click('.chip[data-f="museum"]');
+  await expect(items).toHaveCount(1);
+  await expect(items.first()).toContainText('Test Kent Müzesi');
+  expect(errors).toEqual([]);
+});
+
+test('bulunamayan yer için mesaj gösteriliyor', async ({ page }) => {
+  await mockApis(page, { place: false });
+  await page.goto('/');
+  await page.fill('#heroQ', 'Yokboyleyer');
+  await page.press('#heroQ', 'Enter');
+  await expect(page.locator('#status')).toContainText('Bulunamadı');
+});
