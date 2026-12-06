@@ -155,7 +155,7 @@ window.GUIDES=[
 {id:"artvin",il:"Artvin",n:["Artvin", "Artvin"],r:["Gürcü kiliseleri", "Georgian churches"],c:[41.0505,41.672],col:"#2c5a5a",p:[
  ["İşhan Manastırı","Ishan Monastery","hist",40.7856,41.7469,"Ortaçağ Gürcü manastır kilisesi; dağ köyünde.","Medieval Georgian monastery church in a mountain village."],
  ["Barhal Kilisesi","Parkhali Church","hist",40.984,41.45,"10. yüzyıl Gürcü kilisesi; Altıparmak’ta.","10th-century Georgian church in Altıparmak."],
- ["Dolishane Kilisesi","Dolishane","hist",41.252,41.678,"10. yüzyıl Gürcü kilisesi; cephe kabartmalarıyla.","10th-century Georgian church with façade reliefs."],
+ ["Dolishane Kilisesi","Dolishane","hist",41.1658,41.9522,"10. yüzyıl Gürcü kilisesi; cephe kabartmalarıyla.","10th-century Georgian church with façade reliefs."],
  ["Artvin Kalesi","Artvin Castle","hist",41.1883,41.8264,"Çoruh vadisine bakan kale.","Castle overlooking the Çoruh valley."]]},
 {id:"aydin",il:"Aydın",n:["Aydın", "Aydın"],r:["Antik İyonya ve Karya", "Ancient Ionia & Caria"],c:[37.6364,27.7402],col:"#7a5a2a",p:[
  ["Afrodisias","Aphrodisias","hist",37.708,28.724,"Afrodit’e adanmış antik kent; stadyumu çok iyi korunmuş, UNESCO Dünya Mirası.","Ancient city of Aphrodite with a superb stadium; UNESCO World Heritage."],
@@ -388,7 +388,7 @@ window.GUIDES=[
  ["Termal Atatürk Köşkü","Atatürk Mansion (Termal)","museum",40.611,29.176,"Atatürk’ün kaldığı köşk; bugün müze.","Mansion where Atatürk stayed, now a museum."],
  ["Yürüyen Köşk","Walking Mansion","museum",40.6647,29.2978,"Ağacı kesmemek için raylarla kaydırılan Atatürk köşkü.","Atatürk’s mansion that was moved on rails to save a tree."]]},
 {id:"kilis",il:"Kilis",n:["Kilis", "Kilis"],r:["Suriye sınırı", "Syrian border"],c:[36.7485,37.0125],col:"#6e4a4a",p:[
- ["Ravanda Kalesi","Ravanda Castle","hist",36.78,36.91,"Haçlılar döneminde de kullanılan tepe kalesi.","Hilltop castle also used in the Crusader period."],
+ ["Ravanda Kalesi","Ravanda Castle","hist",36.8732,37.0537,"Haçlılar döneminde de kullanılan tepe kalesi.","Hilltop castle also used in the Crusader period."],
  ["Kilis Ulu Camii","Great Mosque of Kilis","hist",36.7136,37.1153,"Şehrin tarihi camisi.","The city’s historic mosque."]]},
 {id:"osmaniye",il:"Osmaniye",n:["Osmaniye", "Osmaniye"],r:["Karatepe", "Karatepe"],c:[37.1707,36.2073],col:"#4a6a4a",p:[
  ["Karatepe-Aslantaş","Karatepe","museum",37.3164,36.2386,"Fenike ve Luvi dilinde iki dilli yazıtıyla açık hava müzesi.","Open-air museum with a bilingual Phoenician–Luwian inscription."],
