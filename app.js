@@ -300,6 +300,28 @@ async function gallery(w){
       .map(x=>{const u=x.srcset[0].src;return u.startsWith('//')?'https:'+u:u}).slice(0,8)}catch{return[]}
 }
 
+/* ---------- sesli rehber ---------- */
+const TTS='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
+let ttsId=null;
+const ttsVoice=()=>{const vs=speechSynthesis.getVoices(),l=LANG==='tr'?'tr':'en';
+  return vs.find(v=>v.lang.toLowerCase().startsWith(l)&&v.localService)||vs.find(v=>v.lang.toLowerCase().startsWith(l))||null};
+const ttsBtn=i=>TTS?`<button class="sec" data-speak="${esc(i.id)}" aria-pressed="false">${esc(t('listen'))}</button>`:'';
+function ttsMark(on){$$('[data-speak]').forEach(b=>{const p=on&&b.dataset.speak===ttsId;b.className=p?'on':'sec';b.setAttribute('aria-pressed',String(p));b.textContent=p?t('stopListen'):t('listen')})}
+function stopSpeak(){if(!TTS)return;ttsId=null;speechSynthesis.cancel();ttsMark(false)}
+function speak(id,text){
+  if(!TTS)return;if(ttsId===id)return stopSpeak();
+  speechSynthesis.cancel();ttsId=id;
+  const v=ttsVoice();if(!v&&speechSynthesis.getVoices().length)toast(t('noVoice'));
+  // Uzun metinler bazı tarayıcılarda yarıda kesildiği için cümle cümle okunur
+  const parts=text.match(/[^.!?…]+[.!?…]*\s*/g)||[text];
+  parts.forEach((p,k)=>{const u=new SpeechSynthesisUtterance(p.trim());u.lang=LANG==='tr'?'tr-TR':'en-GB';if(v)u.voice=v;u.rate=.95;
+    if(k===parts.length-1)u.onend=()=>{if(ttsId===id){ttsId=null;ttsMark(false)}};
+    u.onerror=e=>{if(e.error!=='interrupted'&&e.error!=='canceled'&&ttsId===id){ttsId=null;ttsMark(false)}};
+    speechSynthesis.speak(u)});
+  ttsMark(true);
+}
+if(TTS){speechSynthesis.getVoices();addEventListener('pagehide',stopSpeak)}
+
 /* ---------- detay kartı ---------- */
 function notesFrom(i){const g=i.tags||{},n=[],add=(k,v)=>v&&n.push([t(k),v]);const d=dFrom(i);
   add('type',kindOf(i));if(d!=null)add(S.me?'distYou':'distC',`${fmtD(d)} · ${howLong(d)}`);
@@ -318,6 +340,7 @@ function nearbyOf(i){
   return pool.filter(x=>x.id!==i.id&&x.cat!=='event').map(x=>({x,d:dd(i,x)})).filter(o=>o.d<5000).sort((a,b)=>a.d-b.d).slice(0,6);
 }
 async function openItem(id){
+  stopSpeak();
   const i=REG.get(id)||FAVS.find(f=>f.id===id);if(!i)return;REG.set(i.id,i);
   const c=CAT[i.cat],d=dFrom(i);
   if(!i.guide&&S.started)map.setView([i.lat,i.lon],Math.max(map.getZoom(),15),{animate:!RM});
@@ -332,10 +355,11 @@ async function openItem(id){
   if(w?.thumbnail?.source&&!i.thumb){i.thumb=w.thumbnail.source;const f=FAVS.find(x=>x.id===i.id);if(f){f.thumb=i.thumb;saveFavs()}}
   const web=i.url||i.tags?.website||i.tags?.['contact:website'],wurl=w?.content_urls?.mobile?.page;
   const near=nearbyOf(i);
+  i._say=desc?`${nameOf(i)}. ${desc}`:'';
   $('#sheetBody').innerHTML=`${img?`<img class="hero-img" alt="" src="${esc(img)}" onerror="this.remove()">`:''}${head}
   <p>${desc?esc(desc):`<span style="color:var(--mute)">${esc(t('noDesc'))}</span>`}</p>
   <dl class="notes">${notesFrom(i).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
-  <div class="actions">${favBtn(i)}${i.cat!=='event'?visBtn(i):''}<a href="https://www.google.com/maps/dir/?api=1&destination=${i.lat},${i.lon}" target="_blank" rel="noopener">${esc(t('route'))}</a>
+  <div class="actions">${i._say?ttsBtn(i):''}${favBtn(i)}${i.cat!=='event'?visBtn(i):''}<a href="https://www.google.com/maps/dir/?api=1&destination=${i.lat},${i.lon}" target="_blank" rel="noopener">${esc(t('route'))}</a>
   <button class="sec" data-share="${esc(i.id)}">${esc(t('share'))}</button>
   ${wurl?`<a class="sec" href="${esc(wurl)}" target="_blank" rel="noopener">${esc(t('readWiki'))}</a>`:''}
   ${web&&/^https?:/.test(web)?`<a class="sec" href="${esc(web)}" target="_blank" rel="noopener">${esc(i.cat==='event'?t('ticket'):t('site'))}</a>`:''}
@@ -347,7 +371,7 @@ async function openItem(id){
   $('#galBox').innerHTML=`<h4>${esc(t('photos'))}</h4><div class="gal" style="padding:0">${pics.map(u=>`<img loading="lazy" alt="" src="${esc(u)}" onerror="this.remove()">`).join('')}</div>`;
 }
 function openSheet(cur){$('#sheet').dataset.cur=cur||'';$('#sheet').classList.add('open');$('#bg').classList.add('open')}
-function closeSheet(){$('#sheet').classList.remove('open');$('#bg').classList.remove('open');$('#sheet').dataset.cur=''}
+function closeSheet(){stopSpeak();$('#sheet').classList.remove('open');$('#bg').classList.remove('open');$('#sheet').dataset.cur=''}
 function refreshViews(){renderFavs();renderGuides();if(S.started)render()}
 function toggleFav(id){
   const i=REG.get(id)||FAVS.find(f=>f.id===id);if(!i)return;
@@ -502,6 +526,7 @@ document.addEventListener('click',async e=>{
   const gg=T.closest('[data-goguide]');if(gg){const g=GUIDES.find(x=>x.id===gg.dataset.goguide);closeSheet();return goTo(g.c[0],g.c[1],L2(g.n))}
   const fv=T.closest('[data-fav]');if(fv)return toggleFav(fv.dataset.fav);
   const vs=T.closest('[data-vis]');if(vs)return toggleVis(vs.dataset.vis);
+  const sp=T.closest('[data-speak]');if(sp){const i=REG.get(sp.dataset.speak);return i?._say&&speak(i.id,i._say)}
   const sh=T.closest('[data-share]');if(sh)return share(REG.get(sh.dataset.share));
   const op=T.closest('[data-open]');if(op)return openItem(op.dataset.open);
   const ar=T.closest('[data-area]');if(ar){const a=AREAS[+ar.dataset.area];if(a)return goTo(a.lat,a.lon,a.place)}
