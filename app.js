@@ -22,6 +22,8 @@ const WGOOD=[[/museum|müze/i,'museum'],
  [/mosque|cami|church|kilise|synagogue|sinagog|monaster|manastır|castle|kale|fortress|hisar|palace|saray|köşk|kasır|kasr|mansion|konak|yalı|tomb|türbe|mausoleum|külliye|madrasa|medrese|caravanserai|kervansaray|hamam|bath|aqueduct|su kemeri|cistern|sarnıç|fountain|çeşme|sebil|bridge|köprü|ruin|harabe|ören|ancient|antik|archaeolog|arkeolo|historic|tarihi|monument|anıt|city wall|surları|tower|kule|obelisk|dikilitaş|necropolis|nekropol|tekke|dergah|bedesten|ottoman|osmanlı|byzantine|bizans|roman |roma |hittite|hitit|urartu|seljuk|selçuklu/i,'hist']];
 const wikiCat=s=>{if(BAD.test(s))return null;for(const[r,c]of WGOOD)if(r.test(s))return c;return null};
 
+// Vikidata'dan gelen müze ve tarihi yerleri rehberlere ekle (elle seçilenler başta kalır)
+if(window.EXTRA&&!window.__extraMerged){window.__extraMerged=true;for(const g of GUIDES){const x=EXTRA[g.id];if(x){g.nCur=g.p.length;g.p.push(...x)}}}
 const REG=new Map();
 let S={me:null,center:null,place:'',items:[],filter:'all',wx:null,wxOff:false,sort:store.get('gz-sort','dist'),note:'',hasTM:false,started:false,route:null};
 let FAVS=[];try{FAVS=JSON.parse(store.get('gz-favs','[]'))||[]}catch{FAVS=[]}
@@ -317,7 +319,7 @@ async function wikiFind(lang,q){
 async function wikidataLinks(q){try{const d=await getJSON(`https://www.wikidata.org/wiki/Special:EntityData/${q}.json`);const e=d.entities[q];
   return{tr:e.sitelinks?.trwiki?.title,en:e.sitelinks?.enwiki?.title,desc:e.descriptions?.[LANG]?.value||e.descriptions?.en?.value}}catch{return null}}
 async function summaryFor(i){
-  if(i.guide){let w=await wikiSummary(LANG,nameOf(i));if(!w||w.type==='disambiguation'||!w.extract)w=await wikiFind(LANG,nameOf(i));return{w}}
+  if(i.guide){let w=LANG==='tr'&&i.wtr?await wikiSummary('tr',i.wtr):null;if(!w?.extract)w=await wikiSummary(LANG,nameOf(i));if(!w||w.type==='disambiguation'||!w.extract)w=await wikiFind(LANG,nameOf(i));return{w}}
   let lang,title,desc='';
   if(i.wd){const l=await wikidataLinks(i.wd);if(l){if(l[LANG]){lang=LANG;title=l[LANG]}else if(l.tr||l.en){lang=l.tr?'tr':'en';title=l.tr||l.en}desc=l.desc||''}}
   if(!title&&i.wiki){const m=/^([a-z-]+):(.+)$/.exec(i.wiki);if(m){lang=m[1];title=m[2]}}
@@ -429,7 +431,7 @@ async function share(i){
 
 /* ---------- rehberler ---------- */
 const GPC=new Map();
-const GP=g=>{if(GPC.has(g.id))return GPC.get(g.id);const a=g.p.map((p,k)=>{const it={id:`g-${g.id}-${k}`,guide:g.id,name:[p[0],p[1]],cat:p[2],lat:p[3],lon:p[4],note:[p[5],p[6]],kindKey:p[2]==='museum'?'museumK':'histPlace'};REG.set(it.id,it);return it});GPC.set(g.id,a);return a};
+const GP=g=>{if(GPC.has(g.id))return GPC.get(g.id);const a=g.p.map((p,k)=>{const it={id:`g-${g.id}-${k}`,guide:g.id,name:[p[0],p[1]],cat:p[2],lat:p[3],lon:p[4],note:[p[5],p[6]],wtr:p[7]||'',auto:k>=(g.nCur??g.p.length),kindKey:p[2]==='museum'?'museumK':'histPlace'};REG.set(it.id,it);return it});GPC.set(g.id,a);return a};
 const ART=['M10 90h80M20 90V60h60v30M30 60a20 20 0 0 1 40 0M15 90V35M85 90V35','M15 90c4-30 8-45 14-48c6 3 10 18 14 48M55 90c4-35 9-52 16-55c7 3 12 20 16 55','M10 90h80M18 90V45h64v45M14 45h72L50 22zM28 50v35M42 50v35M58 50v35M72 50v35'];
 const FEATURED=17;let showAllG=false;
 const GORDER=GUIDES.map((g,k)=>({g,k})).sort((a,b)=>a.k<FEATURED||b.k<FEATURED?a.k-b.k:a.g.il.localeCompare(b.g.il,'tr'));
@@ -446,14 +448,19 @@ function renderGuides(){
    <span class="cnt">${esc(v?t('progress',v,items.length):t('places',items.length))}</span><h3>${esc(L2(g.n))}</h3><p>${esc(g.il&&g.il!==g.n[0]?`${g.il} · ${L2(g.r)}`:L2(g.r))}</p>
    ${v?`<span class="prog"><i style="width:${Math.round(v/items.length*100)}%"></i></span>`:''}</button>`}).join('');
 }
-function openGuide(id){
+let GF='all';
+const gList=items=>items.filter(i=>GF==='all'||i.cat===GF);
+const gChips=items=>{const n=k=>k==='all'?items.length:items.filter(i=>i.cat===k).length;
+  return `<div class="chips" style="padding:10px 0 2px">${['all','museum','hist'].filter(k=>n(k)).map(k=>`<button class="chip" data-gf="${k}" aria-pressed="${GF===k}">${k==='all'?'':`<i style="background:${CAT[k].c}"></i>`}${esc(t(k))} <b>${n(k)}</b></button>`).join('')}</div>`};
+function openGuide(id,keep){
+  if(!keep)GF='all';
   const g=GUIDES.find(x=>x.id===id);if(!g)return;const items=GP(g),v=items.filter(i=>VIS.has(i.id)).length;
   $('#sheetBody').innerHTML=`${window.Covers?.heroHTML(g.id,LANG)||''}<div class="sb"><span class="tag" style="background:${g.col}">${esc(L2(g.r))}</span><h2>${esc(L2(g.n))}</h2>
    <div class="meta">${esc(t('progress',v,items.length))}</div>
    <div class="actions" style="margin:8px 0 4px"><button data-goguide="${g.id}">${esc(t('showMap'))}</button><button class="sec" data-close>${esc(t('close'))}</button></div>
-   <ul class="gl">${items.map(rowHTML).join('')}</ul></div>`;
-  openSheet('guide:'+id);$('#sheet').scrollTop=0;
-  guideHours(g).then(ch=>{if(ch&&$('#sheet').dataset.cur==='guide:'+id)$('#sheetBody .gl').innerHTML=items.map(rowHTML).join('')});
+   ${gChips(items)}<ul class="gl">${gList(items).map(rowHTML).join('')}</ul>${items.some(i=>i.auto)?`<p class="note" style="margin-top:12px">${esc(t('autoNote'))}</p>`:''}</div>`;
+  if(!keep){openSheet('guide:'+id);$('#sheet').scrollTop=0}
+  guideHours(g).then(ch=>{if(ch&&$('#sheet').dataset.cur==='guide:'+id)$('#sheetBody .gl').innerHTML=gList(items).map(rowHTML).join('')});
 }
 /* rehberdeki müzelerin ziyaret saatlerini OSM'den bir kez çek, 7 gün sakla */
 async function guideHours(g){
@@ -578,6 +585,7 @@ document.addEventListener('click',async e=>{
   const T=e.target;
   const it=T.closest('.item');if(it)return openItem(it.dataset.id);
   const ch=T.closest('.chip');if(ch){S.filter=ch.dataset.f;renderChips();render();return}
+  const gf=T.closest('[data-gf]');if(gf){GF=gf.dataset.gf;const cur=$('#sheet').dataset.cur;if(cur.startsWith('guide:'))openGuide(cur.slice(6),true);return}
   const gc=T.closest('[data-guide]');if(gc)return openGuide(gc.dataset.guide);
   const gg=T.closest('[data-goguide]');if(gg){const g=GUIDES.find(x=>x.id===gg.dataset.goguide);closeSheet();return goTo(g.c[0],g.c[1],L2(g.n))}
   const fv=T.closest('[data-fav]');if(fv)return toggleFav(fv.dataset.fav);

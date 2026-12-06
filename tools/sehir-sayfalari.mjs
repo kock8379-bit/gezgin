@@ -13,6 +13,12 @@ const today = new Date().toISOString().slice(0, 10);
 const ctx = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'data.js'), 'utf8'), ctx);
 const GUIDES = ctx.window.GUIDES;
+// Vikidata'dan gelen ek yerler (tools/zenginlestir.mjs)
+const EXTRA_JS = path.join(ROOT, 'extra.js');
+if (fs.existsSync(EXTRA_JS)) {
+  vm.runInNewContext(fs.readFileSync(EXTRA_JS, 'utf8'), ctx);
+  for (const g of GUIDES) { const x = ctx.window.EXTRA?.[g.id]; if (x) g.p.push(...x); }
+}
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const json = o => JSON.stringify(o).replace(/</g, '\\u003c');
@@ -23,7 +29,7 @@ const gmaps = (lat, lon) => `https://www.google.com/maps/search/?api=1&query=${l
 function page(g) {
   const name = g.n[0];
   const url = `${BASE}${g.id}/`;
-  const places = g.p.map(p => ({ name: p[0], en: p[1], cat: p[2], lat: p[3], lon: p[4], note: p[5] }));
+  const places = g.p.map(p => ({ name: p[0], en: p[1], cat: p[2], lat: p[3], lon: p[4], note: p[5] || '' }));
   const nMus = places.filter(p => p.cat === 'museum').length;
   const title = `${name} Tarihi Yerler ve Müzeler: Gezilecek ${places.length} Yer | Gezgin`;
   const top = places.slice(0, 3).map(p => p.name);
