@@ -98,6 +98,8 @@ section.more{margin-top:36px}
 section.more h2{font-size:24px;margin-bottom:12px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
 .chips a{display:inline-block;padding:8px 14px;border:1.5px solid var(--line);border-radius:20px;text-decoration:none;color:var(--ink);font-weight:600}
+.ghero{margin:0 0 22px}.ghero img{display:block;width:100%;aspect-ratio:16/9;max-height:360px;object-fit:cover;border-radius:16px;background:var(--line)}
+.ghero figcaption{font-size:13px;color:var(--mute);padding:6px 4px 0;line-height:1.4}.ghero figcaption a{color:inherit}
 footer{background:var(--night);color:var(--cream);padding:24px 0;font-size:14px}
 footer a{color:#f3c38f}
 </style>
@@ -111,6 +113,7 @@ footer a{color:#f3c38f}
   <a class="cta" href="../?g=${g.id}">Haritada aç ve gezi listene ekle</a>
 </div></header>
 <main><div class="wrap">
+  <div id="cover"></div>
   <ol class="places">
 ${places.map(p => `    <li><h2>${esc(p.name)}</h2><div class="kind">${kind(p.cat)}${p.en !== p.name ? ` · ${esc(p.en)}` : ''}</div><p>${esc(p.note)}</p><div class="links"><a href="${gmaps(p.lat, p.lon)}" target="_blank" rel="noopener">Google Haritalar’da gör</a><a href="https://tr.wikipedia.org/w/index.php?search=${encodeURIComponent(p.name)}" target="_blank" rel="noopener">Vikipedi</a></div></li>`).join('\n')}
   </ol>
@@ -120,6 +123,8 @@ ${places.map(p => `    <li><h2>${esc(p.name)}</h2><div class="kind">${kind(p.cat
   </section>
 </div></main>
 <footer><div class="wrap"><p><b>Gezgin</b> · Ziyaret saatlerini gitmeden önce doğrulayın. Konumlar: OpenStreetMap ve Vikipedi.</p></div></footer>
+<script src="../covers.js"></script>
+<script>Covers.load().then(()=>{document.getElementById('cover').innerHTML=Covers.heroHTML(${json(g.id)},'tr')});</script>
 </body>
 </html>
 `;

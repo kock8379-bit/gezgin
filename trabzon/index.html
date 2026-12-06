@@ -48,6 +48,8 @@ section.more{margin-top:36px}
 section.more h2{font-size:24px;margin-bottom:12px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
 .chips a{display:inline-block;padding:8px 14px;border:1.5px solid var(--line);border-radius:20px;text-decoration:none;color:var(--ink);font-weight:600}
+.ghero{margin:0 0 22px}.ghero img{display:block;width:100%;aspect-ratio:16/9;max-height:360px;object-fit:cover;border-radius:16px;background:var(--line)}
+.ghero figcaption{font-size:13px;color:var(--mute);padding:6px 4px 0;line-height:1.4}.ghero figcaption a{color:inherit}
 footer{background:var(--night);color:var(--cream);padding:24px 0;font-size:14px}
 footer a{color:#f3c38f}
 </style>
@@ -61,6 +63,7 @@ footer a{color:#f3c38f}
   <a class="cta" href="../?g=trabzon">Haritada aç ve gezi listene ekle</a>
 </div></header>
 <main><div class="wrap">
+  <div id="cover"></div>
   <ol class="places">
     <li><h2>Sümela Manastırı</h2><div class="kind">Tarihi yer · Sümela Monastery</div><p>Altındere Vadisi’nde sarp kayalığa kurulmuş, freskli Rum Ortodoks manastırı.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=40.69,39.6584" target="_blank" rel="noopener">Google Haritalar’da gör</a><a href="https://tr.wikipedia.org/w/index.php?search=S%C3%BCmela%20Manast%C4%B1r%C4%B1" target="_blank" rel="noopener">Vikipedi</a></div></li>
     <li><h2>Trabzon Ayasofya Camii</h2><div class="kind">Tarihi yer · Hagia Sophia of Trabzon</div><p>13. yüzyıl Trabzon İmparatorluğu dönemi yapısı; zengin freskleriyle ünlü.</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=41.005,39.6957" target="_blank" rel="noopener">Google Haritalar’da gör</a><a href="https://tr.wikipedia.org/w/index.php?search=Trabzon%20Ayasofya%20Camii" target="_blank" rel="noopener">Vikipedi</a></div></li>
@@ -74,5 +77,7 @@ footer a{color:#f3c38f}
   </section>
 </div></main>
 <footer><div class="wrap"><p><b>Gezgin</b> · Ziyaret saatlerini gitmeden önce doğrulayın. Konumlar: OpenStreetMap ve Vikipedi.</p></div></footer>
+<script src="../covers.js"></script>
+<script>Covers.load().then(()=>{document.getElementById('cover').innerHTML=Covers.heroHTML("trabzon",'tr')});</script>
 </body>
 </html>
