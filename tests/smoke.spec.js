@@ -5,6 +5,8 @@ const { test, expect } = require('@playwright/test');
 
 // Leaflet, sayfadaki CDN sürümüyle aynı (1.9.4); CDN'e bağımlı olmamak için yerelden verilir.
 const LEAFLET = path.dirname(require.resolve('leaflet/dist/leaflet.js'));
+// Kümeleme eklentisi de sayfadakiyle aynı sürüm (1.5.3).
+const CLUSTER = path.dirname(require.resolve('leaflet.markercluster/dist/leaflet.markercluster.js'));
 
 const CENTER = { lat: 41.2536, lon: 32.6915 };
 const near = (i) => ({ lat: CENTER.lat + i * 0.001, lon: CENTER.lon + i * 0.001 });
@@ -30,6 +32,9 @@ async function mockApis(page, { place = true } = {}) {
   await page.route(/cdnjs\.cloudflare\.com\/ajax\/libs\/leaflet\/1\.9\.4\/leaflet\.min\.(js|css)$/, (r) =>
     r.fulfill({ path: path.join(LEAFLET, r.request().url().endsWith('.js') ? 'leaflet.js' : 'leaflet.css') })
   );
+  await page.route(/cdnjs\.cloudflare\.com\/ajax\/libs\/leaflet\.markercluster\/1\.5\.3\/(MarkerCluster\.min\.css|leaflet\.markercluster\.min\.js)$/, (r) =>
+    r.fulfill({ path: path.join(CLUSTER, r.request().url().endsWith('.js') ? 'leaflet.markercluster.js' : 'MarkerCluster.css') })
+  );
   // Harita karoları ve yazı tipleri testte gereksiz.
   await page.route(/tile\.openstreetmap|basemaps|arcgisonline|fonts\.(googleapis|gstatic)/, (r) => r.abort());
   await page.route(/nominatim\.openstreetmap\.org\/search/, (r) =>
@@ -41,6 +46,16 @@ async function mockApis(page, { place = true } = {}) {
   );
   await page.route(/\/api\/interpreter/, (r) => r.fulfill({ json: OSM }));
   await page.route(/wikipedia\.org\/w\/api\.php/, (r) => r.fulfill({ json: WIKI }));
+}
+
+// Haritadaki yer sayısı: tek işaretler + kümelerin üzerindeki sayılar.
+async function markerTotal(page) {
+  return page.evaluate(() =>
+    [...document.querySelectorAll('.leaflet-marker-icon')].reduce(
+      (n, el) => n + (el.classList.contains('marker-cluster') ? Number(el.textContent.trim()) || 0 : 1),
+      0
+    )
+  );
 }
 
 function trackErrors(page) {
@@ -71,7 +86,8 @@ test('arama sonuçları listede ve haritada gösteriliyor', async ({ page }) => 
   await expect(items).toHaveCount(6);
   await expect(page.locator('#list')).toContainText('Test Kalesi');
   await expect(page.locator('#list')).toContainText('Test Camii');
-  await expect(page.locator('.leaflet-marker-icon')).toHaveCount(6);
+  await expect(page.locator('.marker-cluster')).not.toHaveCount(0); // kümeleme eklentisi yüklendi
+  await expect.poll(() => markerTotal(page)).toBe(6);
 
   // Müzeler filtresi yalnızca müzeyi bırakmalı.
   await page.click('.chip[data-f="museum"]');
