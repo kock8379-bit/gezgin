@@ -87,9 +87,10 @@ const setURL=q=>{try{history.replaceState(null,'',q?`?q=${encodeURIComponent(q)}
 /* ---------- dil ---------- */
 function applyI18n(){
   document.documentElement.lang=LANG;
-  $$('[data-i]').forEach(e=>e.textContent=t(e.dataset.i));
-  $$('[data-ph]').forEach(e=>e.placeholder=t(e.dataset.ph));
-  $('#langBtn').textContent=LANG==='tr'?'EN':'TR';$('#langBtn').lang=LANG==='tr'?'en':'tr';
+  /* yalnızca değişen metni yaz: aynı metni yeniden yazmak sayfayı boşuna yeniden çizer */
+  $$('[data-i]').forEach(e=>{const v=String(t(e.dataset.i));if(e.textContent!==v)e.textContent=v});
+  $$('[data-ph]').forEach(e=>{const v=t(e.dataset.ph);if(e.placeholder!==v)e.placeholder=v});
+  const lb=LANG==='tr'?'EN':'TR';if($('#langBtn').textContent!==lb)$('#langBtn').textContent=lb;$('#langBtn').lang=LANG==='tr'?'en':'tr';
   $('#sort').value=S.sort;
   renderGuides();renderFavs();
   if(S.started){renderWhere();renderWx();renderChips();render();renderRoute()}
