@@ -1,13 +1,51 @@
 {
   "_aciklama": "Elle doğrulanmış konumlar. Otomatik kontrol bu yerlere dokunmaz.",
-  "Sille": [37.9993, 32.4180],
-  "Ayvalık Taksiyarhis Kilisesi": [39.3180, 26.6950],
-  "Kümbet Camii": [40.6097, 43.0935],
-  "Kültepe": [38.8490, 35.6340],
-  "Sultan Han (Kayseri)": [38.9729, 35.8953],
-  "Blaundos": [38.3569, 29.2089],
-  "Kerkenes": [39.7500, 35.0656],
-  "Baksı Müzesi": [40.3856, 40.5664],
-  "Çeşnigir Köprüsü": [39.5808, 33.4294],
-  "Şeytan Kalesi": [41.1542, 43.1314]
+  "Sille": [
+    37.9993,
+    32.418
+  ],
+  "Ayvalık Taksiyarhis Kilisesi": [
+    39.318,
+    26.695
+  ],
+  "Kümbet Camii": [
+    40.6097,
+    43.0935
+  ],
+  "Kültepe": [
+    38.849,
+    35.634
+  ],
+  "Sultan Han (Kayseri)": [
+    38.9729,
+    35.8953
+  ],
+  "Blaundos": [
+    38.3569,
+    29.2089
+  ],
+  "Kerkenes": [
+    39.75,
+    35.0656
+  ],
+  "Baksı Müzesi": [
+    40.3856,
+    40.5664
+  ],
+  "Çeşnigir Köprüsü": [
+    39.5808,
+    33.4294
+  ],
+  "Şeytan Kalesi": [
+    41.1542,
+    43.1314
+  ],
+  "Dolishane Kilisesi": [
+    41.1658,
+    41.9522
+  ],
+  "Ravanda Kalesi": [
+    36.8732,
+    37.0537
+  ]
 }
