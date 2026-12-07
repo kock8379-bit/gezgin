@@ -1,4 +1,4 @@
-/* Gezgin – uygulama mantığı */
+/* Miras – uygulama mantığı */
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -425,7 +425,7 @@ function toggleVis(id){
 }
 async function share(i){
   const url=`${location.origin}${location.pathname}?q=${encodeURIComponent(nameOf(i))}`;
-  const data={title:`${nameOf(i)} · Gezgin`,text:`${nameOf(i)} – ${kindOf(i)}`,url};
+  const data={title:`${nameOf(i)} · Miras`,text:`${nameOf(i)} – ${kindOf(i)}`,url};
   try{if(navigator.share){await navigator.share(data);return}}catch(e){if(e?.name==='AbortError')return}
   try{await navigator.clipboard.writeText(url);toast(t('shared'))}catch{toast(url)}
 }
@@ -551,7 +551,7 @@ function importList(replace){
   $('#listem').scrollIntoView({behavior:RM?'auto':'smooth'});
 }
 function printList(){
-  $('#printHead').innerHTML=`<b>Gezgin · ${esc(t('lTitle'))}</b><span>${esc(new Date().toLocaleDateString(LANG==='tr'?'tr-TR':'en-GB',{day:'numeric',month:'long',year:'numeric'}))} · ${esc(t('places',FAVS.length))}</span>`;
+  $('#printHead').innerHTML=`<b>Miras · ${esc(t('lTitle'))}</b><span>${esc(new Date().toLocaleDateString(LANG==='tr'?'tr-TR':'en-GB',{day:'numeric',month:'long',year:'numeric'}))} · ${esc(t('places',FAVS.length))}</span>`;
   window.print();
 }
 

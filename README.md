@@ -1,4 +1,4 @@
-# Gezgin
+# Miras
 
 Bulunduğun ya da gideceğin yerdeki tarihi yerleri, müzeleri ve konserleri harita üzerinde mesafeleriyle gösteren web sitesi.
 

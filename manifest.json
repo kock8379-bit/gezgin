@@ -1,6 +1,6 @@
 {
-  "name": "Gezgin – Yakınımda",
-  "short_name": "Gezgin",
+  "name": "Miras – Yakınımdaki tarihi yerler",
+  "short_name": "Miras",
   "description": "Yakınındaki tarihi yerler, müzeler, etkinlik mekânları ve etkinlikler",
   "start_url": "./index.html",
   "scope": "./",

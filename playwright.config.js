@@ -1,4 +1,4 @@
-// Gezgin – tarayıcı duman testleri
+// Miras – tarayıcı duman testleri
 const { defineConfig } = require('@playwright/test');
 
 module.exports = defineConfig({
