@@ -10,8 +10,8 @@
   const CFG={
     repo:'kock8379-bit/gezgin',
     repoId:'R_kgDOWJYsIg',
-    category:'Yorumlar',
-    categoryId:''
+    category:'yorumlar',
+    categoryId:'DIC_kwDOWJYsIs4DM3_x'
   };
   const ready=()=>!!(CFG.repo&&CFG.repoId&&CFG.categoryId);
   const TXT={

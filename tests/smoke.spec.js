@@ -140,5 +140,6 @@ test('şehir sayfası hatasız açılıyor', async ({ page }) => {
   await page.route(/wikimedia\.org|wikipedia\.org/, (r) => r.abort());
   await page.goto('/istanbul/');
   await expect(page.locator('h1')).toContainText('İstanbul');
+  await expect(page.locator('#yorumlar .gz-c-btn')).toBeVisible();
   expect(errors).toEqual([]);
 });

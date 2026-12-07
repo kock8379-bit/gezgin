@@ -37,9 +37,9 @@ Ziyaretçiler her yerin kartında ve her şehir sayfasının altında yorum yaza
 Kurulum (bir kez):
 
 1. Depoda **Settings → General → Features** altında **Discussions** kutusunu işaretleyin.
-2. **Discussions** sekmesinde kalem simgesiyle yeni bir kategori açın: adı `Yorumlar`, biçimi **Announcement** (yeni tartışmayı yalnızca site açabilsin).
+2. **Discussions** sekmesinde kalem simgesiyle yeni bir kategori açın: adı `yorumlar`, biçimi **Announcement** (yeni tartışmayı yalnızca site açabilsin).
 3. https://github.com/apps/giscus adresinden **Install** deyin ve yalnızca `gezgin` deposunu seçin.
-4. https://giscus.app/tr sayfasında depo adını yazıp kategori olarak `Yorumlar`'ı seçin; çıkan koddaki `data-category-id` değerini `comments.js` içindeki `categoryId` alanına yazın.
+4. https://giscus.app/tr sayfasında depo adını yazıp kategori olarak `yorumlar`'ı seçin; çıkan koddaki `data-category-id` değerini `comments.js` içindeki `categoryId` alanına yazın.
 
 `categoryId` boşken yorum alanı sitede hiç görünmez.
 
