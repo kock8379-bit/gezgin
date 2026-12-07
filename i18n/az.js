@@ -14,12 +14,12 @@ window.I18N=window.I18N||{};I18N.az={
  navExplore:'Kəşf et',navGuides:'Bələdçilər',navList:'Siyahım',
  heroTitle:'Harada olursan ol, tarix yanı başındadır.',
  heroLead:'Olduğun və ya gedəcəyin yerdəki tarixi tikililəri, muzeyləri və həmin günün konsertlərini xəritədə, məsafələri ilə gör. Toxun, qısa hekayəsini oxu, siyahına əlavə et.',
- searchPh:'Şəhər, məhəllə və ya yer axtar (məs. Safranbolu)',search:'Axtar',useLoc:'Məkanımı istifadə et',seeGuides:'81 il bələdçisi',
+ searchPh:'Şəhər, məhəllə və ya yer axtar (məs. Safranbolu)',search:'Axtar',useLoc:'Məkanımı istifadə et',seeGuides:"Türkiyə və dünya bələdçiləri",
  f1t:'Məkanına görə',f1d:'Hansı şəhərdə olsan, ən yaxından uzağa.',f2t:'Gedəcəyin yerdə',f2d:'Səfərdən əvvəl istədiyin yeri axtar.',f3t:'Qısa hekayələr',f3d:'Hər yerin xülasəsi, dövrü, ziyarət məlumatı.',f4t:'Səyahət siyahın',f4d:'Bəyəndiklərini saxla, bir toxunuşla marşrut.',
  exTitle:'Kəşf et',exSub:'Tarixi yerlər, muzeylər və seçdiyin günün konsertləri.',myLoc:'Məkanım',concertDate:'Konsert tarixi',radius:'Ərazi',
  readyT:'Hara gedirik?',readyD:'Yuxarıdan bir yer axtar və ya məkanını istifadə et. Nəticələr xəritədə və burada görünəcək.',
- gTitle:'81 il bələdçisi',autoNote:'Əl ilə seçilmiş yerlərdən sonra muzeylər və tarixi yerlər Vikidatadan avtomatik əlavə olunur; getməzdən əvvəl ziyarət məlumatını yoxla.',
- gSub:'Türkiyənin hər ilindən seçilmiş tarixi yerlər və muzeylər. Toxun, oxu, siyahına əlavə et.',allGuides:n=>`Bütün illəri göstər (daha ${n} il)`,fewerGuides:'Daha az göstər',
+ gTitle:"Bələdçilər",autoNote:'Əl ilə seçilmiş yerlərdən sonra muzeylər və tarixi yerlər Vikidatadan avtomatik əlavə olunur; getməzdən əvvəl ziyarət məlumatını yoxla.',
+ gSub:"Türkiyənin 81 ili və dünyanın hər yerindən ölkələr: seçilmiş tarixi yerlər və muzeylər. Toxun, oxu, siyahına əlavə et.",allGuides:n=>`Bütün illəri göstər (daha ${n} il)`,fewerGuides:'Daha az göstər',
  lTitle:'Səyahət siyahım',lSub:'Saxladığın yerlər bu cihazda qalır. Sıranı dəyiş, marşrutu Google Xəritədə aç.',
  credits:'Məlumat: OpenStreetMap iştirakçıları, Vikipediya, Ticketmaster və Open-Meteo (hava). Təsvirlər Vikipediya xülasələrindən götürülür; getməzdən əvvəl iş saatlarını yoxla.',
  settings:'Ayarlar',all:'Hamısı',hist:'Tarixi yerlər',museum:'Muzeylər',event:'Konsertlər',
@@ -55,5 +55,6 @@ window.I18N=window.I18N||{};I18N.az={
  cmH:'Şərhlər',cmBtn:'💬 Şərhlərə bax / şərh yaz',cmNote:'Şərh yazmaq üçün GitHub hesabı ilə daxil ol.',
  histK:{"castle": "Qala", "fort": "İstehkam", "ruins": "Xarabalıqlar", "archaeological_site": "Arxeoloji abidə", "monument": "Abidə", "church": "Tarixi kilsə", "mosque": "Tarixi məscid", "tomb": "Türbə", "mausoleum": "Məqbərə", "city_gate": "Şəhər qapısı", "citywalls": "Şəhər surları", "bridge": "Tarixi körpü", "aqueduct": "Su kəməri", "palace": "Saray", "manor": "Malikanə", "tower": "Tarixi qüllə", "caravanserai": "Karvansara", "bath": "Tarixi hamam", "monastery": "Monastır", "temple": "Antik məbəd", "fountain": "Tarixi bulaq", "castle_wall": "Qala divarı", "theatre": "Antik teatr", "amphitheatre": "Amfiteatr", "lighthouse": "Tarixi mayak", "madrasa": "Mədrəsə", "cistern": "Sarnıc", "synagogue": "Sinaqoq", "necropolis": "Nekropol", "building": "Tarixi bina", "house": "Tarixi ev", "memorial": "Xatirə abidəsi"},
  privLink:'Məxfilik',
- nfTitle:"Günün xəzinəsi",nfToggle:"Hər səhər bir tarixi yer təklif et (bildiriş)",nfOn:"Oldu: hər səhər saat 10:00-da bir xəzinə təklif edəcəyəm.",nfOff:"Gündəlik bildirişlər söndürüldü.",nfDenied:"Bildiriş icazəsi verilmədi. Telefon ayarlarından aça bilərsən.",nfBody:n=>`${n}: hekayəsini oxumaq üçün toxun.`
+ nfTitle:"Günün xəzinəsi",nfToggle:"Hər səhər bir tarixi yer təklif et (bildiriş)",nfOn:"Oldu: hər səhər saat 10:00-da bir xəzinə təklif edəcəyəm.",nfOff:"Gündəlik bildirişlər söndürüldü.",nfDenied:"Bildiriş icazəsi verilmədi. Telefon ayarlarından aça bilərsən.",nfBody:n=>`${n}: hekayəsini oxumaq üçün toxun.`,
+ tabTr:"Türkiyə",tabWorld:"Dünya",allWorld:"Bütün dünya",ct_eu:"Avropa",ct_as:"Asiya",ct_af:"Afrika",ct_na:"Şimali Amerika",ct_sa:"Cənubi Amerika",ct_oc:"Okeaniya",worldFilter:"Ölkə və ya yer axtar… (məs. İtaliya, Luvr)",allCountries:n=>`Bütün ölkələri göstər (daha ${n} ölkə)`,wTitle:"Dünyanın möcüzələri",wSub:"Hər ölkənin ən məşhur tarixi yerləri və muzeyləri. Hekayəsini oxumaq üçün toxun.",statCountry:"ölkə"
 };

@@ -14,12 +14,12 @@ window.I18N=window.I18N||{};I18N.it={
  navExplore:'Esplora',navGuides:'Guide',navList:'La mia lista',
  heroTitle:'Ovunque tu sia, la storia è a due passi.',
  heroLead:'Scopri siti storici, musei e i concerti del giorno intorno a te o dove stai andando, su una mappa con le distanze. Tocca per leggere la loro storia e salvali nella tua lista.',
- searchPh:'Cerca una città, un quartiere o un luogo (es. Safranbolu)',search:'Cerca',useLoc:'Usa la mia posizione',seeGuides:'Guide delle 81 province',
+ searchPh:'Cerca una città, un quartiere o un luogo (es. Safranbolu)',search:'Cerca',useLoc:'Usa la mia posizione',seeGuides:"Guide della Turchia e del mondo",
  f1t:'Vicino a te',f1d:'In qualsiasi città, dal più vicino.',f2t:'Dove stai andando',f2d:'Cerca qualsiasi luogo prima del viaggio.',f3t:'Brevi storie',f3d:'Riassunto, epoca e info per la visita di ogni luogo.',f4t:'La tua lista di viaggio',f4d:'Salva i preferiti, itinerario con un tocco.',
  exTitle:'Esplora',exSub:'Siti storici, musei e concerti nel giorno che scegli.',myLoc:'La mia posizione',concertDate:'Data del concerto',radius:'Area',
  readyT:'Dove andiamo?',readyD:'Cerca un luogo qui sopra o usa la tua posizione. I risultati appaiono sulla mappa e qui.',
- gTitle:'Guide delle 81 province',autoNote:'Dopo i luoghi scelti a mano, musei e siti storici vengono aggiunti automaticamente da Wikidata; controlla le info di visita prima di andare.',
- gSub:'Siti storici e musei scelti in ogni provincia della Turchia. Tocca, leggi, aggiungi alla lista.',allGuides:n=>`Mostra tutte le province (altre ${n})`,fewerGuides:'Mostra meno',
+ gTitle:"Guide",autoNote:'Dopo i luoghi scelti a mano, musei e siti storici vengono aggiunti automaticamente da Wikidata; controlla le info di visita prima di andare.',
+ gSub:"Tutte le 81 province della Turchia e paesi di tutto il mondo: siti storici e musei scelti. Tocca, leggi, aggiungi alla lista.",allGuides:n=>`Mostra tutte le province (altre ${n})`,fewerGuides:'Mostra meno',
  lTitle:'La mia lista di viaggio',lSub:'I luoghi salvati restano su questo dispositivo. Riordinali e apri l’itinerario in Google Maps.',
  credits:'Dati: contributori di OpenStreetMap, Wikipedia, Ticketmaster e Open-Meteo (meteo). Le descrizioni provengono dai riassunti di Wikipedia; controlla gli orari prima di andare.',
  settings:'Impostazioni',all:'Tutto',hist:'Siti storici',museum:'Musei',event:'Concerti',
@@ -55,5 +55,6 @@ window.I18N=window.I18N||{};I18N.it={
  cmH:'Commenti',cmBtn:'💬 Leggi / scrivi un commento',cmNote:'Accedi con GitHub per commentare.',
  histK:{"castle": "Castello", "fort": "Forte", "ruins": "Rovine", "archaeological_site": "Sito archeologico", "monument": "Monumento", "church": "Chiesa storica", "mosque": "Moschea storica", "tomb": "Tomba", "mausoleum": "Mausoleo", "city_gate": "Porta della città", "citywalls": "Mura cittadine", "bridge": "Ponte storico", "aqueduct": "Acquedotto", "palace": "Palazzo", "manor": "Dimora", "tower": "Torre storica", "caravanserai": "Caravanserraglio", "bath": "Bagno storico", "monastery": "Monastero", "temple": "Tempio antico", "fountain": "Fontana storica", "castle_wall": "Mura del castello", "theatre": "Teatro antico", "amphitheatre": "Anfiteatro", "lighthouse": "Faro storico", "madrasa": "Madrasa", "cistern": "Cisterna", "synagogue": "Sinagoga", "necropolis": "Necropoli", "building": "Edificio storico", "house": "Casa storica", "memorial": "Memoriale"},
  privLink:'Privacy',
- nfTitle:"Il tesoro del giorno",nfToggle:"Suggerisci un luogo storico ogni mattina (notifica)",nfOn:"Fatto: ogni mattina alle 10:00 ti suggerirò un tesoro.",nfOff:"Notifiche giornaliere disattivate.",nfDenied:"Il permesso per le notifiche non è stato concesso. Puoi attivarlo nelle impostazioni del telefono.",nfBody:n=>`${n}: tocca per leggere la sua storia.`
+ nfTitle:"Il tesoro del giorno",nfToggle:"Suggerisci un luogo storico ogni mattina (notifica)",nfOn:"Fatto: ogni mattina alle 10:00 ti suggerirò un tesoro.",nfOff:"Notifiche giornaliere disattivate.",nfDenied:"Il permesso per le notifiche non è stato concesso. Puoi attivarlo nelle impostazioni del telefono.",nfBody:n=>`${n}: tocca per leggere la sua storia.`,
+ tabTr:"Turchia",tabWorld:"Mondo",allWorld:"Tutto il mondo",ct_eu:"Europa",ct_as:"Asia",ct_af:"Africa",ct_na:"America del Nord",ct_sa:"America del Sud",ct_oc:"Oceania",worldFilter:"Cerca un paese o un luogo… (es. Italia, Louvre)",allCountries:n=>`Mostra tutti i paesi (altri ${n})`,wTitle:"Meraviglie del mondo",wSub:"I siti storici e i musei più noti di ogni paese. Tocca per leggere la loro storia.",statCountry:"paesi"
 };

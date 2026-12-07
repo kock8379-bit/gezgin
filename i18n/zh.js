@@ -14,12 +14,12 @@ window.I18N=window.I18N||{};I18N.zh={
  navExplore:'探索',navGuides:'指南',navList:'我的清单',
  heroTitle:'无论你在哪里，历史就在身边。',
  heroLead:'在地图上查看你身边或目的地的历史古迹、博物馆和当天的音乐会，并显示距离。点按阅读简短故事，加入你的清单。',
- searchPh:'搜索城市、街区或地点（如：番红花城）',search:'搜索',useLoc:'使用我的位置',seeGuides:'81 个省份指南',
+ searchPh:'搜索城市、街区或地点（如：番红花城）',search:'搜索',useLoc:'使用我的位置',seeGuides:"土耳其与世界指南",
  f1t:'你的附近',f1d:'无论在哪个城市，由近及远。',f2t:'你要去的地方',f2d:'出发前即可搜索任何地点。',f3t:'简短故事',f3d:'每个地点的简介、年代和参观信息。',f4t:'你的旅行清单',f4d:'保存收藏，一键生成路线。',
  exTitle:'探索',exSub:'历史古迹、博物馆以及你所选日期的音乐会。',myLoc:'我的位置',concertDate:'音乐会日期',radius:'范围',
  readyT:'我们去哪儿？',readyD:'在上方搜索地点或使用你的位置。结果会显示在地图和这里。',
- gTitle:'81 个省份指南',autoNote:'在精选地点之后，博物馆和历史古迹会自动从维基数据添加；出发前请核实参观信息。',
- gSub:'精选自土耳其每个省份的历史古迹和博物馆。点按、阅读、加入清单。',allGuides:n=>`显示所有省份（还有 ${n} 个）`,fewerGuides:'收起',
+ gTitle:"指南",autoNote:'在精选地点之后，博物馆和历史古迹会自动从维基数据添加；出发前请核实参观信息。',
+ gSub:"土耳其全部 81 个省份以及世界各国：精选历史古迹和博物馆。点按、阅读、加入清单。",allGuides:n=>`显示所有省份（还有 ${n} 个）`,fewerGuides:'收起',
  lTitle:'我的旅行清单',lSub:'保存的地点只留在这台设备上。可调整顺序，并在 Google 地图中打开路线。',
  credits:'数据来源：OpenStreetMap 贡献者、维基百科、Ticketmaster 和 Open-Meteo（天气）。简介来自维基百科摘要；出发前请核实开放时间。',
  settings:'设置',all:'全部',hist:'历史古迹',museum:'博物馆',event:'音乐会',
@@ -55,5 +55,6 @@ window.I18N=window.I18N||{};I18N.zh={
  cmH:'评论',cmBtn:'💬 查看 / 发表评论',cmNote:'使用 GitHub 登录后即可评论。',
  histK:{"castle": "城堡", "fort": "要塞", "ruins": "遗址", "archaeological_site": "考古遗址", "monument": "纪念碑", "church": "历史教堂", "mosque": "历史清真寺", "tomb": "陵墓", "mausoleum": "陵寝", "city_gate": "城门", "citywalls": "城墙", "bridge": "古桥", "aqueduct": "渡槽", "palace": "宫殿", "manor": "宅邸", "tower": "古塔", "caravanserai": "商队客栈", "bath": "历史浴场", "monastery": "修道院", "temple": "古神庙", "fountain": "历史喷泉", "castle_wall": "城堡城墙", "theatre": "古剧场", "amphitheatre": "圆形剧场", "lighthouse": "历史灯塔", "madrasa": "伊斯兰学校", "cistern": "蓄水池", "synagogue": "犹太会堂", "necropolis": "墓葬群", "building": "历史建筑", "house": "历史民居", "memorial": "纪念地"},
  privLink:'隐私政策',
- nfTitle:"今日瑰宝",nfToggle:"每天早上推荐一个历史古迹（通知）",nfOn:"好的：每天早上 10:00 我会推荐一处瑰宝。",nfOff:"每日通知已关闭。",nfDenied:"未获得通知权限。你可以在手机设置中开启。",nfBody:n=>`${n}: 点按阅读它的故事。`
+ nfTitle:"今日瑰宝",nfToggle:"每天早上推荐一个历史古迹（通知）",nfOn:"好的：每天早上 10:00 我会推荐一处瑰宝。",nfOff:"每日通知已关闭。",nfDenied:"未获得通知权限。你可以在手机设置中开启。",nfBody:n=>`${n}: 点按阅读它的故事。`,
+ tabTr:"土耳其",tabWorld:"世界",allWorld:"全世界",ct_eu:"欧洲",ct_as:"亚洲",ct_af:"非洲",ct_na:"北美洲",ct_sa:"南美洲",ct_oc:"大洋洲",worldFilter:"搜索国家或地点…（如：意大利、卢浮宫）",allCountries:n=>`显示所有国家（还有 ${n} 个）`,wTitle:"世界奇观",wSub:"每个国家最著名的历史古迹和博物馆。点按阅读它们的故事。",statCountry:"个国家"
 };

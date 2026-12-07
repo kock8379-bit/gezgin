@@ -6,7 +6,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const HERE=path.dirname(fileURLToPath(import.meta.url)),SITE=path.resolve(HERE,'../..'),OUT=path.resolve(HERE,'../www');
 const FILES=['index.html','app.js','data.js','extra.js','i18n.js','hours.js','covers.js','comments.js','manifest.json',
-  'icon.svg','icon-192.png','icon-512.png','gizlilik.html','events.json'];
+  'icon.svg','icon-192.png','icon-512.png','gizlilik.html','events.json','world.js'];
 fs.rmSync(OUT,{recursive:true,force:true});fs.mkdirSync(OUT,{recursive:true});
 for(const f of FILES)fs.copyFileSync(path.join(SITE,f),path.join(OUT,f));
 fs.cpSync(path.join(SITE,'i18n'),path.join(OUT,'i18n'),{recursive:true});

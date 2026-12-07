@@ -14,12 +14,12 @@ window.I18N=window.I18N||{};I18N.nl={
  navExplore:'Ontdekken',navGuides:'Gidsen',navList:'Mijn lijst',
  heroTitle:'Waar je ook bent, geschiedenis is dichtbij.',
  heroLead:'Bekijk historische plekken, musea en de concerten van de dag om je heen of waar je naartoe gaat, op een kaart met afstanden. Tik om het verhaal te lezen en bewaar het in je lijst.',
- searchPh:'Zoek een stad, wijk of plek (bijv. Safranbolu)',search:'Zoeken',useLoc:'Mijn locatie gebruiken',seeGuides:'Gidsen voor 81 provincies',
+ searchPh:'Zoek een stad, wijk of plek (bijv. Safranbolu)',search:'Zoeken',useLoc:'Mijn locatie gebruiken',seeGuides:"Gidsen voor Turkije en de wereld",
  f1t:'Bij jou in de buurt',f1d:'In elke stad, dichtstbijzijnde eerst.',f2t:'Waar je naartoe gaat',f2d:'Zoek elke plek al vóór je reis.',f3t:'Korte verhalen',f3d:'Samenvatting, periode en bezoekinfo voor elke plek.',f4t:'Jouw reislijst',f4d:'Bewaar favorieten, route met één tik.',
  exTitle:'Ontdekken',exSub:'Historische plekken, musea en concerten op de dag die je kiest.',myLoc:'Mijn locatie',concertDate:'Concertdatum',radius:'Gebied',
  readyT:'Waar gaan we heen?',readyD:'Zoek hierboven een plek of gebruik je locatie. De resultaten verschijnen op de kaart en hier.',
- gTitle:'Gidsen voor 81 provincies',autoNote:'Na de handgekozen plekken worden musea en historische plekken automatisch uit Wikidata toegevoegd; controleer bezoekinfo vooraf.',
- gSub:'Handgekozen historische plekken en musea uit elke provincie van Turkije. Tik, lees, voeg toe aan je lijst.',allGuides:n=>`Alle provincies tonen (nog ${n})`,fewerGuides:'Minder tonen',
+ gTitle:"Gidsen",autoNote:'Na de handgekozen plekken worden musea en historische plekken automatisch uit Wikidata toegevoegd; controleer bezoekinfo vooraf.',
+ gSub:"Alle 81 provincies van Turkije en landen over de hele wereld: gekozen historische plekken en musea. Tik, lees, voeg toe aan je lijst.",allGuides:n=>`Alle provincies tonen (nog ${n})`,fewerGuides:'Minder tonen',
  lTitle:'Mijn reislijst',lSub:'Bewaarde plekken blijven op dit apparaat. Zet ze in volgorde en open de route in Google Maps.',
  credits:'Gegevens: OpenStreetMap-bijdragers, Wikipedia, Ticketmaster en Open-Meteo (weer). Beschrijvingen komen uit Wikipedia-samenvattingen; controleer openingstijden vooraf.',
  settings:'Instellingen',all:'Alles',hist:'Historische plekken',museum:'Musea',event:'Concerten',
@@ -55,5 +55,6 @@ window.I18N=window.I18N||{};I18N.nl={
  cmH:'Reacties',cmBtn:'💬 Reacties bekijken / schrijven',cmNote:'Log in met GitHub om te reageren.',
  histK:{"castle": "Kasteel", "fort": "Fort", "ruins": "Ruïnes", "archaeological_site": "Archeologische vindplaats", "monument": "Monument", "church": "Historische kerk", "mosque": "Historische moskee", "tomb": "Graftombe", "mausoleum": "Mausoleum", "city_gate": "Stadspoort", "citywalls": "Stadsmuren", "bridge": "Historische brug", "aqueduct": "Aquaduct", "palace": "Paleis", "manor": "Landhuis", "tower": "Historische toren", "caravanserai": "Karavanserai", "bath": "Historisch badhuis", "monastery": "Klooster", "temple": "Antieke tempel", "fountain": "Historische fontein", "castle_wall": "Kasteelmuur", "theatre": "Antiek theater", "amphitheatre": "Amfitheater", "lighthouse": "Historische vuurtoren", "madrasa": "Madrasa", "cistern": "Cisterne", "synagogue": "Synagoge", "necropolis": "Necropolis", "building": "Historisch gebouw", "house": "Historisch huis", "memorial": "Gedenkteken"},
  privLink:'Privacy',
- nfTitle:"Schat van de dag",nfToggle:"Elke ochtend een historische plek voorstellen (melding)",nfOn:"Klaar: ik stel elke ochtend om 10:00 een schat voor.",nfOff:"Dagelijkse meldingen uitgeschakeld.",nfDenied:"Meldingen zijn niet toegestaan. Je kunt ze aanzetten in de telefooninstellingen.",nfBody:n=>`${n}: tik om het verhaal te lezen.`
+ nfTitle:"Schat van de dag",nfToggle:"Elke ochtend een historische plek voorstellen (melding)",nfOn:"Klaar: ik stel elke ochtend om 10:00 een schat voor.",nfOff:"Dagelijkse meldingen uitgeschakeld.",nfDenied:"Meldingen zijn niet toegestaan. Je kunt ze aanzetten in de telefooninstellingen.",nfBody:n=>`${n}: tik om het verhaal te lezen.`,
+ tabTr:"Turkije",tabWorld:"Wereld",allWorld:"Hele wereld",ct_eu:"Europa",ct_as:"Azië",ct_af:"Afrika",ct_na:"Noord-Amerika",ct_sa:"Zuid-Amerika",ct_oc:"Oceanië",worldFilter:"Zoek een land of plek… (bijv. Italië, Louvre)",allCountries:n=>`Alle landen tonen (nog ${n})`,wTitle:"Wonderen van de wereld",wSub:"De bekendste historische plekken en musea van elk land. Tik om hun verhaal te lezen.",statCountry:"landen"
 };

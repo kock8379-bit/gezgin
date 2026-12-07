@@ -334,11 +334,14 @@ async function wikidataLinks(q){try{const d=await getJSON(`https://www.wikidata.
   return{tr:e.sitelinks?.trwiki?.title,en:e.sitelinks?.enwiki?.title,own:e.sitelinks?.[LANG+'wiki']?.title,desc:e.descriptions?.[LANG]?.value||e.descriptions?.en?.value}}catch{return null}}
 async function summaryFor(i){
   if(i.guide){
+    const enT=i.wen||(Array.isArray(i.name)?i.name[1]:nameOf(i)),world=/^w-/.test(i.guide);
     if(LANG!=='tr'&&LANG!=='en'){ // önce İngilizce/Türkçe maddeyi bul, oradan seçilen dildeki karşılığına geç
-      let b=await wikiSummary('en',nameOf(i));if(!b?.extract&&i.wtr)b=await wikiSummary('tr',i.wtr);
+      let b=await wikiSummary('en',enT);if(!b?.extract&&i.wtr)b=await wikiSummary('tr',i.wtr);
       const own=b?.extract?await wikiLangLink(b._lang,b.titles?.canonical||b.title):null;
       const w=own?await wikiSummary(LANG,own):null;if(w?.extract)return{w};if(b?.extract&&b.type!=='disambiguation')return{w:b}}
-    let w=LANG==='tr'&&i.wtr?await wikiSummary('tr',i.wtr):null;const wl=LANG==='tr'?'tr':'en';
+    let w=LANG==='tr'&&i.wtr?await wikiSummary('tr',i.wtr):null;
+    if(world){if(!w?.extract)w=await wikiSummary('en',enT);return{w}}
+    const wl=LANG==='tr'?'tr':'en';
     if(!w?.extract)w=await wikiSummary(wl,nameOf(i));if(!w||w.type==='disambiguation'||!w.extract)w=await wikiFind(wl,nameOf(i));return{w}}
   let lang,title,desc='';
   if(i.wd){const l=await wikidataLinks(i.wd);if(l){if(l.own){lang=LANG;title=l.own}else if(l.tr||l.en){const pre=LANG==='tr'?'tr':'en';lang=l[pre]?pre:(pre==='tr'?'en':'tr');title=l[lang]}desc=l.desc||''}}
@@ -389,7 +392,7 @@ function notesFrom(i){const g=i.tags||{},n=[],add=(k,v)=>v&&n.push([t(k),v]);con
 const favBtn=i=>`<button class="${isFav(i.id)?'on':'sec'}" data-fav="${esc(i.id)}">${esc(isFav(i.id)?t('inFav'):t('addFav'))}</button>`;
 const visBtn=i=>`<button class="${VIS.has(i.id)?'ok':'sec'}" data-vis="${esc(i.id)}">${esc(VIS.has(i.id)?t('visitedOn'):t('visitedOff'))}</button>`;
 function nearbyOf(i){
-  const pool=i.guide?GP(GUIDES.find(g=>g.id===i.guide)):S.items;
+  const pool=i.guide&&findG(i.guide)?GP(findG(i.guide)):S.items;
   return pool.filter(x=>x.id!==i.id&&x.cat!=='event').map(x=>({x,d:dd(i,x)})).filter(o=>o.d<5000).sort((a,b)=>a.d-b.d).slice(0,6);
 }
 async function openItem(id){
@@ -453,12 +456,53 @@ async function share(i){
 
 /* ---------- rehberler ---------- */
 const GPC=new Map();
-const GP=g=>{if(GPC.has(g.id))return GPC.get(g.id);const a=g.p.map((p,k)=>{const it={id:`g-${g.id}-${k}`,guide:g.id,name:[p[0],p[1]],cat:p[2],lat:p[3],lon:p[4],note:[p[5],p[6]],wtr:p[7]||'',auto:k>=(g.nCur??g.p.length),kindKey:p[2]==='museum'?'museumK':'histPlace'};REG.set(it.id,it);return it});GPC.set(g.id,a);return a};
+const GP=g=>{if(GPC.has(g.id))return GPC.get(g.id);const a=g.p.map((p,k)=>{const it={id:`g-${g.id}-${k}`,guide:g.id,name:[p[0],p[1]],cat:p[2],lat:p[3],lon:p[4],note:[p[5],p[6]],wtr:p[7]||'',wen:p[8]||'',auto:k>=(g.nCur??g.p.length),kindKey:p[2]==='museum'?'museumK':'histPlace'};REG.set(it.id,it);return it});GPC.set(g.id,a);return a};
+/* ---------- dünya rehberleri (world.js, ihtiyaç olunca yüklenir) ---------- */
+let WLOAD=null;
+const WORLD=()=>window.WORLD||[];
+function loadWorld(){
+  if(window.WORLD)return Promise.resolve(window.WORLD);
+  if(!WLOAD)WLOAD=new Promise((ok,no)=>{const sc=document.createElement('script');
+    sc.src=`world.js?v=${(document.querySelector('script[src^="app.js"]')?.src.split('v=')[1])||'1'}`;
+    sc.onload=()=>window.WORLD?ok(window.WORLD):no();sc.onerror=()=>{WLOAD=null;no()};document.head.appendChild(sc)})
+    .then(w=>{renderStats();renderWorldShow();if(GTAB==='world'){renderRegions();renderGuides()}else renderGTabs();return w});
+  return WLOAD}
+const findG=id=>GUIDES.find(g=>g.id===id)||WORLD().find(g=>g.id===id);
+const isW=g=>!!g?.iso;
+let RDN=null,RDNL='';
+const regionName=iso=>{try{if(RDNL!==LANG){RDN=new Intl.DisplayNames([LOC(),'en'],{type:'region'});RDNL=LANG}return RDN.of(iso)}catch{return null}};
+const gName=g=>isW(g)?(regionName(g.iso)||L2(g.n)):L2(g.n);
+const gSub=g=>isW(g)?t('ct_'+g.cont):L2(g.r);
+const flag=iso=>/^[A-Z]{2}$/.test(iso||'')?String.fromCodePoint(...[...iso].map(c=>127397+c.charCodeAt(0))):'';
+const CONTS=['eu','as','af','na','sa','oc'];
+let GTAB='tr';
+/* dünya kartı ve ülke paneli için fotoğraf: ülkenin en bilinen yerinin İngilizce Vikipedi görseli */
+const wPhotoT=g=>g.p.find(p=>p[8])?.[8]||'';
+function wPhotos(list){const ts=list.map(wPhotoT).filter(t=>t&&!(t in PHOTOS));if(!ts.length||!window.Covers?.photos)return;
+  for(let k=0;k<ts.length;k+=40)Covers.photos(ts.slice(k,k+40),640).then(p=>{Object.assign(PHOTOS,p||{});if(GTAB==='world')renderGuides();renderWorldShow()})}
+function renderGTabs(){
+  const n=WORLD().length;
+  $('#gtabs').innerHTML=[['tr',t('tabTr'),GUIDES.length],['world',t('tabWorld'),n]].map(([k,l,c])=>
+    `<button type="button" role="tab" class="gtab" data-gtab="${k}" aria-selected="${GTAB===k}">${esc(l)}${c?` <b>${c}</b>`:''}</button>`).join('');
+}
+/* Dünyanın harikaları: en bilinen ülkelerin en bilinen yerleri */
+function renderWorldShow(){
+  const box=$('#wtrack');if(!box)return;const W=WORLD();if(!W.length){box.innerHTML='';return}
+  const picks=W.slice(0,16).map(g=>{const k=g.p.findIndex(p=>p[8]);return k<0?null:{g,i:GP(g)[k]}}).filter(Boolean);
+  wPhotos(picks.map(o=>o.g));
+  box.innerHTML=picks.map(({g,i})=>{if(PHOTOS[i.wen]&&!i.thumb)i.thumb=PHOTOS[i.wen].src;
+    return `<button class="vcard" data-id="${esc(i.id)}">${photoImg(i.wen,nameOf(i))}<span class="vc-shade"></span>${PHOTOS[i.wen]?`<span class="vc-cred">${esc(credTxt(i.wen))}</span>`:''}
+    <span class="vc-txt"><b>${esc(nameOf(i))}</b><small>${flag(g.iso)} ${esc(gName(g))}</small><em>${esc(L2(i.note))}</em></span></button>`}).join('');
+  const fmt=n=>n.toLocaleString(LOC()),all=W.flatMap(g=>g.p),mus=all.filter(p=>p[2]==='museum').length;
+  $('#wstats').innerHTML=[[W.length,'statCountry'],[all.length,'statPlace'],[mus,'statMuseum']].map(([n,k])=>`<div class="stat"><b>${fmt(n)}</b><span>${esc(t(k))}</span></div>`).join('');
+}
 const ART=['M10 90h80M20 90V60h60v30M30 60a20 20 0 0 1 40 0M15 90V35M85 90V35','M15 90c4-30 8-45 14-48c6 3 10 18 14 48M55 90c4-35 9-52 16-55c7 3 12 20 16 55','M10 90h80M18 90V45h64v45M14 45h72L50 22zM28 50v35M42 50v35M58 50v35M72 50v35'];
 const FEATURED=17;let showAllG=false;
 const GORDER=GUIDES.map((g,k)=>({g,k})).sort((a,b)=>a.k<FEATURED||b.k<FEATURED?a.k-b.k:a.g.il.localeCompare(b.g.il,'tr'));
 function renderGuides(){
+  renderGTabs();
   const f=norm($('#gfilter').value);
+  if(GTAB==='world')return renderWorldGuides(f);
   let list=GORDER.filter(({g})=>!REGSEL||REGION_OF[g.il]===REGSEL).filter(({g})=>!f||norm(g.n[0]).includes(f)||norm(g.n[1]).includes(f)||norm(g.il).includes(f)||g.p.some(p=>norm(p[0]).includes(f)));
   const total=list.length,cut=!f&&!showAllG&&!REGSEL?12:total;
   $('#gmore').innerHTML=!f&&!REGSEL&&total>12?`<button class="btn sec" id="gmoreBtn" type="button">${esc(showAllG?t('fewerGuides'):t('allGuides',total-12))}</button>`:'';
@@ -470,14 +514,32 @@ function renderGuides(){
    <span class="cnt">${esc(v?t('progress',v,items.length):t('places',items.length))}</span><h3>${esc(L2(g.n))}</h3><p>${esc(g.il&&g.il!==g.n[0]?`${g.il} · ${L2(g.r)}`:L2(g.r))}</p>
    ${v?`<span class="prog"><i style="width:${Math.round(v/items.length*100)}%"></i></span>`:''}</button>`}).join('');
 }
+function renderWorldGuides(f){
+  const W=WORLD();
+  if(!W.length){$('#guides').innerHTML=`<p class="note">${esc(t('searching'))}</p>`;$('#gmore').innerHTML='';loadWorld().catch(()=>{$('#guides').innerHTML=`<p class="note">${esc(t('offline'))}</p>`});return}
+  const hit=g=>!f||[gName(g),g.n[0],g.n[1],regionName(g.iso)].some(x=>x&&norm(x).includes(f))||g.p.some(p=>norm(p[0]).includes(f)||norm(p[1]).includes(f));
+  const list=W.map((g,k)=>({g,k})).filter(({g})=>(!REGSEL||g.cont===REGSEL)&&hit(g));
+  const total=list.length,cut=!f&&!showAllG?12:total,shown=list.slice(0,cut);
+  $('#gmore').innerHTML=!f&&total>12?`<button class="btn sec" id="gmoreBtn" type="button">${esc(showAllG?t('fewerGuides'):t('allCountries',total-12))}</button>`:'';
+  wPhotos(shown.map(o=>o.g));
+  $('#guides').innerHTML=shown.length?shown.map(({g,k})=>{
+    const items=GP(g),v=items.filter(i=>VIS.has(i.id)).length,ph=PHOTOS[wPhotoT(g)];
+    const cov=ph?`<img class="gimg" src="${esc(ph.src)}" alt="" loading="lazy" decoding="async" onerror="this.closest('.gcard')?.classList.remove('hasimg');this.nextElementSibling?.remove();this.remove()"><span class="gcred">${esc(t('photo'))}: ${esc(ph.author||'Wikimedia Commons')} · ${esc(ph.lic)}</span>`:'';
+    return `<button class="gcard${cov?' hasimg':''}" data-guide="${g.id}" style="background:${g.col}">${cov}
+   <svg class="bgs" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><path d="${ART[k%3]}"/></svg>
+   <span class="cnt">${esc(v?t('progress',v,items.length):t('places',items.length))}</span><h3><span class="flag" aria-hidden="true">${flag(g.iso)}</span> ${esc(gName(g))}</h3><p>${esc(gSub(g))}</p>
+   ${v?`<span class="prog"><i style="width:${Math.round(v/items.length*100)}%"></i></span>`:''}</button>`}).join(''):`<p class="note">${esc(t('emptyD'))}</p>`;
+}
 let GF='all';
 const gList=items=>items.filter(i=>GF==='all'||i.cat===GF);
 const gChips=items=>{const n=k=>k==='all'?items.length:items.filter(i=>i.cat===k).length;
   return `<div class="chips" style="padding:10px 0 2px">${['all','museum','hist'].filter(k=>n(k)).map(k=>`<button class="chip" data-gf="${k}" aria-pressed="${GF===k}">${k==='all'?'':`<i style="background:${CAT[k].c}"></i>`}${esc(t(k))} <b>${n(k)}</b></button>`).join('')}</div>`};
+function wHero(g){const k=g.p.findIndex(p=>p[8]);if(k<0)return'';const ph=PHOTOS[g.p[k][8]];if(!ph)return'';const alt=L2([g.p[k][0],g.p[k][1]]);
+  return `<figure class="ghero"><img src="${esc(ph.src)}" alt="${esc(alt)}" decoding="async" onerror="this.parentNode.remove()"><figcaption>${esc(alt)} · ${window.Covers.credit(ph,LANG)} · Wikimedia Commons</figcaption></figure>`}
 function openGuide(id,keep){
   if(!keep)GF='all';
-  const g=GUIDES.find(x=>x.id===id);if(!g)return;const items=GP(g),v=items.filter(i=>VIS.has(i.id)).length;
-  $('#sheetBody').innerHTML=`${window.Covers?.heroHTML(g.id,LANG)||''}<div class="sb"><span class="tag" style="background:${g.col}">${esc(L2(g.r))}</span><h2>${esc(L2(g.n))}</h2>
+  const g=findG(id);if(!g){if(/^w-/.test(id))loadWorld().then(()=>findG(id)&&openGuide(id,keep)).catch(()=>{});return}const items=GP(g),v=items.filter(i=>VIS.has(i.id)).length;
+  $('#sheetBody').innerHTML=`${isW(g)?wHero(g):window.Covers?.heroHTML(g.id,LANG)||''}<div class="sb"><span class="tag" style="background:${g.col}">${esc(gSub(g))}</span><h2>${isW(g)?`<span class="flag" aria-hidden="true">${flag(g.iso)}</span> `:''}${esc(gName(g))}</h2>
    <div class="meta">${esc(t('progress',v,items.length))}</div>
    <div class="actions" style="margin:8px 0 4px"><button data-goguide="${g.id}">${esc(t('showMap'))}</button><button class="sec" data-close>${esc(t('close'))}</button></div>
    ${gChips(items)}<ul class="gl">${gList(items).map(rowHTML).join('')}</ul>${items.some(i=>i.auto)?`<p class="note" style="margin-top:12px">${esc(t('autoNote'))}</p>`:''}</div>`;
@@ -529,7 +591,7 @@ const r5=v=>Math.round(+v*1e5)/1e5;
 /* Rehber yerleri yalnızca kimliğiyle (g-istanbul-3), diğerleri kısa bir diziyle kodlanır. */
 const packItem=f=>/^g-/.test(f.id)&&f.guide?f.id:[f.id,f.cat,f.name,r5(f.lat),r5(f.lon),f.kindKey||0,f.kindKey?0:f.kind||0,f.wiki||0,f.wd||0,f.date||0,f.venue||0,f.url||0];
 function unpackItem(x){
-  if(typeof x==='string'){const m=x.match(/^g-(.+)-(\d+)$/),g=m&&GUIDES.find(g=>g.id===m[1]);return g?GP(g)[+m[2]]||null:null}
+  if(typeof x==='string'){const m=x.match(/^g-(.+)-(\d+)$/),g=m&&findG(m[1]);return g?GP(g)[+m[2]]||null:null}
   if(!Array.isArray(x))return null;
   const [id,cat,name,lat,lon,kindKey,kind,wiki,wd,date,venue,url]=x;
   if(typeof id!=='string'||!CAT[cat]||!isFinite(lat)||!isFinite(lon)||!(typeof name==='string'||Array.isArray(name)))return null;
@@ -628,7 +690,7 @@ document.addEventListener('click',async e=>{
   const gf=T.closest('[data-gf]');if(gf){GF=gf.dataset.gf;const cur=$('#sheet').dataset.cur;if(cur.startsWith('guide:'))openGuide(cur.slice(6),true);return}
   const ch=T.closest('.chip');if(ch){S.filter=ch.dataset.f;renderChips();render();return}
   const gc=T.closest('[data-guide]');if(gc)return openGuide(gc.dataset.guide);
-  const gg=T.closest('[data-goguide]');if(gg){const g=GUIDES.find(x=>x.id===gg.dataset.goguide);closeSheet();return goTo(g.c[0],g.c[1],L2(g.n))}
+  const gg=T.closest('[data-goguide]');if(gg){const g=findG(gg.dataset.goguide);if(!g)return;closeSheet();return goTo(g.c[0],g.c[1],gName(g))}
   const fv=T.closest('[data-fav]');if(fv)return toggleFav(fv.dataset.fav);
   const vs=T.closest('[data-vis]');if(vs)return toggleVis(vs.dataset.vis);
   const sp=T.closest('[data-speak]');if(sp){const i=REG.get(sp.dataset.speak);return i?._say&&speak(i.id,i._say,i._sayLang)}
@@ -663,6 +725,7 @@ const REGIONS={mar:'İstanbul Edirne Kırklareli Tekirdağ Çanakkale Kocaeli Ya
 const REGION_OF={};for(const[k,v]of Object.entries(REGIONS))v.split(' ').forEach(il=>REGION_OF[il]=k);
 let REGSEL='';
 function renderRegions(){
+  if(GTAB==='world'){const W=WORLD();$('#regions').innerHTML=['',...CONTS.filter(k=>!W.length||W.some(g=>g.cont===k))].map(k=>`<button class="chip" data-reg="${k}" aria-pressed="${REGSEL===k}">${esc(k?t('ct_'+k):t('allWorld'))}${k&&W.length?` <b>${W.filter(g=>g.cont===k).length}</b>`:''}</button>`).join('');return}
   $('#regions').innerHTML=['',...Object.keys(REGIONS)].map(k=>`<button class="chip" data-reg="${k}" aria-pressed="${REGSEL===k}">${esc(k?t('r_'+k):t('allRegions'))}${k?` <b>${REGIONS[k].split(' ').length}</b>`:''}</button>`).join('');
 }
 // [rehber, yerin Türkçe adı (data.js), İngilizce Vikipedi başlığı (fotoğraf için)]
@@ -725,7 +788,12 @@ function heroShow(){
   cap();clearInterval(showT);if(RM||list.length<2)return;
   showT=setInterval(()=>{if(document.hidden)return;const im=$$('#hshow img');im[k].classList.remove('on');k=(k+1)%list.length;im[k].classList.add('on');cap()},6000);
 }
-function renderShowcase(){renderStats();renderVitrin();renderCats();renderRegions()}
+function renderShowcase(){renderStats();renderVitrin();renderCats();renderRegions();renderWorldShow()}
+$('#wtPrev').addEventListener('click',()=>$('#wtrack').scrollBy({left:-$('#wtrack').clientWidth*.8,behavior:RM?'auto':'smooth'}));
+$('#wtNext').addEventListener('click',()=>$('#wtrack').scrollBy({left:$('#wtrack').clientWidth*.8,behavior:RM?'auto':'smooth'}));
+/* dünya verisini, dünya bölümü ya da rehberler ekrana yaklaşınca yükle */
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();loadWorld().catch(()=>{})}},{rootMargin:'600px'});
+  ['#dunya','#rehberler'].forEach(q=>$(q)&&io.observe($(q)))}else loadWorld().catch(()=>{});
 $('#vtPrev').addEventListener('click',()=>$('#vtrack').scrollBy({left:-$('#vtrack').clientWidth*.8,behavior:RM?'auto':'smooth'}));
 $('#vtNext').addEventListener('click',()=>$('#vtrack').scrollBy({left:$('#vtrack').clientWidth*.8,behavior:RM?'auto':'smooth'}));
 $('#vtrack').addEventListener('keydown',e=>{if(e.key==='ArrowRight')$('#vtNext').click();if(e.key==='ArrowLeft')$('#vtPrev').click()});
@@ -733,6 +801,7 @@ document.addEventListener('click',e=>{
   const v=e.target.closest('.vcard');if(v){openItem(v.dataset.id);return}
   const fa=e.target.closest('[data-act]');if(fa){if(fa.dataset.act==='loc')locate();else{const q=$('#heroQ');q.scrollIntoView({behavior:RM?'auto':'smooth',block:'center'});setTimeout(()=>q.focus({preventScroll:true}),RM?0:350)}return}
   const c=e.target.closest('[data-cat]');if(c){openCat(c.dataset.cat);return}
+  const gt=e.target.closest('[data-gtab]');if(gt){if(GTAB!==gt.dataset.gtab){GTAB=gt.dataset.gtab;REGSEL='';showAllG=false;$('#gfilter').placeholder=t(GTAB==='world'?'worldFilter':'guideFilter');renderRegions();renderGuides()}return}
   const r=e.target.closest('[data-reg]');if(r){REGSEL=r.dataset.reg;showAllG=false;renderRegions();renderGuides();return}
 });
 if(window.Covers?.photos){
@@ -747,6 +816,7 @@ const q0=new URLSearchParams(location.search).get('q');
 if(q0){$('#heroQ').value=q0;search(q0)}
 const g0=new URLSearchParams(location.search).get('g');
 if(g0&&GUIDES.some(g=>g.id===g0)){document.getElementById('rehberler').scrollIntoView();openGuide(g0)}
+else if(g0&&/^w-[a-z]{2}$/.test(g0))loadWorld().then(()=>{if(findG(g0)){GTAB='world';renderRegions();renderGuides();document.getElementById('rehberler').scrollIntoView();openGuide(g0)}}).catch(()=>{});
 const l0=new URLSearchParams(location.search).get('liste');
 if(l0){try{history.replaceState(null,'',location.pathname+location.hash)}catch{}
   readListParam(l0).then(a=>a.length?openIncoming(a):toast(t('sharedBad'))).catch(()=>toast(t('sharedBad')))}

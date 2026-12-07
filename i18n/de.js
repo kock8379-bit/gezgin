@@ -14,12 +14,12 @@ window.I18N=window.I18N||{};I18N.de={
  navExplore:'Entdecken',navGuides:'Reiseführer',navList:'Meine Liste',
  heroTitle:'Wo du auch bist, Geschichte ist ganz nah.',
  heroLead:'Sieh historische Stätten, Museen und die Konzerte des Tages in deiner Nähe oder an deinem Reiseziel – auf einer Karte mit Entfernungen. Antippen, kurze Geschichte lesen, auf deine Liste setzen.',
- searchPh:'Stadt, Viertel oder Ort suchen (z. B. Safranbolu)',search:'Suchen',useLoc:'Meinen Standort nutzen',seeGuides:'81 Provinzführer',
+ searchPh:'Stadt, Viertel oder Ort suchen (z. B. Safranbolu)',search:'Suchen',useLoc:'Meinen Standort nutzen',seeGuides:"Türkei- und Weltführer",
  f1t:'In deiner Nähe',f1d:'In jeder Stadt, das Nächste zuerst.',f2t:'An deinem Reiseziel',f2d:'Suche jeden Ort schon vor der Reise.',f3t:'Kurze Geschichten',f3d:'Zusammenfassung, Epoche und Besucherinfos zu jedem Ort.',f4t:'Deine Reiseliste',f4d:'Favoriten speichern, Route mit einem Tipp.',
  exTitle:'Entdecken',exSub:'Historische Stätten, Museen und Konzerte am gewählten Tag.',myLoc:'Mein Standort',concertDate:'Konzertdatum',radius:'Umkreis',
  readyT:'Wohin geht’s?',readyD:'Suche oben einen Ort oder nutze deinen Standort. Die Ergebnisse erscheinen auf der Karte und hier.',
- gTitle:'81 Provinzführer',autoNote:'Nach den handverlesenen Orten werden Museen und historische Stätten automatisch aus Wikidata ergänzt; prüfe Besuchsinfos vor dem Besuch.',
- gSub:'Handverlesene historische Stätten und Museen aus jeder Provinz der Türkei. Antippen, lesen, auf die Liste setzen.',allGuides:n=>`Alle Provinzen zeigen (${n} weitere)`,fewerGuides:'Weniger zeigen',
+ gTitle:"Reiseführer",autoNote:'Nach den handverlesenen Orten werden Museen und historische Stätten automatisch aus Wikidata ergänzt; prüfe Besuchsinfos vor dem Besuch.',
+ gSub:"Alle 81 Provinzen der Türkei und Länder weltweit: ausgewählte historische Orte und Museen. Tippen, lesen, merken.",allGuides:n=>`Alle Provinzen zeigen (${n} weitere)`,fewerGuides:'Weniger zeigen',
  lTitle:'Meine Reiseliste',lSub:'Gespeicherte Orte bleiben auf diesem Gerät. Ordne sie um und öffne die Route in Google Maps.',
  credits:'Daten: OpenStreetMap-Mitwirkende, Wikipedia, Ticketmaster und Open-Meteo (Wetter). Beschreibungen stammen aus Wikipedia-Zusammenfassungen; prüfe die Öffnungszeiten vor dem Besuch.',
  settings:'Einstellungen',all:'Alle',hist:'Historische Stätten',museum:'Museen',event:'Konzerte',
@@ -55,5 +55,6 @@ window.I18N=window.I18N||{};I18N.de={
  cmH:'Kommentare',cmBtn:'💬 Kommentare ansehen / schreiben',cmNote:'Zum Kommentieren mit GitHub anmelden.',
  histK:{"castle": "Burg", "fort": "Festung", "ruins": "Ruinen", "archaeological_site": "Archäologische Stätte", "monument": "Denkmal", "church": "Historische Kirche", "mosque": "Historische Moschee", "tomb": "Grabmal", "mausoleum": "Mausoleum", "city_gate": "Stadttor", "citywalls": "Stadtmauer", "bridge": "Historische Brücke", "aqueduct": "Aquädukt", "palace": "Palast", "manor": "Herrenhaus", "tower": "Historischer Turm", "caravanserai": "Karawanserei", "bath": "Historisches Bad", "monastery": "Kloster", "temple": "Antiker Tempel", "fountain": "Historischer Brunnen", "castle_wall": "Burgmauer", "theatre": "Antikes Theater", "amphitheatre": "Amphitheater", "lighthouse": "Historischer Leuchtturm", "madrasa": "Medrese", "cistern": "Zisterne", "synagogue": "Synagoge", "necropolis": "Nekropole", "building": "Historisches Gebäude", "house": "Historisches Haus", "memorial": "Gedenkstätte"},
  privLink:'Datenschutz',
- nfTitle:"Schatz des Tages",nfToggle:"Jeden Morgen einen historischen Ort vorschlagen (Mitteilung)",nfOn:"Erledigt: Ich schlage dir jeden Morgen um 10:00 einen Schatz vor.",nfOff:"Tägliche Mitteilungen ausgeschaltet.",nfDenied:"Mitteilungen wurden nicht erlaubt. Du kannst sie in den Telefoneinstellungen aktivieren.",nfBody:n=>`${n}: tippe, um die Geschichte zu lesen.`
+ nfTitle:"Schatz des Tages",nfToggle:"Jeden Morgen einen historischen Ort vorschlagen (Mitteilung)",nfOn:"Erledigt: Ich schlage dir jeden Morgen um 10:00 einen Schatz vor.",nfOff:"Tägliche Mitteilungen ausgeschaltet.",nfDenied:"Mitteilungen wurden nicht erlaubt. Du kannst sie in den Telefoneinstellungen aktivieren.",nfBody:n=>`${n}: tippe, um die Geschichte zu lesen.`,
+ tabTr:"Türkei",tabWorld:"Welt",allWorld:"Ganze Welt",ct_eu:"Europa",ct_as:"Asien",ct_af:"Afrika",ct_na:"Nordamerika",ct_sa:"Südamerika",ct_oc:"Ozeanien",worldFilter:"Land oder Ort suchen… (z. B. Italien, Louvre)",allCountries:n=>`Alle Länder zeigen (${n} weitere)`,wTitle:"Wunder der Welt",wSub:"Die bekanntesten historischen Orte und Museen jedes Landes. Tippe, um ihre Geschichte zu lesen.",statCountry:"Länder"
 };

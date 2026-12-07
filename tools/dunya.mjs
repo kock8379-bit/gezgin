@@ -74,6 +74,9 @@ const sorgu = (siniflar, min) => `SELECT ?item ?u ?c ?sl ?img WHERE {
   ?item wdt:P17 ?u ; wdt:P625 ?c .
   OPTIONAL { ?item wdt:P18 ?img }
 }`;
+const DOGA_RE = /\b(national park|island|islands|archipelago|atoll|desert|coast|forest|mountain|mountains|lake|reef|biosphere|marine|volcan\w*|wildlife|nature reserve|valley|glacier|river|waterfall|falls|wetland|rainforest|cave system|natural)\b/i;
+const KULTUR_RE = /\b(temple|church|cathedral|mosque|monaster\w*|archaeolog\w*|historic\w*|ancient|ruins?|castle|fort\w*|palace|tomb|city walls?|old town|cultural landscape|rock art|petroglyph\w*|pyramid\w*|museum|monument)\b/i;
+const SEHIR_RE = /^(city|town|village|commune|comune|municipality|capital|historic (city|town|centre|center)|old town|metropolis|port city)\b|\b(city|town|commune|municipality) (in|of)\b/i;
 const DOGA_SET = new Set(DOGA.split(' ').map(x => x.replace('wd:', '')));
 
 const YER = new Map();   // qid → kayıt
@@ -109,7 +112,12 @@ for (let i = 0; i < ids.length; i += 50) {
     y.tr = e.labels?.tr?.value || e.labels?.en?.value; y.en = e.labels?.en?.value || y.tr;
     y.dtr = e.descriptions?.tr?.value || ''; y.den = e.descriptions?.en?.value || '';
     y.trw = e.sitelinks?.trwiki?.title || ''; y.enw = e.sitelinks?.enwiki?.title || '';
-    if (!y.en) YER.delete(q);
+    if (!y.en) { YER.delete(q); continue; }
+    // Doğa alanları (ada, milli park, çöl, sahil...) çıkar; kültürel bir iz taşıyanlar kalır
+    const metin = `${y.en} ${y.den}`;
+    if (DOGA_RE.test(metin) && !KULTUR_RE.test(metin)) { YER.delete(q); continue; }
+    // Bütün bir şehir ya da bölge ise (Verona, Kyoto...) belirli yapıların arkasına düşsün
+    if (SEHIR_RE.test(y.den)) y.sl = Math.round(y.sl * 0.35);
   }
   if (i % 1000 === 0) console.log(`  ayrıntı: ${Math.min(i + 50, ids.length)}/${ids.length}`);
   await sleep(250);
@@ -136,8 +144,11 @@ for (const u of Object.values(U)) {
   WORLD.push({ id: 'w-' + u.iso.toLowerCase(), iso: u.iso, cont: u.cont, c: c.map(x => +x.toFixed(4)), col: RENK[u.cont] || '#2f4f7a', n: u.n,
     p: sec.map(y => [y.tr, y.en, y.kat, y.c[0], y.c[1], y.dtr, y.den, y.trw, y.enw, y.img, y.sl]) });
 }
-// ülkeleri toplam bilinirliğe göre sırala (en bilinenler önde)
-WORLD.sort((a, b) => b.p.slice(0, 10).reduce((s, p) => s + p[10], 0) - a.p.slice(0, 10).reduce((s, p) => s + p[10], 0));
+// Sıra: önce en çok turist çeken ülkeler (dünya turizm sıralamalarına göre elle), sonra bilinirlik
+const TOP = 'FR IT ES US GB GR JP EG DE CN MX PT TH NL AT CZ HR IN PE MA BR AE JO IR VN KH ID AR RU HU PL IL BE IE CH MA LK NP KR MY SG ZA TN UZ AZ GE AM'.split(' ');
+const ust = w => { const k = TOP.indexOf(w.iso); return k < 0 ? 999 : k; };
+const unv = w => w.p.slice(0, 10).reduce((s, p) => s + p[10], 0);
+WORLD.sort((a, b) => ust(a) - ust(b) || unv(b) - unv(a));
 const yerSay = WORLD.reduce((s, w) => s + w.p.length, 0);
 if (WORLD.length < 80 || yerSay < 1000) throw new Error(`Beklenenden az veri (${WORLD.length} ülke, ${yerSay} yer), durduruldu.`);
 const out = `/* Dünya rehberleri: Vikidata'dan otomatik üretilir (tools/dunya.mjs). Elle düzenlemeyin.
