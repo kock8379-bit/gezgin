@@ -76,7 +76,7 @@ const sorgu = (siniflar, min) => `SELECT ?item ?u ?c ?sl ?img WHERE {
 }`;
 const DOGA_RE = /\b(national park|island|islands|archipelago|atoll|desert|coast|forest|mountain|mountains|lake|reef|biosphere|marine|volcan\w*|wildlife|nature reserve|valley|glacier|river|waterfall|falls|wetland|rainforest|cave system|natural)\b/i;
 const KULTUR_RE = /\b(temple|church|cathedral|mosque|monaster\w*|monastic|archaeolog\w*|historic\w*|ancient|ruins?|castle|fort\w*|palace|tomb|city walls?|old town|cultural|rock art|petroglyph\w*|pyramid\w*|museum|monument|citadel|inca|incan|maya|mayan|aztec|settlement|shrine|statue|sculpture|bridge|aqueduct|mine|sacred|pilgrimage|geoglyphs?|burial|necropolis|amphitheatre|theatre|wall|tower|gate|century)\b/i;
-const SEHIR_RE = /^(city|town|village|commune|comune|municipality|capital|historic (city|town|centre|center)|old town|metropolis|port city)\b|\b(city|town|commune|municipality) (in|of)\b/i;
+const SEHIR_RE = /^(historic (city|town|centre|center|district|quarter)|old (town|city)|walled city|medieval (city|town)|colonial (city|town)|city|town|port city|ancient city and (port|capital))\b(?! walls)/i;
 const DUZ_SEHIR_RE = /^(city|town|capital city|capital|commune|comune|municipality|village|port city|metropolis|largest city|special ward|prefecture|province|region|county|district)\b/i;
 const ARKEO = new Set(['Q839954', 'Q15661340', 'Q109607', 'Q1081138', 'Q2065736', 'Q16560', 'Q23413', 'Q44539']);
 const DOGA_SET = new Set(DOGA.split(' ').map(x => x.replace('wd:', '')));
