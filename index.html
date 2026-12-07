@@ -111,7 +111,7 @@ nav.top a.nl:hover{background:rgba(255,255,255,.12)}
         <a class="pill" href="#rehberler" data-i="seeGuides">Şehir rehberleri</a>
       </div>
     </div>
-    <div class="scene" aria-hidden="true">
+    <div class="scene" aria-hidden="true"><figure class="hshow" id="hshow" hidden></figure>
       <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMax slice">
         <defs>
           <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#ffb46b"/></linearGradient>
@@ -151,6 +151,71 @@ nav.top a.nl:hover{background:rgba(255,255,255,.12)}
     <div class="feat"><b data-i="f4t">Gezi listen</b><span data-i="f4d">Beğendiklerini kaydet, tek dokunuşla rota.</span></div>
   </div></div>
 </header>
+
+<style>
+/* Vitrin: Türkiye'nin incileri */
+.vitrin{padding-block:clamp(32px,5vw,64px) clamp(20px,3vw,36px);background:var(--bg)}
+.stats{display:flex;gap:clamp(18px,4vw,48px);flex-wrap:wrap;margin:6px 0 0}
+.stat b{display:block;font:800 clamp(28px,4vw,40px)/1 Fraunces,serif;color:var(--brand2);font-variant-numeric:tabular-nums}
+.stat span{font-size:14px;color:var(--mute)}
+.vt-wrap{position:relative;margin-top:22px}
+.vt-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-width:none}
+.vt-track::-webkit-scrollbar{display:none}
+.vcard{flex:0 0 clamp(240px,30vw,320px);min-width:0;aspect-ratio:3/4;position:relative;border:0;padding:0;border-radius:20px;overflow:hidden;cursor:pointer;scroll-snap-align:start;background:linear-gradient(160deg,#c46a43,#4a1c10);color:#fff;text-align:left;box-shadow:0 10px 28px rgba(40,15,5,.18);transition:transform .25s ease,box-shadow .25s ease}
+.vcard:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(40,15,5,.28)}
+.vcard:focus-visible{outline:3px solid var(--brand2);outline-offset:3px}
+.vcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.vcard:hover img{transform:scale(1.05)}
+.vc-shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.78) 0%,rgba(0,0,0,.15) 55%,transparent 75%)}
+.vc-txt{position:absolute;left:16px;right:16px;bottom:16px}
+.vc-txt b{display:block;font:800 23px/1.1 Fraunces,serif;text-wrap:balance}
+.vc-txt small{display:block;margin-top:6px;font-size:14px;opacity:.9}
+.vc-txt em{display:block;margin-top:8px;font-style:normal;font-size:14px;line-height:1.4;opacity:.85;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.vc-cred{position:absolute;top:10px;right:10px;left:10px;text-align:right;font-size:11px;opacity:.75;text-shadow:0 1px 2px rgba(0,0,0,.8);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vt-nav{display:flex;gap:8px;justify-content:flex-end;margin-top:4px}
+.vt-nav button{width:44px;height:44px;border-radius:22px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+/* Kategori panelleri */
+.kategoriler{padding-block:clamp(24px,4vw,48px) clamp(36px,5vw,64px);background:linear-gradient(180deg,var(--bg),var(--card))}
+.ctiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+@media(max-width:860px){.ctiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ctile{position:relative;border:0;padding:0;border-radius:18px;overflow:hidden;cursor:pointer;aspect-ratio:4/3;color:#fff;text-align:left;box-shadow:0 8px 22px rgba(40,15,5,.15);transition:transform .25s ease}
+.ctile:hover{transform:translateY(-3px)}
+.ctile:focus-visible{outline:3px solid var(--brand2);outline-offset:3px}
+.ctile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctile .ct-shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,.05) 65%)}
+.ctile .ct-t{position:absolute;left:14px;right:14px;bottom:12px}
+.ctile b{display:block;font:800 clamp(18px,2.2vw,22px)/1.1 Fraunces,serif}
+.ctile small{font-size:13px;opacity:.9}
+/* Girişteki fotoğraf gösterisi */
+.scene{position:relative}
+.hshow{position:absolute;inset:0;margin:0;border-radius:22px 22px 0 0;overflow:hidden;background:#2e0f07;box-shadow:0 -10px 40px rgba(60,20,5,.25)}
+.hshow img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+.hshow img.on{opacity:1}
+.hshow figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 10px;font-size:12px;color:#fff;background:linear-gradient(to top,rgba(0,0,0,.7),transparent);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hshow figcaption b{font:700 15px Fraunces,serif;margin-right:6px}
+.hshow figcaption a{color:#fff}
+@media(max-width:760px){.hshow{border-radius:0}}
+/* Bölge düğmeleri */
+#regions{padding:0 0 12px}
+/* Yer kartı: fotoğraf panele yumuşakça karışsın */
+.hero-img{max-height:300px;height:300px}
+.hero-img+.sb{margin-top:-64px;position:relative;padding-top:40px;background:linear-gradient(to bottom,transparent,var(--card) 56px)}
+.gcard{box-shadow:0 8px 22px rgba(40,15,5,.14);transition:transform .25s ease,box-shadow .25s ease}
+.gcard:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(40,15,5,.22)}
+.item{transition:transform .15s ease,box-shadow .15s ease}
+.item:hover{box-shadow:0 6px 16px rgba(40,15,5,.10);transform:translateY(-1px)}
+</style>
+<section class="vitrin" id="vitrin"><div class="wrap">
+  <div class="sec-h"><div><h2 data-i="vitTitle">Türkiye’nin incileri</h2><p data-i="vitSub">Bir ömür boyu görülmesi gereken yerler. Dokun, hikâyesini oku.</p>
+    <div class="stats" id="stats"></div></div></div>
+  <div class="vt-wrap"><div class="vt-track" id="vtrack"></div>
+    <div class="vt-nav"><button type="button" id="vtPrev" aria-label="Önceki">‹</button><button type="button" id="vtNext" aria-label="Sonraki">›</button></div></div>
+</div></section>
+
+<section class="kategoriler" id="kategoriler"><div class="wrap">
+  <div class="sec-h"><div><h2 data-i="catTitle">Ne görmek istersin?</h2><p data-i="catSub">Türkiye’nin dört bir yanından, türüne göre seç.</p></div></div>
+  <div class="ctiles" id="ctiles"></div>
+</div></section>
 <script>/* Türkçe dışı açılışta üstteki metinleri ilk çizimden önce çevir: sonradan değişip sayfayı kaydırmasın */
 try{(function(){var l=localStorage.getItem('gz-lang')||((navigator.language||'tr').indexOf('tr')===0?'tr':'en'),T=window.I18N&&I18N[l];if(l==='tr'||!T)return;
 document.documentElement.lang=l;document.querySelectorAll('[data-i]').forEach(function(e){var v=T[e.dataset.i];if(typeof v==='string')e.textContent=v});
@@ -267,6 +332,7 @@ ul.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 </style>
 <section id="rehberler"><div class="wrap">
   <div class="sec-h"><div><h2 data-i="gTitle">Şehir rehberleri</h2><p data-i="gSub">Her şehir için seçilmiş “mutlaka gör” listeleri. Dokun, oku, listene ekle.</p></div></div>
+  <div class="chips" id="regions"></div>
   <input class="gfilter" id="gfilter" type="search" data-ph="guideFilter" placeholder="Şehir ara…" autocomplete="off">
   <div class="grid" id="guides"></div>
   <div id="gmore" style="margin-top:16px;text-align:center"></div>

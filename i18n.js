@@ -2,6 +2,10 @@
    İngilizce açılışta metinler ilk çizimden önce çevrilsin ve sayfa kaymasın. */
 window.I18N={
 tr:{
+ vitTitle:'Türkiye’nin incileri',vitSub:'Bir ömür boyu görülmesi gereken yerler. Dokun, hikâyesini oku.',catTitle:'Ne görmek istersin?',catSub:'Türkiye’nin dört bir yanından, türüne göre seç.',
+ statIl:'il',statPlace:'gezilecek yer',statMuseum:'müze',nPlaces:n=>`${n} yer`,catAllTr:n=>`Türkiye genelinde ${n} yer`,catMore:(a,b)=>`${b} yerden ilk ${a} tanesi gösteriliyor. Rehberler bölümünden il seçerek daraltabilirsin.`,
+ c_museum:'Müzeler',c_antik:'Antik kentler',c_kale:'Kaleler ve surlar',c_cami:'Camiler ve türbeler',c_kilise:'Kiliseler ve manastırlar',c_saray:'Saraylar ve konaklar',c_han:'Köprüler ve hanlar',c_kaya:'Yeraltı ve kaya yapıları',
+ allRegions:'Tüm Türkiye',r_mar:'Marmara',r_ege:'Ege',r_akd:'Akdeniz',r_ic:'İç Anadolu',r_kar:'Karadeniz',r_dog:'Doğu Anadolu',r_gd:'Güneydoğu',prev:'Önceki',next:'Sonraki',
  wxHere:'Bulunduğun yerde',wxPP:p=>`yağış ihtimali %${p}`,wxWet:'Hava yağışlı, müzeler öne alındı.',wxWetOff:'Hava yağışlı.',wxDry:'Gezmek için güzel bir hava.',wxNormal:'Normal sırala',wxMuseumsFirst:'Müzeleri öne al',
  wxClear:'Açık',wxPartly:'Parçalı bulutlu',wxCloudy:'Bulutlu',wxFog:'Sisli',wxDrizzle:'Çiseleme',wxRain:'Yağmurlu',wxSnow:'Karlı',wxStorm:'Gök gürültülü fırtına',
  routeBtn:'Bana rota yap',routeT:'Senin için yürüyüş rotası',routeSum:(n,km,t)=>`${n} durak · ${km} · yaklaşık ${t}`,routeAddAll:'Hepsini listeme ekle',routeOpen:'Google Haritalar’da aç',routeClear:'Rotayı kaldır',
@@ -49,6 +53,10 @@ tr:{
  mosque:'Cami',church:'Kilise',synagogue:'Sinagog',worship:'Tarihi ibadethane',histPlace:'Tarihi yer',museumK:'Müze',concert:'Konser',
  routeLimit:'Google Haritalar en fazla 10 durak alır; ilk 10 yer kullanıldı.'},
 en:{
+ vitTitle:'Turkey’s treasures',vitSub:'Places to see once in a lifetime. Tap to read their story.',catTitle:'What would you like to see?',catSub:'From every corner of Turkey, by type.',
+ statIl:'provinces',statPlace:'places to visit',statMuseum:'museums',nPlaces:n=>`${n} places`,catAllTr:n=>`${n} places across Turkey`,catMore:(a,b)=>`Showing the first ${a} of ${b}. Pick a province in the guides to narrow it down.`,
+ c_museum:'Museums',c_antik:'Ancient cities',c_kale:'Castles & walls',c_cami:'Mosques & tombs',c_kilise:'Churches & monasteries',c_saray:'Palaces & mansions',c_han:'Bridges & inns',c_kaya:'Underground & rock-cut',
+ allRegions:'All of Turkey',r_mar:'Marmara',r_ege:'Aegean',r_akd:'Mediterranean',r_ic:'Central Anatolia',r_kar:'Black Sea',r_dog:'Eastern Anatolia',r_gd:'Southeast',prev:'Previous',next:'Next',
  wxHere:'Where you are',wxPP:p=>`${p}% chance of rain`,wxWet:'It’s wet out, so museums come first.',wxWetOff:'It’s wet out.',wxDry:'Good weather for walking around.',wxNormal:'Normal order',wxMuseumsFirst:'Museums first',
  wxClear:'Clear',wxPartly:'Partly cloudy',wxCloudy:'Cloudy',wxFog:'Foggy',wxDrizzle:'Drizzle',wxRain:'Rain',wxSnow:'Snow',wxStorm:'Thunderstorm',
  routeBtn:'Plan me a route',routeT:'Your walking route',routeSum:(n,km,t)=>`${n} stops · ${km} · about ${t}`,routeAddAll:'Add all to my list',routeOpen:'Open in Google Maps',routeClear:'Clear route',

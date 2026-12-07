@@ -94,7 +94,7 @@ function applyI18n(){
   $$('[data-ph]').forEach(e=>{const v=t(e.dataset.ph);if(e.placeholder!==v)e.placeholder=v});
   const lb=LANG==='tr'?'EN':'TR';if($('#langBtn').textContent!==lb)$('#langBtn').textContent=lb;$('#langBtn').lang=LANG==='tr'?'en':'tr';
   $('#sort').value=S.sort;
-  renderGuides();renderFavs();
+  renderGuides();renderFavs();if(typeof renderShowcase==='function')renderShowcase();
   if(S.started){renderWhere();renderWx();renderChips();render();renderRoute()}
 }
 
@@ -247,7 +247,7 @@ function renderChips(){
   const cnt={};S.items.forEach(i=>cnt[i.cat]=(cnt[i.cat]||0)+1);
   $('#chips').innerHTML=['all','hist','museum','event'].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${S.filter===k}">${k==='all'?'':`<i style="background:${CAT[k].c}"></i>`}${esc(t(k))} <b>${k==='all'?S.items.length:cnt[k]||0}</b></button>`).join('');
 }
-const rowHTML=i=>{const c=CAT[i.cat],d=dFrom(i);const sub=i.cat==='event'?[fmtDate(i.date),i.venue].filter(Boolean).join(' · '):kindOf(i);
+const rowHTML=(i,sub2)=>{const c=CAT[i.cat],d=dFrom(i);const sub=sub2||(i.cat==='event'?[fmtDate(i.date),i.venue].filter(Boolean).join(' · '):kindOf(i));
   return `<li><button class="item" data-id="${esc(i.id)}"><span class="ic" style="background:${c.c}">${i.thumb?`<img loading="lazy" alt="" src="${esc(i.thumb)}">`:svg(c.p)}${isFav(i.id)?'<span class="fav-dot">♥</span>':''}${VIS.has(i.id)?'<span class="ok-dot">✓</span>':''}</span>
   <span><span class="t">${esc(nameOf(i))}</span><span class="s">${esc(sub)}</span>${ohBadge(i)}</span>${d==null?'<span></span>':`<span class="d">${fmtD(d)}<small>${esc(howLong(d))}</small></span>`}</button></li>`};
 const indoor=(a,b)=>wetNow()?(b.cat==='museum')-(a.cat==='museum'):0;
@@ -438,9 +438,9 @@ const FEATURED=17;let showAllG=false;
 const GORDER=GUIDES.map((g,k)=>({g,k})).sort((a,b)=>a.k<FEATURED||b.k<FEATURED?a.k-b.k:a.g.il.localeCompare(b.g.il,'tr'));
 function renderGuides(){
   const f=norm($('#gfilter').value);
-  let list=GORDER.filter(({g})=>!f||norm(g.n[0]).includes(f)||norm(g.n[1]).includes(f)||norm(g.il).includes(f)||g.p.some(p=>norm(p[0]).includes(f)));
-  const total=list.length,cut=!f&&!showAllG?12:total;
-  $('#gmore').innerHTML=!f&&total>12?`<button class="btn sec" id="gmoreBtn" type="button">${esc(showAllG?t('fewerGuides'):t('allGuides',total-12))}</button>`:'';
+  let list=GORDER.filter(({g})=>!REGSEL||REGION_OF[g.il]===REGSEL).filter(({g})=>!f||norm(g.n[0]).includes(f)||norm(g.n[1]).includes(f)||norm(g.il).includes(f)||g.p.some(p=>norm(p[0]).includes(f)));
+  const total=list.length,cut=!f&&!showAllG&&!REGSEL?12:total;
+  $('#gmore').innerHTML=!f&&!REGSEL&&total>12?`<button class="btn sec" id="gmoreBtn" type="button">${esc(showAllG?t('fewerGuides'):t('allGuides',total-12))}</button>`:'';
   $('#guides').innerHTML=list.slice(0,cut).map(({g,k})=>{
     const items=GP(g),v=items.filter(i=>VIS.has(i.id)).length;
     const cov=window.Covers?.cardHTML(g.id,LANG)||'';
@@ -612,6 +612,91 @@ document.addEventListener('click',async e=>{
   if(T.closest('[data-close]'))return closeSheet();
   if(T.id==='saveSet'){store.set('tmKey',$('#tm').value.trim());closeSheet();if(S.center)load()}
 });
+/* ---------- vitrin, kategoriler, bölgeler ---------- */
+const REGIONS={mar:'İstanbul Edirne Kırklareli Tekirdağ Çanakkale Kocaeli Yalova Sakarya Bilecik Bursa Balıkesir',
+  ege:'İzmir Manisa Aydın Denizli Muğla Afyonkarahisar Kütahya Uşak',
+  akd:'Antalya Isparta Burdur Mersin Adana Hatay Osmaniye Kahramanmaraş',
+  ic:'Ankara Konya Kayseri Eskişehir Sivas Kırıkkale Aksaray Karaman Kırşehir Niğde Nevşehir Yozgat Çankırı',
+  kar:'Rize Trabzon Artvin Giresun Ordu Samsun Sinop Kastamonu Bartın Zonguldak Karabük Düzce Bolu Amasya Tokat Çorum Gümüşhane Bayburt',
+  dog:'Erzurum Erzincan Kars Ardahan Iğdır Ağrı Van Muş Bitlis Bingöl Tunceli Elazığ Malatya Hakkari',
+  gd:'Gaziantep Şanlıurfa Diyarbakır Mardin Batman Siirt Şırnak Kilis Adıyaman'};
+const REGION_OF={};for(const[k,v]of Object.entries(REGIONS))v.split(' ').forEach(il=>REGION_OF[il]=k);
+let REGSEL='';
+function renderRegions(){
+  $('#regions').innerHTML=['',...Object.keys(REGIONS)].map(k=>`<button class="chip" data-reg="${k}" aria-pressed="${REGSEL===k}">${esc(k?t('r_'+k):t('allRegions'))}${k?` <b>${REGIONS[k].split(' ').length}</b>`:''}</button>`).join('');
+}
+// [rehber, yerin Türkçe adı (data.js), İngilizce Vikipedi başlığı (fotoğraf için)]
+const VITRIN=[['istanbul','Ayasofya','Hagia Sophia'],['kapadokya','Göreme Açık Hava Müzesi','Göreme'],['efes','Celsus Kütüphanesi','Library of Celsus'],
+  ['adiyaman','Nemrut Dağı','Mount Nemrut'],['pamukkale','Hierapolis','Pamukkale'],['sanliurfa','Göbeklitepe','Göbekli Tepe'],
+  ['trabzon','Sümela Manastırı','Sümela Monastery'],['kars','Ani Örenyeri','Ani'],['antalya','Aspendos Antik Tiyatrosu','Aspendos'],
+  ['edirne','Selimiye Camii','Selimiye Mosque'],['corum','Hattuşa','Hattusa'],['mardin','Deyrulzafaran Manastırı','Mor Hananyo Monastery']];
+const featItem=([gid,tr])=>{const g=GUIDES.find(x=>x.id===gid);return g?GP(g).find(i=>i.name[0]===tr):null};
+const CATS=[
+  ['museum',null,'Istanbul Archaeology Museums'],
+  ['antik',/antik|ancient|örenyeri|ören yeri|harabe|ruins|tiyatro|theatre|höyük|arkeolojik|archaeolog|tapına|temple|nekropol|necropolis/i,'Aphrodisias'],
+  ['kale',/kale|castle|fortress|hisar|surları|\bsur\b|walls|\bfort\b|kule|tower/i,'Rumelihisarı'],
+  ['cami',/cami|mosque|külliye|mescit|medrese|madrasa|türbe|tomb|kümbet|mausoleum|tekke|dergah/i,'Süleymaniye Mosque'],
+  ['kilise',/kilise|church|manastır|monaster|katedral|cathedral|sinagog|synagogue|bazilika|basilica/i,'Cathedral of the Holy Cross, Aghtamar'],
+  ['saray',/saray|palace|köşk|konak|mansion|kasr|kasır|yalı/i,'Dolmabahçe Palace'],
+  ['han',/köprü|bridge|\bhan\b|hanı|kervansaray|caravanserai|bedesten|çarşı|bazaar|su kemeri|aqueduct/i,'Sultan Han'],
+  ['kaya',/yeraltı|underground|kaya|rock|mağara|cave|vadi|valley|obruk/i,'Derinkuyu underground city']];
+const ALL=()=>GUIDES.flatMap(g=>GP(g).map(i=>({i,g})));
+const catList=k=>{const c=CATS.find(x=>x[0]===k);return ALL().filter(({i})=>k==='museum'?i.cat==='museum':i.cat==='hist'&&c[1].test(nameOf(i)+' '+i.name.join(' ')))};
+let PHOTOS={};
+const photoImg=(title,alt)=>{const p=PHOTOS[title];return p?`<img src="${esc(p.src)}" alt="${esc(alt||'')}" loading="lazy" decoding="async" onerror="this.remove()">`:''};
+const credTxt=title=>{const p=PHOTOS[title];return p?`${LANG==='tr'?'Fotoğraf':'Photo'}: ${p.author||'Wikimedia Commons'} · ${p.lic}`:''};
+function renderStats(){
+  const all=ALL(),mus=all.filter(x=>x.i.cat==='museum').length;
+  const fmt=n=>n.toLocaleString(LANG==='tr'?'tr-TR':'en-GB');
+  $('#stats').innerHTML=[[GUIDES.length,'statIl'],[all.length,'statPlace'],[mus,'statMuseum']].map(([n,k])=>`<div class="stat"><b data-n="${n}">${fmt(n)}</b><span>${esc(t(k))}</span></div>`).join('');
+  if(RM||!('IntersectionObserver' in window))return;
+  const io=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;io.disconnect();
+    $$('#stats b').forEach(b=>{const n=+b.dataset.n,t0=performance.now();const step=now=>{const k=Math.min(1,(now-t0)/1100);b.textContent=fmt(Math.round(n*(1-Math.pow(1-k,3))));if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)})});
+  io.observe($('#stats'));
+}
+function renderVitrin(){
+  $('#vtrack').innerHTML=VITRIN.map(f=>{const i=featItem(f);if(!i)return'';if(PHOTOS[f[2]]&&!i.thumb)i.thumb=PHOTOS[f[2]].src;const g=GUIDES.find(x=>x.id===f[0]);
+    return `<button class="vcard" data-id="${esc(i.id)}">${photoImg(f[2],nameOf(i))}<span class="vc-shade"></span>${PHOTOS[f[2]]?`<span class="vc-cred">${esc(credTxt(f[2]))}</span>`:''}
+    <span class="vc-txt"><b>${esc(nameOf(i))}</b><small>${esc(g.il)}</small><em>${esc(L2(i.note))}</em></span></button>`}).join('');
+  $('#vtPrev').setAttribute('aria-label',t('prev'));$('#vtNext').setAttribute('aria-label',t('next'));
+}
+function renderCats(){
+  $('#ctiles').innerHTML=CATS.map(([k,,ph])=>`<button class="ctile" data-cat="${k}" style="background:${k==='museum'?CAT.museum.c:CAT.hist.c}">${photoImg(ph)}<span class="ct-shade"></span>
+    <span class="ct-t"><b>${esc(t('c_'+k))}</b><small>${esc(t('nPlaces',catList(k).length))}</small></span></button>`).join('');
+}
+function openCat(k){
+  const list=catList(k).sort((a,b)=>(a.i.auto-b.i.auto)||a.g.il.localeCompare(b.g.il,'tr')),N=150;
+  const ph=CATS.find(x=>x[0]===k)[2];
+  $('#sheetBody').innerHTML=`${PHOTOS[ph]?`<img class="hero-img" alt="" src="${esc(PHOTOS[ph].src)}" onerror="this.remove()">`:''}<div class="sb"><span class="tag" style="background:${k==='museum'?CAT.museum.c:CAT.hist.c}">${esc(t('catAllTr',list.length))}</span><h2>${esc(t('c_'+k))}</h2>
+    <div class="actions" style="margin:8px 0 4px"><button class="sec" data-close>${esc(t('close'))}</button></div>
+    <ul class="gl">${list.slice(0,N).map(({i,g})=>rowHTML(i,`${g.il} · ${kindOf(i)}`)).join('')}</ul>
+    ${list.length>N?`<p class="note" style="margin-top:12px">${esc(t('catMore',N,list.length))}</p>`:''}
+    ${PHOTOS[ph]?`<p class="note">${Covers.credit(PHOTOS[ph],LANG)}</p>`:''}</div>`;
+  openSheet('cat:'+k);$('#sheet').scrollTop=0;
+}
+let showT=0;
+function heroShow(){
+  const box=$('#hshow'),list=VITRIN.slice(0,6).filter(f=>PHOTOS[f[1+1]]);if(!list.length)return;
+  box.innerHTML=list.map((f,k)=>`<img src="${esc(PHOTOS[f[2]].src)}" alt="" decoding="async"${k?' loading="lazy"':''} class="${k?'':'on'}">`).join('')+'<figcaption></figcaption>';
+  box.hidden=false;let k=0;
+  const cap=()=>{const f=list[k],i=featItem(f);$('#hshow figcaption').innerHTML=`<b>${esc(i?nameOf(i):f[1])}</b>${Covers.credit(PHOTOS[f[2]],LANG)}`};
+  cap();clearInterval(showT);if(RM||list.length<2)return;
+  showT=setInterval(()=>{if(document.hidden)return;const im=$$('#hshow img');im[k].classList.remove('on');k=(k+1)%list.length;im[k].classList.add('on');cap()},6000);
+}
+function renderShowcase(){renderStats();renderVitrin();renderCats();renderRegions()}
+$('#vtPrev').addEventListener('click',()=>$('#vtrack').scrollBy({left:-$('#vtrack').clientWidth*.8,behavior:RM?'auto':'smooth'}));
+$('#vtNext').addEventListener('click',()=>$('#vtrack').scrollBy({left:$('#vtrack').clientWidth*.8,behavior:RM?'auto':'smooth'}));
+$('#vtrack').addEventListener('keydown',e=>{if(e.key==='ArrowRight')$('#vtNext').click();if(e.key==='ArrowLeft')$('#vtPrev').click()});
+document.addEventListener('click',e=>{
+  const v=e.target.closest('.vcard');if(v){openItem(v.dataset.id);return}
+  const c=e.target.closest('[data-cat]');if(c){openCat(c.dataset.cat);return}
+  const r=e.target.closest('[data-reg]');if(r){REGSEL=r.dataset.reg;showAllG=false;renderRegions();renderGuides();return}
+});
+if(window.Covers?.photos){
+  const titles=[...VITRIN.map(f=>f[2]),...CATS.map(c=>c[2])];
+  Covers.photos(titles,1280).then(p=>{PHOTOS=p||{};renderVitrin();renderCats();heroShow()});
+}
+
 applyI18n();
 window.Covers?.load().then(()=>renderGuides());
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});

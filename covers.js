@@ -144,12 +144,43 @@ async function load(){
   return DATA;
 }
 
+// Genel fotoğraf getirici: Vikipedi (en) madde başlıkları → Commons görseli + yazar + lisans.
+// Sonuç { başlık: {src,page,author,lic,licUrl} } olarak 7 gün saklanır.
+const PKEY='gezgin-photos-v1';let PH={};
+try{const c=JSON.parse(localStorage.getItem(PKEY)||'null');if(c&&Date.now()-c.t<TTL)PH=c.d||{}}catch{}
+async function photos(titles,width){
+  const need=titles.filter(t=>!(t in PH));if(!need.length)return PH;
+  const p=await api('en.wikipedia.org',{prop:'pageimages',piprop:'name',redirects:'1',titles:need.join('|')});
+  const q=p.query||{},alias={};(q.normalized||[]).forEach(n=>alias[n.from]=n.to);(q.redirects||[]).forEach(n=>alias[n.from]=n.to);
+  const res=t=>{let x=t,k=0;while(alias[x]&&k++<3)x=alias[x];return x};
+  const fileOf={};(q.pages||[]).forEach(pg=>{if(pg.pageimage)fileOf[pg.title]=pg.pageimage.replace(/_/g,' ')});
+  const files=[...new Set(need.map(t=>fileOf[res(t)]).filter(Boolean))];
+  const info={};
+  if(files.length){
+    const c=await api('commons.wikimedia.org',{prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:String(width||1280),
+      iiextmetadatafilter:'Artist|Credit|LicenseShortName|LicenseUrl|NonFree',titles:files.map(f=>'File:'+f).join('|')});
+    const cq=c.query||{},ca={};(cq.normalized||[]).forEach(n=>ca[n.to]=n.from);
+    (cq.pages||[]).forEach(pg=>{const ii=pg.imageinfo?.[0];if(pg.missing||!ii||!ii.thumburl)return;
+      const m=ii.extmetadata||{},v=k=>m[k]?.value;if(String(v('NonFree')||'').toLowerCase()==='true')return;
+      const lic=plain(v('LicenseShortName'));if(!lic)return;
+      info[pg.title]={src:ii.thumburl,page:ii.descriptionurl,author:clip(plain(v('Artist'))||plain(v('Credit'))||'',70),lic,licUrl:v('LicenseUrl')||''}});
+  }
+  for(const t of need){const f=fileOf[res(t)];PH[t]=f?(info['File:'+f]||null):null}
+  try{localStorage.setItem(PKEY,JSON.stringify({t:Date.now(),d:PH}))}catch{}
+  return PH;
+}
+
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>/^https:\/\//.test(u||'')?u:'';
 const L=lang=>LBL[lang]||LBL.tr;
 
 window.Covers={
   load:()=>load().catch(()=>DATA),
+  photos:(titles,width)=>photos(titles,width).catch(()=>PH),
+  credit(c,lang){if(!c)return'';const l=L(lang);
+    const who=safe(c.page)?`<a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.author||l.src)}</a>`:esc(c.author||l.src);
+    const lic=safe(c.licUrl)?`<a href="${esc(c.licUrl)}" target="_blank" rel="noopener license">${esc(c.lic)}</a>`:esc(c.lic);
+    return `${esc(l.photo)}: ${who} · ${lic}`},
   get:id=>DATA[id]||null,
   // rehber kartı: kart bir <button> olduğundan atıf düz metin
   cardHTML(id,lang){const c=DATA[id];if(!c)return'';const l=L(lang);
