@@ -1,10 +1,10 @@
 # Koordinat kontrol raporu
 
-Son çalışma: 2026-12-06 22:46 UTC
+Son çalışma: 2026-12-07 10:54 UTC
 
 - Kontrol edilen yer: 306
-- Zaten doğru (150 m'den az fark): 258
-- Düzeltilen: 2
+- Zaten doğru (150 m'den az fark): 260
+- Düzeltilen: 0
 - Şüpheli, 15 km'den fazla fark (elle kontrol edilmeli): 2
 - Vikipedi'de bulunamayan (elle kontrol edilmeli): 44
 
@@ -12,8 +12,7 @@ Son çalışma: 2026-12-06 22:46 UTC
 
 | Şehir | Yer | Eski | Yeni | Fark | Kaynak |
 |---|---|---|---|---|---|
-| Artvin | Dolishane Kilisesi | 41.252, 41.678 | 41.1658, 41.9522 | 24860 m | elle |
-| Kilis | Ravanda Kalesi | 36.78, 36.91 | 36.8732, 37.0537 | 16462 m | elle |
+| – | – | – | – | – | – |
 
 ## Şüpheliler
 
