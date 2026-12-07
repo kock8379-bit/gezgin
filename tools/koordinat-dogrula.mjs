@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data.js');
-const UA = 'GezginKoordinatKontrol/1.0 (https://kock8379-bit.github.io/gezgin/)';
+const UA = 'GezginKoordinatKontrol/1.0 (https://gezginharita.com/)';
 const MIN_FARK = 150;      // m: bundan küçük farkları olduğu gibi bırak
 const IL_YARICAP = 150e3;  // m: bulunan konum rehberin merkezine bundan uzaksa yanlış madde say
 const MAX_FARK = 15e3;     // m: bundan büyük farkları otomatik düzeltme, elle kontrole bırak

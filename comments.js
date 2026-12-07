@@ -1,4 +1,4 @@
-/* Anadolu Rehberi – ziyaretçi yorumları (Giscus).
+/* Gezgin – ziyaretçi yorumları (Giscus).
    Yorumlar bu deponun GitHub Discussions bölümünde saklanır; site statik kaldığı için
    ayrı bir sunucu ya da veritabanı gerekmez. Yorum yazmak için GitHub hesabıyla giriş
    gerekir: bu, spam'i büyük ölçüde keser. Silme/gizleme/kilitleme GitHub'daki tartışma

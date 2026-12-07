@@ -8,7 +8,7 @@ import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const UA = 'GezginRehber/1.0 (https://kock8379-bit.github.io/gezgin/)';
+const UA = 'GezginRehber/1.0 (https://gezginharita.com/)';
 const MAX_MUZE = 30, MAX_TARIHI = 30;      // il başına en fazla
 
 const ctx = { window: {} };

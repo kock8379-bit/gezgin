@@ -7,7 +7,7 @@ import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const BASE = 'https://kock8379-bit.github.io/gezgin/';
+const BASE = 'https://gezginharita.com/';
 const today = new Date().toISOString().slice(0, 10);
 
 const ctx = { window: {} };
@@ -31,7 +31,7 @@ function page(g) {
   const url = `${BASE}${g.id}/`;
   const places = g.p.map(p => ({ name: p[0], en: p[1], cat: p[2], lat: p[3], lon: p[4], note: p[5] || '' }));
   const nMus = places.filter(p => p.cat === 'museum').length;
-  const title = `${name} Tarihi Yerler ve Müzeler: Gezilecek ${places.length} Yer | Anadolu Rehberi`;
+  const title = `${name} Tarihi Yerler ve Müzeler: Gezilecek ${places.length} Yer | Gezgin`;
   const top = places.slice(0, 3).map(p => p.name);
   let desc = `${name} tarihi yerler rehberi: ${listTR(top)}${places.length > 3 ? ` dahil ${places.length} yer` : ''}. Kısa hikâyeleri, konumları ve haritada gezi rotası.`;
   if (desc.length > 160) desc = `${name} tarihi yerler ve müzeler rehberi: gezilecek ${places.length} yerin kısa hikâyesi, konumu ve haritada gezi rotası.`;
@@ -48,7 +48,7 @@ function page(g) {
     },
     {
       '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Anadolu Rehberi', item: BASE },
+        { '@type': 'ListItem', position: 1, name: 'Gezgin', item: BASE },
         { '@type': 'ListItem', position: 2, name: `${name} tarihi yerler`, item: url }
       ]
     }
@@ -64,7 +64,7 @@ function page(g) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Anadolu Rehberi">
+<meta property="og:site_name" content="Gezgin">
 <meta property="og:title" content="${esc(`${name} tarihi yerler ve müzeler`)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
@@ -114,9 +114,9 @@ footer a{color:#f3c38f}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="logo" href="../">Anadolu Rehberi</a><a href="../#rehberler">Rehberler</a></div></nav>
+<nav><div class="wrap"><a class="logo" href="../">Gezgin</a><a href="../#rehberler">Rehberler</a></div></nav>
 <header><div class="wrap">
-  <p class="crumb"><a href="../">Anadolu Rehberi</a> › ${esc(name)}</p>
+  <p class="crumb"><a href="../">Gezgin</a> › ${esc(name)}</p>
   <h1>${esc(name)} tarihi yerler ve müzeler</h1>
   <p class="lead">${esc(g.r[0])}: ${esc(name)} için seçilmiş ${places.length} “mutlaka gör” noktası${nMus ? `, ${nMus} müze dahil` : ''}. Her yerin kısa hikâyesi ve konumu aşağıda.</p>
   <a class="cta" href="../?g=${g.id}">Haritada aç ve gezi listene ekle</a>
@@ -132,7 +132,7 @@ ${places.map(p => `    <li><h2>${esc(p.name)}</h2><div class="kind">${kind(p.cat
     <ul class="chips">${others.map(o => `<li><a href="../${o.id}/">${esc(o.n[0])}</a></li>`).join('')}</ul>
   </section>
 </div></main>
-<footer><div class="wrap"><p><b>Anadolu Rehberi</b> · Ziyaret saatlerini gitmeden önce doğrulayın. Konumlar: OpenStreetMap ve Vikipedi.</p></div></footer>
+<footer><div class="wrap"><p><b>Gezgin</b> · Ziyaret saatlerini gitmeden önce doğrulayın. Konumlar: OpenStreetMap ve Vikipedi.</p></div></footer>
 <script src="../covers.js"></script>
 <script src="../comments.js"></script>
 <script>(()=>{const b=document.getElementById('yorumlar'),h=Comments.html(Comments.cityTerm(${json(g.id)},${json(name)}),'tr');if(h)b.outerHTML=h.replace('class="gz-comments"','class="gz-comments yorum" id="yorumlar"');else b.remove()})();

@@ -1,4 +1,4 @@
-/* Anadolu Rehberi – arayüz metinleri (TR/EN). Sayfanın başında küçük bir dosya olarak yüklenir ki
+/* Gezgin – arayüz metinleri (TR/EN). Sayfanın başında küçük bir dosya olarak yüklenir ki
    İngilizce açılışta metinler ilk çizimden önce çevrilsin ve sayfa kaymasın. */
 window.I18N={
 tr:{
@@ -43,7 +43,7 @@ tr:{
  listen:'🔊 Sesli dinle',stopListen:'■ Durdur',noVoice:'Bu cihazda Türkçe ses yüklü değil; varsayılan sesle okunuyor.',route:'Yol tarifi',readWiki:'Vikipedi’de oku',site:'Web sitesi',ticket:'Bilet / detay',close:'Kapat',addFav:'♡ Listeme ekle',inFav:'♥ Listemde',
  added:'Listene eklendi',removed:'Listeden çıkarıldı',places:n=>`${n} yer`,showMap:'Haritada keşfet',
  emptyList:'Listen henüz boş. Bir yerin kartını açıp “Listeme ekle”ye dokun.',openRoute:'Rotayı Google Haritalar’da aç',copyList:'Listeyi kopyala',clear:'Listeyi temizle',
- shareList:'Paylaşılabilir link',printList:'PDF / Yazdır',listShareTitle:'Gezi listem · Anadolu Rehberi',listShareText:n=>`Anadolu Rehberi’nde hazırladığım ${n} yerlik gezi listesi`,
+ shareList:'Paylaşılabilir link',printList:'PDF / Yazdır',listShareTitle:'Gezi listem · Gezgin',listShareText:n=>`Gezgin’de hazırladığım ${n} yerlik gezi listesi`,
  listLinkCopied:'Liste linki kopyalandı',sharedListT:'Sana bir gezi listesi gönderildi',sharedListD:(n,f)=>`${n} yer${f<n?` · ${n-f} tanesi zaten listende`:''}`,
  sharedAdd:'Listeme ekle',sharedReplace:'Listemi bununla değiştir',sharedDone:'Gezi listen güncellendi',sharedBad:'Paylaşılan liste açılamadı; link eksik kopyalanmış olabilir.',
  copied:'Liste kopyalandı',copyFail:'Kopyalanamadı',up:'Yukarı taşı',down:'Aşağı taşı',remove:'Çıkar',confirmClear:'Emin misin? Tekrar dokun.',
@@ -94,7 +94,7 @@ en:{
  listen:'🔊 Listen',stopListen:'■ Stop',noVoice:'No English voice on this device; using the default voice.',route:'Directions',readWiki:'Read on Wikipedia',site:'Website',ticket:'Tickets / details',close:'Close',addFav:'♡ Add to my list',inFav:'♥ In my list',
  added:'Added to your list',removed:'Removed from your list',places:n=>`${n} places`,showMap:'Explore on map',
  emptyList:'Your list is empty. Open a place and tap “Add to my list”.',openRoute:'Open route in Google Maps',copyList:'Copy list',clear:'Clear list',
- shareList:'Shareable link',printList:'PDF / Print',listShareTitle:'My trip list · Anadolu Rehberi',listShareText:n=>`My ${n}-place trip list on Anadolu Rehberi`,
+ shareList:'Shareable link',printList:'PDF / Print',listShareTitle:'My trip list · Gezgin',listShareText:n=>`My ${n}-place trip list on Gezgin`,
  listLinkCopied:'List link copied',sharedListT:'Someone shared a trip list with you',sharedListD:(n,f)=>`${n} places${f<n?` · ${n-f} already in your list`:''}`,
  sharedAdd:'Add to my list',sharedReplace:'Replace my list with this',sharedDone:'Your trip list is updated',sharedBad:'Couldn’t open the shared list; the link may be incomplete.',
  copied:'List copied',copyFail:'Couldn’t copy',up:'Move up',down:'Move down',remove:'Remove',confirmClear:'Sure? Tap again.',

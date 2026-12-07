@@ -1,4 +1,4 @@
-// Anadolu Rehberi – tarayıcı duman testleri
+// Gezgin – tarayıcı duman testleri
 const { defineConfig } = require('@playwright/test');
 
 module.exports = defineConfig({

@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://kock8379-bit.github.io/gezgin/sitemap.xml
+Sitemap: https://gezginharita.com/sitemap.xml

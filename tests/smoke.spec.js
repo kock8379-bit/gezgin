@@ -68,7 +68,7 @@ test('ana sayfa hatasız açılıyor', async ({ page }) => {
   const errors = trackErrors(page);
   await mockApis(page);
   await page.goto('/');
-  await expect(page).toHaveTitle(/Anadolu Rehberi/);
+  await expect(page).toHaveTitle(/Gezgin/);
   await expect(page.locator('#heroQ')).toBeVisible();
   await expect(page.locator('#status')).toContainText('Nereyi geziyoruz?');
   expect(errors).toEqual([]);

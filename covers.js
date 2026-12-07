@@ -1,4 +1,4 @@
-/* Anadolu Rehberi – şehir rehberleri için Wikimedia Commons kapak fotoğrafları.
+/* Gezgin – şehir rehberleri için Wikimedia Commons kapak fotoğrafları.
    Her şehir için bir simge yapının Vikipedi maddesi verilir; maddenin ana görseli
    Commons'tan, yazar ve lisans bilgisiyle birlikte alınır. Yalnızca Commons'ta
    bulunan ve özgür lisanslı (NonFree olmayan) dosyalar kullanılır. */

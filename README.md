@@ -1,8 +1,8 @@
-# Anadolu Rehberi
+# Gezgin
 
 Bulunduğun ya da gideceğin yerdeki tarihi yerleri, müzeleri ve konserleri harita üzerinde mesafeleriyle gösteren web sitesi.
 
-**Site:** https://kock8379-bit.github.io/gezgin/
+**Site:** https://gezginharita.com/
 
 - Konuma göre ya da şehir/semt aramasıyla keşif
 - Tarihi yerler, müzeler ve seçilen tarihteki konserler

@@ -1,6 +1,6 @@
 {
-  "name": "Anadolu Rehberi – Yakınımdaki tarihi yerler",
-  "short_name": "Anadolu",
+  "name": "Gezgin – Yakınımdaki tarihi yerler",
+  "short_name": "Gezgin",
   "description": "Yakınındaki tarihi yerler, müzeler, etkinlik mekânları ve etkinlikler",
   "start_url": "./index.html",
   "scope": "./",
