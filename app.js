@@ -24,7 +24,10 @@ const NOTABLE=new Set(['building','house','memorial','fountain','tower','bridge'
 const BAD=/nikah|nikâh|evlendirme|wedding|bilgi ?evi|gençlik merkezi|kültür merkezi|community|station|istasyon|hospital|hastane|school|okul|üniversite|university|mahalle|neighbo|district|ilçe|street|cadde|sokak|otel|hotel|company|şirket|stadium|stadyum|mall|avm|plaza|belediye|municipality|village|köy/i;
 const WGOOD=[[/museum|müze/i,'museum'],
  [/mosque|cami|church|kilise|synagogue|sinagog|monaster|manastır|castle|kale|fortress|hisar|palace|saray|köşk|kasır|kasr|mansion|konak|yalı|tomb|türbe|mausoleum|külliye|madrasa|medrese|caravanserai|kervansaray|hamam|bath|aqueduct|su kemeri|cistern|sarnıç|fountain|çeşme|sebil|bridge|köprü|ruin|harabe|ören|ancient|antik|archaeolog|arkeolo|historic|tarihi|monument|anıt|city wall|surları|tower|kule|obelisk|dikilitaş|necropolis|nekropol|tekke|dergah|bedesten|ottoman|osmanlı|byzantine|bizans|roman |roma |hittite|hitit|urartu|seljuk|selçuklu/i,'hist']];
-const wikiCat=s=>{if(BAD.test(s))return null;for(const[r,c]of WGOOD)if(r.test(s))return c;return null};
+/* Vikipedi'de koordinatı olan ama gezilecek yer olmayan konular (başkent, imparatorluk, savaş, eski ad...) */
+const WNOT=/capital of|başkent|empire|imparatorlu|government|hükûmet|hükümet|metonym|dynasty|hanedan|former name|eski ad|historical name|sultanate|kingdom|krallı|battle|savaş|siege|kuşatma|treaty|antlaşma|uprising|isyan|riot|massacre|katliam|earthquake|deprem|fire of|yangını/i;
+const WBLD=/mosque|cami|church|kilise|synagog|sinagog|museum|müze|palace|saray|castle|kale|fortress|tomb|türbe|bridge|köprü|bath|hamam|fountain|çeşme|tower|kule|monaster|manastır|madrasa|medrese|cistern|sarnıç|theatre|tiyatro|temple|tapınak/i;
+const wikiCat=s=>{if(BAD.test(s)||(WNOT.test(s)&&!WBLD.test(s)))return null;for(const[r,c]of WGOOD)if(r.test(s))return c;return null};
 
 // Vikidata'dan gelen müze ve tarihi yerleri rehberlere ekle (elle seçilenler başta kalır)
 if(window.EXTRA&&!window.__extraMerged){window.__extraMerged=true;for(const g of GUIDES){const x=EXTRA[g.id];if(x){g.nCur=g.p.length;g.p.push(...x)}}}
@@ -213,6 +216,8 @@ async function load(note){
   const seenW=new Set(osm.map(o=>o.wiki&&o.wiki.toLowerCase())),seenN=new Set(osm.flatMap(o=>o.name.map(norm)));
   for(const w of wiki){const o=osm.find(o=>o.name.some(n=>norm(n)===norm(w.name)));if(o&&!o.thumb)o.thumb=w.thumb}
   wiki=wiki.filter((w,i,a)=>!seenW.has(w.wiki.toLowerCase())&&!seenN.has(norm(w.name))&&a.findIndex(x=>norm(x.name)===norm(w.name))===i);
+  // aynı yerin başka dildeki maddesi (Ayasofya / Hagia Sophia): 50 m içinde zaten bir yer varsa ekleme
+  {const kept=[...osm];wiki=wiki.filter(w=>{if(kept.some(k=>dist(k.lat,k.lon,w.lat,w.lon)<50))return false;kept.push(w);return true})}
   S.items=[...(ev||[]),...osm,...wiki].map(x=>(x.dc=dist(S.center.lat,S.center.lon,x.lat,x.lon),x)).filter(x=>x.dc<=R*1.05);
   S.items.forEach(i=>REG.set(i.id,i));
   S.hasTM=ev!==null&&res[2].status==='fulfilled';
@@ -253,7 +258,7 @@ function renderChips(){
   const cnt={};S.items.forEach(i=>cnt[i.cat]=(cnt[i.cat]||0)+1);
   $('#chips').innerHTML=['all','hist','museum','event'].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${S.filter===k}">${k==='all'?'':`<i style="background:${CAT[k].c}"></i>`}${esc(t(k))} <b>${k==='all'?S.items.length:cnt[k]||0}</b></button>`).join('');
 }
-const rowHTML=(i,sub2)=>{const c=CAT[i.cat],d=dFrom(i);const sub=sub2||(i.cat==='event'?[fmtDate(i.date),i.venue].filter(Boolean).join(' · '):kindOf(i));
+const rowHTML=(i,sub2)=>{const c=CAT[i.cat],d=dFrom(i);const sub=(typeof sub2==='string'&&sub2)||(i.cat==='event'?[fmtDate(i.date),i.venue].filter(Boolean).join(' · '):kindOf(i));
   return `<li><button class="item" data-id="${esc(i.id)}"><span class="ic" style="background:${c.c}">${i.thumb?`<img loading="lazy" alt="" src="${esc(i.thumb)}">`:svg(c.p)}${isFav(i.id)?'<span class="fav-dot">♥</span>':''}${VIS.has(i.id)?'<span class="ok-dot">✓</span>':''}</span>
   <span><span class="t">${esc(nameOf(i))}</span><span class="s">${esc(sub)}</span>${ohBadge(i)}</span>${d==null?'<span></span>':`<span class="d">${fmtD(d)}<small>${esc(howLong(d))}</small></span>`}</button></li>`};
 const indoor=(a,b)=>wetNow()?(b.cat==='museum')-(a.cat==='museum'):0;

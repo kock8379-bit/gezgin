@@ -28,7 +28,9 @@ with sync_playwright() as p:
     def kesfet():
         pg.evaluate("scrollTo(0,0)"); pg.click('#heroLoc')
         pg.wait_for_selector('#list .item',timeout=90000); pg.wait_for_timeout(8000)
-        pg.evaluate("document.getElementById('map').scrollIntoView({block:'start'});scrollBy(0,-70)"); pg.wait_for_timeout(3000); snap(pg,2)
+        for _ in range(2):
+            pg.evaluate("document.getElementById('map').scrollIntoView({block:'start',behavior:'instant'});scrollBy({top:-70,behavior:'instant'})"); pg.wait_for_timeout(2500)
+        snap(pg,2)
     step('kesfet',kesfet)
     def yer():
         pg.click('#list .item >> nth=0'); pg.wait_for_timeout(6000); snap(pg,3)
@@ -36,6 +38,8 @@ with sync_playwright() as p:
     step('yer',yer)
     def rota():
         pg.click('#routeBtn'); pg.wait_for_selector('.rbox',timeout=15000); pg.wait_for_timeout(3000)
-        pg.evaluate("document.getElementById('map').scrollIntoView({block:'start'});scrollBy(0,-70)"); pg.wait_for_timeout(3000); snap(pg,6)
+        for _ in range(2):
+            pg.evaluate("document.getElementById('map').scrollIntoView({block:'start',behavior:'instant'});scrollBy({top:-70,behavior:'instant'})"); pg.wait_for_timeout(2500)
+        snap(pg,6)
     step('rota',rota)
     b.close()
