@@ -103,3 +103,43 @@ test('bulunamayan yer için mesaj gösteriliyor', async ({ page }) => {
   await page.press('#heroQ', 'Enter');
   await expect(page.locator('#status')).toContainText('Bulunamadı');
 });
+
+// Yorumlar (Giscus): kategori kimliği girilmeden alan görünmez; girilince yer kartında
+// düğme çıkar ve tıklanınca o yere özel tartışmayı yükler. Giscus'un kendisi sahte yanıtla geçilir.
+test('yer kartında yorum alanı açılıyor', async ({ page }) => {
+  const errors = trackErrors(page);
+  await mockApis(page);
+  await page.route(/wikimedia\.org|wikidata\.org|wikipedia\.org\/api/, (r) => r.abort());
+  await page.route(/giscus\.app\/client\.js/, (r) => r.fulfill({ contentType: 'text/javascript', body: '' }));
+  await page.goto('/');
+  await page.fill('#heroQ', 'Safranbolu');
+  await page.press('#heroQ', 'Enter');
+  await expect(page.locator('#list .item')).toHaveCount(6);
+
+  // Kurulum tamamlanmadıysa yorum alanı hiç yok.
+  await page.evaluate(() => { window.Comments.CFG.categoryId = ''; });
+  await page.locator('#list .item', { hasText: 'Test Kalesi' }).click();
+  await expect(page.locator('#sheet .actions')).toBeVisible();
+  await expect(page.locator('#sheet .gz-comments')).toHaveCount(0);
+  await page.keyboard.press('Escape');
+
+  await page.evaluate(() => { window.Comments.CFG.categoryId = 'TEST'; });
+  await page.locator('#list .item', { hasText: 'Test Kalesi' }).click();
+  const btn = page.locator('#sheet .gz-c-btn');
+  await expect(btn).toBeVisible();
+  await btn.click();
+  const s = page.locator('#sheet .gz-c-box script');
+  await expect(s).toHaveAttribute('data-term', /^Test Kalesi · 41\.25\d,32\.69\d$/);
+  await expect(s).toHaveAttribute('data-mapping', 'specific');
+  await expect(s).toHaveAttribute('data-lang', 'tr');
+  expect(errors).toEqual([]);
+});
+
+test('şehir sayfası hatasız açılıyor', async ({ page }) => {
+  const errors = trackErrors(page);
+  await page.route(/wikimedia\.org|wikipedia\.org/, (r) => r.abort());
+  await page.goto('/istanbul/');
+  await expect(page.locator('h1')).toContainText('İstanbul');
+  await expect(page.locator('#yorumlar .gz-c-btn')).toBeVisible();
+  expect(errors).toEqual([]);
+});

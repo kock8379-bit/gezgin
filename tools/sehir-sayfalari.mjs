@@ -106,6 +106,9 @@ section.more h2{font-size:24px;margin-bottom:12px}
 .chips a{display:inline-block;padding:8px 14px;border:1.5px solid var(--line);border-radius:20px;text-decoration:none;color:var(--ink);font-weight:600}
 .ghero{margin:0 0 22px}.ghero img{display:block;width:100%;aspect-ratio:16/9;max-height:360px;object-fit:cover;border-radius:16px;background:var(--line)}
 .ghero figcaption{font-size:13px;color:var(--mute);padding:6px 4px 0;line-height:1.4}.ghero figcaption a{color:inherit}
+section.yorum{margin-top:36px}section.yorum h4{font:700 24px Georgia,"Times New Roman",serif;margin:0 0 12px}
+.gz-c-btn{min-height:44px;padding:0 18px;border-radius:22px;font:inherit;font-weight:700;background:var(--card);color:var(--ink);border:1.5px solid var(--line);cursor:pointer}
+.gz-c-note{color:var(--mute);font-size:14px;margin:6px 0 0}.gz-c-box{margin-top:10px}
 footer{background:var(--night);color:var(--cream);padding:24px 0;font-size:14px}
 footer a{color:#f3c38f}
 </style>
@@ -123,6 +126,7 @@ footer a{color:#f3c38f}
   <ol class="places">
 ${places.map(p => `    <li><h2>${esc(p.name)}</h2><div class="kind">${kind(p.cat)}${p.en !== p.name ? ` · ${esc(p.en)}` : ''}</div><p>${esc(p.note)}</p><div class="links"><a href="${gmaps(p.lat, p.lon)}" target="_blank" rel="noopener">Google Haritalar’da gör</a><a href="https://tr.wikipedia.org/w/index.php?search=${encodeURIComponent(p.name)}" target="_blank" rel="noopener">Vikipedi</a></div></li>`).join('\n')}
   </ol>
+  <section class="yorum" id="yorumlar"></section>
   <section class="more">
     <h2>Diğer şehir rehberleri</h2>
     <ul class="chips">${others.map(o => `<li><a href="../${o.id}/">${esc(o.n[0])}</a></li>`).join('')}</ul>
@@ -130,7 +134,9 @@ ${places.map(p => `    <li><h2>${esc(p.name)}</h2><div class="kind">${kind(p.cat
 </div></main>
 <footer><div class="wrap"><p><b>Gezgin</b> · Ziyaret saatlerini gitmeden önce doğrulayın. Konumlar: OpenStreetMap ve Vikipedi.</p></div></footer>
 <script src="../covers.js"></script>
-<script>Covers.load().then(()=>{document.getElementById('cover').innerHTML=Covers.heroHTML(${json(g.id)},'tr')});</script>
+<script src="../comments.js"></script>
+<script>(()=>{const b=document.getElementById('yorumlar'),h=Comments.html(Comments.cityTerm(${json(g.id)},${json(name)}),'tr');if(h)b.outerHTML=h.replace('class="gz-comments"','class="gz-comments yorum" id="yorumlar"');else b.remove()})();
+Covers.load().then(()=>{document.getElementById('cover').innerHTML=Covers.heroHTML(${json(g.id)},'tr')});</script>
 </body>
 </html>
 `;

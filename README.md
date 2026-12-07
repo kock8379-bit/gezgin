@@ -30,6 +30,19 @@ npx playwright install chromium
 npm test
 ```
 
+## Yorumlar
+
+Ziyaretçiler her yerin kartında ve her şehir sayfasının altında yorum yazabilir. Yorumlar [Giscus](https://giscus.app/tr) ile bu deponun **Discussions** bölümünde saklanır; ayrı sunucu ya da ücret yoktur. Yorum yazmak için GitHub hesabıyla giriş gerekir, bu da spam'i büyük ölçüde engeller. Bir yorumu silmek, gizlemek ya da bir tartışmayı kilitlemek için depodaki **Discussions** sekmesini kullanın.
+
+Kurulum (bir kez):
+
+1. Depoda **Settings → General → Features** altında **Discussions** kutusunu işaretleyin.
+2. **Discussions** sekmesinde kalem simgesiyle yeni bir kategori açın: adı `yorumlar`, biçimi **Announcement** (yeni tartışmayı yalnızca site açabilsin).
+3. https://github.com/apps/giscus adresinden **Install** deyin ve yalnızca `gezgin` deposunu seçin.
+4. https://giscus.app/tr sayfasında depo adını yazıp kategori olarak `yorumlar`'ı seçin; çıkan koddaki `data-category-id` değerini `comments.js` içindeki `categoryId` alanına yazın.
+
+`categoryId` boşken yorum alanı sitede hiç görünmez.
+
 ## Şehir sayfaları
 
 Her şehir rehberinin arama motorları için ayrı bir sayfası var (ör. `/istanbul/`). Bu sayfalar, `sitemap.xml` ve ana sayfanın altındaki şehir bağlantıları `data.js`'teki rehber verisinden üretilir. Rehberleri değiştirdikten sonra şunu çalıştırıp çıkan dosyaları commit edin:
