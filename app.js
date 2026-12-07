@@ -397,7 +397,8 @@ async function openItem(id){
   ${web&&/^https?:/.test(web)?`<a class="sec" href="${esc(web)}" target="_blank" rel="noopener">${esc(i.cat==='event'?t('ticket'):t('site'))}</a>`:''}
   <button class="sec" data-close>${esc(t('close'))}</button></div>
   <div id="galBox"></div>
-  ${near.length?`<h4>${esc(t('nearby'))}</h4><div class="near">${near.map(o=>`<button data-open="${esc(o.x.id)}">${esc(nameOf(o.x))} · ${fmtD(o.d)}</button>`).join('')}</div>`:''}</div>`;
+  ${near.length?`<h4>${esc(t('nearby'))}</h4><div class="near">${near.map(o=>`<button data-open="${esc(o.x.id)}">${esc(nameOf(o.x))} · ${fmtD(o.d)}</button>`).join('')}</div>`:''}
+  ${i.cat!=='event'&&window.Comments?Comments.html(Comments.placeTerm(i),LANG):''}</div>`;
   const pics=(await gallery(w)).filter(u=>!img||u.split('/').pop().replace(/^\d+px-/,'')!==img.split('/').pop().replace(/^\d+px-/,''));
   if($('#sheet').dataset.cur!=='item:'+i.id||pics.length<2)return;
   $('#galBox').innerHTML=`<h4>${esc(t('photos'))}</h4><div class="gal" style="padding:0">${pics.map(u=>`<img loading="lazy" alt="" src="${esc(u)}" onerror="this.remove()">`).join('')}</div>`;
