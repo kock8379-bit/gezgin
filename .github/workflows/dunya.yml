@@ -24,7 +24,7 @@ jobs:
         run: node tools/dunya.mjs
       - name: Değiştiyse kaydet
         run: |
-          git add -A world.js
+          git add -A world.js world
           if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
           git config user.name "gezgin-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
