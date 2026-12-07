@@ -56,5 +56,6 @@ window.I18N=window.I18N||{};I18N.ja={
  histK:{"castle": "城", "fort": "砦", "ruins": "遺跡", "archaeological_site": "考古遺跡", "monument": "記念碑", "church": "歴史的な教会", "mosque": "歴史的なモスク", "tomb": "墓所", "mausoleum": "霊廟", "city_gate": "城門", "citywalls": "城壁", "bridge": "歴史的な橋", "aqueduct": "水道橋", "palace": "宮殿", "manor": "邸宅", "tower": "歴史的な塔", "caravanserai": "隊商宿", "bath": "歴史的な浴場", "monastery": "修道院", "temple": "古代神殿", "fountain": "歴史的な泉", "castle_wall": "城の壁", "theatre": "古代劇場", "amphitheatre": "円形劇場", "lighthouse": "歴史的な灯台", "madrasa": "マドラサ", "cistern": "貯水槽", "synagogue": "シナゴーグ", "necropolis": "ネクロポリス", "building": "歴史的建造物", "house": "歴史的な家屋", "memorial": "記念施設"},
  privLink:'プライバシー',
  nfTitle:"今日の至宝",nfToggle:"毎朝ひとつ史跡をおすすめ（通知）",nfOn:"設定しました：毎朝10:00に至宝をおすすめします。",nfOff:"毎日の通知をオフにしました。",nfDenied:"通知が許可されていません。スマートフォンの設定でオンにできます。",nfBody:n=>`${n}: タップして物語を読もう。`,
- tabTr:"トルコ",tabWorld:"世界",allWorld:"全世界",ct_eu:"ヨーロッパ",ct_as:"アジア",ct_af:"アフリカ",ct_na:"北アメリカ",ct_sa:"南アメリカ",ct_oc:"オセアニア",worldFilter:"国や場所を検索…（例：イタリア、ルーヴル）",allCountries:n=>`すべての国を表示（あと${n}か国）`,wTitle:"世界の驚異",wSub:"各国で最も有名な史跡と博物館。タップして物語を読もう。",statCountry:"か国"
+ tabTr:"トルコ",tabWorld:"世界",allWorld:"全世界",ct_eu:"ヨーロッパ",ct_as:"アジア",ct_af:"アフリカ",ct_na:"北アメリカ",ct_sa:"南アメリカ",ct_oc:"オセアニア",worldFilter:"国や場所を検索…（例：イタリア、ルーヴル）",allCountries:n=>`すべての国を表示（あと${n}か国）`,wTitle:"世界の驚異",wSub:"各国で最も有名な史跡と博物館。タップして物語を読もう。",statCountry:"か国",
+ videos:"動画",video:"動画",ytWatch:"YouTubeで見る"
 };

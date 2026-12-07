@@ -355,6 +355,58 @@ async function gallery(w){
       .map(x=>{const u=x.srcset[0].src;return u.startsWith('//')?'https:'+u:u}).slice(0,8)}catch{return[]}
 }
 
+/* ---------- videolar: Wikimedia Commons (özgür lisanslı) ----------
+   Yerin Commons kategorisi (Vikidata P373) ve alt kategorilerinde video aranır; başlığında yerin adı
+   geçmeyenler atılır (ör. Kolezyum kategorisindeki geçit töreni videoları). Kategori yoksa başlıkta ada göre aranır. */
+const VIDC=new Map();
+const vnorm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/ı/g,'i').replace(/[^\p{L}\p{N}]/gu,'');
+const plainTxt=h=>{const d=document.createElement('div');d.innerHTML=String(h||'');return d.textContent.replace(/\s+/g,' ').trim()};
+async function videosFor(i,w){
+  const q=i.wd||i.qid||w?.wikibase_item||'',key=q||('n:'+nameOf(i));
+  if(VIDC.has(key))return VIDC.get(key);
+  const LK='gz-vid-'+key;try{const c=JSON.parse(store.get(LK,'null'));if(c&&Date.now()-c.ts<7*864e5){const p=Promise.resolve(c.v);VIDC.set(key,p);return p}}catch{}
+  let hata=false;
+  const pr=(async()=>{
+    const names=new Set([...(Array.isArray(i.name)?i.name:[i.name]),i.wen,i.wtr,w?.title,w?.titles?.normalized].filter(Boolean).map(vnorm).filter(n=>n.length>=4));
+    let cat=null;
+    if(q){try{const d=await getJSON(`https://www.wikidata.org/w/api.php?action=wbgetclaims&entity=${encodeURIComponent(q)}&property=P373&format=json&origin=*`);
+      cat=d.claims?.P373?.[0]?.mainsnak?.datavalue?.value||null}catch{hata=true}}
+    if(cat&&vnorm(cat).length>=4)names.add(vnorm(cat));
+    if(!names.size)return[];
+    const search=async sq=>{const u=new URLSearchParams({action:'query',format:'json',origin:'*',generator:'search',gsrnamespace:'6',gsrlimit:'24',gsrsearch:sq,
+      prop:'videoinfo|coordinates',coprimary:'all',colimit:'max',viprop:'url|size|mediatype|derivatives|extmetadata',viurlwidth:'640',viextmetadatafilter:'Artist|LicenseShortName|LicenseUrl|ObjectName|NonFree'});
+      try{const d=await getJSON('https://commons.wikimedia.org/w/api.php?'+u);return Object.values(d.query?.pages||{})}catch(e){hata=true;throw e}};
+    const ok=p=>{const v=p.videoinfo?.[0];if(!v||v.mediatype!=='VIDEO'||!v.thumburl)return false;
+      const m=v.extmetadata||{};if(String(m.NonFree?.value||'').toLowerCase()==='true'||!m.LicenseShortName?.value)return false;
+      const dur=+v.duration||0;if(dur<4||dur>900)return false;const tt=vnorm(p.title);
+      if(/\b(interview|about|speech|lecture|conference|press|röportaj|konferans|konuşma|vortrag|entretien)\b/i.test(p.title))return false;
+      return[...names].some(n=>tt.includes(n))};
+    // yedek (başlık) aramasında aynı adlı başka yerleri ele: çekim yeri 5 km'den yakın ya da başlıkta şehir/ülke adı
+    const g=i.guide&&findG(i.guide),ctx=new Set([...(g?(isW(g)?[g.n[0],g.n[1],regionName(g.iso)]:[g.il,...(g.n||[]),'turkey','türkiye','turkiye']):[]),...String(S.place||'').split(/[,·]/)].filter(Boolean).map(vnorm).filter(n=>n.length>=4));
+    const near=p=>(p.coordinates||[]).some(c=>dist(i.lat,i.lon,c.lat,c.lon)<5000)||[...ctx].some(n=>vnorm(p.title).includes(n));
+    let res=[];
+    if(cat){try{res=(await search(`filetype:video deepcat:"${cat.replace(/"/g,'')}"`)).filter(ok)}catch{}
+      if(!res.length){try{res=(await search(`filetype:video incategory:"${cat.replace(/"/g,'')}"`)).filter(ok)}catch{}}}
+    if(!res.length){const n=i.wen||w?.title||(Array.isArray(i.name)?i.name[1]:i.name);
+      if(n&&vnorm(n).length>=5){try{res=(await search(`filetype:video intitle:"${String(n).replace(/"/g,'')}"`)).filter(p=>ok(p)&&near(p))}catch{}}}
+    return res.sort((a,b)=>(b.videoinfo[0].height>=720)-(a.videoinfo[0].height>=720)||(a.videoinfo[0].duration-b.videoinfo[0].duration)).slice(0,4).map(p=>{
+      const v=p.videoinfo[0],m=v.extmetadata||{},der=v.derivatives||[];
+      const pick=(re,max)=>der.filter(x=>re.test(x.type||'')&&(x.height||0)<=max).sort((a,b)=>(b.height||0)-(a.height||0))[0];
+      const srcs=[pick(/webm/,720),pick(/mp4|quicktime/,720)].filter(Boolean).map(x=>({src:x.src,type:x.type}));
+      if(!srcs.length)srcs.push({src:v.url,type:''});
+      return{title:plainTxt(m.ObjectName?.value)||p.title.replace(/^File:/,'').replace(/\.[a-z0-9]+$/i,''),poster:v.thumburl,page:v.descriptionurl,
+        author:plainTxt(m.Artist?.value).slice(0,70),lic:plainTxt(m.LicenseShortName?.value),licUrl:m.LicenseUrl?.value||'',dur:Math.round(+v.duration||0),srcs}})
+  })().then(v=>{if(!hata)store.set(LK,JSON.stringify({ts:Date.now(),v}));return v}).catch(()=>[]);
+  VIDC.set(key,pr);return pr;
+}
+const mmss=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+function videosHTML(vs){
+  const safe=u=>/^https:\/\//.test(u||'')?u:'';
+  return `<h4>${esc(t('videos'))}</h4><div class="vids">${vs.map(v=>`<figure class="vid"><video controls preload="none" playsinline poster="${esc(safe(v.poster))}">${v.srcs.filter(x=>safe(x.src)).map(x=>`<source src="${esc(x.src)}"${x.type?` type='${esc(x.type)}'`:''}>`).join('')}</video>
+    <figcaption><b>${esc(v.title)}</b> · ${mmss(v.dur)}<br>${esc(t('video'))}: ${safe(v.page)?`<a href="${esc(v.page)}" target="_blank" rel="noopener">${esc(v.author||'Wikimedia Commons')}</a>`:esc(v.author||'Wikimedia Commons')} · ${safe(v.licUrl)?`<a href="${esc(v.licUrl)}" target="_blank" rel="noopener license">${esc(v.lic)}</a>`:esc(v.lic)}</figcaption></figure>`).join('')}</div>`;
+}
+const ytURL=i=>{const g=i.guide&&findG(i.guide),ctx=g?(isW(g)?gName(g):(g.il||L2(g.n))):'';return`https://www.youtube.com/results?search_query=${encodeURIComponent([nameOf(i),ctx].filter(Boolean).join(' '))}`};
+
 /* ---------- sesli rehber ---------- */
 const TTS='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
 let ttsId=null;
@@ -417,21 +469,25 @@ async function openItem(id){
   <dl class="notes">${notesFrom(i).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
   <div class="actions">${i._say?ttsBtn(i):''}${favBtn(i)}${i.cat!=='event'?visBtn(i):''}<a href="https://www.google.com/maps/dir/?api=1&destination=${i.lat},${i.lon}" target="_blank" rel="noopener">${esc(t('route'))}</a>
   <button class="sec" data-share="${esc(i.id)}">${esc(t('share'))}</button>
+  ${i.cat!=='event'?`<a class="sec yt" href="${esc(ytURL(i))}" target="_blank" rel="noopener">${esc(t('ytWatch'))}</a>`:''}
   ${wurl?`<a class="sec" href="${esc(wurl)}" target="_blank" rel="noopener">${esc(t('readWiki'))}</a>`:''}
   ${web&&/^https?:/.test(web)?`<a class="sec" href="${esc(web)}" target="_blank" rel="noopener">${esc(i.cat==='event'?t('ticket'):t('site'))}</a>`:''}
   <button class="sec" data-close>${esc(t('close'))}</button></div>
-  <div id="galBox"></div>
+  <div id="galBox"></div><div id="vidBox"></div>
   ${near.length?`<h4>${esc(t('nearby'))}</h4><div class="near">${near.map(o=>`<button data-open="${esc(o.x.id)}">${esc(nameOf(o.x))} · ${fmtD(o.d)}</button>`).join('')}</div>`:''}
   ${i.cat!=='event'&&window.Comments?Comments.html(Comments.placeTerm(i),LANG):''}</div>`;
+  if(i.cat!=='event')videosFor(i,w).then(vs=>{if(vs.length&&$('#sheet').dataset.cur==='item:'+i.id&&$('#vidBox'))$('#vidBox').innerHTML=videosHTML(vs)});
   const pics=(await gallery(w)).filter(u=>!img||u.split('/').pop().replace(/^\d+px-/,'')!==img.split('/').pop().replace(/^\d+px-/,''));
   if($('#sheet').dataset.cur!=='item:'+i.id||pics.length<2)return;
   $('#galBox').innerHTML=`<h4>${esc(t('photos'))}</h4><div class="gal" style="padding:0">${pics.map(u=>`<img loading="lazy" alt="" src="${esc(u)}" onerror="this.remove()">`).join('')}</div>`;
 }
+/* aynı anda tek video: biri başlayınca diğerleri ve sesli okuma durur */
+document.addEventListener('play',e=>{if(e.target.tagName!=='VIDEO')return;stopSpeak();document.querySelectorAll('#sheet video').forEach(v=>v!==e.target&&v.pause())},true);
 let sheetReturn=null;
 function openSheet(cur){const sh=$('#sheet');if(!sh.classList.contains('open'))sheetReturn=document.activeElement;
   sh.dataset.cur=cur||'';sh.setAttribute('aria-label',sh.querySelector('h2')?.textContent.trim()||t('details'));
   sh.classList.add('open');$('#bg').classList.add('open');sh.focus({preventScroll:true})}
-function closeSheet(){stopSpeak();const sh=$('#sheet'),was=sh.classList.contains('open');sh.classList.remove('open');$('#bg').classList.remove('open');sh.dataset.cur='';
+function closeSheet(){stopSpeak();document.querySelectorAll('#sheet video').forEach(v=>v.pause());const sh=$('#sheet'),was=sh.classList.contains('open');sh.classList.remove('open');$('#bg').classList.remove('open');sh.dataset.cur='';
   if(was&&sheetReturn?.isConnected)sheetReturn.focus({preventScroll:true});sheetReturn=null}
 function refreshViews(){renderFavs();renderGuides();if(S.started)render()}
 function toggleFav(id){
@@ -456,7 +512,7 @@ async function share(i){
 
 /* ---------- rehberler ---------- */
 const GPC=new Map();
-const GP=g=>{if(GPC.has(g.id))return GPC.get(g.id);const a=g.p.map((p,k)=>{const it={id:p[11]?`g-${g.id}-${p[11]}`:`g-${g.id}-${k}`,guide:g.id,name:[p[0],p[1]],cat:p[2],lat:p[3],lon:p[4],note:[p[5],p[6]],wtr:p[7]||'',wen:p[8]||'',auto:k>=(g.nCur??g.p.length),kindKey:p[2]==='museum'?'museumK':'histPlace'};REG.set(it.id,it);return it});GPC.set(g.id,a);return a};
+const GP=g=>{if(GPC.has(g.id))return GPC.get(g.id);const a=g.p.map((p,k)=>{const it={id:p[11]?`g-${g.id}-${p[11]}`:`g-${g.id}-${k}`,guide:g.id,name:[p[0],p[1]],cat:p[2],lat:p[3],lon:p[4],note:[p[5],p[6]],wtr:p[7]||'',wen:p[8]||'',qid:p[11]||'',auto:k>=(g.nCur??g.p.length),kindKey:p[2]==='museum'?'museumK':'histPlace'};REG.set(it.id,it);return it});GPC.set(g.id,a);return a};
 /* ---------- dünya rehberleri (world.js, ihtiyaç olunca yüklenir) ---------- */
 let WLOAD=null;
 const WORLD=()=>window.WORLD||[];
