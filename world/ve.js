@@ -1,0 +1,19 @@
+/* Venezuela · 16 yer · Vikidata (CC0) · 2026-12-07 */
+window.WP=window.WP||{};WP["w-ve"]=[
+["Ciudad Universitaria de Caracas","University City of Caracas","hist",10.49083,-66.89056,"","main campus of the Central University of Venezuela in Caracas","Ciudad Universitaria de Caracas","University City of Caracas","HansArp-CloudShepher-Manaure1953.JPG",31,"Q1061531"],
+["Coro ve Limanı","Coro and its Port","hist",11.4,-69.6833,"","World Heritage site in Venezuela","Coro ve Limanı","Coro and its Port","Collectie Nationaal Museum van Wereldculturen TM-1869-1a Ingang van het Schottegat te Curacao ten tijde van het Engelse tussenbestuur Curacao John & Josiah Boydell & co. (Uitgever).jpg",10,"Q65621655"],
+["Şeyh İbrahim el-İbrahim Camii","Mosque of Sheikh Ibrahim Al-Ibrahim","hist",10.50167,-66.89528,"","mosque of Venezuela","Şeyh İbrahim el-İbrahim Camii","Mosque of Sheikh Ibrahim Al-Ibrahim","Mezquita Ibrahim Al-Lbrahim en Caracas frente a la Iglesia San Charbel.jpg",17,"Q1815635"],
+["Caracas Güzel Sanatlar Müzesi","Caracas Museum of Fine Arts","museum",10.50064,-66.89697,"","art museum in Venezuela","","Museo de Bellas Artes (Caracas)","Museo de Arte contemporáneo de Caracas, Venezuela.jpg",14,"Q2630111"],
+["Caracas Cathedral","Caracas Cathedral","hist",10.5062,-66.914,"","national historical monument of Venezuela in Caracas","","Caracas Cathedral","Catedral de Caracas 2013 001.JPG",14,"Q1736173"],
+["Ulusal Panteon, Venezuela","National Pantheon","hist",10.5129,-66.9126,"","mausoleum of Venezuelan national heroes","Ulusal Panteon, Venezuela","National Pantheon of Venezuela","Panteon Nacional de Caracas.jpg",13,"Q994694"],
+["Galería de Arte Nacional","National Art Gallery","museum",10.50056,-66.9025,"Venezuela'da sanat galerisi","art museum in Caracas, Venezuela","Galería de Arte Nacional","National Art Gallery (Caracas)","Galería de Arte Nacional de Venezuela.jpg",12,"Q212281"],
+["Contemporary Art Museum of Caracas","Contemporary Art Museum of Caracas","museum",10.49853,-66.89962,"","art museum in Caracas, Venezuela","","Caracas Museum of Contemporary Art","Museo arte Caracas.JPG",12,"Q2184071"],
+["Palacio Federal Legislativo","Palacio Federal Legislativo","hist",10.50554,-66.91583,"","Seat of the legislative power in Venezuela","","Palacio Federal Legislativo","LegislativoCentro.jpg",11,"Q6396914"],
+["Museo Bolivariano","Museo Bolivariano","museum",10.50473,-66.91319,"","national historical monument of Venezuela in Caracas","","Bolivarian Museum","Museo Simón Bolívar.jpg",9,"Q6033185"],
+["Cathedral Basilica of Our Lady of Coromoto","Cathedral Basilica of Our Lady of Coromoto","hist",9.04532,-69.75045,"","church in Guanare, Venezuela","","Cathedral Basilica of Our Lady of Coromoto","Catedral de Guanare.jpg",9,"Q5758508"],
+["Jesús Soto Museum of Modern Art","Jesús Soto Museum of Modern Art","museum",8.1325,-63.53694,"","museum of modern art in Ciudad Bolívar, Venezuela","","Jesús Soto Museum of Modern Art","Jesús Soto Museum of Modern Art facade.jpg",8,"Q6188666"],
+["Cathedral Basilica of the Immaculate Conception","Cathedral Basilica of the Immaculate Conception","hist",8.59708,-71.14383,"","church in Mérida, Venezuela","","Cathedral Basilica of Mérida, Venezuela","Catedral Metropolitana de Mérida.jpg",8,"Q5758503"],
+["All Saints Cathedral","All Saints Cathedral","hist",8.93417,-67.4275,"","church in Calabozo, Venezuela","","All Saints Cathedral, Calabozo","Catedral calabozo venezuela8.jpg",8,"Q5758385"],
+["Barquisimeto Cathedral","Barquisimeto Cathedral","hist",10.0736,-69.3215,"","Roman Catholic cathedral in Barquisimeto, Venezuela","","Cathedral of Our Lady of Mount Carmel, Barquisimeto","Catedral de Barquisimeto.jpg",8,"Q19873056"],
+["Taima-Taima","Taima-Taima","hist",11.49922,-69.52221,"","archaeological site in Venezuela","","Taima-Taima","Petroglifo en taimataima.jpg",8,"Q3514036"]
+];

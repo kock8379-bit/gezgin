@@ -1,0 +1,27 @@
+/* Nigeria · 24 yer · Vikidata (CC0) · 2026-12-07 */
+window.WP=window.WP||{};WP["w-ng"]=[
+["Sukur","Sukur","hist",10.74056,13.57167,"","national monument of Nigeria in Madagali","Sukur","Sukur","Sukur Cultural Landscape (3).jpg",35,"Q1123956"],
+["Osun-Osogbo","Osun-Osogbo","hist",7.75556,4.55222,"Nijerya'da orman","sacred forest along the Osun River in Osogbo, Nigeria","Osun-Osogbo","Osun-Osogbo","Osun Osogbo forest, river and sacred groove 12.jpg",34,"Q621498"],
+["Abuja National Mosque","Abuja National Mosque","hist",9.06083,7.4925,"","mosque in Nigeria","","Abuja National Mosque","AbujaNationalMosque.jpg",31,"Q1430127"],
+["Nigerian National Museum, Lagos","Nigerian National Museum, Lagos","museum",6.44283,3.40286,"","national museum in Nigeria","","Nigerian National Museum","Garden in front of museum (6349971557).jpg",15,"Q1311732"],
+["Great Mosque of Kano","Great Mosque of Kano","hist",11.99486,8.51764,"","mosque in NIgeria","","Great Mosque of Kano","Kano Mosque in 1960.jpg",15,"Q683614"],
+["Benin Moat","Benin Moat","hist",6.32861,5.61889,"","historic moat in Nigeria","","Benin Moat","Benin wallsss.jpg",12,"Q122224092"],
+["Cathedral of the Holy Cross, Lagos","Cathedral of the Holy Cross, Lagos","hist",6.44993,3.39657,"Nijerya'da kilise","cathedral in Lagos, Nigeria","","Holy Cross Cathedral, Lagos","Holy Cross Cathedral Lagos.jpg",11,"Q22340604"],
+["Sungbo's Eredo","Sungbo's Eredo","hist",6.6481,3.99366,"","system of defensive walls and ditches located southwest of the Yoruba town of Ijebu Ode","","Sungbo's Eredo","Sungbo-eredo-photo.jpg",11,"Q2092142"],
+["Esiẹ Museum","Esiẹ Museum","museum",8.19633,4.88821,"","museum in Nigeria, at Kwara state","","Esiẹ Museum","Array of Esie stones.jpg",10,"Q5397968"],
+["Badagry Heritage Museum","Badagry Heritage Museum","museum",6.4183,2.8901,"","Museum in Nigeria","","Badagry Heritage Museum","Badagry-heritage-museum-culture-trip.jpg",9,"Q111008534"],
+["Nike Art Gallery","Nike Art Gallery","museum",6.43152,3.48189,"Nijerya'da müze","Nigerian art gallery","","Nike Art Gallery","Outside Nike Art Gallery (4202980259).jpg",9,"Q25044062"],
+["Shitta-Bey Mosque","Shitta-Bey Mosque","hist",6.45764,3.38635,"","building in Africa","","Shitta-Bey Mosque","Shitta-Bey Mosque.jpg",9,"Q48791511"],
+["Lagos Central Mosque","Lagos Central Mosque","hist",6.4574,3.3882,"","mosque in Lagos, Nigeria","","Lagos Central Mosque","Lagos Central Mosque.jpg",9,"Q60775381"],
+["Taruga","Taruga","hist",8.87507,7.44893,"Nijerya'da yerleşim alanı","archaeological site in Nigeria","","Taruga","",9,"Q501308"],
+["Sultan Bello Mosque","Sultan Bello Mosque","hist",10.5508,7.4458,"","mosque in Kaduna State, Nigeria","","Sultan Bello Mosque","Sultan bello mosque 03.jpg",8,"Q65087759"],
+["National Museum of Unity, Ibadan","National Museum of Unity, Ibadan","museum",7.38494,3.86878,"","Museum in Ibadan, Nigeria","","National Museum of Unity, Ibadan","Nat Museum, Ibadan (4).jpg",7,"Q55113752"],
+["National Gallery of Modern Art","National Gallery of Modern Art","museum",6.47646,3.36934,"Nijerya'da müze","national gallery in Nigeria","","National Gallery of Modern Art, Lagos","National arts theatre (19799909141).jpg",7,"Q2157384"],
+["Archaeology of Igbo-Ukwu","Archaeology of Igbo-Ukwu","hist",6.01221,7.01786,"","archaeological site in Anambra State, Nigeria","","Archaeology of Igbo-Ukwu","9th century bronze ceremonial pot, Igbo-Ukwu, Nigeria.JPG",7,"Q4785495"],
+["Gidan Makama Museum, Kano","Gidan Makama Museum, Kano","museum",11.9888,8.52106,"","This one of the old structures depicting traditional Hausa architecture in the city of Kano. It is a Historical and Ethnographical type of Museum.","","Gidan Makama Museum Kano","Another side of Gidan Makama Museum Kano.jpg",6,"Q5559489"],
+["National Museum Kaduna","National Museum Kaduna","museum",10.5607,7.43967,"","The Kaduna Museum contains a substantial collection of archaeological, ethnolographic and crafts exhibits","","Kaduna Museum","Nat Museum, Kaduna.jpg",6,"Q6345759"],
+["Kanta Museum","Kanta Museum","museum",12.7495,4.5367,"Nijerya'da müze","museum in Nigeria","","Kanta Museum","",6,"Q6365296"],
+["Owo Museum","Owo Museum","museum",7.19667,5.58556,"Nijerya'da yapı","museum in Nigeria","","Owo Museum","Nigerian National Museum, Owo.jpg",6,"Q16734000"],
+["Yemisi Shyllon Museum of Art","Yemisi Shyllon Museum of Art","museum",6.4882,3.85496,"Nijerya'da müze","art museum in Lekki, Nigeria","","Yemisi Shyllon Museum of Art","Yemisi Shyllon Museum of Art (YSMA) .jpg",6,"Q109255796"],
+["Surame Cultural Landscape","Surame Cultural Landscape","hist",13.0875,4.89861,"Nijerya'da köy","Archaeological Tourist site","","Surame","Surame Cultural Landscape (2).jpg",6,"Q201345"]
+];

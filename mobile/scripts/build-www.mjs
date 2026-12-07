@@ -10,6 +10,7 @@ const FILES=['index.html','app.js','data.js','extra.js','i18n.js','hours.js','co
 fs.rmSync(OUT,{recursive:true,force:true});fs.mkdirSync(OUT,{recursive:true});
 for(const f of FILES)fs.copyFileSync(path.join(SITE,f),path.join(OUT,f));
 fs.cpSync(path.join(SITE,'i18n'),path.join(OUT,'i18n'),{recursive:true});
+if(fs.existsSync(path.join(SITE,'world')))fs.cpSync(path.join(SITE,'world'),path.join(OUT,'world'),{recursive:true});
 fs.copyFileSync(path.join(HERE,'../native.js'),path.join(OUT,'native.js'));
 let html=fs.readFileSync(path.join(OUT,'index.html'),'utf8');
 const m=html.match(/<script defer src="app\.js\?v=(\d+)"><\/script>/);

@@ -456,7 +456,7 @@ async function share(i){
 
 /* ---------- rehberler ---------- */
 const GPC=new Map();
-const GP=g=>{if(GPC.has(g.id))return GPC.get(g.id);const a=g.p.map((p,k)=>{const it={id:`g-${g.id}-${k}`,guide:g.id,name:[p[0],p[1]],cat:p[2],lat:p[3],lon:p[4],note:[p[5],p[6]],wtr:p[7]||'',wen:p[8]||'',auto:k>=(g.nCur??g.p.length),kindKey:p[2]==='museum'?'museumK':'histPlace'};REG.set(it.id,it);return it});GPC.set(g.id,a);return a};
+const GP=g=>{if(GPC.has(g.id))return GPC.get(g.id);const a=g.p.map((p,k)=>{const it={id:p[11]?`g-${g.id}-${p[11]}`:`g-${g.id}-${k}`,guide:g.id,name:[p[0],p[1]],cat:p[2],lat:p[3],lon:p[4],note:[p[5],p[6]],wtr:p[7]||'',wen:p[8]||'',auto:k>=(g.nCur??g.p.length),kindKey:p[2]==='museum'?'museumK':'histPlace'};REG.set(it.id,it);return it});GPC.set(g.id,a);return a};
 /* ---------- dünya rehberleri (world.js, ihtiyaç olunca yüklenir) ---------- */
 let WLOAD=null;
 const WORLD=()=>window.WORLD||[];
@@ -469,6 +469,18 @@ function loadWorld(){
   return WLOAD}
 const findG=id=>GUIDES.find(g=>g.id===id)||WORLD().find(g=>g.id===id);
 const isW=g=>!!g?.iso;
+/* ülkenin tüm yerleri world/<iso>.js içinde; ülke açılınca bir kez yüklenir */
+const CLOAD=new Map();
+function loadCountry(g){
+  if(!isW(g)||g.full)return Promise.resolve(g);
+  if(window.WP?.[g.id]){g.p=WP[g.id];g.full=true;GPC.delete(g.id);return Promise.resolve(g)}
+  if(!CLOAD.has(g.id))CLOAD.set(g.id,new Promise((ok,no)=>{const sc=document.createElement('script');
+    sc.src=`world/${g.iso.toLowerCase()}.js?v=${(document.querySelector('script[src^="app.js"]')?.src.split('v=')[1])||'1'}`;
+    sc.onload=()=>{if(window.WP?.[g.id]){g.p=WP[g.id];g.full=true;GPC.delete(g.id);ok(g)}else no()};
+    sc.onerror=()=>{CLOAD.delete(g.id);no()};document.head.appendChild(sc)}));
+  return CLOAD.get(g.id)}
+const gCount=g=>g.cnt??g.p.length;
+const gVisited=g=>{if(!isW(g))return GP(g).filter(i=>VIS.has(i.id)).length;const pre=`g-${g.id}-`;let n=0;for(const v of VIS)if(v.startsWith(pre))n++;return n};
 let RDN=null,RDNL='';
 const regionName=iso=>{try{if(RDNL!==LANG){RDN=new Intl.DisplayNames([LOC(),'en'],{type:'region'});RDNL=LANG}return RDN.of(iso)}catch{return null}};
 const gName=g=>isW(g)?(regionName(g.iso)||L2(g.n)):L2(g.n);
@@ -493,7 +505,7 @@ function renderWorldShow(){
   box.innerHTML=picks.map(({g,i})=>{if(PHOTOS[i.wen]&&!i.thumb)i.thumb=PHOTOS[i.wen].src;
     return `<button class="vcard" data-id="${esc(i.id)}">${photoImg(i.wen,nameOf(i))}<span class="vc-shade"></span>${PHOTOS[i.wen]?`<span class="vc-cred">${esc(credTxt(i.wen))}</span>`:''}
     <span class="vc-txt"><b>${esc(nameOf(i))}</b><small>${flag(g.iso)} ${esc(gName(g))}</small><em>${esc(L2(i.note))}</em></span></button>`}).join('');
-  const fmt=n=>n.toLocaleString(LOC()),all=W.flatMap(g=>g.p),mus=all.filter(p=>p[2]==='museum').length;
+  const fmt=n=>n.toLocaleString(LOC()),all={length:W.reduce((s,g)=>s+gCount(g),0)},mus=W.reduce((s,g)=>s+(g.mus??g.p.filter(p=>p[2]==='museum').length),0);
   $('#wstats').innerHTML=[[W.length,'statCountry'],[all.length,'statPlace'],[mus,'statMuseum']].map(([n,k])=>`<div class="stat"><b>${fmt(n)}</b><span>${esc(t(k))}</span></div>`).join('');
 }
 const ART=['M10 90h80M20 90V60h60v30M30 60a20 20 0 0 1 40 0M15 90V35M85 90V35','M15 90c4-30 8-45 14-48c6 3 10 18 14 48M55 90c4-35 9-52 16-55c7 3 12 20 16 55','M10 90h80M18 90V45h64v45M14 45h72L50 22zM28 50v35M42 50v35M58 50v35M72 50v35'];
@@ -523,12 +535,12 @@ function renderWorldGuides(f){
   $('#gmore').innerHTML=!f&&total>12?`<button class="btn sec" id="gmoreBtn" type="button">${esc(showAllG?t('fewerGuides'):t('allCountries',total-12))}</button>`:'';
   wPhotos(shown.map(o=>o.g));
   $('#guides').innerHTML=shown.length?shown.map(({g,k})=>{
-    const items=GP(g),v=items.filter(i=>VIS.has(i.id)).length,ph=PHOTOS[wPhotoT(g)];
+    const total=gCount(g),v=gVisited(g),ph=PHOTOS[wPhotoT(g)];
     const cov=ph?`<img class="gimg" src="${esc(ph.src)}" alt="" loading="lazy" decoding="async" onerror="this.closest('.gcard')?.classList.remove('hasimg');this.nextElementSibling?.remove();this.remove()"><span class="gcred">${esc(t('photo'))}: ${esc(ph.author||'Wikimedia Commons')} · ${esc(ph.lic)}</span>`:'';
     return `<button class="gcard${cov?' hasimg':''}" data-guide="${g.id}" style="background:${g.col}">${cov}
    <svg class="bgs" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><path d="${ART[k%3]}"/></svg>
-   <span class="cnt">${esc(v?t('progress',v,items.length):t('places',items.length))}</span><h3><span class="flag" aria-hidden="true">${flag(g.iso)}</span> ${esc(gName(g))}</h3><p>${esc(gSub(g))}</p>
-   ${v?`<span class="prog"><i style="width:${Math.round(v/items.length*100)}%"></i></span>`:''}</button>`}).join(''):`<p class="note">${esc(t('emptyD'))}</p>`;
+   <span class="cnt">${esc(v?t('progress',v,total):t('places',total))}</span><h3><span class="flag" aria-hidden="true">${flag(g.iso)}</span> ${esc(gName(g))}</h3><p>${esc(gSub(g))}</p>
+   ${v?`<span class="prog"><i style="width:${Math.round(v/total*100)}%"></i></span>`:''}</button>`}).join(''):`<p class="note">${esc(t('emptyD'))}</p>`;
 }
 let GF='all';
 const gList=items=>items.filter(i=>GF==='all'||i.cat===GF);
@@ -538,7 +550,12 @@ function wHero(g){const k=g.p.findIndex(p=>p[8]);if(k<0)return'';const ph=PHOTOS
   return `<figure class="ghero"><img src="${esc(ph.src)}" alt="${esc(alt)}" decoding="async" onerror="this.parentNode.remove()"><figcaption>${esc(alt)} · ${window.Covers.credit(ph,LANG)} · Wikimedia Commons</figcaption></figure>`}
 function openGuide(id,keep){
   if(!keep)GF='all';
-  const g=findG(id);if(!g){if(/^w-/.test(id))loadWorld().then(()=>findG(id)&&openGuide(id,keep)).catch(()=>{});return}const items=GP(g),v=items.filter(i=>VIS.has(i.id)).length;
+  const g=findG(id);if(!g){if(/^w-/.test(id))loadWorld().then(()=>findG(id)&&openGuide(id,keep)).catch(()=>{});return}
+  if(isW(g)&&!g.full){
+    $('#sheetBody').innerHTML=`${wHero(g)}<div class="sb"><span class="tag" style="background:${g.col}">${esc(gSub(g))}</span><h2><span class="flag" aria-hidden="true">${flag(g.iso)}</span> ${esc(gName(g))}</h2><p class="note">${esc(t('searching'))}</p></div>`;
+    if(!keep){openSheet('guide:'+id);$('#sheet').scrollTop=0}
+    loadCountry(g).then(()=>{if($('#sheet').dataset.cur==='guide:'+id)openGuide(id,true)}).catch(()=>{if($('#sheet').dataset.cur==='guide:'+id)$('#sheetBody .note').textContent=t('offline')});
+    return}const items=GP(g),v=items.filter(i=>VIS.has(i.id)).length;
   $('#sheetBody').innerHTML=`${isW(g)?wHero(g):window.Covers?.heroHTML(g.id,LANG)||''}<div class="sb"><span class="tag" style="background:${g.col}">${esc(gSub(g))}</span><h2>${isW(g)?`<span class="flag" aria-hidden="true">${flag(g.iso)}</span> `:''}${esc(gName(g))}</h2>
    <div class="meta">${esc(t('progress',v,items.length))}</div>
    <div class="actions" style="margin:8px 0 4px"><button data-goguide="${g.id}">${esc(t('showMap'))}</button><button class="sec" data-close>${esc(t('close'))}</button></div>
@@ -548,7 +565,7 @@ function openGuide(id,keep){
 }
 /* rehberdeki müzelerin ziyaret saatlerini OSM'den bir kez çek, 7 gün sakla */
 async function guideHours(g){
-  const items=GP(g).filter(i=>i.cat==='museum'),key='gz-oh-'+g.id;if(!items.length)return false;
+  const items=GP(g).filter(i=>i.cat==='museum').slice(0,40),key='gz-oh-'+g.id;if(!items.length)return false;
   const put=h=>{let ch=false;items.forEach(i=>{const v=h[i.id.split('-').pop()];if(v&&i.tags?.opening_hours!==v){i.tags={...i.tags,opening_hours:v};ch=true}});return ch};
   try{const c=JSON.parse(store.get(key,'null'));if(c&&Date.now()-c.ts<7*864e5)return put(c.h)}catch{}
   try{
@@ -591,7 +608,8 @@ const r5=v=>Math.round(+v*1e5)/1e5;
 /* Rehber yerleri yalnızca kimliğiyle (g-istanbul-3), diğerleri kısa bir diziyle kodlanır. */
 const packItem=f=>/^g-/.test(f.id)&&f.guide?f.id:[f.id,f.cat,f.name,r5(f.lat),r5(f.lon),f.kindKey||0,f.kindKey?0:f.kind||0,f.wiki||0,f.wd||0,f.date||0,f.venue||0,f.url||0];
 function unpackItem(x){
-  if(typeof x==='string'){const m=x.match(/^g-(.+)-(\d+)$/),g=m&&findG(m[1]);return g?GP(g)[+m[2]]||null:null}
+  if(typeof x==='string'){const w=x.match(/^g-(w-[a-z]{2})-(Q\d+)$/);if(w){const g=findG(w[1]);return g?GP(g).find(i=>i.id===x)||null:null}
+    const m=x.match(/^g-(.+)-(\d+)$/),g=m&&findG(m[1]);return g?GP(g)[+m[2]]||null:null}
   if(!Array.isArray(x))return null;
   const [id,cat,name,lat,lon,kindKey,kind,wiki,wd,date,venue,url]=x;
   if(typeof id!=='string'||!CAT[cat]||!isFinite(lat)||!isFinite(lon)||!(typeof name==='string'||Array.isArray(name)))return null;
@@ -609,7 +627,10 @@ async function readListParam(v){
   let u8=b64d(v.slice(1));
   if(v[0]==='z')u8=await zpipe(u8,new DecompressionStream('deflate-raw'));
   const arr=JSON.parse(new TextDecoder().decode(u8));
-  return Array.isArray(arr)?arr.slice(0,100).map(unpackItem).filter(Boolean):[];
+  if(!Array.isArray(arr))return[];
+  const ws=[...new Set(arr.filter(x=>typeof x==='string').map(x=>x.match(/^g-(w-[a-z]{2})-/)?.[1]).filter(Boolean))];
+  if(ws.length){try{await loadWorld();await Promise.all(ws.map(id=>findG(id)&&loadCountry(findG(id)).catch(()=>{})))}catch{}}
+  return arr.slice(0,100).map(unpackItem).filter(Boolean);
 }
 async function shareList(){
   if(!FAVS.length)return;

@@ -1,0 +1,26 @@
+/* Sudan · 23 yer · Vikidata (CC0) · 2026-12-07 */
+window.WP=window.WP||{};WP["w-sd"]=[
+["Meroe","Meroë","hist",16.93514,33.75075,"","ancient city from Nubia along the eastern bank of the Nile River in Northern Sudan","Meroe","Meroë","Sudan Meroe Pyramids 2001.JPG",66,"Q5780"],
+["Alodia","Alodia","hist",17.65,33.98333,"","medieval Nubian kingdom","","Alodia","",36,"Q449639"],
+["Buhen","Buhen","hist",21.91667,31.28333,"","fortress","","Buhen","Buhen3.jpg",27,"Q1002656"],
+["Old Dongola","Old Dongola","hist",18.22306,30.74389,"","human settlement","","Old Dongola","Church of the Granite Columns 2007-10-03 02.jpg",23,"Q433112"],
+["Kerma kingdom","Kerma kingdom","hist",19.6008,30.40973,"","Ancient Sudanese kingdom","","Kerma culture","Kerma city.JPG",22,"Q1739282"],
+["Naqa","Naqa","hist",16.26944,33.275,"","Ruined ancient city in Sudan, a UNESCO World Heritage Site","","Naqa","Sudan tempels of naqa 1.jpg",16,"Q1760360"],
+["Musawarat","Musawarat","hist",16.41583,33.32361,"","large Meroitic temple complex in modern Sudan","","Musawwarat es-Sufra","Musawwarat.jpg",15,"Q286426"],
+["Khalifa House Museum","Khalifa House Museum","museum",15.383,32.29,"","museum in Sudan","","Khalifa House Museum","KhalifaHouseMuseum1.jpg",11,"Q16878222"],
+["Al-Nilin Mosque","Al-Nilin Mosque","hist",15.61764,32.48769,"","mosque in Sudan","","Al-Nilin Mosque","Masjed Alnileen.JPG",11,"Q4022362"],
+["Kumma","Kumma","hist",21.4667,30.9667,"","building in Africa","","Kumma (Nubia)","",10,"Q926195"],
+["Faras Cathedral","Faras Cathedral","hist",22.18167,31.49694,"","cathedral in the Lower Nubian city of Faras (Sudan)","","Faras Cathedral","MNW-Faras Gallery model of the cathedral.jpg",10,"Q1227931"],
+["St. Matthew's Cathedral","St. Matthew's Cathedral","hist",15.61049,32.53391,"","St. Matthew's Roman Catholic Cathedral in Khartoum (Sudan)","","St. Matthew's Cathedral, Khartoum","St. Matthew's Catholic Cathedral (Khartoum) 001.jpg",10,"Q1411286"],
+["Jebel Dosha","Jebel Dosha","hist",20.5,30.3,"","archaeological site in Sudan","","Jebel Dosha","JebelDosha1.jpg",10,"Q20170884"],
+["Wad ban Naqa","Wad ban Naqa","hist",16.51111,33.11222,"","Ancient town of Kush","","Wad ban Naqa","Amanishakheto pyrmaid Wad Naqa.jpg",10,"Q2538648"],
+["Temple of Amun, Jebel Barkal","Temple of Amun, Jebel Barkal","hist",18.53514,31.83056,"","Temple at archaeological site at Jebel Barkal in Northern State, Sudan","","Temple of Amun, Jebel Barkal","Amun Tempel Barkal SW.jpg",9,"Q481660"],
+["Kerma Museum","Kerma Museum","museum",19.60079,30.41185,"","Archaeological site museum in Kerma, Sudan","","Kerma Museum","متحف كرمة.jpg",8,"Q57980405"],
+["Askut","Askut","hist",21.63333,31.1,"","geographical object","","Askut","Fortezze nilotiche.png",8,"Q732310"],
+["Pyramids of Meroe","Pyramids of Meroe","hist",16.93833,33.74917,"","pyramids in Sudan","","Pyramids of Meroë","Sudan Meroe Pyramids 2001.JPG",8,"Q456939"],
+["Sedeinga","Sedeinga","hist",20.3849,30.32604,"","group of 35 small pyramids near Sedeinga, Sudan","","Sedeinga pyramids","Napatan-Meroic Necropolis of Sedeinga.jpg",8,"Q3954148"],
+["Sesebi","Sesebi","hist",20.10972,30.54306,"","New Kingdom Egyptian town on the west bank of the Nile","","Sesebi","Lepsius-Projekt tw 1-2-118.jpg",7,"Q2274450"],
+["Shalfak","Shalfak","hist",21.54167,31.04028,"","archaeological site in Sudan","","Shalfak","Shalfak-plan.jpg",6,"Q933214"],
+["Tabo","Tabo","hist",19.48467,30.42672,"","Archaeological site of Nubia, today Sudan","","Tabo (Nubia)","",6,"Q2386614"],
+["Sabu-Jaddi","Sabu-Jaddi","hist",19.553,30.323,"","site of prehistoric rock art in Northern Sudan","","Sabu-Jaddi","SabuJaddi1.jpg",6,"Q22936321"]
+];

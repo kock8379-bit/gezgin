@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const UA = 'GezginRehber/1.0 (https://gezginharita.com/)';
-const MAX_YER = 30;        // ülke başına en fazla yer
+const MAX_YER = 500;       // ülke başına en fazla yer
 const MIN_YER = 3;         // bundan az yeri olan ülke eklenmez
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -60,12 +60,15 @@ const ULKE_VAL = Object.keys(U).filter(q => q !== 'Q43').map(q => 'wd:' + q).joi
 const DOGA = 'wd:Q46169 wd:Q179049 wd:Q8502 wd:Q23397 wd:Q4022 wd:Q1286517 wd:Q23442 wd:Q35666 wd:Q473972 wd:Q2616791 wd:Q759421';
 // [kategori, sınıflar (doğrudan "örneği" P31), en az dil sayısı, ad]
 const GRUP = [
-  ['hist', null, 4, 'unesco'],
-  ['museum', 'Q33506 Q207694 Q588140 Q3329412 Q2668072 Q756102 Q2087181 Q1007870', 15, 'müzeler'],
-  ['hist', 'Q16560 Q53536964 Q751876 Q23413 Q57831 Q1785071 Q57821', 20, 'saray ve kaleler'],
-  ['hist', 'Q2977 Q56242215 Q163687 Q16970 Q44613', 25, 'kilise ve manastırlar'],
-  ['hist', 'Q32815 Q44539 Q842402 Q5393308 Q697295 Q1129743', 20, 'cami ve tapınaklar'],
-  ['hist', 'Q839954 Q15661340 Q1081138 Q162875 Q4989906 Q12518 Q12280', 28, 'antik kent ve anıtlar'],
+  ['hist', null, 5, 'unesco'],
+  ['museum', 'Q33506 Q207694 Q588140 Q3329412 Q2668072 Q756102 Q2087181 Q1007870', 6, 'müzeler'],
+  ['hist', 'Q16560 Q53536964 Q751876 Q23413 Q57831 Q1785071 Q57821', 7, 'saray ve kaleler'],
+  ['hist', 'Q2977 Q56242215 Q163687 Q44613', 8, 'katedral ve manastırlar'],
+  ['hist', 'Q16970', 14, 'kiliseler'],
+  ['hist', 'Q32815 Q44539 Q842402 Q5393308 Q697295 Q1129743', 7, 'cami ve tapınaklar'],
+  ['hist', 'Q839954 Q15661340 Q1081138 Q109607', 6, 'antik kent ve ören yerleri'],
+  ['hist', 'Q162875 Q4989906 Q1497375', 12, 'anıt ve anıt mezarlar'],
+  ['hist', 'Q12280', 30, 'tarihi köprüler'],
 ];
 // Hafif sorgu: yalnızca öğe, ülke, koordinat, resim, dil sayısı (adlar sonra API'den)
 const sorgu = (siniflar, min) => `SELECT ?item ?u ?c ?sl ?img WHERE {
@@ -123,10 +126,12 @@ for (let i = 0; i < ids.length; i += 50) {
     // Bütün bir şehir ya da bölge ise (Verona, Kyoto...) belirli yapıların arkasına düşsün
     // Düz şehir maddeleri ("city in Japan") gezilecek tek bir yer değil: çıkar (şehirler aramayla bulunur)
     if (DUZ_SEHIR_RE.test(y.den)) { YER.delete(q); continue; }
+    // savaş mezarlıkları gibi küçük anma yerleri (Père Lachaise gibi çok bilinenler kalır)
+    if (/\b(cemetery|war grave|necropole nationale|ossuary|memorial plaque|office|skyscraper|headquarters)\b/i.test(metin) && y.sl < 25) { YER.delete(q); continue; }
     // "tarihi merkez" gibi bütün bir bölge ise belirli yapıların arkasına düşsün
     if (SEHIR_RE.test(y.den)) y.sl = Math.round(y.sl * 0.35);
   }
-  if (i % 1000 === 0) console.log(`  ayrıntı: ${Math.min(i + 50, ids.length)}/${ids.length}`);
+  if (i % 5000 === 0) console.log(`  ayrıntı: ${Math.min(i + 50, ids.length)}/${ids.length}`);
   await sleep(250);
 }
 for (const [q, y] of YER) if (!y.en) YER.delete(q);
@@ -139,7 +144,8 @@ const WORLD = [];
 for (const u of Object.values(U)) {
   if (u.q === 'Q43') continue;
   // UNESCO alanlarına küçük bir öncelik ver
-  const list = [...YER.values()].filter(y => y.u === u.q).sort((a, b) => (b.sl + (b.unesco ? 15 : 0)) - (a.sl + (a.unesco ? 15 : 0)));
+  const puan = y => y.sl + (y.unesco ? Math.min(15, y.sl) : 0);
+  const list = [...YER.values()].filter(y => y.u === u.q).sort((a, b) => puan(b) - puan(a));
   const sec = [];
   for (const y of list) {
     if (sec.some(s => dist(s.c, y.c) < 150 && (s.en === y.en || s.enw && s.enw === y.enw))) continue;
@@ -149,7 +155,7 @@ for (const u of Object.values(U)) {
   // merkez: yoksa yerlerin ortalaması
   const c = u.c || [sec.reduce((s, y) => s + y.c[0], 0) / sec.length, sec.reduce((s, y) => s + y.c[1], 0) / sec.length];
   WORLD.push({ id: 'w-' + u.iso.toLowerCase(), iso: u.iso, cont: u.cont, c: c.map(x => +x.toFixed(4)), col: RENK[u.cont] || '#2f4f7a', n: u.n,
-    p: sec.map(y => [y.tr, y.en, y.kat, y.c[0], y.c[1], y.dtr, y.den, y.trw, y.enw, y.img, y.sl]) });
+    p: sec.map(y => [y.tr, y.en, y.kat, y.c[0], y.c[1], y.dtr, y.den, y.trw, y.enw, y.img, y.sl, y.q]) });
 }
 // Sıra: önce en çok turist çeken ülkeler (dünya turizm sıralamalarına göre elle), sonra bilinirlik
 const TOP = 'FR IT ES US GB GR JP EG DE CN MX PT TH NL AT CZ HR IN PE MA BR AE JO IR VN KH ID AR RU HU PL IL BE IE CH MA LK NP KR MY SG ZA TN UZ AZ GE AM'.split(' ');
@@ -157,11 +163,21 @@ const ust = w => { const k = TOP.indexOf(w.iso); return k < 0 ? 999 : k; };
 const unv = w => w.p.slice(0, 10).reduce((s, p) => s + p[10], 0);
 WORLD.sort((a, b) => ust(a) - ust(b) || unv(b) - unv(a));
 const yerSay = WORLD.reduce((s, w) => s + w.p.length, 0);
-if (WORLD.length < 80 || yerSay < 1000) throw new Error(`Beklenenden az veri (${WORLD.length} ülke, ${yerSay} yer), durduruldu.`);
+if (WORLD.length < 100 || yerSay < 5000) throw new Error(`Beklenenden az veri (${WORLD.length} ülke, ${yerSay} yer), durduruldu.`);
+// Çıktı: world.js (ülke listesi + her ülkenin ilk 3 yeri) ve world/<iso>.js (ülkenin tüm yerleri; ülke açılınca yüklenir)
+const OUTDIR = path.join(ROOT, 'world');
+fs.rmSync(OUTDIR, { recursive: true, force: true }); fs.mkdirSync(OUTDIR, { recursive: true });
+const tarih = new Date().toISOString().slice(0, 10);
+for (const w of WORLD) {
+  fs.writeFileSync(path.join(OUTDIR, w.iso.toLowerCase() + '.js'),
+    `/* ${w.n[1]} · ${w.p.length} yer · Vikidata (CC0) · ${tarih} */\nwindow.WP=window.WP||{};WP[${JSON.stringify(w.id)}]=[\n${w.p.map(p => JSON.stringify(p)).join(',\n')}\n];\n`);
+}
+const ozet = WORLD.map(w => ({ ...w, cnt: w.p.length, mus: w.p.filter(p => p[2] === 'museum').length, p: w.p.slice(0, 3) }));
 const out = `/* Dünya rehberleri: Vikidata'dan otomatik üretilir (tools/dunya.mjs). Elle düzenlemeyin.
-   Son güncelleme: ${new Date().toISOString().slice(0, 10)} · ${WORLD.length} ülke · ${yerSay} yer
-   Kaynak: Wikidata (CC0) */
-window.WORLD=[\n${WORLD.map(w => JSON.stringify(w)).join(',\n')}\n];\n`;
+   Son güncelleme: ${tarih} · ${WORLD.length} ülke · ${yerSay} yer
+   Her ülkenin tüm yerleri world/<iso>.js dosyasında. Kaynak: Wikidata (CC0) */
+window.WORLD=[\n${ozet.map(w => JSON.stringify(w)).join(',\n')}\n];\n`;
 fs.writeFileSync(path.join(ROOT, 'world.js'), out);
-console.log(`world.js: ${WORLD.length} ülke, ${yerSay} yer, ${(out.length / 1024).toFixed(0)} KB`);
-console.log('İlk 15:', WORLD.slice(0, 15).map(w => `${w.n[0]}(${w.p.length})`).join(', '));
+const boyut = fs.readdirSync(OUTDIR).reduce((s, f) => s + fs.statSync(path.join(OUTDIR, f)).size, 0);
+console.log(`world.js: ${WORLD.length} ülke, ${yerSay} yer, özet ${(out.length / 1024).toFixed(0)} KB, ülke dosyaları ${(boyut / 1024).toFixed(0)} KB`);
+console.log('İlk 20:', WORLD.slice(0, 20).map(w => `${w.n[0]}(${w.p.length})`).join(', '));

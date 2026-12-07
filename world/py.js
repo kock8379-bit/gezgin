@@ -1,0 +1,13 @@
+/* Paraguay · 10 yer · Vikidata (CC0) · 2026-12-07 */
+window.WP=window.WP||{};WP["w-py"]=[
+["La Santísima Trinidad de Paraná","La Santísima Trinidad del Paraná","hist",-27.132,-55.702,"","historic Jesuit mission in Itapúa Department, Paraguay","La Santísima Trinidad de Paraná","La Santísima Trinidad de Paraná","Jesuit Missions of La Santísima Trinidad - panoramio (4).jpg",28,"Q1366015"],
+["Jesús de Tavarangue Harabeleri","Jesús de Tavarangüé","hist",-27.056,-55.753,"","historic Jesuit mission in Itapúa Department, Paraguay","Jesús de Tavarangue Harabeleri","Ruins of Jesús de Tavarangue","J37 730 Jesús de Tavarangüe, colegio.jpg",27,"Q318338"],
+["La Santísima Trinidad de Paraná ve Jesus de Tavarangue'deki Misyonerlikler","Jesuit Missions of La Santísima Trinidad de Paraná and Jesús de Tavarangüé","hist",-27.056,-55.753,"","serial World Heritage Site in Paraguay","La Santísima Trinidad de Paraná ve Jesus de Tavarangue'deki Misyonerlikler","Jesuit Missions of La Santísima Trinidad de Paraná and Jesús de Tavarangue","J37 730 Jesús de Tavarangüe, colegio.jpg",9,"Q15727363"],
+["Metropolitan Cathedral of Our Lady of the Assumption, Asunción","Metropolitan Cathedral of Our Lady of the Assumption, Asunción","hist",-25.2816,-57.6324,"","church in Asunción, Paraguay","","Asunción Cathedral","Catedral de Asunción Paraguay.jpg",14,"Q23890126"],
+["National Pantheon of the Heroes","National Pantheon of the Heroes","hist",-25.28223,-57.63518,"","church building and national monument in Asunción, Paraguay","","National Pantheon of the Heroes","ASUNCION PANTEON NACIONAL DE LOS HÉROES.jpg",13,"Q3500546"],
+["St. Lawrence Cathedral, San Lorenzo","St. Lawrence Cathedral, San Lorenzo","hist",-25.34194,-57.50833,"","church in San Lorenzo, Paraguay","","St. Lawrence Cathedral, San Lorenzo","Catedral de San Lorenzo - Paraguay.JPG",11,"Q5758574"],
+["Museo Nacional de Bellas Artes de Asunción","Museo Nacional de Bellas Artes de Asunción","museum",-25.2887,-57.6212,"","art museum in Asunción, Paraguay","","Museo Nacional de Bellas Artes de Asunción","S3010099.JPG",10,"Q6319285"],
+["Cathedral Basilica of Our Lady of Miracles, Caacupé","Cathedral Basilica of Our Lady of Miracles, Caacupé","hist",-25.386,-57.141,"","church in Caacupé, Paraguay","","Cathedral Basilica of Our Lady of Miracles, Caacupé","Caacupe.JPG",10,"Q20007903"],
+["Casa de la Independencia Museum","Casa de la Independencia Museum","museum",-25.28057,-57.63622,"","museum in Asunción, Paraguay","","Casa de la Independencia Museum","Casa de la Independencia museum, Asunción.jpg",9,"Q3300187"],
+["Museum of the Conmebol","Museum of the Conmebol","museum",-25.26122,-57.51482,"","","","","Centro de convenciones y Museo de la Conmebol.jpg",6,"Q2839263"]
+];

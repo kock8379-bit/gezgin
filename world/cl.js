@@ -1,0 +1,28 @@
+/* Chile · 25 yer · Vikidata (CC0) · 2026-12-07 */
+window.WP=window.WP||{};WP["w-cl"]=[
+["Aysen bölgesi","Aysén Region","hist",-45.57,-72.06611,"Şili'nin 15 idari bölgesinden birisi","administrative division of Chile","Aysén (bölge)","Aysén Region",".00 3210 Puerto Chacabuco - Chile.jpg",68,"Q2181"],
+["Qhapaq Ñan","Inca road system","hist",-18.25,-69.59167,"","transportation system of the Inca empire","Qhapaq Ñan","Inca road system","Qapaq Nan at Mosollaqta lake DSC 2822.jpg",51,"Q948975"],
+["Sewell","Sewell","hist",-34.085,-70.3825,"","company town in Chile","Sewell","Sewell, Chile","Chile, Sewell en nieve (2959968911).jpg",34,"Q588417"],
+["Chiloé Kiliseleri","Churches of Chiloé","hist",-42.5,-73.76667,"","architectural phenomenon in the Americas","Chiloé Kiliseleri","Churches of Chiloé","Iglesia de Achao-fachada.jpg",33,"Q27964"],
+["Humberstone ve Santa Laura Güherçile Madeni","Humberstone and Santa Laura Saltpeter Works","hist",-20.20833,-69.79444,"","former saltpeter works in northern Chile","Humberstone ve Santa Laura Güherçile Madeni","Humberstone and Santa Laura Saltpeter Works","Humberstone.jpg",33,"Q572895"],
+["Concepción Katedrali","Cathedral of the Most Holy Conception","hist",-36.82753,-73.05131,"","cathedral","Concepción Katedrali, Şili","Cathedral of the Most Holy Conception, Chile","Catedral de la Santísima Concepción, Concepción, 2016-10-15.jpg",37,"Q210869"],
+["Chinchorro mumyaları","Chinchorro mummies","hist",-18.4806,-70.32111,"","mummified remains from the Chinchorro culture, found in northern Chile","Chinchorro mumyaları","Chinchorro mummies","",19,"Q27096877"],
+["Monte Verde","Monte Verde","hist",-41.50472,-73.20444,"Şili'nin Llanquihue ilindeki arkeolojik alan","archaeological site in Llanquihue Province, Chile","Monte Verde","Monte Verde","Monte Verde 3.JPG",24,"Q975775"],
+["Ulusal Güzel Sanatlar Müzesi (Şili)","Chilean National Museum of Fine Arts","museum",-33.43532,-70.64357,"","national monument of Chile","Ulusal Güzel Sanatlar Müzesi (Şili)","Chilean National Museum of Fine Arts","Museo Nacional de Bellas Artes, Santiago 20230311.jpg",21,"Q775376"],
+["Atacama Giant","Atacama Giant","hist",-19.94889,-69.63306,"","geoglyph in Chile","","Atacama Giant","Atacama Giant 01.svg",19,"Q1156421"],
+["Santiago Metropoliten Katedrali","Santiago Metropolitan Cathedral","hist",-33.43766,-70.65181,"","national monument of Chile","Santiago Metropoliten Katedrali","Santiago Metropolitan Cathedral","Catedral de Santiago.tif",17,"Q15042373"],
+["Chilean Museum of Pre-Columbian Art","Chilean Museum of Pre-Columbian Art","museum",-33.43889,-70.65222,"","art museum in Chile","","Museo Chileno de Arte Precolombino","Palacio de la Real Aduana, Santiago 20231109.jpg",15,"Q517430"],
+["Anakena","Anakena","hist",-27.07389,-109.32278,"","beach and archaeologic site on Rapa Nui","","Anakena","Pano Anakena beach.jpg",15,"Q484376"],
+["Fell Mağarası","Cueva Fell","hist",-52.03333,-70.05,"Güney Patagonya'da yer alan bir doğal mağara ve arkeolojik bir bölge","cave and archaeological site in Patagonia","Fell Mağarası","Cueva Fell","Cueva Fell Painting.jpg",13,"Q1404113"],
+["Santiago Museum of Contemporary Art","Santiago Museum of Contemporary Art","museum",-33.44194,-70.68042,"","art museum","","Santiago Museum of Contemporary Art","Museo de Arte Contemporáneo, Santiago 20230305 01.jpg",11,"Q605703"],
+["Pukará de Quitor","Pukará de Quitor","hist",-22.89083,-68.21444,"","Preinca fort of Lickan Antai people","","Pukará de Quitor","Pukará de Quitor o Pucará de Quitor 02.JPG",11,"Q2988995"],
+["Es-Selam Camii (Santiago)","As-Salam Mosque","hist",-33.4507,-70.5985,"","mosque in Ñuñoa, Santiago, Chile","Es-Selam Camii (Santiago)","As-Salam Mosque","20230814 Mezquita AsSalam.jpg",11,"Q3022918"],
+["Puerto del Hambre","Puerto del Hambre","hist",-53.60742,-70.93425,"","human settlement","","Puerto del Hambre","Puertohambre1.jpg",11,"Q800201"],
+["Fuerte Bulnes","Fuerte Bulnes","hist",-53.63,-70.9183,"","national monument of Chile","","Fuerte Bulnes","Fuerte bulnes.JPG",8,"Q2362268"],
+["Tulor","Tulor","hist",-22.9681,-68.2425,"","archaeological site in Antofagasta Region, Chile","","Tulor","",8,"Q2493479"],
+["Museo de la Solidaridad Salvador Allende","Museo de la Solidaridad Salvador Allende","museum",-33.45415,-70.66756,"","contemporary art museum in Santiago, Chile","","Museo de la Solidaridad Salvador Allende","2017 Santiago de Chile - Museo de la Solidaridad Salvador Allende - Casa Heiremans Brockmann - Av. República 475.jpg",7,"Q6034308"],
+["Museo Colonial","Museo Colonial","museum",-33.44384,-70.64756,"","museum in Santiago","","Museo Colonial","Museo Colonial - Santiago.jpg",7,"Q16494156"],
+["Coquimbo Mosque","Coquimbo Mosque","hist",-29.96306,-71.33542,"","mosque in Chile","","Mohammed VI Mosque (Coquimbo)","Mezquita de Coquimbo - panoramio (1).jpg",7,"Q1131701"],
+["Pukara de La Compañia","Pukara de La Compañia","hist",-34.06667,-70.68333,"","archaeological site containing the remains of a promaucae fortress, later used by the Incas, located on the large hill overlooking the village of La Compañia, Graneros, Chile, It is the southernmost building which remains of the Inca Empire","","Pukara of La Compañía","Cerro Grande de la Compañia 193.jpg",7,"Q3647970"],
+["Casa de Isla Negra","Casa de Isla Negra","museum",-33.44278,-71.68389,"","One of Pablo Neruda's three houses in Chile","","Casa de Isla Negra","Isla Negra 20171109 fRF19.jpg",6,"Q5047912"]
+];
