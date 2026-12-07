@@ -26,8 +26,14 @@ with sync_playwright() as p:
         pg.click('#sheet [data-close]'); pg.wait_for_timeout(500)
     step('rehber',rehber)
     def kesfet():
-        pg.evaluate("scrollTo(0,0)"); pg.click('#heroLoc')
-        pg.wait_for_selector('#list .item',timeout=90000); pg.wait_for_timeout(8000)
+        # Harita servisi (Overpass) bazen yanıt vermiyor: liste eksik kalırsa sayfayı yenileyip yeniden dene
+        for deneme in range(4):
+            pg.evaluate("scrollTo(0,0)"); pg.click('#heroLoc')
+            pg.wait_for_selector('#list .item',timeout=90000); pg.wait_for_timeout(8000)
+            eksik=pg.evaluate("[...document.querySelectorAll('#list li.note')].some(e=>/Overpass|Harita servis|Map service/i.test(e.textContent))||document.querySelectorAll('#list .item').length<15")
+            if not eksik: break
+            print('eksik liste, yeniden',deneme+1); pg.wait_for_timeout(20000)
+            pg.reload(wait_until='networkidle'); pg.wait_for_timeout(2500)
         for _ in range(2):
             pg.evaluate("document.getElementById('map').scrollIntoView({block:'start',behavior:'instant'});scrollBy({top:-70,behavior:'instant'})"); pg.wait_for_timeout(2500)
         snap(pg,2)
