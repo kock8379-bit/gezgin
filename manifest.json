@@ -1,6 +1,6 @@
 {
-  "name": "Miras – Yakınımdaki tarihi yerler",
-  "short_name": "Miras",
+  "name": "Anadolu Rehberi – Yakınımdaki tarihi yerler",
+  "short_name": "Anadolu",
   "description": "Yakınındaki tarihi yerler, müzeler, etkinlik mekânları ve etkinlikler",
   "start_url": "./index.html",
   "scope": "./",

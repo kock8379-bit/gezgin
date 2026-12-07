@@ -1,4 +1,4 @@
-/* Miras – şehir rehberleri (arayüz metinleri i18n.js içinde) */
+/* Anadolu Rehberi – şehir rehberleri (arayüz metinleri i18n.js içinde) */
 /* Tarihi tür adları */
 window.HIST={
  castle:['Kale','Castle'],fort:['Kale','Fort'],ruins:['Harabe / ören yeri','Ruins'],archaeological_site:['Arkeolojik alan','Archaeological site'],

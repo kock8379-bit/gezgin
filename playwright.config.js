@@ -1,4 +1,4 @@
-// Miras – tarayıcı duman testleri
+// Anadolu Rehberi – tarayıcı duman testleri
 const { defineConfig } = require('@playwright/test');
 
 module.exports = defineConfig({

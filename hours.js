@@ -1,4 +1,4 @@
-/* Miras – OSM opening_hours değerinden "şu an açık mı" hesabı.
+/* Anadolu Rehberi – OSM opening_hours değerinden "şu an açık mı" hesabı.
    Yaygın biçimleri anlar (ör. "Tu-Su 09:00-17:00; Mo off", "Apr-Oct Mo-Su 08:00-19:00", "24/7").
    Anlamadığı bir şey görürse null döner; o zaman etiket gösterilmez, yanlış bilgi vermek yerine susar. */
 (function(){
