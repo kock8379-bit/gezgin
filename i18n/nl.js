@@ -57,5 +57,6 @@ window.I18N=window.I18N||{};I18N.nl={
  privLink:'Privacy',
  nfTitle:"Schat van de dag",nfToggle:"Elke ochtend een historische plek voorstellen (melding)",nfOn:"Klaar: ik stel elke ochtend om 10:00 een schat voor.",nfOff:"Dagelijkse meldingen uitgeschakeld.",nfDenied:"Meldingen zijn niet toegestaan. Je kunt ze aanzetten in de telefooninstellingen.",nfBody:n=>`${n}: tik om het verhaal te lezen.`,
  tabTr:"Turkije",tabWorld:"Wereld",allWorld:"Hele wereld",ct_eu:"Europa",ct_as:"Azië",ct_af:"Afrika",ct_na:"Noord-Amerika",ct_sa:"Zuid-Amerika",ct_oc:"Oceanië",worldFilter:"Zoek een land of plek… (bijv. Italië, Louvre)",allCountries:n=>`Alle landen tonen (nog ${n})`,wTitle:"Wonderen van de wereld",wSub:"De bekendste historische plekken en musea van elk land. Tik om hun verhaal te lezen.",statCountry:"landen",
- videos:"Video’s",video:"Video",ytWatch:"Bekijk op YouTube"
+ videos:"Video’s",video:"Video",ytWatch:"Bekijk op YouTube",
+ play:"Afspelen"
 };

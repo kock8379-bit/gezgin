@@ -402,9 +402,31 @@ async function videosFor(i,w){
 const mmss=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
 function videosHTML(vs){
   const safe=u=>/^https:\/\//.test(u||'')?u:'';
-  return `<h4>${esc(t('videos'))}</h4><div class="vids">${vs.map(v=>`<figure class="vid"><video controls preload="none" playsinline poster="${esc(safe(v.poster))}">${v.srcs.filter(x=>safe(x.src)).map(x=>`<source src="${esc(x.src)}"${x.type?` type='${esc(x.type)}'`:''}>`).join('')}</video>
-    <figcaption><b>${esc(v.title)}</b> · ${mmss(v.dur)}<br>${esc(t('video'))}: ${safe(v.page)?`<a href="${esc(v.page)}" target="_blank" rel="noopener">${esc(v.author||'Wikimedia Commons')}</a>`:esc(v.author||'Wikimedia Commons')} · ${safe(v.licUrl)?`<a href="${esc(v.licUrl)}" target="_blank" rel="noopener license">${esc(v.lic)}</a>`:esc(v.lic)}</figcaption></figure>`).join('')}</div>`;
+  return `${vs.map(v=>`<figure class="vid"><video controls preload="none" playsinline poster="${esc(safe(v.poster))}">${v.srcs.filter(x=>safe(x.src)).map(x=>`<source src="${esc(x.src)}"${x.type?` type='${esc(x.type)}'`:''}>`).join('')}</video>
+    <figcaption><b>${esc(v.title)}</b> · ${mmss(v.dur)}<br>${esc(t('video'))}: ${safe(v.page)?`<a href="${esc(v.page)}" target="_blank" rel="noopener">${esc(v.author||'Wikimedia Commons')}</a>`:esc(v.author||'Wikimedia Commons')} · ${safe(v.licUrl)?`<a href="${esc(v.licUrl)}" target="_blank" rel="noopener license">${esc(v.lic)}</a>`:esc(v.lic)}</figcaption></figure>`).join('')}`;
 }
+/* YouTube: her gece tools/youtube.mjs ile bulunan videolar yt/<rehber>.json içinde.
+   Kullanıcı dokunana kadar YouTube hiç yüklenmez (yalnızca küçük resim); oynatıcı youtube-nocookie.com'dan gelir. */
+const YTC=new Map();
+const ytLoad=gid=>{if(!YTC.has(gid))YTC.set(gid,getJSON(`${NATIVE?'https://gezginharita.com/':''}yt/${encodeURIComponent(gid)}.json`).catch(()=>({})));return YTC.get(gid)};
+async function ytFor(i){if(!i.guide)return[];const d=await ytLoad(i.guide),k=i.qid||(Array.isArray(i.name)?i.name[0]:i.name);
+  return(d?.[k]?.v||[]).filter(v=>/^[\w-]{11}$/.test(v[0]))}
+const ytHTML=v=>`<figure class="vid"><button type="button" class="ytf" data-yt="${esc(v[0])}" aria-label="${esc(t('play'))}: ${esc(v[1])}">
+  <img src="https://i.ytimg.com/vi/${esc(v[0])}/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="ytplay" aria-hidden="true"></span></button>
+  <figcaption><b>${esc(v[1])}</b>${v[3]?` · ${mmss(v[3])}`:''}<br>YouTube · ${esc(v[2])}</figcaption></figure>`;
+function ytStopAll(){document.querySelectorAll('#sheet iframe.ytif').forEach(f=>{const id=f.dataset.yt,b=document.createElement('button');
+  b.type='button';b.className='ytf';b.dataset.yt=id;b.innerHTML=`<img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""><span class="ytplay" aria-hidden="true"></span>`;f.replaceWith(b)})}
+document.addEventListener('click',e=>{const b=e.target.closest('.ytf');if(!b)return;const id=b.dataset.yt;if(!/^[\w-]{11}$/.test(id))return;
+  stopSpeak();document.querySelectorAll('#sheet video').forEach(v=>v.pause());
+  if(NATIVE){window.open(`https://www.youtube.com/watch?v=${id}`,'_blank');return}   // uygulama içinde YouTube uygulamasında aç
+  ytStopAll();const f=document.createElement('iframe');f.className='ytif';f.dataset.yt=id;
+  f.src=`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1&hl=${LANG}`;
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.title='YouTube';
+  b.replaceWith(f)});
+/* video bölümü: önce YouTube, sonra Commons; hangisi önce gelirse bölüm onunla açılır */
+function vidAdd(i,html,first){if($('#sheet').dataset.cur!=='item:'+i.id||!html)return;const box=$('#vidBox');if(!box)return;
+  if(!box.firstChild)box.innerHTML=`<h4>${esc(t('videos'))}</h4><div class="vids"></div>`;
+  box.querySelector('.vids').insertAdjacentHTML(first?'afterbegin':'beforeend',html)}
 const ytURL=i=>{const g=i.guide&&findG(i.guide),ctx=g?(isW(g)?gName(g):(g.il||L2(g.n))):'';return`https://www.youtube.com/results?search_query=${encodeURIComponent([nameOf(i),ctx].filter(Boolean).join(' '))}`};
 
 /* ---------- sesli rehber ---------- */
@@ -476,13 +498,14 @@ async function openItem(id){
   <div id="galBox"></div><div id="vidBox"></div>
   ${near.length?`<h4>${esc(t('nearby'))}</h4><div class="near">${near.map(o=>`<button data-open="${esc(o.x.id)}">${esc(nameOf(o.x))} · ${fmtD(o.d)}</button>`).join('')}</div>`:''}
   ${i.cat!=='event'&&window.Comments?Comments.html(Comments.placeTerm(i),LANG):''}</div>`;
-  if(i.cat!=='event')videosFor(i,w).then(vs=>{if(vs.length&&$('#sheet').dataset.cur==='item:'+i.id&&$('#vidBox'))$('#vidBox').innerHTML=videosHTML(vs)});
+  if(i.cat!=='event'){ytFor(i).then(v=>v.length&&vidAdd(i,v.map(ytHTML).join(''),true)).catch(()=>{});
+    videosFor(i,w).then(vs=>vs.length&&vidAdd(i,videosHTML(vs),false))}
   const pics=(await gallery(w)).filter(u=>!img||u.split('/').pop().replace(/^\d+px-/,'')!==img.split('/').pop().replace(/^\d+px-/,''));
   if($('#sheet').dataset.cur!=='item:'+i.id||pics.length<2)return;
   $('#galBox').innerHTML=`<h4>${esc(t('photos'))}</h4><div class="gal" style="padding:0">${pics.map(u=>`<img loading="lazy" alt="" src="${esc(u)}" onerror="this.remove()">`).join('')}</div>`;
 }
 /* aynı anda tek video: biri başlayınca diğerleri ve sesli okuma durur */
-document.addEventListener('play',e=>{if(e.target.tagName!=='VIDEO')return;stopSpeak();document.querySelectorAll('#sheet video').forEach(v=>v!==e.target&&v.pause())},true);
+document.addEventListener('play',e=>{if(e.target.tagName!=='VIDEO')return;stopSpeak();ytStopAll();document.querySelectorAll('#sheet video').forEach(v=>v!==e.target&&v.pause())},true);
 let sheetReturn=null;
 function openSheet(cur){const sh=$('#sheet');if(!sh.classList.contains('open'))sheetReturn=document.activeElement;
   sh.dataset.cur=cur||'';sh.setAttribute('aria-label',sh.querySelector('h2')?.textContent.trim()||t('details'));

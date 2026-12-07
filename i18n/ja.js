@@ -57,5 +57,6 @@ window.I18N=window.I18N||{};I18N.ja={
  privLink:'プライバシー',
  nfTitle:"今日の至宝",nfToggle:"毎朝ひとつ史跡をおすすめ（通知）",nfOn:"設定しました：毎朝10:00に至宝をおすすめします。",nfOff:"毎日の通知をオフにしました。",nfDenied:"通知が許可されていません。スマートフォンの設定でオンにできます。",nfBody:n=>`${n}: タップして物語を読もう。`,
  tabTr:"トルコ",tabWorld:"世界",allWorld:"全世界",ct_eu:"ヨーロッパ",ct_as:"アジア",ct_af:"アフリカ",ct_na:"北アメリカ",ct_sa:"南アメリカ",ct_oc:"オセアニア",worldFilter:"国や場所を検索…（例：イタリア、ルーヴル）",allCountries:n=>`すべての国を表示（あと${n}か国）`,wTitle:"世界の驚異",wSub:"各国で最も有名な史跡と博物館。タップして物語を読もう。",statCountry:"か国",
- videos:"動画",video:"動画",ytWatch:"YouTubeで見る"
+ videos:"動画",video:"動画",ytWatch:"YouTubeで見る",
+ play:"再生"
 };

@@ -1,0 +1,39 @@
+name: YouTube videoları
+# Her gece, YouTube'un ücretsiz günlük kotasıyla (~95 yer) yerler için video arar; yt/<rehber>.json'a kaydeder.
+# Gerekli: depo ayarlarında YOUTUBE_API_KEY adlı Secret. Yoksa görev hiçbir şey yapmadan biter.
+on:
+  schedule:
+    - cron: '23 1 * * *'   # her gece 04:23 (Türkiye saati)
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: youtube
+jobs:
+  videos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: YouTube'da videoları ara
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node tools/youtube.mjs
+      - name: Değiştiyse kaydet
+        run: |
+          git add -A yt
+          if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
+          git config user.name "gezgin-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "YouTube videoları güncellendi"
+          git pull --rebase origin main
+          git push
+      - name: Siteyi yeniden yayınla
+        if: success()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

@@ -57,5 +57,6 @@ window.I18N=window.I18N||{};I18N.es={
  privLink:'Privacidad',
  nfTitle:"El tesoro del día",nfToggle:"Sugerir un lugar histórico cada mañana (notificación)",nfOn:"Listo: te sugeriré un tesoro cada mañana a las 10:00.",nfOff:"Notificaciones diarias desactivadas.",nfDenied:"No se dio permiso para notificaciones. Puedes activarlo en los ajustes del teléfono.",nfBody:n=>`${n}: toca para leer su historia.`,
  tabTr:"Turquía",tabWorld:"Mundo",allWorld:"Todo el mundo",ct_eu:"Europa",ct_as:"Asia",ct_af:"África",ct_na:"América del Norte",ct_sa:"América del Sur",ct_oc:"Oceanía",worldFilter:"Busca un país o lugar… (p. ej. Italia, Louvre)",allCountries:n=>`Ver todos los países (${n} más)`,wTitle:"Maravillas del mundo",wSub:"Los sitios históricos y museos más conocidos de cada país. Toca para leer su historia.",statCountry:"países",
- videos:"Vídeos",video:"Vídeo",ytWatch:"Ver en YouTube"
+ videos:"Vídeos",video:"Vídeo",ytWatch:"Ver en YouTube",
+ play:"Reproducir"
 };

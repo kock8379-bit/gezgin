@@ -12,6 +12,7 @@ window.GZ_LANG=(function(){var s=null;try{s=localStorage.getItem('gz-lang')}catc
  for(var i=0;i<ls.length;i++){var c=String(ls[i]||'').toLowerCase().slice(0,2);if(LANGS[c])return c}return 'en'})();
 window.I18N={
 tr:{
+ play:"Oynat",
  videos:"Videolar",video:"Video",ytWatch:"YouTube'da izle",
  tabTr:"Türkiye",tabWorld:"Dünya",allWorld:"Tüm dünya",ct_eu:"Avrupa",ct_as:"Asya",ct_af:"Afrika",ct_na:"Kuzey Amerika",ct_sa:"Güney Amerika",ct_oc:"Okyanusya",worldFilter:"Ülke ya da yer ara… (ör. İtalya, Louvre)",allCountries:n=>`Tüm ülkeleri göster (${n} ülke daha)`,wTitle:"Dünyanın harikaları",wSub:"Her ülkenin en bilinen tarihi yerleri ve müzeleri. Dokun, hikâyesini oku.",statCountry:"ülke",
  nfTitle:"Günün hazinesi",nfToggle:"Her sabah bir tarihi yer öner (bildirim)",nfOn:"Tamam, her sabah 10:00'da bir hazine önereceğim.",nfOff:"Günlük bildirimler kapatıldı.",nfDenied:"Bildirim izni verilmedi. Telefon ayarlarından açabilirsin.",nfBody:n=>`${n}: hikâyesini okumak için dokun.`,
@@ -67,6 +68,7 @@ tr:{
  mosque:'Cami',church:'Kilise',synagogue:'Sinagog',worship:'Tarihi ibadethane',histPlace:'Tarihi yer',museumK:'Müze',concert:'Konser',
  routeLimit:'Google Haritalar en fazla 10 durak alır; ilk 10 yer kullanıldı.'},
 en:{
+ play:"Play",
  videos:"Videos",video:"Video",ytWatch:"Watch on YouTube",
  tabTr:"Türkiye",tabWorld:"World",allWorld:"Whole world",ct_eu:"Europe",ct_as:"Asia",ct_af:"Africa",ct_na:"North America",ct_sa:"South America",ct_oc:"Oceania",worldFilter:"Search a country or place… (e.g. Italy, Louvre)",allCountries:n=>`Show all countries (${n} more)`,wTitle:"Wonders of the world",wSub:"The best-known historic places and museums of every country. Tap to read their story.",statCountry:"countries",
  nfTitle:"Treasure of the day",nfToggle:"Suggest a historic place every morning (notification)",nfOn:"Done: I'll suggest a treasure every morning at 10:00.",nfOff:"Daily notifications turned off.",nfDenied:"Notification permission was not given. You can turn it on in your phone settings.",nfBody:n=>`${n}: tap to read its story.`,
