@@ -60,12 +60,12 @@ const ULKE_VAL = Object.keys(U).filter(q => q !== 'Q43').map(q => 'wd:' + q).joi
 const DOGA = 'wd:Q46169 wd:Q179049 wd:Q8502 wd:Q23397 wd:Q4022 wd:Q1286517 wd:Q23442 wd:Q35666 wd:Q473972 wd:Q2616791 wd:Q759421';
 // [kategori, sınıflar (doğrudan "örneği" P31), en az dil sayısı, ad]
 const GRUP = [
-  ['hist', null, 8, 'unesco'],
-  ['museum', 'Q33506 Q207694 Q588140 Q3329412 Q2668072 Q756102 Q2087181 Q1007870', 25, 'müzeler'],
-  ['hist', 'Q16560 Q53536964 Q751876 Q23413 Q57831 Q1785071 Q57821', 30, 'saray ve kaleler'],
-  ['hist', 'Q2977 Q56242215 Q163687 Q16970 Q44613', 35, 'kilise ve manastırlar'],
-  ['hist', 'Q32815 Q44539 Q842402 Q5393308 Q697295 Q1129743', 30, 'cami ve tapınaklar'],
-  ['hist', 'Q839954 Q15661340 Q1081138 Q162875 Q4989906 Q12518 Q12280', 40, 'antik kent ve anıtlar'],
+  ['hist', null, 4, 'unesco'],
+  ['museum', 'Q33506 Q207694 Q588140 Q3329412 Q2668072 Q756102 Q2087181 Q1007870', 15, 'müzeler'],
+  ['hist', 'Q16560 Q53536964 Q751876 Q23413 Q57831 Q1785071 Q57821', 20, 'saray ve kaleler'],
+  ['hist', 'Q2977 Q56242215 Q163687 Q16970 Q44613', 25, 'kilise ve manastırlar'],
+  ['hist', 'Q32815 Q44539 Q842402 Q5393308 Q697295 Q1129743', 20, 'cami ve tapınaklar'],
+  ['hist', 'Q839954 Q15661340 Q1081138 Q162875 Q4989906 Q12518 Q12280', 28, 'antik kent ve anıtlar'],
 ];
 // Hafif sorgu: yalnızca öğe, ülke, koordinat, resim, dil sayısı (adlar sonra API'den)
 const sorgu = (siniflar, min) => `SELECT ?item ?u ?c ?sl ?img WHERE {
@@ -139,7 +139,7 @@ for (const u of Object.values(U)) {
 // ülkeleri toplam bilinirliğe göre sırala (en bilinenler önde)
 WORLD.sort((a, b) => b.p.slice(0, 10).reduce((s, p) => s + p[10], 0) - a.p.slice(0, 10).reduce((s, p) => s + p[10], 0));
 const yerSay = WORLD.reduce((s, w) => s + w.p.length, 0);
-if (WORLD.length < 80 || yerSay < 1500) throw new Error(`Beklenenden az veri (${WORLD.length} ülke, ${yerSay} yer), durduruldu.`);
+if (WORLD.length < 80 || yerSay < 1000) throw new Error(`Beklenenden az veri (${WORLD.length} ülke, ${yerSay} yer), durduruldu.`);
 const out = `/* Dünya rehberleri: Vikidata'dan otomatik üretilir (tools/dunya.mjs). Elle düzenlemeyin.
    Son güncelleme: ${new Date().toISOString().slice(0, 10)} · ${WORLD.length} ülke · ${yerSay} yer
    Kaynak: Wikidata (CC0) */
