@@ -15,7 +15,7 @@ on:
     paths: ['mobile/**', '.github/workflows/ios.yml']
 jobs:
   ios:
-    runs-on: macos-latest
+    runs-on: macos-15
     timeout-minutes: 45
     env:
       HAS_KEYS: ${{ secrets.ASC_KEY_P8 != '' && secrets.APPLE_TEAM_ID != '' }}
