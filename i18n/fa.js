@@ -54,5 +54,6 @@ window.I18N=window.I18N||{};I18N.fa={
  photo:'عکس',details:'جزئیات',concertWord:'کنسرت',
  cmH:'دیدگاه‌ها',cmBtn:'💬 دیدن / نوشتن دیدگاه',cmNote:'برای نوشتن دیدگاه با GitHub وارد شوید.',
  histK:{"castle": "قلعه", "fort": "دژ", "ruins": "ویرانه‌ها", "archaeological_site": "محوطهٔ باستانی", "monument": "بنای یادبود", "church": "کلیسای تاریخی", "mosque": "مسجد تاریخی", "tomb": "آرامگاه", "mausoleum": "مقبره", "city_gate": "دروازهٔ شهر", "citywalls": "باروی شهر", "bridge": "پل تاریخی", "aqueduct": "آبراهه", "palace": "کاخ", "manor": "عمارت", "tower": "برج تاریخی", "caravanserai": "کاروانسرا", "bath": "حمام تاریخی", "monastery": "صومعه", "temple": "معبد باستانی", "fountain": "سقاخانهٔ تاریخی", "castle_wall": "دیوار قلعه", "theatre": "تئاتر باستانی", "amphitheatre": "آمفی‌تئاتر", "lighthouse": "فانوس دریایی تاریخی", "madrasa": "مدرسه", "cistern": "آب‌انبار", "synagogue": "کنیسه", "necropolis": "گورستان باستانی", "building": "بنای تاریخی", "house": "خانهٔ تاریخی", "memorial": "یادمان"},
- privLink:'حریم خصوصی'
+ privLink:'حریم خصوصی',
+ nfTitle:"گنجینهٔ روز",nfToggle:"هر صبح یک جای تاریخی پیشنهاد کن (اعلان)",nfOn:"انجام شد: هر صبح ساعت ۱۰:۰۰ یک گنجینه پیشنهاد می‌کنم.",nfOff:"اعلان‌های روزانه خاموش شد.",nfDenied:"اجازهٔ اعلان داده نشد. می‌توانید آن را در تنظیمات گوشی روشن کنید.",nfBody:n=>`${n}: برای خواندن داستانش لمس کنید.`
 };

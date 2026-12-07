@@ -54,5 +54,6 @@ window.I18N=window.I18N||{};I18N.it={
  photo:'Foto',details:'Dettagli',concertWord:'concerti',
  cmH:'Commenti',cmBtn:'💬 Leggi / scrivi un commento',cmNote:'Accedi con GitHub per commentare.',
  histK:{"castle": "Castello", "fort": "Forte", "ruins": "Rovine", "archaeological_site": "Sito archeologico", "monument": "Monumento", "church": "Chiesa storica", "mosque": "Moschea storica", "tomb": "Tomba", "mausoleum": "Mausoleo", "city_gate": "Porta della città", "citywalls": "Mura cittadine", "bridge": "Ponte storico", "aqueduct": "Acquedotto", "palace": "Palazzo", "manor": "Dimora", "tower": "Torre storica", "caravanserai": "Caravanserraglio", "bath": "Bagno storico", "monastery": "Monastero", "temple": "Tempio antico", "fountain": "Fontana storica", "castle_wall": "Mura del castello", "theatre": "Teatro antico", "amphitheatre": "Anfiteatro", "lighthouse": "Faro storico", "madrasa": "Madrasa", "cistern": "Cisterna", "synagogue": "Sinagoga", "necropolis": "Necropoli", "building": "Edificio storico", "house": "Casa storica", "memorial": "Memoriale"},
- privLink:'Privacy'
+ privLink:'Privacy',
+ nfTitle:"Il tesoro del giorno",nfToggle:"Suggerisci un luogo storico ogni mattina (notifica)",nfOn:"Fatto: ogni mattina alle 10:00 ti suggerirò un tesoro.",nfOff:"Notifiche giornaliere disattivate.",nfDenied:"Il permesso per le notifiche non è stato concesso. Puoi attivarlo nelle impostazioni del telefono.",nfBody:n=>`${n}: tocca per leggere la sua storia.`
 };

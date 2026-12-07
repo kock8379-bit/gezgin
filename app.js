@@ -7,6 +7,9 @@ const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMon
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
 let LANG=window.GZ_LANG&&I18N[GZ_LANG]?GZ_LANG:'en';
+/* telefon uygulaması içinde mi (Capacitor)? Paylaşım bağlantıları her zaman web adresini göstersin */
+const NATIVE=!!window.Capacitor?.isNativePlatform?.();
+const SITE=location.protocol.startsWith('http')?location.origin+location.pathname:'https://gezginharita.com/';
 const LOC=()=>(LANGS[LANG]||LANGS.en)[1];
 const t=(k,...a)=>{const v=I18N[LANG]?.[k]??I18N.en[k]??I18N.tr[k]??k;return typeof v==='function'?v(...a):v};
 const L2=a=>Array.isArray(a)?a[LANG==='tr'?0:1]:a;
@@ -173,7 +176,7 @@ async function fromWiki(R,lang){
 }
 let EVJ=null;   // günlük konser listesi (events.json), GitHub Actions her gün yeniler
 async function fromList(R){
-  EVJ=EVJ||getJSON('./events.json',{cache:'no-cache'}).catch(e=>{EVJ=null;throw e});
+  EVJ=EVJ||getJSON(NATIVE?'https://gezginharita.com/events.json':'./events.json',{cache:'no-cache'}).catch(e=>{EVJ=null;throw e});
   const d=await EVJ;if(!d.updated)return null;
   const day=$('#date').value||today();
   return (d.events||[]).filter(e=>e.ld===day&&dist(S.center.lat,S.center.lon,e.lat,e.lon)<=R*1.05).map(e=>({id:'t'+e.id,cat:'event',kind:e.g,kindKey:e.g?null:'concert',
@@ -437,7 +440,7 @@ function toggleVis(id){
   refreshViews();
 }
 async function share(i){
-  const url=`${location.origin}${location.pathname}?q=${encodeURIComponent(nameOf(i))}`;
+  const url=`${SITE}?q=${encodeURIComponent(nameOf(i))}`;
   const data={title:`${nameOf(i)} · Gezgin`,text:`${nameOf(i)} – ${kindOf(i)}`,url};
   try{if(navigator.share){await navigator.share(data);return}}catch(e){if(e?.name==='AbortError')return}
   try{await navigator.clipboard.writeText(url);toast(t('shared'))}catch{toast(url)}
@@ -533,7 +536,7 @@ function unpackItem(x){
 async function listLink(){
   let raw=new TextEncoder().encode(JSON.stringify(FAVS.map(packItem))),pre='j';
   if(window.CompressionStream){try{raw=await zpipe(raw,new CompressionStream('deflate-raw'));pre='z'}catch{}}
-  return `${location.origin}${location.pathname}?liste=${pre}${b64e(raw)}`;
+  return `${SITE}?liste=${pre}${b64e(raw)}`;
 }
 async function readListParam(v){
   let u8=b64d(v.slice(1));
@@ -574,6 +577,7 @@ function openSettings(){
   <label for="tm">${esc(t('tmLabel'))}</label><input id="tm" value="${esc(store.get('tmKey',''))}" placeholder="${esc(t('tmPh'))}" autocomplete="off">
   <p class="meta">${esc(t('privacy'))}</p>
   <div class="actions"><button id="saveSet">${esc(t('save'))}</button><button class="sec" data-close>${esc(t('close'))}</button></div></div>`;openSheet('settings');
+  window.GezginNative?.settings?.($('#sheetBody .set'));
 }
 
 /* ---------- olaylar ---------- */
@@ -743,4 +747,8 @@ if(l0){try{history.replaceState(null,'',location.pathname+location.hash)}catch{}
   readListParam(l0).then(a=>a.length?openIncoming(a):toast(t('sharedBad'))).catch(()=>toast(t('sharedBad')))}
 navigator.permissions?.query({name:'geolocation'}).then(p=>{if(p.state==='granted'){
   navigator.geolocation.getCurrentPosition(p=>{S.me={lat:p.coords.latitude,lon:p.coords.longitude};setMe();renderFavs();if(S.started)render()},()=>{})}}).catch(()=>{});
+
+/* uygulama (iOS/Android) eklentisi için küçük köprü: yer açma, vitrin listesi, metinler */
+window.Gezgin={open:id=>openItem(id),showcase:()=>VITRIN.map(f=>{const i=featItem(f);return i?{id:i.id,name:nameOf(i)}:null}).filter(Boolean),t:(k,...a)=>t(k,...a),lang:()=>LANG,toast};
+window.GezginNative?.ready?.();
 }

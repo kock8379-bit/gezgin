@@ -54,5 +54,6 @@ window.I18N=window.I18N||{};I18N.pt={
  photo:'Foto',details:'Detalhes',concertWord:'shows',
  cmH:'Comentários',cmBtn:'💬 Ver / escrever comentários',cmNote:'Entre com o GitHub para comentar.',
  histK:{"castle": "Castelo", "fort": "Forte", "ruins": "Ruínas", "archaeological_site": "Sítio arqueológico", "monument": "Monumento", "church": "Igreja histórica", "mosque": "Mesquita histórica", "tomb": "Túmulo", "mausoleum": "Mausoléu", "city_gate": "Portão da cidade", "citywalls": "Muralhas", "bridge": "Ponte histórica", "aqueduct": "Aqueduto", "palace": "Palácio", "manor": "Mansão", "tower": "Torre histórica", "caravanserai": "Caravançará", "bath": "Banho histórico", "monastery": "Mosteiro", "temple": "Templo antigo", "fountain": "Fonte histórica", "castle_wall": "Muralha do castelo", "theatre": "Teatro antigo", "amphitheatre": "Anfiteatro", "lighthouse": "Farol histórico", "madrasa": "Madraça", "cistern": "Cisterna", "synagogue": "Sinagoga", "necropolis": "Necrópole", "building": "Edifício histórico", "house": "Casa histórica", "memorial": "Memorial"},
- privLink:'Privacidade'
+ privLink:'Privacidade',
+ nfTitle:"O tesouro do dia",nfToggle:"Sugerir um lugar histórico toda manhã (notificação)",nfOn:"Pronto: vou sugerir um tesouro toda manhã às 10:00.",nfOff:"Notificações diárias desativadas.",nfDenied:"A permissão de notificações não foi concedida. Você pode ativá-la nos ajustes do celular.",nfBody:n=>`${n}: toque para ler a história.`
 };

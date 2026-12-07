@@ -54,5 +54,6 @@ window.I18N=window.I18N||{};I18N.zh={
  photo:'照片',details:'详情',concertWord:'音乐会',
  cmH:'评论',cmBtn:'💬 查看 / 发表评论',cmNote:'使用 GitHub 登录后即可评论。',
  histK:{"castle": "城堡", "fort": "要塞", "ruins": "遗址", "archaeological_site": "考古遗址", "monument": "纪念碑", "church": "历史教堂", "mosque": "历史清真寺", "tomb": "陵墓", "mausoleum": "陵寝", "city_gate": "城门", "citywalls": "城墙", "bridge": "古桥", "aqueduct": "渡槽", "palace": "宫殿", "manor": "宅邸", "tower": "古塔", "caravanserai": "商队客栈", "bath": "历史浴场", "monastery": "修道院", "temple": "古神庙", "fountain": "历史喷泉", "castle_wall": "城堡城墙", "theatre": "古剧场", "amphitheatre": "圆形剧场", "lighthouse": "历史灯塔", "madrasa": "伊斯兰学校", "cistern": "蓄水池", "synagogue": "犹太会堂", "necropolis": "墓葬群", "building": "历史建筑", "house": "历史民居", "memorial": "纪念地"},
- privLink:'隐私政策'
+ privLink:'隐私政策',
+ nfTitle:"今日瑰宝",nfToggle:"每天早上推荐一个历史古迹（通知）",nfOn:"好的：每天早上 10:00 我会推荐一处瑰宝。",nfOff:"每日通知已关闭。",nfDenied:"未获得通知权限。你可以在手机设置中开启。",nfBody:n=>`${n}: 点按阅读它的故事。`
 };

@@ -1,0 +1,24 @@
+{
+  "name": "gezgin-mobile",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Gezgin iOS/Android uygulama kabuğu (Capacitor). Web sitesinin dosyalarını uygulamanın içine gömer.",
+  "scripts": {
+    "www": "node scripts/build-www.mjs",
+    "sync": "npm run www && npx cap sync"
+  },
+  "dependencies": {
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/app-launcher": "^9.0.2",
+    "@capacitor/core": "^9.1.0",
+    "@capacitor/geolocation": "^9.0.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.1.0",
+    "@capacitor/local-notifications": "^9.0.0",
+    "@capacitor/splash-screen": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.0",
+    "@capacitor/assets": "^4.0.0"
+  }
+}

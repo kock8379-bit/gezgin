@@ -1,0 +1,22 @@
+{
+  "appId": "com.gezginharita.app",
+  "appName": "Gezgin",
+  "webDir": "www",
+  "backgroundColor": "#f6efe4",
+  "ios": {
+    "contentInset": "never",
+    "scheme": "Gezgin",
+    "limitsNavigationsToAppBoundDomains": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "launchShowDuration": 1500,
+      "backgroundColor": "#7a2e1d",
+      "showSpinner": false
+    },
+    "LocalNotifications": {
+      "iconColor": "#7a2e1d"
+    }
+  }
+}

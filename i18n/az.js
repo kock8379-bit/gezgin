@@ -54,5 +54,6 @@ window.I18N=window.I18N||{};I18N.az={
  photo:'Foto',details:'Ətraflı',concertWord:'konsert',
  cmH:'Şərhlər',cmBtn:'💬 Şərhlərə bax / şərh yaz',cmNote:'Şərh yazmaq üçün GitHub hesabı ilə daxil ol.',
  histK:{"castle": "Qala", "fort": "İstehkam", "ruins": "Xarabalıqlar", "archaeological_site": "Arxeoloji abidə", "monument": "Abidə", "church": "Tarixi kilsə", "mosque": "Tarixi məscid", "tomb": "Türbə", "mausoleum": "Məqbərə", "city_gate": "Şəhər qapısı", "citywalls": "Şəhər surları", "bridge": "Tarixi körpü", "aqueduct": "Su kəməri", "palace": "Saray", "manor": "Malikanə", "tower": "Tarixi qüllə", "caravanserai": "Karvansara", "bath": "Tarixi hamam", "monastery": "Monastır", "temple": "Antik məbəd", "fountain": "Tarixi bulaq", "castle_wall": "Qala divarı", "theatre": "Antik teatr", "amphitheatre": "Amfiteatr", "lighthouse": "Tarixi mayak", "madrasa": "Mədrəsə", "cistern": "Sarnıc", "synagogue": "Sinaqoq", "necropolis": "Nekropol", "building": "Tarixi bina", "house": "Tarixi ev", "memorial": "Xatirə abidəsi"},
- privLink:'Məxfilik'
+ privLink:'Məxfilik',
+ nfTitle:"Günün xəzinəsi",nfToggle:"Hər səhər bir tarixi yer təklif et (bildiriş)",nfOn:"Oldu: hər səhər saat 10:00-da bir xəzinə təklif edəcəyəm.",nfOff:"Gündəlik bildirişlər söndürüldü.",nfDenied:"Bildiriş icazəsi verilmədi. Telefon ayarlarından aça bilərsən.",nfBody:n=>`${n}: hekayəsini oxumaq üçün toxun.`
 };

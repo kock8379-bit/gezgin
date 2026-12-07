@@ -1,0 +1,65 @@
+# iPhone uygulamasını GitHub'ın bulut Mac'inde derler.
+# - Apple anahtarları (Secrets) yoksa: yalnızca derlenip denetlenir (simülatör).
+# - Anahtarlar eklendiyse: imzalanır ve App Store Connect'e (TestFlight) yüklenir.
+#   Gerekli Secrets: APPLE_TEAM_ID, ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (App Store Connect API anahtarı, .p8 dosyasının içeriği)
+name: iOS uygulaması
+on:
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: "App Store Connect'e yükle (anahtarlar ekliyse)"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: ['mobile/**', '.github/workflows/ios.yml']
+jobs:
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    env:
+      HAS_KEYS: ${{ secrets.ASC_KEY_P8 != '' && secrets.APPLE_TEAM_ID != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with: { xcode-version: latest-stable }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Web dosyalarını uygulamaya göm
+        working-directory: mobile
+        run: npm ci && npm run sync
+      - name: Derle (simülatör, imzasız)
+        if: env.HAS_KEYS != 'true' || github.event_name == 'push' || !inputs.upload
+        working-directory: mobile/ios/App
+        run: |
+          xcodebuild -project App.xcodeproj -scheme App -configuration Release \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO build | tail -40
+      - name: İmzala ve App Store Connect'e yükle
+        if: env.HAS_KEYS == 'true' && github.event_name == 'workflow_dispatch' && inputs.upload
+        working-directory: mobile/ios/App
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          TEAM: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          KEY="$RUNNER_TEMP/AuthKey_$ASC_KEY_ID.p8"; printf '%s' "$ASC_KEY_P8" > "$KEY"
+          BUILD=$(( $(date +%s) / 60 ))   # her yüklemede artan yapı numarası
+          AUTH="-allowProvisioningUpdates -authenticationKeyPath $KEY -authenticationKeyID $ASC_KEY_ID -authenticationKeyIssuerID $ASC_ISSUER_ID"
+          xcodebuild -project App.xcodeproj -scheme App -configuration Release -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/Gezgin.xcarchive" DEVELOPMENT_TEAM="$TEAM" CODE_SIGN_STYLE=Automatic \
+            CURRENT_PROJECT_VERSION=$BUILD $AUTH archive | tail -40
+          cat > "$RUNNER_TEMP/export.plist" <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>teamID</key><string>$TEAM</string>
+            <key>signingStyle</key><string>automatic</string>
+          </dict></plist>
+          PLIST
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/Gezgin.xcarchive" -exportOptionsPlist "$RUNNER_TEMP/export.plist" \
+            -exportPath "$RUNNER_TEMP/out" $AUTH | tail -30
+          rm -f "$KEY"

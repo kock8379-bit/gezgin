@@ -54,5 +54,6 @@ window.I18N=window.I18N||{};I18N.ar={
  photo:'صورة',details:'التفاصيل',concertWord:'حفلات',
  cmH:'التعليقات',cmBtn:'💬 اعرض التعليقات / اكتب تعليقًا',cmNote:'سجّل الدخول عبر GitHub للتعليق.',
  histK:{"castle": "قلعة", "fort": "حصن", "ruins": "أطلال", "archaeological_site": "موقع أثري", "monument": "نصب تذكاري", "church": "كنيسة تاريخية", "mosque": "مسجد تاريخي", "tomb": "ضريح", "mausoleum": "ضريح كبير", "city_gate": "بوابة المدينة", "citywalls": "أسوار المدينة", "bridge": "جسر تاريخي", "aqueduct": "قناة مياه", "palace": "قصر", "manor": "قصر خاص", "tower": "برج تاريخي", "caravanserai": "خان", "bath": "حمّام تاريخي", "monastery": "دير", "temple": "معبد قديم", "fountain": "سبيل تاريخي", "castle_wall": "سور القلعة", "theatre": "مسرح قديم", "amphitheatre": "مدرج", "lighthouse": "منارة تاريخية", "madrasa": "مدرسة دينية", "cistern": "صهريج", "synagogue": "كنيس", "necropolis": "مقبرة أثرية", "building": "مبنى تاريخي", "house": "منزل تاريخي", "memorial": "نصب تذكاري"},
- privLink:'الخصوصية'
+ privLink:'الخصوصية',
+ nfTitle:"كنز اليوم",nfToggle:"اقترح مكانًا تاريخيًا كل صباح (إشعار)",nfOn:"تم: سأقترح عليك كنزًا كل صباح في الساعة 10:00.",nfOff:"تم إيقاف الإشعارات اليومية.",nfDenied:"لم يُمنح إذن الإشعارات. يمكنك تفعيله من إعدادات الهاتف.",nfBody:n=>`${n}: اضغط لقراءة قصته.`
 };

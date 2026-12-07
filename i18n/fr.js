@@ -54,5 +54,6 @@ window.I18N=window.I18N||{};I18N.fr={
  photo:'Photo',details:'Détails',concertWord:'concerts',
  cmH:'Commentaires',cmBtn:'💬 Voir / écrire un commentaire',cmNote:'Connectez-vous avec GitHub pour commenter.',
  histK:{"castle": "Château", "fort": "Fort", "ruins": "Ruines", "archaeological_site": "Site archéologique", "monument": "Monument", "church": "Église historique", "mosque": "Mosquée historique", "tomb": "Tombeau", "mausoleum": "Mausolée", "city_gate": "Porte de ville", "citywalls": "Remparts", "bridge": "Pont historique", "aqueduct": "Aqueduc", "palace": "Palais", "manor": "Demeure", "tower": "Tour historique", "caravanserai": "Caravansérail", "bath": "Hammam historique", "monastery": "Monastère", "temple": "Temple antique", "fountain": "Fontaine historique", "castle_wall": "Muraille du château", "theatre": "Théâtre antique", "amphitheatre": "Amphithéâtre", "lighthouse": "Phare historique", "madrasa": "Médersa", "cistern": "Citerne", "synagogue": "Synagogue", "necropolis": "Nécropole", "building": "Bâtiment historique", "house": "Maison historique", "memorial": "Mémorial"},
- privLink:'Confidentialité'
+ privLink:'Confidentialité',
+ nfTitle:"Le trésor du jour",nfToggle:"Proposer un lieu historique chaque matin (notification)",nfOn:"C’est fait : je proposerai un trésor chaque matin à 10 h.",nfOff:"Notifications quotidiennes désactivées.",nfDenied:"Les notifications n’ont pas été autorisées. Vous pouvez les activer dans les réglages du téléphone.",nfBody:n=>`${n}: touchez pour lire son histoire.`
 };

@@ -54,5 +54,6 @@ window.I18N=window.I18N||{};I18N.nl={
  photo:'Foto',details:'Details',concertWord:'concerten',
  cmH:'Reacties',cmBtn:'💬 Reacties bekijken / schrijven',cmNote:'Log in met GitHub om te reageren.',
  histK:{"castle": "Kasteel", "fort": "Fort", "ruins": "Ruïnes", "archaeological_site": "Archeologische vindplaats", "monument": "Monument", "church": "Historische kerk", "mosque": "Historische moskee", "tomb": "Graftombe", "mausoleum": "Mausoleum", "city_gate": "Stadspoort", "citywalls": "Stadsmuren", "bridge": "Historische brug", "aqueduct": "Aquaduct", "palace": "Paleis", "manor": "Landhuis", "tower": "Historische toren", "caravanserai": "Karavanserai", "bath": "Historisch badhuis", "monastery": "Klooster", "temple": "Antieke tempel", "fountain": "Historische fontein", "castle_wall": "Kasteelmuur", "theatre": "Antiek theater", "amphitheatre": "Amfitheater", "lighthouse": "Historische vuurtoren", "madrasa": "Madrasa", "cistern": "Cisterne", "synagogue": "Synagoge", "necropolis": "Necropolis", "building": "Historisch gebouw", "house": "Historisch huis", "memorial": "Gedenkteken"},
- privLink:'Privacy'
+ privLink:'Privacy',
+ nfTitle:"Schat van de dag",nfToggle:"Elke ochtend een historische plek voorstellen (melding)",nfOn:"Klaar: ik stel elke ochtend om 10:00 een schat voor.",nfOff:"Dagelijkse meldingen uitgeschakeld.",nfDenied:"Meldingen zijn niet toegestaan. Je kunt ze aanzetten in de telefooninstellingen.",nfBody:n=>`${n}: tik om het verhaal te lezen.`
 };

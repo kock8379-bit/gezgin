@@ -12,6 +12,7 @@ window.GZ_LANG=(function(){var s=null;try{s=localStorage.getItem('gz-lang')}catc
  for(var i=0;i<ls.length;i++){var c=String(ls[i]||'').toLowerCase().slice(0,2);if(LANGS[c])return c}return 'en'})();
 window.I18N={
 tr:{
+ nfTitle:"Günün hazinesi",nfToggle:"Her sabah bir tarihi yer öner (bildirim)",nfOn:"Tamam, her sabah 10:00'da bir hazine önereceğim.",nfOff:"Günlük bildirimler kapatıldı.",nfDenied:"Bildirim izni verilmedi. Telefon ayarlarından açabilirsin.",nfBody:n=>`${n}: hikâyesini okumak için dokun.`,
  privLink:'Gizlilik', photo:'Fotoğraf',details:'Ayrıntılar',concertWord:'konser',
  vitTitle:'Türkiye’nin incileri',readStory:'Hikâyesini oku →',vitSub:'Bir ömür boyu görülmesi gereken yerler. Dokun, hikâyesini oku.',catTitle:'Ne görmek istersin?',catSub:'Türkiye’nin dört bir yanından, türüne göre seç.',
  statIl:'il',statPlace:'gezilecek yer',statMuseum:'müze',nPlaces:n=>`${n} yer`,catAllTr:n=>`Türkiye genelinde ${n} yer`,catMore:(a,b)=>`${b} yerden ilk ${a} tanesi gösteriliyor. Rehberler bölümünden il seçerek daraltabilirsin.`,
@@ -64,6 +65,7 @@ tr:{
  mosque:'Cami',church:'Kilise',synagogue:'Sinagog',worship:'Tarihi ibadethane',histPlace:'Tarihi yer',museumK:'Müze',concert:'Konser',
  routeLimit:'Google Haritalar en fazla 10 durak alır; ilk 10 yer kullanıldı.'},
 en:{
+ nfTitle:"Treasure of the day",nfToggle:"Suggest a historic place every morning (notification)",nfOn:"Done: I'll suggest a treasure every morning at 10:00.",nfOff:"Daily notifications turned off.",nfDenied:"Notification permission was not given. You can turn it on in your phone settings.",nfBody:n=>`${n}: tap to read its story.`,
  privLink:'Privacy', photo:'Photo',details:'Details',concertWord:'concerts',
  vitTitle:'Turkey’s treasures',readStory:'Read its story →',vitSub:'Places to see once in a lifetime. Tap to read their story.',catTitle:'What would you like to see?',catSub:'From every corner of Turkey, by type.',
  statIl:'provinces',statPlace:'places to visit',statMuseum:'museums',nPlaces:n=>`${n} places`,catAllTr:n=>`${n} places across Turkey`,catMore:(a,b)=>`Showing the first ${a} of ${b}. Pick a province in the guides to narrow it down.`,

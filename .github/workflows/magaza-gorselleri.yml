@@ -1,0 +1,22 @@
+# Mağaza ekran görüntülerini canlı siteden çeker (Google Play 1080x1920, App Store 1290x2796).
+# Elle çalıştırılır; görüntüler "magaza-gorselleri" adlı paket olarak indirilir.
+name: Mağaza görselleri
+on: workflow_dispatch
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install playwright==1.49.1 && python -m playwright install --with-deps chromium
+      - run: |
+          mkdir -p out
+          for L in tr en; do
+            python tools/magaza-gorselleri.py $L 360 640 play || true
+            python tools/magaza-gorselleri.py $L 430 932 apple || true
+          done
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with: { name: magaza-gorselleri, path: out/ }

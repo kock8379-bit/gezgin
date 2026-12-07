@@ -54,5 +54,6 @@ window.I18N=window.I18N||{};I18N.de={
  photo:'Foto',details:'Details',concertWord:'Konzerte',
  cmH:'Kommentare',cmBtn:'💬 Kommentare ansehen / schreiben',cmNote:'Zum Kommentieren mit GitHub anmelden.',
  histK:{"castle": "Burg", "fort": "Festung", "ruins": "Ruinen", "archaeological_site": "Archäologische Stätte", "monument": "Denkmal", "church": "Historische Kirche", "mosque": "Historische Moschee", "tomb": "Grabmal", "mausoleum": "Mausoleum", "city_gate": "Stadttor", "citywalls": "Stadtmauer", "bridge": "Historische Brücke", "aqueduct": "Aquädukt", "palace": "Palast", "manor": "Herrenhaus", "tower": "Historischer Turm", "caravanserai": "Karawanserei", "bath": "Historisches Bad", "monastery": "Kloster", "temple": "Antiker Tempel", "fountain": "Historischer Brunnen", "castle_wall": "Burgmauer", "theatre": "Antikes Theater", "amphitheatre": "Amphitheater", "lighthouse": "Historischer Leuchtturm", "madrasa": "Medrese", "cistern": "Zisterne", "synagogue": "Synagoge", "necropolis": "Nekropole", "building": "Historisches Gebäude", "house": "Historisches Haus", "memorial": "Gedenkstätte"},
- privLink:'Datenschutz'
+ privLink:'Datenschutz',
+ nfTitle:"Schatz des Tages",nfToggle:"Jeden Morgen einen historischen Ort vorschlagen (Mitteilung)",nfOn:"Erledigt: Ich schlage dir jeden Morgen um 10:00 einen Schatz vor.",nfOff:"Tägliche Mitteilungen ausgeschaltet.",nfDenied:"Mitteilungen wurden nicht erlaubt. Du kannst sie in den Telefoneinstellungen aktivieren.",nfBody:n=>`${n}: tippe, um die Geschichte zu lesen.`
 };
