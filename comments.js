@@ -18,7 +18,7 @@
     tr:{h:'Yorumlar',btn:'💬 Yorumları gör / yorum yaz',note:'Yorum yazmak için GitHub hesabıyla giriş yapılır.'},
     en:{h:'Comments',btn:'💬 See comments / write one',note:'Sign in with GitHub to comment.'}
   };
-  const L=lang=>TXT[lang]||TXT.tr;
+  const L=lang=>{const T=window.I18N?.[lang];return TXT[lang]||(T?.cmH?{h:T.cmH,btn:T.cmBtn,note:T.cmNote}:TXT.en)};
   const nameTr=i=>String(Array.isArray(i.name)?i.name[0]:i.name||'').trim();
   // Aynı yer her açılışta aynı tartışmaya bağlansın: Türkçe ad + yaklaşık konum (~100 m)
   function placeTerm(i){
@@ -35,7 +35,7 @@
     s.src='https://giscus.app/client.js';s.async=true;s.crossOrigin='anonymous';
     const a={repo:CFG.repo,'repo-id':CFG.repoId,category:CFG.category,'category-id':CFG.categoryId,
       mapping:'specific',term,strict:'1','reactions-enabled':'1','emit-metadata':'0',
-      'input-position':'top',theme:'preferred_color_scheme',lang:lang==='en'?'en':'tr',loading:'lazy'};
+      'input-position':'top',theme:'preferred_color_scheme',lang:(window.LANGS?.[lang]||[0,0,'en'])[2],loading:'lazy'};
     for(const k in a)s.setAttribute('data-'+k,a[k]);
     box.appendChild(s);
   }

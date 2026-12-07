@@ -6,8 +6,9 @@ const store={get(k,d){try{return localStorage.getItem(k)??d}catch{return d}},set
 const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-let LANG=store.get('gz-lang',(navigator.language||'tr').startsWith('tr')?'tr':'en');
-const t=(k,...a)=>{const v=I18N[LANG][k]??I18N.tr[k]??k;return typeof v==='function'?v(...a):v};
+let LANG=window.GZ_LANG&&I18N[GZ_LANG]?GZ_LANG:'en';
+const LOC=()=>(LANGS[LANG]||LANGS.en)[1];
+const t=(k,...a)=>{const v=I18N[LANG]?.[k]??I18N.en[k]??I18N.tr[k]??k;return typeof v==='function'?v(...a):v};
 const L2=a=>Array.isArray(a)?a[LANG==='tr'?0:1]:a;
 
 const CAT={
@@ -40,7 +41,7 @@ function saveArea(R){const a={lat:S.center.lat,lon:S.center.lon,place:S.place,R,
   AREAS=[a,...AREAS.filter(x=>dist(x.lat,x.lon,a.lat,a.lon)>300)].slice(0,6);
   while(AREAS.length){try{localStorage.setItem('gz-areas',JSON.stringify(AREAS));break}catch{AREAS.pop()}}}
 const savedArea=()=>AREAS.filter(a=>dist(a.lat,a.lon,S.center.lat,S.center.lon)<Math.max(1500,a.R/2)).sort((a,b)=>(a.lang===LANG?0:1)-(b.lang===LANG?0:1))[0];
-const fmtTs=ts=>new Date(ts).toLocaleString(LANG==='tr'?'tr-TR':'en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+const fmtTs=ts=>new Date(ts).toLocaleString(LOC(),{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
 const recentHTML=()=>AREAS.length?`<p>${esc(t('recentAreas'))}</p><div class="links">${AREAS.map((a,k)=>`<button class="btn sec" data-area="${k}">${esc(a.place)}</button>`).join('')}</div>`:'';
 
 /* ---------- harita ---------- */
@@ -66,14 +67,14 @@ function setMe(){if(meMarker)meMarker.remove();meMarker=L.marker([S.me.lat,S.me.
 /* ---------- yardımcılar ---------- */
 function dist(a,b,c,d){const R=6371e3,r=Math.PI/180,x=(c-a)*r,y=(d-b)*r;const h=Math.sin(x/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
 const dd=(p,q)=>dist(p.lat,p.lon,q.lat,q.lon);
-const fmtD=m=>m<1000?`${Math.round(m/10)*10} m`:`${(m/1000).toFixed(m<10000?1:0).replace('.',LANG==='tr'?',':'.')} km`;
+const fmtD=m=>m<1000?`${Math.round(m/10)*10} m`:`${(m/1000).toLocaleString(LOC(),{minimumFractionDigits:m<10000?1:0,maximumFractionDigits:m<10000?1:0})} km`;
 const howLong=m=>{const w=Math.round(m/1000/4.8*60);if(w<=45)return t('walk',Math.max(1,w));if(m<300000)return t('drive',Math.max(5,Math.round(m/1000/40*60)));return t('driveH',(m/1000/80).toFixed(1))};
 const norm=s=>String(s||'').toLocaleLowerCase('tr').replace(/[^a-zçğıöşü0-9]/g,'');
 async function getJSON(url,opt){const r=await fetch(url,opt);if(!r.ok)throw new Error(r.status);return r.json()}
 function status(html){$('#status').innerHTML=html;$('#status').hidden=!html}
 const fromMe=()=>!!S.me&&!!S.center&&dd(S.me,S.center)<30000;
 const dFrom=i=>{const o=S.me||(S.center&&S.items.includes(i)?S.center:null);return o?dd(o,i):null};
-const kindOf=i=>i.kindKey?(i.kindKey.startsWith('h:')?L2(HIST[i.kindKey.slice(2)]):t(i.kindKey)):L2(i.kind)||'';
+const kindOf=i=>i.kindKey?(i.kindKey.startsWith('h:')?(I18N[LANG]?.histK?.[i.kindKey.slice(2)]||L2(HIST[i.kindKey.slice(2)])):t(i.kindKey)):L2(i.kind)||'';
 const nameOf=i=>L2(i.name);
 /* müze açık mı: OSM opening_hours → "Şu an açık / Kapalı" etiketi */
 const ohState=i=>i.cat==='museum'&&i.tags?.opening_hours&&window.OH?OH.state(i.tags.opening_hours,new Date(),i.guide?'Europe/Istanbul':undefined):null;
@@ -92,7 +93,9 @@ function applyI18n(){
   /* yalnızca değişen metni yaz: aynı metni yeniden yazmak sayfayı boşuna yeniden çizer */
   $$('[data-i]').forEach(e=>{const v=String(t(e.dataset.i));if(e.textContent!==v)e.textContent=v});
   $$('[data-ph]').forEach(e=>{const v=t(e.dataset.ph);if(e.placeholder!==v)e.placeholder=v});
-  const lb=LANG==='tr'?'EN':'TR';if($('#langBtn').textContent!==lb)$('#langBtn').textContent=lb;$('#langBtn').lang=LANG==='tr'?'en':'tr';
+  document.documentElement.dir=RTL[LANG]?'rtl':'ltr';
+  const lb=LANG.toUpperCase();if($('#langBtn').textContent!==lb)$('#langBtn').textContent=lb;$('#langBtn').setAttribute('aria-label',LANGS[LANG][0]);
+  $$('#langMenu [data-lang]').forEach(b=>b.setAttribute('aria-checked',b.dataset.lang===LANG));
   $('#sort').value=S.sort;
   renderGuides();renderFavs();if(typeof renderShowcase==='function')renderShowcase();
   if(S.started){renderWhere();renderWx();renderChips();render();renderRoute()}
@@ -202,7 +205,7 @@ async function load(note){
       S.note=t('offlineSaved',fmtTs(a.ts));status('');$('#routeBtn').hidden=S.items.length<2;renderChips();render();return}
     if(!navigator.onLine&&res[1].status==='rejected'){status(`<h3>${esc(t('offline'))}</h3><p>${esc(t('offlineNone'))}</p>${recentHTML()}`);return}}
   let [osm,wiki,ev]=res.map(r=>r.status==='fulfilled'?r.value:[]);osm=osm||[];wiki=wiki||[];
-  if(wiki.length<5){try{wiki=wiki.concat(await fromWiki(R,LANG==='tr'?'en':'tr'))}catch{}}
+  if(wiki.length<5){try{wiki=wiki.concat(await fromWiki(R,LANG==='en'?'tr':'en'))}catch{}}
   if(my!==loadId)return;
   const seenW=new Set(osm.map(o=>o.wiki&&o.wiki.toLowerCase())),seenN=new Set(osm.flatMap(o=>o.name.map(norm)));
   for(const w of wiki){const o=osm.find(o=>o.name.some(n=>norm(n)===norm(w.name)));if(o&&!o.thumb)o.thumb=w.thumb}
@@ -263,16 +266,16 @@ function render(){
 }
 const mk=i=>L.marker([i.lat,i.lon],{icon:pinIcon(CAT[i.cat].c,VIS.has(i.id)),title:nameOf(i)}).on('click',()=>openItem(i.id));
 function fmtDate(s){if(!s)return'';const d=new Date(s.length===10?s+'T12:00':s);
-  return d.toLocaleString(LANG==='tr'?'tr-TR':'en-GB',{day:'numeric',month:'long',weekday:'short',...(s.length>10?{hour:'2-digit',minute:'2-digit'}:{})})}
+  return d.toLocaleString(LOC(),{day:'numeric',month:'long',weekday:'short',...(s.length>10?{hour:'2-digit',minute:'2-digit'}:{})})}
 function eventHelp(compact){
   const day=$('#date').value||today(),city=(S.place.split(',').pop()||S.place).trim(),q=encodeURIComponent(city);
-  const dTxt=new Date(day+'T12:00').toLocaleDateString(LANG==='tr'?'tr-TR':'en-GB',{day:'numeric',month:'long'});
+  const dTxt=new Date(day+'T12:00').toLocaleDateString(LOC(),{day:'numeric',month:'long'});
   if(compact)return `<li class="note">${esc(S.hasTM?t('noConcert',dTxt):t('seeConcertTab'))}</li>`;
   return `<li class="status"><h3>${esc(t('concertsOn',dTxt))}</h3><p>${esc(S.hasTM?t('noTMhere'):t('noTM'))}</p>
   <div class="links"><a href="https://www.biletix.com/search/TURKIYE/tr?searchq=${q}" target="_blank" rel="noopener">Biletix · ${esc(city)}</a>
   <a href="https://www.bubilet.com.tr/arama?q=${q}" target="_blank" rel="noopener">Bubilet · ${esc(city)}</a>
   <a href="https://www.passo.com.tr/tr/arama?query=${q}" target="_blank" rel="noopener">Passo · ${esc(city)}</a>
-  <a href="https://www.google.com/search?q=${encodeURIComponent(city+(LANG==='tr'?' konser ':' concerts ')+dTxt)}" target="_blank" rel="noopener">Google · ${esc(city)} ${esc(dTxt)}</a></div></li>`;
+  <a href="https://www.google.com/search?q=${encodeURIComponent(city+' '+t('concertWord')+' '+dTxt)}" target="_blank" rel="noopener">Google · ${esc(city)} ${esc(dTxt)}</a></div></li>`;
 }
 
 /* ---------- otomatik rota ---------- */
@@ -316,12 +319,21 @@ async function wikiSummary(lang,title){
 async function wikiFind(lang,q){
   try{const d=await getJSON(`https://${lang}.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(q)}&srlimit=1&format=json&origin=*`);
     const h=d.query?.search?.[0];return h?wikiSummary(lang,h.title):null}catch{return null}}
+async function wikiLangLink(from,title){
+  try{const d=await getJSON(`https://${from}.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=${LANG}&redirects=1&format=json&origin=*&titles=${encodeURIComponent(title)}`);
+    const pg=Object.values(d.query?.pages||{})[0];return pg?.langlinks?.[0]?.['*']||null}catch{return null}}
 async function wikidataLinks(q){try{const d=await getJSON(`https://www.wikidata.org/wiki/Special:EntityData/${q}.json`);const e=d.entities[q];
-  return{tr:e.sitelinks?.trwiki?.title,en:e.sitelinks?.enwiki?.title,desc:e.descriptions?.[LANG]?.value||e.descriptions?.en?.value}}catch{return null}}
+  return{tr:e.sitelinks?.trwiki?.title,en:e.sitelinks?.enwiki?.title,own:e.sitelinks?.[LANG+'wiki']?.title,desc:e.descriptions?.[LANG]?.value||e.descriptions?.en?.value}}catch{return null}}
 async function summaryFor(i){
-  if(i.guide){let w=LANG==='tr'&&i.wtr?await wikiSummary('tr',i.wtr):null;if(!w?.extract)w=await wikiSummary(LANG,nameOf(i));if(!w||w.type==='disambiguation'||!w.extract)w=await wikiFind(LANG,nameOf(i));return{w}}
+  if(i.guide){
+    if(LANG!=='tr'&&LANG!=='en'){ // önce İngilizce/Türkçe maddeyi bul, oradan seçilen dildeki karşılığına geç
+      let b=await wikiSummary('en',nameOf(i));if(!b?.extract&&i.wtr)b=await wikiSummary('tr',i.wtr);
+      const own=b?.extract?await wikiLangLink(b._lang,b.titles?.canonical||b.title):null;
+      const w=own?await wikiSummary(LANG,own):null;if(w?.extract)return{w};if(b?.extract&&b.type!=='disambiguation')return{w:b}}
+    let w=LANG==='tr'&&i.wtr?await wikiSummary('tr',i.wtr):null;const wl=LANG==='tr'?'tr':'en';
+    if(!w?.extract)w=await wikiSummary(wl,nameOf(i));if(!w||w.type==='disambiguation'||!w.extract)w=await wikiFind(wl,nameOf(i));return{w}}
   let lang,title,desc='';
-  if(i.wd){const l=await wikidataLinks(i.wd);if(l){if(l[LANG]){lang=LANG;title=l[LANG]}else if(l.tr||l.en){lang=l.tr?'tr':'en';title=l.tr||l.en}desc=l.desc||''}}
+  if(i.wd){const l=await wikidataLinks(i.wd);if(l){if(l.own){lang=LANG;title=l.own}else if(l.tr||l.en){const pre=LANG==='tr'?'tr':'en';lang=l[pre]?pre:(pre==='tr'?'en':'tr');title=l[lang]}desc=l.desc||''}}
   if(!title&&i.wiki){const m=/^([a-z-]+):(.+)$/.exec(i.wiki);if(m){lang=m[1];title=m[2]}}
   const w=title?await wikiSummary(lang,title):null;return{w,desc};
 }
@@ -335,18 +347,19 @@ async function gallery(w){
 /* ---------- sesli rehber ---------- */
 const TTS='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
 let ttsId=null;
-const ttsVoice=()=>{const vs=speechSynthesis.getVoices(),l=LANG==='tr'?'tr':'en';
+const ttsVoice=l=>{const vs=speechSynthesis.getVoices();
   return vs.find(v=>v.lang.toLowerCase().startsWith(l)&&v.localService)||vs.find(v=>v.lang.toLowerCase().startsWith(l))||null};
 const ttsBtn=i=>TTS?`<button class="sec" data-speak="${esc(i.id)}" aria-pressed="false">${esc(t('listen'))}</button>`:'';
 function ttsMark(on){$$('[data-speak]').forEach(b=>{const p=on&&b.dataset.speak===ttsId;b.className=p?'on':'sec';b.setAttribute('aria-pressed',String(p));b.textContent=p?t('stopListen'):t('listen')})}
 function stopSpeak(){if(!TTS)return;ttsId=null;speechSynthesis.cancel();ttsMark(false)}
-function speak(id,text){
+function speak(id,text,lang){
+  const l=lang||LANG,ul=(LANGS[l]||LANGS.en)[1];
   if(!TTS)return;if(ttsId===id)return stopSpeak();
   speechSynthesis.cancel();ttsId=id;
-  const v=ttsVoice();if(!v&&speechSynthesis.getVoices().length)toast(t('noVoice'));
+  const v=ttsVoice(l);if(!v&&speechSynthesis.getVoices().length)toast(t('noVoice'));
   // Uzun metinler bazı tarayıcılarda yarıda kesildiği için cümle cümle okunur
   const parts=text.match(/[^.!?…]+[.!?…]*\s*/g)||[text];
-  parts.forEach((p,k)=>{const u=new SpeechSynthesisUtterance(p.trim());u.lang=LANG==='tr'?'tr-TR':'en-GB';if(v)u.voice=v;u.rate=.95;
+  parts.forEach((p,k)=>{const u=new SpeechSynthesisUtterance(p.trim());u.lang=ul;if(v)u.voice=v;u.rate=.95;
     if(k===parts.length-1)u.onend=()=>{if(ttsId===id){ttsId=null;ttsMark(false)}};
     u.onerror=e=>{if(e.error!=='interrupted'&&e.error!=='canceled'&&ttsId===id){ttsId=null;ttsMark(false)}};
     speechSynthesis.speak(u)});
@@ -387,7 +400,7 @@ async function openItem(id){
   if(w?.thumbnail?.source&&!i.thumb){i.thumb=w.thumbnail.source;const f=FAVS.find(x=>x.id===i.id);if(f){f.thumb=i.thumb;saveFavs()}}
   const web=i.url||i.tags?.website||i.tags?.['contact:website'],wurl=w?.content_urls?.mobile?.page;
   const near=nearbyOf(i);
-  i._say=desc?`${nameOf(i)}. ${desc}`:'';
+  i._say=desc?`${nameOf(i)}. ${desc}`:'';i._sayLang=w?.extract?w._lang:(LANG==='tr'?'tr':'en');
   $('#sheetBody').innerHTML=`${img?`<img class="hero-img" alt="" src="${esc(img)}" onerror="this.remove()">`:''}${head}
   <p>${desc?esc(desc):`<span style="color:var(--mute)">${esc(t('noDesc'))}</span>`}</p>
   <dl class="notes">${notesFrom(i).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
@@ -405,7 +418,7 @@ async function openItem(id){
 }
 let sheetReturn=null;
 function openSheet(cur){const sh=$('#sheet');if(!sh.classList.contains('open'))sheetReturn=document.activeElement;
-  sh.dataset.cur=cur||'';sh.setAttribute('aria-label',sh.querySelector('h2')?.textContent.trim()||(LANG==='tr'?'Ayrıntılar':'Details'));
+  sh.dataset.cur=cur||'';sh.setAttribute('aria-label',sh.querySelector('h2')?.textContent.trim()||t('details'));
   sh.classList.add('open');$('#bg').classList.add('open');sh.focus({preventScroll:true})}
 function closeSheet(){stopSpeak();const sh=$('#sheet'),was=sh.classList.contains('open');sh.classList.remove('open');$('#bg').classList.remove('open');sh.dataset.cur='';
   if(was&&sheetReturn?.isConnected)sheetReturn.focus({preventScroll:true});sheetReturn=null}
@@ -551,7 +564,7 @@ function importList(replace){
   $('#listem').scrollIntoView({behavior:RM?'auto':'smooth'});
 }
 function printList(){
-  $('#printHead').innerHTML=`<b>Gezgin · ${esc(t('lTitle'))}</b><span>${esc(new Date().toLocaleDateString(LANG==='tr'?'tr-TR':'en-GB',{day:'numeric',month:'long',year:'numeric'}))} · ${esc(t('places',FAVS.length))}</span>`;
+  $('#printHead').innerHTML=`<b>Gezgin · ${esc(t('lTitle'))}</b><span>${esc(new Date().toLocaleDateString(LOC(),{day:'numeric',month:'long',year:'numeric'}))} · ${esc(t('places',FAVS.length))}</span>`;
   window.print();
 }
 
@@ -574,7 +587,25 @@ $('#setBtn').addEventListener('click',openSettings);
 $('#routeBtn').addEventListener('click',buildRoute);
 $('#gfilter').addEventListener('input',renderGuides);
 $('#sort').addEventListener('change',()=>{S.sort=$('#sort').value;store.set('gz-sort',S.sort);if(S.started)render()});
-$('#langBtn').addEventListener('click',()=>{LANG=LANG==='tr'?'en':'tr';store.set('gz-lang',LANG);closeSheet();applyI18n();if(S.center)load()});
+/* dil menüsü: 14 dil; seçilen dilin metin dosyası gerekirse o an yüklenir */
+const langMenu=$('#langMenu'),langBtn=$('#langBtn');
+langMenu.innerHTML=Object.entries(LANGS).map(([c,[n]])=>`<button type="button" role="menuitemradio" data-lang="${c}" lang="${c}" dir="${RTL[c]?'rtl':'ltr'}" aria-checked="${c===LANG}">${esc(n)}<small>${c.toUpperCase()}</small></button>`).join('');
+const langItems=()=>[...langMenu.querySelectorAll('[data-lang]')];
+function langOpen(on,focus){langMenu.hidden=!on;langBtn.setAttribute('aria-expanded',String(on));
+  if(on&&focus)(langMenu.querySelector('[aria-checked="true"]')||langItems()[0]).focus()}
+const loadLang=c=>I18N[c]?Promise.resolve():new Promise((ok,no)=>{const sc=document.createElement('script');
+  sc.src=`i18n/${c}.js?v=${(document.querySelector('script[src^="app.js"]')?.src.split('v=')[1])||'1'}`;sc.onload=()=>I18N[c]?ok():no();sc.onerror=no;document.head.appendChild(sc)});
+async function setLang(c){langOpen(false);langBtn.focus();if(c===LANG||!LANGS[c])return;
+  try{await loadLang(c)}catch{toast(t('offline'));return}
+  LANG=c;store.set('gz-lang',c);stopSpeak();closeSheet();applyI18n();if(S.center)load()}
+langBtn.addEventListener('click',e=>{e.stopPropagation();langOpen(langMenu.hidden,e.detail===0)});
+langMenu.addEventListener('click',e=>{const b=e.target.closest('[data-lang]');if(b){e.stopPropagation();setLang(b.dataset.lang)}});
+langMenu.addEventListener('keydown',e=>{const it=langItems(),k=it.indexOf(document.activeElement);
+  if(e.key==='Escape'){langOpen(false);langBtn.focus()}
+  else if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){e.preventDefault();const n=e.key==='Home'?0:e.key==='End'?it.length-1:(k+(e.key==='ArrowDown'?1:-1)+it.length)%it.length;it[n].focus()}});
+langBtn.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();langOpen(true,true)}});
+document.addEventListener('click',e=>{if(!langMenu.hidden&&!e.target.closest('.langw'))langOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!langMenu.hidden){langOpen(false);langBtn.focus()}});
 $('#radius').addEventListener('change',()=>{store.set('gz-radius',$('#radius').value);if(S.center)load()});
 $('#date').addEventListener('change',()=>{if(S.center)load()});
 $('#bg').addEventListener('click',closeSheet);
@@ -591,7 +622,7 @@ document.addEventListener('click',async e=>{
   const gg=T.closest('[data-goguide]');if(gg){const g=GUIDES.find(x=>x.id===gg.dataset.goguide);closeSheet();return goTo(g.c[0],g.c[1],L2(g.n))}
   const fv=T.closest('[data-fav]');if(fv)return toggleFav(fv.dataset.fav);
   const vs=T.closest('[data-vis]');if(vs)return toggleVis(vs.dataset.vis);
-  const sp=T.closest('[data-speak]');if(sp){const i=REG.get(sp.dataset.speak);return i?._say&&speak(i.id,i._say)}
+  const sp=T.closest('[data-speak]');if(sp){const i=REG.get(sp.dataset.speak);return i?._say&&speak(i.id,i._say,i._sayLang)}
   const sh=T.closest('[data-share]');if(sh)return share(REG.get(sh.dataset.share));
   const op=T.closest('[data-open]');if(op)return openItem(op.dataset.open);
   const ar=T.closest('[data-area]');if(ar){const a=AREAS[+ar.dataset.area];if(a)return goTo(a.lat,a.lon,a.place)}
@@ -644,10 +675,10 @@ const ALL=()=>GUIDES.flatMap(g=>GP(g).map(i=>({i,g})));
 const catList=k=>{const c=CATS.find(x=>x[0]===k);return ALL().filter(({i})=>k==='museum'?i.cat==='museum':i.cat==='hist'&&c[1].test(nameOf(i)+' '+i.name.join(' ')))};
 let PHOTOS={};
 const photoImg=(title,alt)=>{const p=PHOTOS[title];return p?`<img src="${esc(p.src)}" alt="${esc(alt||'')}" loading="lazy" decoding="async" onerror="this.remove()">`:''};
-const credTxt=title=>{const p=PHOTOS[title];return p?`${LANG==='tr'?'Fotoğraf':'Photo'}: ${p.author||'Wikimedia Commons'} · ${p.lic}`:''};
+const credTxt=title=>{const p=PHOTOS[title];return p?`${t('photo')}: ${p.author||'Wikimedia Commons'} · ${p.lic}`:''};
 function renderStats(){
   const all=ALL(),mus=all.filter(x=>x.i.cat==='museum').length;
-  const fmt=n=>n.toLocaleString(LANG==='tr'?'tr-TR':'en-GB');
+  const fmt=n=>n.toLocaleString(LOC());
   $('#stats').innerHTML=[[GUIDES.length,'statIl'],[all.length,'statPlace'],[mus,'statMuseum']].map(([n,k])=>`<div class="stat"><b data-n="${n}">${fmt(n)}</b><span>${esc(t(k))}</span></div>`).join('');
   if(RM||!('IntersectionObserver' in window))return;
   const io=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;io.disconnect();

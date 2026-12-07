@@ -172,7 +172,7 @@ async function photos(titles,width){
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>/^https:\/\//.test(u||'')?u:'';
-const L=lang=>LBL[lang]||LBL.tr;
+const L=lang=>LBL[lang]||{photo:window.I18N?.[lang]?.photo||LBL.en.photo,src:LBL.en.src};
 
 window.Covers={
   load:()=>load().catch(()=>DATA),
@@ -187,7 +187,7 @@ window.Covers={
     return `<img class="gimg" src="${esc(c.src)}" alt="" loading="lazy" decoding="async" onerror="this.closest('.gcard')?.classList.remove('hasimg');this.nextElementSibling?.remove();this.remove()">`+
       `<span class="gcred">${esc(l.photo)}: ${esc(c.author||l.src)} · ${esc(c.lic)}</span>`},
   // şehir sayfası / rehber paneli: bağlantılı atıf
-  heroHTML(id,lang){const c=DATA[id];if(!c)return'';const l=L(lang),alt=c.label[lang==='en'?1:0];
+  heroHTML(id,lang){const c=DATA[id];if(!c)return'';const l=L(lang),alt=c.label[lang==='tr'?0:1];
     const who=safe(c.page)?`<a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.author||l.src)}</a>`:esc(c.author||l.src);
     const lic=safe(c.licUrl)?`<a href="${esc(c.licUrl)}" target="_blank" rel="noopener license">${esc(c.lic)}</a>`:esc(c.lic);
     return `<figure class="ghero"><img src="${esc(c.src)}" alt="${esc(alt)}" decoding="async" onerror="this.parentNode.remove()">`+
