@@ -94,7 +94,7 @@ window.GUIDES=[
 {id:'gaziantep',il:'Gaziantep',n:['Gaziantep','Gaziantep'],r:['Mozaikler ve çarşılar','Mosaics & bazaars'],c:[37.0660,37.3830],col:'#9a4a1c',p:[
  ['Zeugma Mozaik Müzesi','Zeugma Mosaic Museum','museum',37.075,37.3861,'Zeugma antik kentinden mozaikler; ünlü “Çingene Kızı” burada.','Mosaics from ancient Zeugma, including the famous “Gypsy Girl”.'],
  ['Gaziantep Kalesi','Gaziantep Castle','hist',37.0660,37.3830,'Şehrin ortasındaki höyük üzerinde yükselen tarihi kale.','Historic castle rising on a mound in the city centre.'],
- ['Zincirli Bedesten','Zincirli Bedesten','hist',37.0645,37.3817,'18. yüzyıl sonunda yapılan kapalı çarşı.','A covered market built in the late 18th century.'],
+ ['Zincirli Bedesten','Zincirli Bedesten','hist',37.063,37.3854,'18. yüzyıl sonunda yapılan kapalı çarşı.','A covered market built in the late 18th century.'],
  ['Tahmis Kahvesi','Tahmis Coffee House','hist',37.0621,37.3879,'17. yüzyıldan kalma tarihi kahvehane.','A historic coffee house dating from the 17th century.'],
  ['Bakırcılar Çarşısı','Coppersmiths’ Bazaar','hist',37.0628,37.3868,'Bakır ustalarının hâlâ çalıştığı tarihi çarşı.','Historic bazaar where coppersmiths still work.'],
  ['Zeugma Antik Kenti','Zeugma','hist',37.0586,37.8658,'Fırat kıyısında Roma dönemi kenti; villaları mozaikleriyle ünlü.','Roman-era city on the Euphrates, known for its mosaic-filled villas.']]},

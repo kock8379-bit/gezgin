@@ -1,18 +1,18 @@
 # Koordinat kontrol raporu
 
-Son çalışma: 2026-12-07 10:54 UTC
+Son çalışma: 2026-12-07 11:28 UTC
 
 - Kontrol edilen yer: 306
 - Zaten doğru (150 m'den az fark): 260
-- Düzeltilen: 0
+- Düzeltilen: 1
 - Şüpheli, 15 km'den fazla fark (elle kontrol edilmeli): 2
-- Vikipedi'de bulunamayan (elle kontrol edilmeli): 44
+- Vikipedi'de bulunamayan (elle kontrol edilmeli): 43
 
 ## Düzeltilenler
 
 | Şehir | Yer | Eski | Yeni | Fark | Kaynak |
 |---|---|---|---|---|---|
-| – | – | – | – | – | – |
+| Gaziantep | Zincirli Bedesten | 37.0645, 37.3817 | 37.063, 37.3854 | 368 m | wd:Q139435661 |
 
 ## Şüpheliler
 
@@ -27,17 +27,16 @@ Son çalışma: 2026-12-07 10:54 UTC
 - Safranbolu – Cinci Hanı
 - Safranbolu – Kaymakamlar Evi
 - Konya – İnce Minareli Medrese
-- Gaziantep – Zincirli Bedesten (hata: 429)
 - Şanlıurfa – Şanlıurfa Arkeoloji Müzesi
 - Pamukkale – Antik Havuz
 - Pamukkale – Hierapolis Arkeoloji Müzesi
 - Adana – Büyük Saat Kulesi
-- Afyonkarahisar – Afyon Ulu Camii
+- Afyonkarahisar – Afyon Ulu Camii (hata: 429)
 - Afyonkarahisar – Afyonkarahisar Arkeoloji Müzesi
 - Ağrı – Eski Bayezid Camii
 - Artvin – Barhal Kilisesi
 - Balıkesir – Taksiyarhis Anıt Müzesi
-- Bingöl – Bingöl Müzesi (hata: 429)
+- Bingöl – Bingöl Müzesi
 - Bingöl – Kiğı Kalesi
 - Bitlis – Ahlat Selçuklu Meydan Mezarlığı
 - Bolu – Yıldırım Bayezid Camii (Bolu)
@@ -49,19 +48,19 @@ Son çalışma: 2026-12-07 10:54 UTC
 - Hakkari – Hakkari Müzesi
 - Hatay – Saint Pierre Kilisesi
 - Mersin – Cennet ve Cehennem Obrukları
-- Mersin – Saint Paul Kuyusu (hata: 429)
+- Mersin – Saint Paul Kuyusu
 - Kayseri – Gevher Nesibe Şifahiyesi
 - Kırklareli – Hızırbey Külliyesi
 - Kırklareli – Vize Küçük Ayasofya
 - Kırşehir – Ahi Evran Türbesi
 - Malatya – Battalgazi Ulu Camii
 - Malatya – Silahtar Mustafa Paşa Hanı
-- Kahramanmaraş – Kahramanmaraş Müzesi
+- Kahramanmaraş – Kahramanmaraş Müzesi (hata: 429)
 - Ordu – Yason Burnu Kilisesi
 - Samsun – Bandırma Gemi Müzesi
 - Tekirdağ – Rakoczi Müzesi
 - Tekirdağ – Rüstem Paşa Camii (Tekirdağ)
 - Tokat – Latifoğlu Konağı
-- Yozgat – Sarıkaya Roma Hamamı (hata: 429)
+- Yozgat – Sarıkaya Roma Hamamı
 - Zonguldak – Tios Antik Kenti
-- Yalova – Termal Atatürk Köşkü
+- Yalova – Termal Atatürk Köşkü (hata: fetch failed)
