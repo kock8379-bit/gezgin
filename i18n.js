@@ -2,7 +2,7 @@
    İngilizce açılışta metinler ilk çizimden önce çevrilsin ve sayfa kaymasın. */
 window.I18N={
 tr:{
- vitTitle:'Türkiye’nin incileri',vitSub:'Bir ömür boyu görülmesi gereken yerler. Dokun, hikâyesini oku.',catTitle:'Ne görmek istersin?',catSub:'Türkiye’nin dört bir yanından, türüne göre seç.',
+ vitTitle:'Türkiye’nin incileri',readStory:'Hikâyesini oku →',vitSub:'Bir ömür boyu görülmesi gereken yerler. Dokun, hikâyesini oku.',catTitle:'Ne görmek istersin?',catSub:'Türkiye’nin dört bir yanından, türüne göre seç.',
  statIl:'il',statPlace:'gezilecek yer',statMuseum:'müze',nPlaces:n=>`${n} yer`,catAllTr:n=>`Türkiye genelinde ${n} yer`,catMore:(a,b)=>`${b} yerden ilk ${a} tanesi gösteriliyor. Rehberler bölümünden il seçerek daraltabilirsin.`,
  c_museum:'Müzeler',c_antik:'Antik kentler',c_kale:'Kaleler ve surlar',c_cami:'Camiler ve türbeler',c_kilise:'Kiliseler ve manastırlar',c_saray:'Saraylar ve konaklar',c_han:'Köprüler ve hanlar',c_kaya:'Yeraltı ve kaya yapıları',
  allRegions:'Tüm Türkiye',r_mar:'Marmara',r_ege:'Ege',r_akd:'Akdeniz',r_ic:'İç Anadolu',r_kar:'Karadeniz',r_dog:'Doğu Anadolu',r_gd:'Güneydoğu',prev:'Önceki',next:'Sonraki',
@@ -53,7 +53,7 @@ tr:{
  mosque:'Cami',church:'Kilise',synagogue:'Sinagog',worship:'Tarihi ibadethane',histPlace:'Tarihi yer',museumK:'Müze',concert:'Konser',
  routeLimit:'Google Haritalar en fazla 10 durak alır; ilk 10 yer kullanıldı.'},
 en:{
- vitTitle:'Turkey’s treasures',vitSub:'Places to see once in a lifetime. Tap to read their story.',catTitle:'What would you like to see?',catSub:'From every corner of Turkey, by type.',
+ vitTitle:'Turkey’s treasures',readStory:'Read its story →',vitSub:'Places to see once in a lifetime. Tap to read their story.',catTitle:'What would you like to see?',catSub:'From every corner of Turkey, by type.',
  statIl:'provinces',statPlace:'places to visit',statMuseum:'museums',nPlaces:n=>`${n} places`,catAllTr:n=>`${n} places across Turkey`,catMore:(a,b)=>`Showing the first ${a} of ${b}. Pick a province in the guides to narrow it down.`,
  c_museum:'Museums',c_antik:'Ancient cities',c_kale:'Castles & walls',c_cami:'Mosques & tombs',c_kilise:'Churches & monasteries',c_saray:'Palaces & mansions',c_han:'Bridges & inns',c_kaya:'Underground & rock-cut',
  allRegions:'All of Turkey',r_mar:'Marmara',r_ege:'Aegean',r_akd:'Mediterranean',r_ic:'Central Anatolia',r_kar:'Black Sea',r_dog:'Eastern Anatolia',r_gd:'Southeast',prev:'Previous',next:'Next',
