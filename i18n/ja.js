@@ -53,5 +53,6 @@ window.I18N=window.I18N||{};I18N.ja={
  routeLimit:'Google マップの経由地は最大10か所です。最初の10か所を使いました。',
  photo:'写真',details:'詳細',concertWord:'コンサート',
  cmH:'コメント',cmBtn:'💬 コメントを見る / 書く',cmNote:'コメントするには GitHub でログインしてください。',
- histK:{"castle": "城", "fort": "砦", "ruins": "遺跡", "archaeological_site": "考古遺跡", "monument": "記念碑", "church": "歴史的な教会", "mosque": "歴史的なモスク", "tomb": "墓所", "mausoleum": "霊廟", "city_gate": "城門", "citywalls": "城壁", "bridge": "歴史的な橋", "aqueduct": "水道橋", "palace": "宮殿", "manor": "邸宅", "tower": "歴史的な塔", "caravanserai": "隊商宿", "bath": "歴史的な浴場", "monastery": "修道院", "temple": "古代神殿", "fountain": "歴史的な泉", "castle_wall": "城の壁", "theatre": "古代劇場", "amphitheatre": "円形劇場", "lighthouse": "歴史的な灯台", "madrasa": "マドラサ", "cistern": "貯水槽", "synagogue": "シナゴーグ", "necropolis": "ネクロポリス", "building": "歴史的建造物", "house": "歴史的な家屋", "memorial": "記念施設"}
+ histK:{"castle": "城", "fort": "砦", "ruins": "遺跡", "archaeological_site": "考古遺跡", "monument": "記念碑", "church": "歴史的な教会", "mosque": "歴史的なモスク", "tomb": "墓所", "mausoleum": "霊廟", "city_gate": "城門", "citywalls": "城壁", "bridge": "歴史的な橋", "aqueduct": "水道橋", "palace": "宮殿", "manor": "邸宅", "tower": "歴史的な塔", "caravanserai": "隊商宿", "bath": "歴史的な浴場", "monastery": "修道院", "temple": "古代神殿", "fountain": "歴史的な泉", "castle_wall": "城の壁", "theatre": "古代劇場", "amphitheatre": "円形劇場", "lighthouse": "歴史的な灯台", "madrasa": "マドラサ", "cistern": "貯水槽", "synagogue": "シナゴーグ", "necropolis": "ネクロポリス", "building": "歴史的建造物", "house": "歴史的な家屋", "memorial": "記念施設"},
+ privLink:'プライバシー'
 };

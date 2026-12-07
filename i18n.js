@@ -12,7 +12,7 @@ window.GZ_LANG=(function(){var s=null;try{s=localStorage.getItem('gz-lang')}catc
  for(var i=0;i<ls.length;i++){var c=String(ls[i]||'').toLowerCase().slice(0,2);if(LANGS[c])return c}return 'en'})();
 window.I18N={
 tr:{
- photo:'Fotoğraf',details:'Ayrıntılar',concertWord:'konser',
+ privLink:'Gizlilik', photo:'Fotoğraf',details:'Ayrıntılar',concertWord:'konser',
  vitTitle:'Türkiye’nin incileri',readStory:'Hikâyesini oku →',vitSub:'Bir ömür boyu görülmesi gereken yerler. Dokun, hikâyesini oku.',catTitle:'Ne görmek istersin?',catSub:'Türkiye’nin dört bir yanından, türüne göre seç.',
  statIl:'il',statPlace:'gezilecek yer',statMuseum:'müze',nPlaces:n=>`${n} yer`,catAllTr:n=>`Türkiye genelinde ${n} yer`,catMore:(a,b)=>`${b} yerden ilk ${a} tanesi gösteriliyor. Rehberler bölümünden il seçerek daraltabilirsin.`,
  c_museum:'Müzeler',c_antik:'Antik kentler',c_kale:'Kaleler ve surlar',c_cami:'Camiler ve türbeler',c_kilise:'Kiliseler ve manastırlar',c_saray:'Saraylar ve konaklar',c_han:'Köprüler ve hanlar',c_kaya:'Yeraltı ve kaya yapıları',
@@ -64,7 +64,7 @@ tr:{
  mosque:'Cami',church:'Kilise',synagogue:'Sinagog',worship:'Tarihi ibadethane',histPlace:'Tarihi yer',museumK:'Müze',concert:'Konser',
  routeLimit:'Google Haritalar en fazla 10 durak alır; ilk 10 yer kullanıldı.'},
 en:{
- photo:'Photo',details:'Details',concertWord:'concerts',
+ privLink:'Privacy', photo:'Photo',details:'Details',concertWord:'concerts',
  vitTitle:'Turkey’s treasures',readStory:'Read its story →',vitSub:'Places to see once in a lifetime. Tap to read their story.',catTitle:'What would you like to see?',catSub:'From every corner of Turkey, by type.',
  statIl:'provinces',statPlace:'places to visit',statMuseum:'museums',nPlaces:n=>`${n} places`,catAllTr:n=>`${n} places across Turkey`,catMore:(a,b)=>`Showing the first ${a} of ${b}. Pick a province in the guides to narrow it down.`,
  c_museum:'Museums',c_antik:'Ancient cities',c_kale:'Castles & walls',c_cami:'Mosques & tombs',c_kilise:'Churches & monasteries',c_saray:'Palaces & mansions',c_han:'Bridges & inns',c_kaya:'Underground & rock-cut',

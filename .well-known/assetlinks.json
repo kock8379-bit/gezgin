@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.gezginharita.app",
+    "sha256_cert_fingerprints": [
+      "C0:3E:CB:72:C1:E6:34:EA:93:0F:15:26:32:0C:8D:1F:16:E8:CD:2E:B8:7F:07:DC:72:55:F8:8D:42:82:34:80"
+    ]
+  }
+}]
