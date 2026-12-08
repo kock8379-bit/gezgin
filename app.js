@@ -437,11 +437,20 @@ v('topkapi','Topkapı Sarayı','Topkapı Palace',['istanbul|Topkapı Sarayı']);
 v('kapadokya','Kapadokya','Cappadocia',['kapadokya|Göreme Açık Hava Müzesi','kapadokya|Uçhisar Kalesi','kapadokya|Derinkuyu Yeraltı Şehri','kapadokya|Kaymaklı Yeraltı Şehri','kapadokya|Zelve Açık Hava Müzesi','kapadokya|Paşabağları']);
 v('efes','Efes','Ephesus',['efes|Efes Antik Kenti','efes|Celsus Kütüphanesi']);
 v('pamukkale','Pamukkale','Pamukkale',['pamukkale|Hierapolis','pamukkale|Hierapolis Tiyatrosu','pamukkale|Antik Havuz']);
-v('gobeklitepe-en','Göbeklitepe','Göbekli Tepe',['sanliurfa|Göbeklitepe'])}
+v('gobeklitepe','Göbeklitepe','Göbekli Tepe',['sanliurfa|Göbeklitepe']);
+v('sumela','Sümela Manastırı','Sümela Monastery',['trabzon|Sümela Manastırı']);
+v('mardin','Mardin','Mardin',['mardin|Zinciriye Medresesi','mardin|Deyrulzafaran Manastırı','mardin|Kasımiye Medresesi','mardin|Mardin Ulu Camii']);
+v('safranbolu','Safranbolu','Safranbolu',['safranbolu|Cinci Hanı']);
+/* rehberde olmayan yerler: koordinat + yarıçap + adlar */
+const at=(f,tr,en,lat,lon,r,n)=>{GVID['@'+f]={f,en:f+'-en',t:[tr,en],at:[lat,lon,r,n]}};
+at('nemrut','Nemrut Dağı','Mount Nemrut',37.9806,38.7406,1500,['Nemrut Dağı','Mount Nemrut','Nemrut Dağı Milli Parkı']);
+at('ani','Ani','Ani',40.5075,43.5728,1600,['Ani','Ani Ören Yeri','Ani Arkeolojik Alanı','Ani Archaeological Site']);
+at('safranbolu','Safranbolu','Safranbolu',41.2432,32.6930,700,['Safranbolu']);
+at('mardin','Mardin','Mardin',37.3129,40.7350,900,['Mardin','Eski Mardin'])}
 // Rehber kartı dışındaki kartlar (dünya verisi, keşfet, arama) için: aynı ad ya da alanın içinde kalan yer
 const GVR={'istanbul|Ayasofya':120,'istanbul|Topkapı Sarayı':350,'efes|Efes Antik Kenti':1600,'efes|Celsus Kütüphanesi':150,'pamukkale|Hierapolis':900,'pamukkale|Hierapolis Tiyatrosu':200,'pamukkale|Antik Havuz':150,'sanliurfa|Göbeklitepe':600,'kapadokya|Göreme Açık Hava Müzesi':400,'kapadokya|Uçhisar Kalesi':300,'kapadokya|Derinkuyu Yeraltı Şehri':400,'kapadokya|Kaymaklı Yeraltı Şehri':400,'kapadokya|Zelve Açık Hava Müzesi':500,'kapadokya|Paşabağları':400};
 let GVP=null;const gvNorm=x=>String(x||'').toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9ıçşğüö]+/g,'');
-const gvPlaces=()=>GVP||(GVP=Object.keys(GVID).map(k=>{const[gid,tr]=k.split('|'),g=GUIDES.find(x=>x.id===gid),p=g&&g.p.find(x=>x[0]===tr);return p&&{k,lat:p[3],lon:p[4],r:GVR[k]||200,n:[gvNorm(p[0]),gvNorm(p[1])]}}).filter(Boolean));
+const gvPlaces=()=>GVP||(GVP=Object.keys(GVID).map(k=>{const A=GVID[k].at;if(A)return{k,lat:A[0],lon:A[1],r:A[2],n:A[3].map(gvNorm)};const[gid,tr]=k.split('|'),g=GUIDES.find(x=>x.id===gid),p=g&&g.p.find(x=>x[0]===tr);return p&&{k,lat:p[3],lon:p[4],r:GVR[k]||200,n:[gvNorm(p[0]),gvNorm(p[1])]}}).filter(Boolean));
 const gvFor=i=>{const nm=Array.isArray(i.name)?i.name:[i.name];
   if(i.guide){const v=GVID[`${i.guide}|${nm[0]}`];if(v)return v}
   if(i.cat==='event'||i.lat==null)return null;
