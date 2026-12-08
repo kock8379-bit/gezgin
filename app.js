@@ -431,7 +431,16 @@ v('kapadokya','Kapadokya','Cappadocia',['kapadokya|Göreme Açık Hava Müzesi',
 v('efes','Efes','Ephesus',['efes|Efes Antik Kenti','efes|Celsus Kütüphanesi']);
 v('pamukkale','Pamukkale','Pamukkale',['pamukkale|Hierapolis','pamukkale|Hierapolis Tiyatrosu','pamukkale|Antik Havuz']);
 v('gobeklitepe-en','Göbeklitepe','Göbekli Tepe',['sanliurfa|Göbeklitepe'])}
-const gvFor=i=>i.guide&&GVID[`${i.guide}|${Array.isArray(i.name)?i.name[0]:i.name}`];
+// Rehber kartı dışındaki kartlar (dünya verisi, keşfet, arama) için: aynı ad ya da alanın içinde kalan yer
+const GVR={'istanbul|Ayasofya':120,'istanbul|Topkapı Sarayı':350,'efes|Efes Antik Kenti':1600,'efes|Celsus Kütüphanesi':150,'pamukkale|Hierapolis':900,'pamukkale|Hierapolis Tiyatrosu':200,'pamukkale|Antik Havuz':150,'sanliurfa|Göbeklitepe':600,'kapadokya|Göreme Açık Hava Müzesi':400,'kapadokya|Uçhisar Kalesi':300,'kapadokya|Derinkuyu Yeraltı Şehri':400,'kapadokya|Kaymaklı Yeraltı Şehri':400,'kapadokya|Zelve Açık Hava Müzesi':500,'kapadokya|Paşabağları':400};
+let GVP=null;const gvNorm=x=>String(x||'').toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9ıçşğüö]+/g,'');
+const gvPlaces=()=>GVP||(GVP=Object.keys(GVID).map(k=>{const[gid,tr]=k.split('|'),g=GUIDES.find(x=>x.id===gid),p=g&&g.p.find(x=>x[0]===tr);return p&&{k,lat:p[3],lon:p[4],r:GVR[k]||200,n:[gvNorm(p[0]),gvNorm(p[1])]}}).filter(Boolean));
+const gvFor=i=>{const nm=Array.isArray(i.name)?i.name:[i.name];
+  if(i.guide){const v=GVID[`${i.guide}|${nm[0]}`];if(v)return v}
+  if(i.cat==='event'||i.lat==null)return null;
+  const ns=nm.concat(i.tags?.name||[],i.tags?.['name:en']||[]).map(gvNorm).filter(Boolean);let best=null,bd=1e9;
+  for(const q of gvPlaces()){const d=dist(i.lat,i.lon,q.lat,q.lon);if(ns.some(n=>q.n.includes(n))&&d<20000)return GVID[q.k];if(d<=q.r&&d<bd){bd=d;best=q}}
+  return best&&GVID[best.k]};
 const gvHTML=v=>{const f=LANG!=='tr'&&v.en?v.en:v.f,b=`${NATIVE?'https://gezginharita.com/':''}video/${f}`;
   return `<figure class="vid gv"><video controls preload="none" playsinline poster="${b}.jpg"><source src="${b}.mp4" type="video/mp4"></video>
   <figcaption><b>${esc(t('gvLabel'))}</b><br>${esc(L2(v.t))}</figcaption></figure>`};
