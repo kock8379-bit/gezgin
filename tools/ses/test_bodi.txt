@@ -1,0 +1,4 @@
+# test-tr
+Bu bir deneme. Bodi sesiyle ilk seslendirmemiz, Tarihin Dipnotu için.
+# test-en
+This is a quick test of the Bodi voice for Old Case Files Archive.
