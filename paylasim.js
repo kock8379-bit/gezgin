@@ -10,14 +10,14 @@ tr:{h:'Gezginlerin paylaşımları',add:'📷 Puanla, yorum yaz, fotoğraf payla
  ok:'Teşekkürler! Paylaşımın yayında.',pending:'Teşekkürler! Paylaşımın kontrolden sonra yayınlanacak.',needStar:'Lütfen yıldız ver.',needSome:'Bir yorum yaz ya da fotoğraf ekle.',
  rules:'Paylaşımın herkese açık olur. Fotoğraflardaki konum bilgisi silinir. Yüzü görünen kişilerin iznini al; uygunsuz içerik otomatik olarak engellenir.',
  report:'Bildir',reported:'Bildirimin alındı, teşekkürler.',err:'Gönderilemedi, biraz sonra tekrar dene.',more:'Daha fazla göster',anon:'Gezgin',remove:'Kaldır',
- star:n=>`${n} yıldız`,photo:'Fotoğraf'},
+ star:n=>`${n} yıldız`,photo:'Fotoğraf',kind:'Paylaşım türü',k_deneyim:'Deneyimim',k_ani:'Bir anım',k_efsane:'Yerel hikâye / efsane',b_ani:'💭 Kişisel anı',b_efsane:'📜 Yerel hikâye – doğrulanmamış'},
 en:{h:'Travellers’ posts',add:'📷 Rate, review, share photos',none:'No posts yet. Been here? Be the first to share!',
  stars:'Your rating',name:'Your name or nickname (optional)',text:'Your experience (optional)',textPh:'How was it? When to go, what to know?',
  photos:'Photos (up to 3)',pick:'Choose photos',send:'Share',cancel:'Cancel',sending:'Sending and checking…',
  ok:'Thanks! Your post is live.',pending:'Thanks! Your post will appear after review.',needStar:'Please choose a star rating.',needSome:'Write a review or add a photo.',
  rules:'Your post is public. Location data is removed from photos. Ask people in your photos for permission; inappropriate content is blocked automatically.',
  report:'Report',reported:'Thanks, we got your report.',err:'Couldn’t send, please try again shortly.',more:'Show more',anon:'Traveller',remove:'Remove',
- star:n=>`${n} stars`,photo:'Photo'}};
+ star:n=>`${n} stars`,photo:'Photo',kind:'Type of post',k_deneyim:'My experience',k_ani:'A memory',k_efsane:'Local story / legend',b_ani:'💭 Personal memory',b_efsane:'📜 Local story – unverified'}};
 
 function start(){
 const G=window.GZ;if(!G)return;
@@ -64,7 +64,7 @@ async function shrink(file){
 
 function listHTML(l){
   if(!l.length)return `<p class="rl" style="font-size:14px">${esc(T('none'))}</p>`;
-  return `<ul>${l.map(p=>`<li><div class="hd"><b>${esc(p.ad||T('anon'))}</b><span class="y" aria-label="${esc(T('star',p.yildiz))}">${'★'.repeat(p.yildiz)}${'☆'.repeat(5-p.yildiz)}</span><time>${esc(fmtD(p.zaman))}</time>
+  return `<ul>${l.map(p=>`<li><div class="hd"><b>${esc(p.ad||T('anon'))}</b><span class="y" aria-label="${esc(T('star',p.yildiz))}">${'★'.repeat(p.yildiz)}${'☆'.repeat(5-p.yildiz)}</span><time>${esc(fmtD(p.zaman))}</time>${p.tur==='ani'||p.tur==='efsane'?`<span style="font-size:12.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1px 8px">${esc(T('b_'+p.tur))}</span>`:''}
     <button type="button" class="rp" data-rp="${p.id}">${esc(T('report'))}</button></div>${p.metin?`<p>${esc(p.metin)}</p>`:''}
     ${p.fotolar.length?`<div class="ph">${p.fotolar.map(f=>`<button type="button" data-lb="${API}/foto/${f}"><img loading="lazy" alt="${esc(T('photo'))}" src="${API}/foto/${f}"></button>`).join('')}</div>`:''}</li>`).join('')}</ul>`;
 }
@@ -83,6 +83,7 @@ new MutationObserver(()=>inject()).observe($('#sheetBody'),{childList:true});
 let photos=[],stars=0;
 function formHTML(){
   return `<form novalidate><div><span class="rl" style="font-weight:700;font-size:13px">${esc(T('stars'))}</span><div class="st" role="group" aria-label="${esc(T('stars'))}">${[1,2,3,4,5].map(n=>`<button type="button" data-s="${n}" aria-label="${esc(T('star',n))}" class="${n<=stars?'on':''}">★</button>`).join('')}</div></div>
+    <label>${esc(T('kind'))}<select name="tur" style="font:inherit;font-size:16px;min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:0 10px"><option value="deneyim">${esc(T('k_deneyim'))}</option><option value="ani">${esc(T('k_ani'))}</option><option value="efsane">${esc(T('k_efsane'))}</option></select></label>
     <label>${esc(T('text'))}<textarea name="metin" maxlength="600" placeholder="${esc(T('textPh'))}"></textarea></label>
     <div><span class="rl" style="font-weight:700;font-size:13px">${esc(T('photos'))}</span><div class="th"></div></div>
     <button type="button" class="pick">📷 ${esc(T('pick'))}</button><input type="file" accept="image/*" multiple hidden>
@@ -115,7 +116,7 @@ document.addEventListener('submit',async e=>{
   if(!metin&&!photos.length){msg.classList.add('err');msg.textContent=T('needSome');return}
   store.set('gz-ad',ad);go.disabled=true;msg.textContent=T('sending');
   const id=box.dataset.yer,i=G.REG.get(id);
-  try{const r=await fetch(API+'/paylasim',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({yer:id,yerad:i?G.nameOf(i):'',ad,metin,yildiz:stars,fotolar:photos})});
+  try{const r=await fetch(API+'/paylasim',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({yer:id,yerad:i?G.nameOf(i):'',ad,metin,yildiz:stars,fotolar:photos,tur:f.tur.value})});
     const j=await r.json().catch(()=>({}));
     if(!r.ok)throw new Error(j.hata||T('err'));
     box.querySelector('.fm').innerHTML=`<p class="msg ok">${esc(j.durum===1?T('ok'):T('pending'))}</p>`;

@@ -80,13 +80,25 @@ $('#f').onsubmit=async e=>{e.preventDefault();const f=e.target,m=$('#m'),d=Objec
 if(location.hash==='#yonetim'){
   $('#app').innerHTML=`<section class="hero"><h1>Başvurular</h1><p>Yönetici anahtarını gir. Anahtar yalnızca bu cihazda, bu oturumda tutulur.</p>
   <form id="k"><label>Yönetici anahtarı<input type="password" id="key" autocomplete="off"></label><div><button class="go">Göster</button></div><p class="msg" id="km"></p></form><div id="list"></div>
-  <h2 style="margin-top:36px">Ziyaretçi paylaşımları</h2><p class="note">Yapay zekânın reddettiği, kontrol edemediği ya da şikâyet edilen paylaşımlar. Yayındakiler burada görünmez.</p><div id="pay"></div></section>`;
+  <h2 style="margin-top:36px">Ziyaretçi paylaşımları</h2><p class="note">Yapay zekânın reddettiği, kontrol edemediği ya da şikâyet edilen paylaşımlar. Yayındakiler burada görünmez.</p><div id="pay"></div>
+  <h2 style="margin-top:36px">Gizli cennet önerileri</h2><p class="note">Ziyaretçilerin önerdiği yerler. Konumu ve bilgiyi kontrol edip yayınla; yayınlananlar sitedeki "Gizli cennetler" sekmesinde "doğrulanmadı" etiketiyle görünür.</p><div id="oner"></div></section>`;
   const load=async key=>{const m=$('#km');m.textContent='Yükleniyor…';
     try{const r=await fetch(API+'/isletme',{headers:{authorization:'Bearer '+key}});const j=await r.json();if(!r.ok)throw new Error(j.hata||'Hata');
       sessionStorage.setItem('gz-adm',key);m.textContent=`${j.basvurular.length} başvuru · Son 7 günde Gezgin AI: ${j.ai_7gun?.n||0} istek (${j.ai_7gun?.ok||0} başarılı)`;
       $('#list').innerHTML=j.basvurular.length?`<table><tr><th>Tarih</th><th>İşletme</th><th>Şehir / tür</th><th>Paket</th><th>Yetkili</th><th>İletişim</th><th>Web</th><th>Mesaj</th></tr>${j.basvurular.map(b=>`<tr><td>${new Date(b.zaman*1000).toLocaleString('tr-TR')}</td><td>${esc(b.ad)}</td><td>${esc(b.sehir)}<br>${esc(b.tur)}</td><td>${esc(b.paket)}</td><td>${esc(b.yetkili)}</td><td>${esc(b.iletisim)}</td><td>${esc(b.web)}</td><td>${esc(b.mesaj)}</td></tr>`).join('')}</table>`:'<p>Henüz başvuru yok.</p>'}
     catch(e){m.className='msg err';m.textContent=e.message==='yetki yok'?'Anahtar yanlış.':e.message;return}
-    loadPay(key)};
+    loadPay(key);loadOner(key)};
+  const loadOner=async key=>{const box=$('#oner');box.innerHTML='<p>Yükleniyor…</p>';
+    try{const r=await fetch(API+'/yonetim/oneri',{headers:{authorization:'Bearer '+key}});const j=await r.json();if(!r.ok)throw 0;
+      box.innerHTML=j.liste.length?j.liste.map(o=>`<div class="pk" style="margin:10px 0" data-id="${o.id}"><b>${esc(o.ad)}</b> · ${esc(o.tur||'')} · ${esc(o.yer||'')} · ${esc(o.oneren||'Gezgin')} · ${new Date(o.zaman*1000).toLocaleString('tr-TR')}<br>
+        <span class="note">Durum: ${DUR[o.durum]}${o.neden?' – '+esc(o.neden):''}</span><p>${esc(o.metin)}</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=${o.lat},${o.lon}" target="_blank" rel="noopener">Konumu haritada aç (${(+o.lat).toFixed(4)}, ${(+o.lon).toFixed(4)})</a>
+        ${o.fotolu?`<div><img data-of="${o.id}" alt="" style="height:160px;border-radius:10px;margin-top:8px;background:#ddd"></div>`:''}
+        <div style="display:flex;gap:8px;margin-top:10px"><button class="go" data-o="1">Yayınla</button><button class="go" style="background:#555" data-o="-1">Gizle</button><button class="go" style="background:#b3261e" data-o="sil">Sil</button></div></div>`).join(''):'<p>Henüz öneri yok.</p>';
+      box.querySelectorAll('img[data-of]').forEach(async im=>{try{const r=await fetch(API+'/oneri/'+im.dataset.of+'/foto',{headers:{authorization:'Bearer '+key}});im.src=URL.createObjectURL(await r.blob())}catch{}});
+      box.onclick=async e=>{const b=e.target.closest('[data-o]');if(!b)return;const id=b.closest('[data-id]').dataset.id;if(b.dataset.o==='sil'&&!confirm('Öneri silinsin mi?'))return;
+        await fetch(API+'/yonetim/oneri/'+id,{method:'POST',headers:{authorization:'Bearer '+key,'content-type':'application/json'},body:JSON.stringify({durum:b.dataset.o==='sil'?'sil':+b.dataset.o})});loadOner(key)}}
+    catch{box.innerHTML='<p class="msg err">Öneriler alınamadı.</p>'}};
   const DUR={'1':'Yayında','0':'Bekliyor','-1':'Reddedildi'};
   const loadPay=async key=>{const box=$('#pay');box.innerHTML='<p>Yükleniyor…</p>';
     try{const r=await fetch(API+'/yonetim/paylasim',{headers:{authorization:'Bearer '+key}});const j=await r.json();if(!r.ok)throw new Error(j.hata);

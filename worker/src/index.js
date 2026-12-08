@@ -13,6 +13,8 @@
 //   GET  /foto/:id       Paylaşım fotoğrafı
 //   POST /paylasim/:id/sikayet   Uygunsuz içerik bildir (2 bildirimde gizlenir)
 //   GET  /yonetim/paylasim       Bekleyen/gizlenen paylaşımlar (ADMIN_KEY); POST /yonetim/paylasim/:id {durum}
+//   POST /oneri          Gizli cennet önerisi (yönetici onayından sonra yayınlanır); GET /oneri onaylananlar; GET /oneri/:id/foto
+//   GET  /yonetim/oneri, POST /yonetim/oneri/:id {durum}
 //   GET  /saglik         Çalışıyor mu
 // Gizli anahtarlar (wrangler secret): GEMINI_API_KEY, ADMIN_KEY, TUZ
 
@@ -204,6 +206,8 @@ async function paylasimEkle(req, env, h) {
   const b = await req.json().catch(() => null);
   if (!b) return json({ hata: 'istek okunamadı' }, 400, h);
   const yer = temiz(b.yer, 80), yerad = temiz(b.yerad, 120), ad = temiz(b.ad, 40), metin = temiz(b.metin, 600), y = Math.round(+b.yildiz);
+  const tur = ['deneyim', 'ani', 'efsane'].includes(b.tur) ? b.tur : 'deneyim';
+  await turKolon(env);
   const fotolar = (Array.isArray(b.fotolar) ? b.fotolar : []).slice(0, 3);
   if (!yer || !(y >= 1 && y <= 5)) return json({ hata: 'Lütfen 1–5 yıldız ver.' }, 400, h);
   if (!metin && !fotolar.length) return json({ hata: 'Bir yorum yaz ya da fotoğraf ekle.' }, 400, h);
@@ -213,8 +217,8 @@ async function paylasimEkle(req, env, h) {
   if (!await sinir(env, `pay:${k}:${gun}`, 10, 86400)) return json({ hata: 'Bugün çok fazla paylaşım yaptın, yarın tekrar dene.' }, 429, h);
   let durum = 0, neden = '';
   try { const d = await denetle(env, yerad, metin, resimler); durum = d.uygun ? 1 : -1; neden = d.neden } catch (e) { durum = 0; neden = 'otomatik denetim yapılamadı' }
-  const r = await env.DB.prepare('INSERT INTO paylasim (yer,yerad,kim,ad,yildiz,metin,zaman,durum,neden) VALUES (?,?,?,?,?,?,?,?,?) RETURNING id')
-    .bind(yer, yerad, k, ad, y, metin, now(), durum, neden).first();
+  const r = await env.DB.prepare('INSERT INTO paylasim (yer,yerad,kim,ad,yildiz,metin,zaman,durum,neden,tur) VALUES (?,?,?,?,?,?,?,?,?,?) RETURNING id')
+    .bind(yer, yerad, k, ad, y, metin, now(), durum, neden, tur).first();
   for (const im of resimler) await env.DB.prepare('INSERT INTO foto (paylasim,veri,tur) VALUES (?,?,?)').bind(r.id, im.veri, im.tur).run();
   await env.DB.prepare('INSERT OR REPLACE INTO puan (yer,kim,yildiz,zaman) VALUES (?,?,?,?)').bind(yer, k, y, now()).run();
   if (durum === -1) return json({ durum, hata: neden || 'Paylaşımın kurallara uymadığı için yayınlanmadı.' }, 422, h);
@@ -223,9 +227,10 @@ async function paylasimEkle(req, env, h) {
 async function paylasimListe(req, env, h, url) {
   const yer = temiz(url.searchParams.get('yer'), 80);
   if (!yer) return json({ liste: [] }, 200, h);
-  const r = await env.DB.prepare(`SELECT p.id, p.ad, p.yildiz, p.metin, p.zaman, (SELECT group_concat(f.id) FROM foto f WHERE f.paylasim=p.id) fotolar
+  await turKolon(env);
+  const r = await env.DB.prepare(`SELECT p.id, p.ad, p.yildiz, p.metin, p.zaman, p.tur, (SELECT group_concat(f.id) FROM foto f WHERE f.paylasim=p.id) fotolar
     FROM paylasim p WHERE p.yer=? AND p.durum=1 ORDER BY p.zaman DESC LIMIT 40`).bind(yer).all();
-  const liste = r.results.map(x => ({ id: x.id, ad: x.ad, yildiz: x.yildiz, metin: x.metin, zaman: x.zaman, fotolar: x.fotolar ? String(x.fotolar).split(',').map(Number) : [] }));
+  const liste = r.results.map(x => ({ id: x.id, ad: x.ad, yildiz: x.yildiz, metin: x.metin, zaman: x.zaman, tur: x.tur || 'deneyim', fotolar: x.fotolar ? String(x.fotolar).split(',').map(Number) : [] }));
   return json({ liste }, 200, { ...h, 'cache-control': 'no-store' });
 }
 async function fotoAl(req, env, h, id) {
@@ -255,6 +260,51 @@ async function yonetimKarar(req, env, h, id) {
   const d = b.durum === 1 ? 1 : -1;
   await env.DB.prepare('UPDATE paylasim SET durum=?, sikayet=CASE WHEN ?=1 THEN 0 ELSE sikayet END WHERE id=?').bind(d, d, +id).run();
   if (d === 1) await env.DB.prepare('DELETE FROM sikayet WHERE paylasim=?').bind(+id).run();
+  return json({ tamam: true }, 200, h);
+}
+
+
+let turHazir = false;
+async function turKolon(env) { if (turHazir) return; try { await env.DB.prepare('ALTER TABLE paylasim ADD COLUMN tur TEXT').run() } catch (e) {} turHazir = true }
+
+// ---------------- Gizli cennet önerileri ----------------
+async function oneriEkle(req, env, h) {
+  const b = await req.json().catch(() => null);
+  if (!b) return json({ hata: 'istek okunamadı' }, 400, h);
+  const ad = temiz(b.ad, 100), yer = temiz(b.yer, 100), tur = temiz(b.tur, 30), metin = temiz(b.metin, 1000), oneren = temiz(b.oneren, 40);
+  const lat = +b.lat, lon = +b.lon;
+  if (ad.length < 2 || metin.length < 15) return json({ hata: 'Yerin adını ve en az birkaç cümlelik açıklamasını yaz.' }, 400, h);
+  if (!(lat > 35 && lat < 42.5 && lon > 25.5 && lon < 45)) return json({ hata: 'Konum Türkiye içinde olmalı. Konumunu kullan ya da Google Haritalar bağlantısı yapıştır.' }, 400, h);
+  const im = b.foto ? resimCoz(b.foto) : null;
+  if (b.foto && !im) return json({ hata: 'Fotoğraf okunamadı ya da çok büyük.' }, 400, h);
+  const k = await kim(req, env);
+  if (!await sinir(env, `oneri:${k}`, 5, 86400)) return json({ hata: 'Bugün yeterince öneri gönderdin, teşekkürler! Yarın tekrar dene.' }, 429, h);
+  let durum = 0, neden = '';
+  try { const d = await denetle(env, ad, `${metin} (${yer})`, im ? [im] : []); if (!d.uygun) { durum = -1; neden = d.neden } } catch (e) {}
+  await env.DB.prepare('INSERT INTO oneri (ad,yer,tur,metin,lat,lon,oneren,kim,zaman,durum,neden,foto,fototur) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)')
+    .bind(ad, yer, tur, metin, lat, lon, oneren, k, now(), durum, neden, im ? im.veri : null, im ? im.tur : null).run();
+  if (durum === -1) return json({ durum, hata: neden || 'Öneri kurallara uymadığı için alınmadı.' }, 422, h);
+  return json({ durum }, 200, h);
+}
+async function oneriListe(req, env, h) {
+  const r = await env.DB.prepare('SELECT id, ad, yer, tur, metin, lat, lon, oneren, zaman, foto IS NOT NULL AS fotolu FROM oneri WHERE durum=1 ORDER BY zaman DESC LIMIT 200').all();
+  return json({ liste: r.results }, 200, { ...h, 'cache-control': 'public, max-age=300' });
+}
+async function oneriFoto(req, env, h, id) {
+  const r = await env.DB.prepare('SELECT foto, fototur, durum FROM oneri WHERE id=?').bind(+id || 0).first();
+  if (!r || !r.foto || (r.durum !== 1 && !yonetici(req, env))) return new Response('yok', { status: 404, headers: h });
+  return new Response(new Uint8Array(r.foto), { headers: { ...h, 'content-type': r.fototur, 'cache-control': 'public, max-age=86400' } });
+}
+async function yonetimOneri(req, env, h) {
+  if (!yonetici(req, env)) return json({ hata: 'yetki yok' }, 401, h);
+  const r = await env.DB.prepare('SELECT id, ad, yer, tur, metin, lat, lon, oneren, zaman, durum, neden, foto IS NOT NULL AS fotolu FROM oneri ORDER BY durum=0 DESC, zaman DESC LIMIT 200').all();
+  return json({ liste: r.results }, 200, h);
+}
+async function yonetimOneriKarar(req, env, h, id) {
+  if (!yonetici(req, env)) return json({ hata: 'yetki yok' }, 401, h);
+  const b = await req.json().catch(() => ({}));
+  if (b.durum === 'sil') await env.DB.prepare('DELETE FROM oneri WHERE id=?').bind(+id).run();
+  else await env.DB.prepare('UPDATE oneri SET durum=? WHERE id=?').bind(b.durum === 1 ? 1 : -1, +id).run();
   return json({ tamam: true }, 200, h);
 }
 
@@ -296,6 +346,11 @@ export default {
       if (p === '/paylasim' && req.method === 'GET') return await paylasimListe(req, env, h, url);
       if (p.startsWith('/foto/') && req.method === 'GET') return await fotoAl(req, env, h, p.slice(6));
       { const m = /^\/paylasim\/(\d+)\/sikayet$/.exec(p); if (m && req.method === 'POST') return await sikayetEt(req, env, h, m[1]) }
+      if (p === '/oneri' && req.method === 'POST') return await oneriEkle(req, env, h);
+      if (p === '/oneri' && req.method === 'GET') return await oneriListe(req, env, h);
+      { const m = /^\/oneri\/(\d+)\/foto$/.exec(p); if (m && req.method === 'GET') return await oneriFoto(req, env, h, m[1]) }
+      if (p === '/yonetim/oneri' && req.method === 'GET') return await yonetimOneri(req, env, h);
+      { const m = /^\/yonetim\/oneri\/(\d+)$/.exec(p); if (m && req.method === 'POST') return await yonetimOneriKarar(req, env, h, m[1]) }
       if (p === '/yonetim/paylasim' && req.method === 'GET') return await yonetimListe(req, env, h);
       { const m = /^\/yonetim\/paylasim\/(\d+)$/.exec(p); if (m && req.method === 'POST') return await yonetimKarar(req, env, h, m[1]) }
       if (p === '/esitle' && req.method === 'POST') return await esitleKaydet(req, env, h);

@@ -9,7 +9,7 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const TX={
 tr:{
  nav:'Planla',title:'Gezini planla',sub:'Nereye, ne kadar süre, neler seviyorsun? Sitedeki gerçek yerlerden saatli bir gün planı çıkaralım.',
- tAi:'Gezgin AI',tQuick:'Hızlı plan',tToday:'Bugün nereye gitsem?',tGem:'💎 Gizli cennetler',gemLead:'Kalabalıktan uzak, az bilinen tarihi yerler. Ekşi Sözlük yazarlarının önerilerinden seçildi, Vikipedi ve Vikiveri ile doğrulandı.',gemTag:'💎 Gizli cennet',gemNone:'Liste hazırlanıyor.',
+ tAi:'Gezgin AI',tQuick:'Hızlı plan',tToday:'Bugün nereye gitsem?',tGem:'💎 Gizli cennetler',gemLead:'Kalabalıktan uzak, az bilinen tarihi yerler. Ekşi Sözlük yazarlarının önerilerinden seçildi, Vikipedi ve Vikiveri ile doğrulandı.',gemTag:'💎 Gizli cennet',gemNone:'Liste hazırlanıyor.',sugBtn:'💡 Bildiğin bir gizli cenneti öner',sugH:'Gezginlerin önerileri',sugTitle:'Gizli cennet öner',sugName:'Yerin adı *',sugWhere:'İl / ilçe / köy',sugType:'Türü',sugTypes:['Tarihi yer','Doğa','Köy / kasaba','Müze','Diğer'],sugText:'Neden görülmeli? Nasıl gidilir? *',sugLoc:'Konum *',sugLocBtn:'📍 Şu an oradayım',sugLocPh:'Google Haritalar bağlantısı ya da 38.64, 34.83',sugPhoto:'Fotoğraf (isteğe bağlı)',sugBy:'Adın (isteğe bağlı)',sugSend:'Öneriyi gönder',sugOk:'Teşekkürler! Önerin incelendikten sonra burada yayınlanacak.',sugNote:'Öneriler yapay zekâ ve editör kontrolünden sonra yayınlanır. Konum ve bilgiler doğrulanmadan haritaya eklenmez.',sugLocBad:'Konumu anlayamadım. Google Haritalar bağlantısı ya da enlem, boylam yaz.',sugBadge:'Gezgin önerisi · doğrulanmadı',stamp:'📍 Damga al',stampOk:'Damga basıldı! Pasaportuna işlendi.',stampFar:km=>`Damga için yerinde olmalısın (yaklaşık ${km} km uzaktasın).`,stampNo:'Konumun alınamadı.',stampHave:'✓ Damgalı',pStamps:'damga',
  city:'Şehir ya da ülke',cityPick:'Seç…',world:'Dünya',turkey:'Türkiye',
  aiPh:'Örn: Sevgilimle hafta sonu, bütçemiz 3.000 TL. Müzeleri ve manzarayı seviyoruz, çok yürümek istemiyoruz.',
  aiEx:['Ailemle yarım gün, çocuklar küçük','Tarih meraklısıyım, tam gün yoğun program','Yağmurlu bir gün, kapalı mekânlar'],
@@ -27,7 +27,7 @@ tr:{
  skipped:n=>`${n} yer o saatte kapalı görünüyor, plana alınmadı.`,few:'Bu şehir için plan yapacak kadar yer bulamadık.',tips:'İpuçları',
  pass:'Gezgin pasaportum',passSub:'“Gezdim” dediğin her yer pasaportuna işlenir.',pPlaces:'yer',pCities:'şehir',pCountries:'ülke',pMus:'müze',
  badges:[['first','İlk adım','İlk yerini işaretle',1,'p'],['curious','Meraklı','5 yer gez',5,'p'],['explorer','Kâşif','15 yer gez',15,'p'],['traveler','Gezgin','30 yer gez',30,'p'],['master','Usta gezgin','60 yer gez',60,'p'],
-  ['mus5','Müze sever','5 müze gez',5,'m'],['mus25','Müze kurdu','25 müze gez',25,'m'],['city3','Şehir şehir','3 şehirde yer gez',3,'c'],['city10','Yurt gezgini','10 şehirde yer gez',10,'c'],['world1','Sınır ötesi','Yurt dışında bir yer gez',1,'w'],['world5','Dünya vatandaşı','5 ülkede yer gez',5,'w']],
+  ['mus5','Müze sever','5 müze gez',5,'m'],['mus25','Müze kurdu','25 müze gez',25,'m'],['city3','Şehir şehir','3 şehirde yer gez',3,'c'],['city10','Yurt gezgini','10 şehirde yer gez',10,'c'],['world1','Sınır ötesi','Yurt dışında bir yer gez',1,'w'],['world5','Dünya vatandaşı','5 ülkede yer gez',5,'w'],['st1','Yerinde','İlk damganı al',1,'s'],['st10','Damga koleksiyoncusu','10 damga topla',10,'s']],
  passShare:'Pasaportu paylaş',passTxt:(a,b,c,d)=>`Gezgin pasaportum: ${a} yer, ${b} şehir, ${c} ülke, ${d} müze 🗺️ gezginharita.com`,copied:'Kopyalandı',passEmpty:'Bir yerin kartında “Gezdim olarak işaretle”ye dokununca pasaportun dolmaya başlar.',
  sync:'Cihazlar arası eşitle',syncLead:'Listeni ve gittiğin yerleri bir kodla telefonun ve bilgisayarın arasında eşitle. Giriş gerekmez.',
  syncMake:'Eşitleme kodu oluştur',syncCode:'Eşitleme kodun',syncAuto:'Bu cihazdaki değişiklikler bu koda otomatik kaydedilir. Diğer cihazda bu kodu gir.',
@@ -36,7 +36,7 @@ tr:{
 },
 en:{
  nav:'Plan',title:'Plan your trip',sub:'Where, for how long, and what do you love? We build a timed day plan from real places on Gezgin.',
- tAi:'Gezgin AI',tQuick:'Quick plan',tToday:'Where should I go today?',tGem:'💎 Hidden gems',gemLead:'Lesser-known historic places, away from the crowds. Picked from Turkish travellers’ suggestions and checked against Wikipedia and Wikidata.',gemTag:'💎 Hidden gem',gemNone:'List coming soon.',
+ tAi:'Gezgin AI',tQuick:'Quick plan',tToday:'Where should I go today?',tGem:'💎 Hidden gems',gemLead:'Lesser-known historic places, away from the crowds. Picked from Turkish travellers’ suggestions and checked against Wikipedia and Wikidata.',gemTag:'💎 Hidden gem',gemNone:'List coming soon.',sugBtn:'💡 Suggest a hidden gem you know',sugH:'Travellers’ suggestions',sugTitle:'Suggest a hidden gem',sugName:'Place name *',sugWhere:'Province / district / village',sugType:'Type',sugTypes:['Historic site','Nature','Village / town','Museum','Other'],sugText:'Why see it? How to get there? *',sugLoc:'Location *',sugLocBtn:'📍 I’m there now',sugLocPh:'Google Maps link or 38.64, 34.83',sugPhoto:'Photo (optional)',sugBy:'Your name (optional)',sugSend:'Send suggestion',sugOk:'Thanks! Your suggestion will appear here after review.',sugNote:'Suggestions are published after AI and editor review. Nothing is added to the map before the location and details are verified.',sugLocBad:'Couldn’t read the location. Paste a Google Maps link or latitude, longitude.',sugBadge:'Traveller suggestion · unverified',stamp:'📍 Get stamp',stampOk:'Stamped! Added to your passport.',stampFar:km=>`You need to be there for a stamp (about ${km} km away).`,stampNo:'Couldn’t get your location.',stampHave:'✓ Stamped',pStamps:'stamps',
  city:'City or country',cityPick:'Choose…',world:'World',turkey:'Türkiye',
  aiPh:'E.g. A weekend with my partner, budget 3,000 TL. We love museums and views, and don’t want to walk too much.',
  aiEx:['Half a day with my family, young kids','History lover, full and busy day','Rainy day, indoor places'],
@@ -54,7 +54,7 @@ en:{
  skipped:n=>`${n} places look closed at that time and were left out.`,few:'We couldn’t find enough places in this city for a plan.',tips:'Tips',
  pass:'My Gezgin passport',passSub:'Every place you mark as “Visited” is stamped in your passport.',pPlaces:'places',pCities:'cities',pCountries:'countries',pMus:'museums',
  badges:[['first','First step','Mark your first place',1,'p'],['curious','Curious','Visit 5 places',5,'p'],['explorer','Explorer','Visit 15 places',15,'p'],['traveler','Traveller','Visit 30 places',30,'p'],['master','Master traveller','Visit 60 places',60,'p'],
-  ['mus5','Museum lover','Visit 5 museums',5,'m'],['mus25','Museum buff','Visit 25 museums',25,'m'],['city3','City hopper','Visit places in 3 cities',3,'c'],['city10','Road tripper','Visit places in 10 cities',10,'c'],['world1','Beyond borders','Visit a place abroad',1,'w'],['world5','World citizen','Visit places in 5 countries',5,'w']],
+  ['mus5','Museum lover','Visit 5 museums',5,'m'],['mus25','Museum buff','Visit 25 museums',25,'m'],['city3','City hopper','Visit places in 3 cities',3,'c'],['city10','Road tripper','Visit places in 10 cities',10,'c'],['world1','Beyond borders','Visit a place abroad',1,'w'],['world5','World citizen','Visit places in 5 countries',5,'w'],['st1','On the spot','Get your first stamp',1,'s'],['st10','Stamp collector','Collect 10 stamps',10,'s']],
  passShare:'Share passport',passTxt:(a,b,c,d)=>`My Gezgin passport: ${a} places, ${b} cities, ${c} countries, ${d} museums 🗺️ gezginharita.com`,copied:'Copied',passEmpty:'Tap “Mark as visited” on a place to start filling your passport.',
  sync:'Sync between devices',syncLead:'Sync your list and visited places between your phone and computer with a code. No sign-in needed.',
  syncMake:'Create a sync code',syncCode:'Your sync code',syncAuto:'Changes on this device are saved to this code automatically. Enter it on your other device.',
@@ -140,13 +140,54 @@ function renderSec(){
       <button class="pl-go" type="button" id="plQuickGo">${esc(T('quickGo'))}</button><p class="pl-err" id="plQErr" hidden></p><p class="pl-note">${esc(T('planNote'))}</p></div>`,
     get gizli(){const cityName=gid=>{const g=G.findG(gid);return g?G.gName(g):''},km=(a,b)=>G.dist(a.lat,a.lon,b.lat,b.lon)/1000;const it=G.GUIDES().flatMap(g=>G.GP(g)).filter(i=>i.gizli),me=G.S().me;
       const l=it.map(i=>({i,d:me?km(me,i):null})).sort((a,b)=>a.d!=null?a.d-b.d:cityName(a.i.guide).localeCompare(cityName(b.i.guide),'tr'));
-      return `<div class="pl-box" role="tabpanel" style="max-width:none"><p style="margin:0">${esc(T('gemLead'))}</p>${l.length?`<div class="pl-cards">${l.map(o=>`<button type="button" class="pl-card" data-id="${esc(o.i.id)}"><b>${esc(G.nameOf(o.i))}</b><span>${esc(cityName(o.i.guide))}${o.d!=null?` · ${Math.round(o.d)} km`:''}</span><span>${esc((G.L2(o.i.note)||'').slice(0,110))}</span></button>`).join('')}</div>`:`<p class="pl-note">${esc(T('gemNone'))}</p>`}</div>`},
+      return `<div class="pl-box" role="tabpanel" style="max-width:none"><p style="margin:0">${esc(T('gemLead'))}</p>${l.length?`<div class="pl-cards">${l.map(o=>`<button type="button" class="pl-card" data-id="${esc(o.i.id)}"><b>${esc(G.nameOf(o.i))}</b><span>${esc(cityName(o.i.guide))}${o.d!=null?` · ${Math.round(o.d)} km`:''}</span><span>${esc((G.L2(o.i.note)||'').slice(0,110))}</span></button>`).join('')}</div>`:`<p class="pl-note">${esc(T('gemNone'))}</p>`}<div><button type="button" class="pl-go" id="plSug">${esc(T('sugBtn'))}</button></div><div id="plSugList"></div></div>`},
     today:`<div class="pl-box" role="tabpanel"><p style="margin:0">${esc(T('todayLead'))}</p><button class="pl-go" type="button" id="plToday">${esc(T('todayGo'))}</button><div id="plTodayOut"></div></div>`};
   sec.innerHTML=`<div class="wrap"><div class="sec-h"><div><h2>${esc(T('title'))}</h2><p>${esc(T('sub'))}</p></div></div>
     <div class="pl-tabs" role="tablist">${[['ai','tAi'],['quick','tQuick'],['today','tToday'],['gizli','tGem']].map(([k,l])=>`<button type="button" role="tab" data-pltab="${k}" aria-selected="${tab===k}">${esc(T(l))}</button>`).join('')}</div>
     ${panes[tab]}</div>`;
 }
 renderSec();
+/* ---------- gizli cennet önerileri ---------- */
+let SUGL=null;
+async function loadSug(){const box=$('#plSugList');if(!box)return;
+  try{if(!SUGL)SUGL=(await fetch(API+'/oneri').then(r=>r.json())).liste||[];}catch{SUGL=[]}
+  if(!SUGL.length||!$('#plSugList'))return;
+  $('#plSugList').innerHTML=`<h3 style="margin:16px 0 8px;font-size:20px">${esc(T('sugH'))}</h3><div class="pl-cards">${SUGL.map(o=>`<a class="pl-card" style="text-decoration:none" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${o.lat},${o.lon}">${o.fotolu?`<img alt="" loading="lazy" src="${API}/oneri/${o.id}/foto" style="width:100%;height:120px;object-fit:cover;border-radius:10px">`:''}<b>${esc(o.ad)}</b><span>${esc([o.tur,o.yer].filter(Boolean).join(' · '))}</span><span>${esc(o.metin.slice(0,160))}</span><span style="font-size:11.5px">${esc(T('sugBadge'))}${o.oneren?' · '+esc(o.oneren):''}</span></a>`).join('')}</div>`}
+const parseLoc=t=>{t=String(t||'');let m=/@(-?\d+\.\d+),(-?\d+\.\d+)/.exec(t)||/[?&](?:q|query|ll|destination)=(-?\d+\.\d+),\s*(-?\d+\.\d+)/.exec(t)||/(-?\d{1,2}[.,]\d+)\s*[,; ]\s*(-?\d{1,2}[.,]\d+)/.exec(t);
+  return m?{lat:+m[1].replace(',','.'),lon:+m[2].replace(',','.')}:null};
+let sugPhoto='';
+function sugForm(){
+  sugPhoto='';
+  $('#sheetBody').innerHTML=`<div class="sb"><span class="tag" style="background:#2e6b5e">💎</span><h2>${esc(T('sugTitle'))}</h2>
+   <form id="sugF" class="pl-box" style="margin-top:12px" novalidate>
+    <label>${esc(T('sugName'))}<input name="ad" maxlength="100" required></label>
+    <div class="pl-row"><label>${esc(T('sugWhere'))}<input name="yer" maxlength="100"></label><label>${esc(T('sugType'))}<select name="tur">${T('sugTypes').map(x=>`<option>${esc(x)}</option>`).join('')}</select></label></div>
+    <label>${esc(T('sugText'))}<textarea name="metin" maxlength="1000" required></textarea></label>
+    <label>${esc(T('sugLoc'))}<input name="konum" placeholder="${esc(T('sugLocPh'))}"></label>
+    <div><button type="button" class="btn sec" id="sugHere">${esc(T('sugLocBtn'))}</button></div>
+    <label>${esc(T('sugPhoto'))}<input type="file" name="foto" accept="image/*"></label>
+    <label>${esc(T('sugBy'))}<input name="oneren" maxlength="40"></label>
+    <p class="pl-note">${esc(T('sugNote'))}</p><p class="pl-err" id="sugErr" hidden></p>
+    <button class="pl-go" type="submit">${esc(T('sugSend'))}</button></form></div>`;
+  G.openSheet('oneri');$('#sheet').scrollTop=0;
+}
+async function shrinkImg(file){const u=URL.createObjectURL(file);try{const img=await new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=j;i.src=u});
+  const k=Math.min(1,1280/Math.max(img.naturalWidth,img.naturalHeight)),c=document.createElement('canvas');c.width=Math.round(img.naturalWidth*k);c.height=Math.round(img.naturalHeight*k);
+  c.getContext('2d').drawImage(img,0,0,c.width,c.height);for(const q of [.82,.7,.58]){const d=c.toDataURL('image/jpeg',q);if(d.length*.75<650000)return d}return c.toDataURL('image/jpeg',.5)}finally{URL.revokeObjectURL(u)}}
+document.addEventListener('click',e=>{
+  if(e.target.closest('#plSug'))return sugForm();
+  if(e.target.closest('#sugHere')){navigator.geolocation?.getCurrentPosition(p=>{const f=$('#sugF');if(f)f.konum.value=`${p.coords.latitude.toFixed(5)}, ${p.coords.longitude.toFixed(5)}`},()=>G.toast(T('stampNo')),{enableHighAccuracy:true,timeout:15000})}
+});
+document.addEventListener('change',async e=>{if(e.target.closest('#sugF')&&e.target.name==='foto'&&e.target.files[0]){try{sugPhoto=await shrinkImg(e.target.files[0])}catch{sugPhoto=''}}});
+document.addEventListener('submit',async e=>{const f=e.target.closest('#sugF');if(!f)return;e.preventDefault();const err=$('#sugErr');err.hidden=true;
+  const loc=parseLoc(f.konum.value);if(!loc){err.textContent=T('sugLocBad');err.hidden=false;return}
+  const b=f.querySelector('.pl-go');b.disabled=true;
+  try{const r=await fetch(API+'/oneri',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({ad:f.ad.value,yer:f.yer.value,tur:f.tur.value,metin:f.metin.value,lat:loc.lat,lon:loc.lon,oneren:f.oneren.value,foto:sugPhoto||undefined})});
+    const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.hata||T('syncErr'));
+    f.outerHTML=`<p class="pl-note" style="font-size:16px;color:#2e7d32;font-weight:700;margin-top:14px">${esc(T('sugOk'))}</p>`}
+  catch(x){err.textContent=x.message;err.hidden=false;b.disabled=false}});
+new MutationObserver(()=>{if($('#plSugList')&&!$('#plSugList').childElementCount)loadSug()}).observe(sec,{childList:true,subtree:false});
+loadSug();
 G.loadWorld().then(()=>{const v=document.activeElement?.closest?.('#planla');if(!v)renderSec()}).catch(()=>{});
 // üst menüye "Planla"
 const nav=$('nav.top .wrap');if(nav&&!$('#navPlan')){const a=document.createElement('a');a.className='nl hide-s';a.href='#planla';a.id='navPlan';a.textContent=T('nav');const g=nav.querySelector('a[href="#rehberler"]');g?g.after(a):nav.appendChild(a)}
@@ -312,14 +353,15 @@ function passStats(){
     else if(i?.guide){if(/^w-/.test(i.guide))countries.add(i.guide);else cities.add(i.guide)}
     if(i?.cat==='museum')mus++;
   }
-  return {p:ids.length,c:cities.size,w:countries.size,m:mus};
+  let st=0;try{st=Object.keys(JSON.parse(store.get('gz-damga','{}'))||{}).length}catch{}
+  return {p:ids.length,c:cities.size,w:countries.size,m:mus,s:st};
 }
 function renderPass(){
   const host=$('#listem .wrap');if(!host)return;
   if(!passBox){passBox=document.createElement('div');passBox.id='gzPass';const fb=$('#favBox');host.insertBefore(passBox,fb)}
-  const s=passStats(),val={p:s.p,m:s.m,c:s.c,w:s.w};
+  const s=passStats(),val={p:s.p,m:s.m,c:s.c,w:s.w,s:s.s};
   passBox.innerHTML=`<div class="pp"><div><h3>${esc(T('pass'))}</h3><p class="pl-note">${esc(s.p?T('passSub'):T('passEmpty'))}</p></div>
-    <div class="st"><div><b>${s.p}</b><span>${esc(T('pPlaces'))}</span></div><div><b>${s.c}</b><span>${esc(T('pCities'))}</span></div><div><b>${s.w}</b><span>${esc(T('pCountries'))}</span></div><div><b>${s.m}</b><span>${esc(T('pMus'))}</span></div></div>
+    <div class="st"><div><b>${s.p}</b><span>${esc(T('pPlaces'))}</span></div><div><b>${s.c}</b><span>${esc(T('pCities'))}</span></div><div><b>${s.w}</b><span>${esc(T('pCountries'))}</span></div><div><b>${s.m}</b><span>${esc(T('pMus'))}</span></div><div><b>${s.s}</b><span>${esc(T('pStamps'))}</span></div></div>
     <div class="bdg">${T('badges').map(([k,n,d,need,typ])=>{const v=val[typ],on=v>=need;return `<div class="bd${on?' on':''}" title="${esc(d)}"><b>${on?'★ ':''}${esc(n)}</b>${esc(d)}<i><s style="width:${Math.min(100,Math.round(v/need*100))}%"></s></i></div>`}).join('')}</div>
     ${s.p?`<div><button type="button" class="btn sec" id="gzPassShare">${esc(T('passShare'))}</button></div>`:''}</div>`;
 }
@@ -360,6 +402,14 @@ if(fb)new MutationObserver(()=>{renderPass();if(store.get(SK,'')){clearTimeout(p
 renderPass();renderSync();
 if(store.get(SK,''))pull(store.get(SK,'')).then(()=>{lastSent=snapshot()}).catch(()=>{});
 
+/* ---------- pasaport damgası (konumla doğrulanır) ---------- */
+document.addEventListener('click',e=>{const b=e.target.closest('[data-stamp]');if(!b)return;const id=b.dataset.stamp,i=G.REG.get(id);if(!i)return;
+  if(!navigator.geolocation)return G.toast(T('stampNo'));b.disabled=true;
+  navigator.geolocation.getCurrentPosition(p=>{b.disabled=false;const d=G.dist(p.coords.latitude,p.coords.longitude,i.lat,i.lon),lim=big(i)?1500:600;
+    if(d>lim+Math.min(p.coords.accuracy||0,300))return G.toast(T('stampFar',Math.max(1,Math.round(d/1000))));
+    let D={};try{D=JSON.parse(store.get('gz-damga','{}'))||{}}catch{}D[id]=Date.now();store.set('gz-damga',JSON.stringify(D));
+    const V=new Set(G.VIS());if(!V.has(id)){V.add(id);G.setVis(V)}G.refreshViews();b.className='ok gz-stamp';b.textContent=T('stampHave');G.toast(T('stampOk'));renderPass()},
+   ()=>{b.disabled=false;G.toast(T('stampNo'))},{enableHighAccuracy:true,timeout:20000,maximumAge:60000})});
 /* ---------- puanlama (yer kartı) ---------- */
 const sheet=$('#sheet');
 async function addRating(){
@@ -370,9 +420,12 @@ async function addRating(){
   const draw=(o)=>{const mine=o?.benim||0;box.innerHTML=`<div class="stars" role="group" aria-label="${esc(T('rate'))}">${[1,2,3,4,5].map(n=>`<button type="button" data-star="${n}" class="${n<=(mine||Math.round(o?.ort||0))?'on':''}" aria-label="${esc(T('star',n))}" aria-pressed="${n===mine}">★</button>`).join('')}</div>
     <span>${o&&o.n?esc(T('rateN',String(o.ort).replace('.',G.lang()==='tr'?',':'.'),o.n)):esc(T('rateNone'))}${mine?' · '+esc(T('rateMine',mine)):''}</span>`};
   draw(null);anchor.after(box);
+  const act=$('#sheetBody .actions');
+  if((i.cat==='hist'||i.cat==='museum')&&act&&!act.querySelector('.gz-stamp')){const D=(()=>{try{return JSON.parse(store.get('gz-damga','{}'))||{}}catch{return {}}})();
+    const sb=document.createElement('button');sb.type='button';sb.className=(D[id]?'ok':'sec')+' gz-stamp';sb.dataset.stamp=id;sb.textContent=D[id]?T('stampHave'):T('stamp');act.prepend(sb)}
   if(i.gizli&&!$('#sheetBody .gz-gem')){const t=document.createElement('span');t.className='tag gz-gem';t.style.cssText='background:#2e6b5e;margin-inline-start:6px';t.textContent=T('gemTag');($('#sheetBody .sb .tag')||anchor).after(t)}
   // Konaklama: iş birliği (ortaklık) bağlantısı belirlenince KONAKLAMA_URL değiştirilir
-  const act=$('#sheetBody .actions');if(act&&!act.querySelector('.gz-hotel')){const a=document.createElement('a');a.className='sec gz-hotel';a.target='_blank';a.rel='noopener';
+  if(act&&!act.querySelector('.gz-hotel')){const a=document.createElement('a');a.className='sec gz-hotel';a.target='_blank';a.rel='noopener';
     a.href=KONAKLAMA_URL(i);a.textContent=T('hotels');act.appendChild(a)}
   try{const r=await fetch(`${API}/puan?yer=${encodeURIComponent(id)}`);const j=await r.json();if(box.isConnected)draw(j[id]||null)}catch{}
 }

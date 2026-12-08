@@ -18,8 +18,9 @@ const T=k=>(G.lang()==='tr'?TX.tr:TX.en)[k];
 const esc=G.esc,store=G.store,$=s=>document.querySelector(s);
 const fold=s=>String(s||'').toLocaleLowerCase('tr').replace(/ı/g,'i').normalize('NFD').replace(/[̀-ͯ]/g,'');
 const SK='gz-sohbet';
-let msgs=store.get(SK,[]);if(!Array.isArray(msgs))msgs=[];
-let ctx=store.get(SK+'-ctx',null),busy=false;
+const jget=(k,d)=>{try{const v=JSON.parse(store.get(k,'null'));return v??d}catch{return d}};
+let msgs=jget(SK,[]);if(!Array.isArray(msgs))msgs=[];
+let ctx=jget(SK+'-ctx',null),busy=false;if(ctx&&typeof ctx!=='object')ctx=null;
 
 const css=document.createElement('style');css.textContent=`
 .gzai-fab{position:fixed;inset-inline-end:max(16px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));z-index:1900;display:flex;align-items:center;gap:8px;
@@ -87,7 +88,7 @@ function draw(){
   m.innerHTML=h;m.scrollTop=m.scrollHeight;
   const b=$('#gzaiF button');if(b)b.disabled=busy;
 }
-function save(){store.set(SK,msgs.filter(x=>!x.err).slice(-30));store.set(SK+'-ctx',ctx)}
+function save(){store.set(SK,JSON.stringify(msgs.filter(x=>!x.err).slice(-30)));store.set(SK+'-ctx',JSON.stringify(ctx))}
 
 /* hangi yerleri gönderelim: metinde geçen şehir/ülke > "yakınımda" > önceki bağlam > her rehberden bir öne çıkan */
 async function findCtx(text){
