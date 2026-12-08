@@ -34,11 +34,15 @@ function wav(pcm, rate = 24000) {
 }
 
 async function say(model, text, lang) {
+  // Yeni modeller üslubu speech_metadata ile alır (metne yazılırsa okunur); eskiler için yedek biçimler.
+  const st = STYLE[lang].replace(/:$/, '');
   const bodies = [
-    { contents: [{ parts: [{ text: `${STYLE[lang]}\n\n${text}` }] }],
+    { contents: [{ role: 'user', parts: [{ text, speech_metadata: { style: st } }] }],
+      generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { voice: VOICE } } } },
+    { contents: [{ role: 'user', parts: [{ text, speech_metadata: { style: st } }] }],
       generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: VOICE } } } } },
-    { contents: [{ role: 'user', parts: [{ text, speech_metadata: { style: STYLE[lang].replace(/:$/, '') } }] }],
-      generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { voice: VOICE } } } }
+    { systemInstruction: { parts: [{ text: st + '. Read only the user text aloud, word for word.' }] }, contents: [{ parts: [{ text }] }],
+      generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: VOICE } } } } }
   ];
   let last = '';
   for (const body of bodies) {
@@ -46,7 +50,7 @@ async function say(model, text, lang) {
       const r = await fetch(`${API}/models/${model}:generateContent`, { method: 'POST', headers: H, body: JSON.stringify(body) });
       if (r.status === 429 || r.status >= 500) { last = `${r.status}`; console.log(`  ${r.status}, bekleniyor…`); await sleep(20000 * (t + 1)); continue }
       const j = await r.json().catch(() => ({}));
-      if (!r.ok) { last = `${r.status} ${JSON.stringify(j).slice(0, 300)}`; break }
+      if (!r.ok) { last = `${r.status} ${JSON.stringify(j).slice(0, 300)}`; console.log('  biçim reddedildi:', last.slice(0, 160)); break }
       const p = (j.candidates?.[0]?.content?.parts || []).find(x => x.inlineData?.data);
       if (p) return Buffer.from(p.inlineData.data, 'base64');
       last = 'ses dönmedi: ' + JSON.stringify(j).slice(0, 300); break;
