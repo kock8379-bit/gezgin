@@ -58,8 +58,9 @@ let tiles=null;
 function setTiles(){
   if(tiles)tiles.remove();
   tiles=isDark()
-    ?L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{maxZoom:19,subdomains:'abcd',attribution:'© OpenStreetMap © CARTO'})
-    :L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'});
+    /* koyu temada da OSM kullanılır (CARTO artık anahtar istiyor); karolar CSS ile koyulaştırılır */
+    ?L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'tiles-dark',attribution:'© OpenStreetMap'})
+    :L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'});
   tiles.addTo(map);
 }
 setTiles();darkQ.addEventListener?.('change',setTiles);
