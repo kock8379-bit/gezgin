@@ -1,0 +1,41 @@
+# tanitim-1
+Gittiğin şehirde neyi görmen gerektiğini hiç merak ettin mi?
+
+# tanitim-2
+Gezgin, yakınındaki tarihi yerleri ve müzeleri haritada, sana uzaklıklarıyla gösterir.
+
+# tanitim-3
+Bir yer adı yaz; Gezgin hemen bulsun.
+
+# tanitim-4
+Dokun; kısa hikâyesini oku, fotoğraflarına bak, videosunu izle.
+
+# tanitim-5
+Gezgin AI'a sor; sana yalnızca gerçek yerlerden bir gezi planı çıkarsın.
+
+# tanitim-6
+Gezdiğin yerleri işaretle, pasaportuna rozetler topla.
+
+# tanitim-7
+Türkiye'de ve yüz elliden fazla ülkede, on dört dilde, ücretsiz. Gezgin harita nokta kom.
+
+# tanitim-1-en
+Ever wondered what you should really see in the city you're visiting?
+
+# tanitim-2-en
+Gezgin shows the historic sites and museums around you on a map, with how far each one is.
+
+# tanitim-3-en
+Type a place name, and Gezgin finds it instantly.
+
+# tanitim-4-en
+Tap to read its short story, browse photos and watch its video.
+
+# tanitim-5-en
+Ask Gezgin AI, and it builds a trip plan using only real places.
+
+# tanitim-6-en
+Mark the places you've visited and collect badges in your passport.
+
+# tanitim-7-en
+Türkiye and over a hundred and fifty countries, in fourteen languages, for free. gezginharita dot com.
