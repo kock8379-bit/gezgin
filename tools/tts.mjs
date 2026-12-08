@@ -35,7 +35,7 @@ function wav(pcm, rate = 24000) {
 
 async function say(model, text, lang) {
   // Yeni modeller üslubu speech_metadata ile alır (metne yazılırsa okunur); eskiler için yedek biçimler.
-  const st = STYLE[lang].replace(/:$/, '');
+  const st = (process.env.STIL || STYLE[lang]).replace(/:$/, '');
   const bodies = [
     { contents: [{ role: 'user', parts: [{ text, speech_metadata: { style: st } }] }],
       generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { voice: VOICE } } } },
