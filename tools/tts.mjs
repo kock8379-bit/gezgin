@@ -47,7 +47,9 @@ async function say(model, text, lang) {
   let last = '';
   for (const body of bodies) {
     for (let t = 0; t < 4; t++) {
-      const r = await fetch(`${API}/models/${model}:generateContent`, { method: 'POST', headers: H, body: JSON.stringify(body) });
+      let r;
+      try { r = await fetch(`${API}/models/${model}:generateContent`, { method: 'POST', headers: H, body: JSON.stringify(body), signal: AbortSignal.timeout(240000) }) }
+      catch (e) { last = 'zaman aşımı/bağlantı: ' + e.message; console.log('  ' + last); continue }
       if (r.status === 429 || r.status >= 500) { last = `${r.status}`; console.log(`  ${r.status}, bekleniyor…`); await sleep(20000 * (t + 1)); continue }
       const j = await r.json().catch(() => ({}));
       if (!r.ok) { last = `${r.status} ${JSON.stringify(j).slice(0, 300)}`; console.log('  biçim reddedildi:', last.slice(0, 160)); break }
@@ -65,6 +67,7 @@ fs.mkdirSync('ses', { recursive: true });
 const list = await models();
 if (!list.length) throw new Error('Bu anahtarla TTS modeli bulunamadı');
 let ok = 0, bad = [];
+console.log(`${parts.length} bölüm seslendirilecek`);
 for (const { ad, text } of parts) {
   const lang = /-en$/.test(ad) ? 'en' : 'tr';
   let done = false;
