@@ -8,6 +8,18 @@ on:
         description: 'Diller (tr,en)'
         required: false
         default: 'tr,en'
+      betik:
+        description: 'Video betiği (tools/tanitim.py: genel tanıtım, tools/tanitim2.py: özellik videoları)'
+        required: false
+        default: 'tools/tanitim.py'
+      metin:
+        description: 'Seslendirme metni'
+        required: false
+        default: 'tools/ses/tanitim.txt'
+      videolar:
+        description: 'tanitim2 için videolar (zaman,gizli,ai,rehber,pasaport,topluluk)'
+        required: false
+        default: 'zaman,gizli,ai,rehber,pasaport,topluluk'
 permissions:
   contents: write
 concurrency:
@@ -16,7 +28,7 @@ concurrency:
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -31,7 +43,7 @@ jobs:
       - name: Seslendirme
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          METIN: tools/ses/tanitim.txt
+          METIN: ${{ inputs.metin || 'tools/ses/tanitim.txt' }}
           SES: Bodi
           STIL: 'Enerjik, neşeli ve heyecanlı bir tanıtım sunucusu gibi; gülümseyerek, canlı ve akıcı bir tempoyla, Türkçe oku'
           STIL_EN: 'Read like an upbeat, excited and friendly promo host; smiling, lively and with a brisk, flowing pace, in clear English'
@@ -39,7 +51,8 @@ jobs:
       - name: Video
         env:
           DILLER: ${{ inputs.diller || 'tr,en' }}
-        run: python tools/tanitim.py
+          VIDEOLAR: ${{ inputs.videolar }}
+        run: python ${{ inputs.betik || 'tools/tanitim.py' }}
       - name: Siteye ekle
         run: |
           cp cikti/web/gezgin-tanitim*.mp4 video/ 2>/dev/null || true
@@ -55,13 +68,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           tag="tanitim-$(date +%Y-%m-%d)-${{ github.run_number }}"
-          gh release create "$tag" cikti/gezgin-tanitim*.mp4 cikti/gezgin-tanitim*-kapak.jpg --title "Gezgin tanıtım videosu – $(date +%d.%m.%Y)" --notes "Instagram/TikTok için 1080x1920 tanıtım videosu (TR ve EN)."
+          ls cikti/*.mp4 > /dev/null 2>&1 || { echo "video yok"; exit 1; }
+          gh release create "$tag" cikti/*.mp4 cikti/*-kapak.jpg --title "Gezgin tanıtım videoları – $(date +%d.%m.%Y)" --notes "Instagram/TikTok için 1080x1920 tanıtım videoları (TR ve EN)."
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: tanitim-${{ github.run_id }}
           path: |
-            cikti/gezgin-tanitim*
-            cikti/cekim-*
+            cikti/*.mp4
+            cikti/*.jpg
+            cikti/cekim*
           retention-days: 14
           if-no-files-found: ignore
