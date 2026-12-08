@@ -988,6 +988,6 @@ window.GezginNative?.ready?.();
 /* yeni özellikler (ozellik.js: plan, Gezgin AI, pasaport, puan, eşitleme) için iç köprü */
 window.GZ={GUIDES:()=>GUIDES,WORLD,findG,isW,gName,loadWorld,loadCountry,GP,REG,openItem,openSheet,closeSheet,
   FAVS:()=>FAVS,setFavs:a=>{FAVS=a;saveFavs()},VIS:()=>VIS,setVis:v=>{VIS=v;saveVis()},isFav,slim,toggleFav,refreshViews,
-  t,lang:()=>LANG,esc,dist,S:()=>S,nameOf,kindOf,L2,CAT,toast,store,photo:title=>PHOTOS[title]};
+  t,lang:()=>LANG,esc,dist,S:()=>S,nameOf,kindOf,L2,CAT,toast,store,photo:title=>PHOTOS[title],summaryFor,getJSON};
 window.dispatchEvent(new Event('gz-ready'));
 }

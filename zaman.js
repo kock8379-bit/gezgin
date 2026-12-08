@@ -1,0 +1,150 @@
+/* Gezgin Zaman – Zaman Makinesi: tarihi bir yerin eski fotoğrafları/gravürleri yıllara göre, Vikiveri'den tarih çizelgesi
+   ve "dün – bugün" kaydırmalı karşılaştırma. Görseller Wikimedia Commons'tan (özgür lisanslı), yazar ve lisansıyla gösterilir.
+   Yalnızca tarihli (1960 öncesi) görseller alınır; tarihi bilinmeyen görsel "eski" diye sunulmaz. */
+(function(){
+const TX={
+tr:{h:'⏳ Gezgin Zaman',sub:'Bu yerin geçmişteki görünümleri ve tarihi',today:'Bugün',cmp:'Dün – bugün karşılaştır',cmpNote:'Fotoğraflar farklı açılardan çekilmiş olabilir.',
+ tl:'Tarih çizelgesi',built:'Yapımı',opened:'Açılışı',ended:'Sona erdi',heritage:'Koruma altına alındı',architect:'Mimar',none:'Bu yer için tarihli eski görsel bulamadık.',
+ src:'Kaynak: Wikimedia Commons ve Vikiveri',close:'Kapat',acc:{Q24192182:'♿ Tekerlekli sandalyeyle erişilebilir',Q24192184:'♿ Tekerlekli sandalyeyle erişilemez',Q24192183:'♿ Kısmen erişilebilir'},
+ c:y=>`${y}`,bc:y=>`MÖ ${y}`,cent:c=>`${c}. yüzyıl`},
+en:{h:'⏳ Gezgin Time',sub:'How this place looked in the past, and its history',today:'Today',cmp:'Compare then and now',cmpNote:'Photos may be taken from different angles.',
+ tl:'Timeline',built:'Built',opened:'Opened',ended:'Ended',heritage:'Protected as heritage',architect:'Architect',none:'We couldn’t find dated historic images of this place.',
+ src:'Source: Wikimedia Commons and Wikidata',close:'Close',acc:{Q24192182:'♿ Wheelchair accessible',Q24192184:'♿ Not wheelchair accessible',Q24192183:'♿ Partially wheelchair accessible'},
+ c:y=>`${y}`,bc:y=>`${y} BC`,cent:c=>`${c}th century`}};
+
+function start(){
+const G=window.GZ;if(!G)return;
+const L=()=>G.lang()==='tr'?TX.tr:TX.en,T=(k,...a)=>{const v=L()[k];return typeof v==='function'?v(...a):v};
+const esc=G.esc,$=s=>document.querySelector(s),getJSON=G.getJSON,store=G.store;
+const lg=()=>G.lang()==='tr'?'tr':G.lang();
+
+const css=document.createElement('style');css.textContent=`
+.gzt{margin:18px 0 6px;border-top:1px solid var(--line);padding-top:14px}
+.gzt h4{margin:0}.gzt .sb2{font-size:13px;color:var(--mute);margin:2px 0 10px}
+.gzt .rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.gzt .cd{flex:none;width:190px;scroll-snap-align:start;border:0;padding:0;background:none;text-align:start;cursor:pointer;color:inherit;font:inherit}
+.gzt .cd img{width:190px;height:140px;object-fit:cover;border-radius:12px;display:block;background:var(--line);filter:sepia(.15)}
+.gzt .cd.on img{outline:3px solid var(--brand2);outline-offset:2px}
+.gzt .cd b{display:inline-block;margin-top:6px;background:var(--brand);color:var(--cream);border-radius:10px;padding:1px 8px;font-size:13px}
+.gzt .cd span{display:block;font-size:12.5px;color:var(--mute);line-height:1.35;margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.gzt .cd.now b{background:#2e7d32}
+.gzt .cmp{position:relative;margin:12px 0 4px;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:#111;user-select:none;touch-action:pan-y}
+.gzt .cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gzt .cmp .old{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0);filter:sepia(.25)}
+.gzt .cmp .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 6px rgba(0,0,0,.5)}
+.gzt .cmp .bar::after{content:'⇆';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:#fff;color:#222;display:grid;place-items:center;font-size:18px}
+.gzt .cmp .lb{position:absolute;bottom:8px;padding:2px 10px;border-radius:10px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;font-weight:700}
+.gzt .cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.gzt ol{list-style:none;margin:10px 0 0;padding:0 0 0 14px;border-inline-start:2px solid var(--line)}
+.gzt ol li{position:relative;padding:4px 0 8px 10px;font-size:14.5px}.gzt ol li::before{content:'';position:absolute;inset-inline-start:-21px;top:10px;width:10px;height:10px;border-radius:50%;background:var(--brand2)}
+.gzt ol li b{display:inline-block;min-width:68px;color:var(--brand2)}
+.gzt .cr{font-size:11.5px;color:var(--mute);margin:6px 0 0}
+.gzt .acc{margin:8px 0 0;font-weight:600;font-size:14px}
+`;document.head.appendChild(css);
+
+/* ---- Vikiveri ---- */
+function yearOf(v){ // Vikiveri zamanı → {y, txt}
+  const m=/^([+-])0*(\d+)-(\d\d)-(\d\d)/.exec(v?.time||'');if(!m)return null;
+  const y=+m[2]*(m[1]==='-'?-1:1),p=v.precision;
+  if(p<=7){const c=Math.ceil(Math.abs(y)/100);return {y,txt:y<0?T('bc',T('cent',c)):T('cent',c)}}
+  return {y,txt:y<0?T('bc',-y):String(y)};
+}
+async function labels(ids){
+  if(!ids.length)return {};
+  try{const d=await getJSON(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids.slice(0,40).join('|')}&props=labels&languages=${lg()}|en&format=json&origin=*`);
+    const o={};for(const[k,e] of Object.entries(d.entities||{}))o[k]=e.labels?.[lg()]?.value||e.labels?.en?.value||'';return o}catch{return {}}
+}
+async function timeline(q){
+  const d=await getJSON(`https://www.wikidata.org/wiki/Special:EntityData/${q}.json`);const e=d.entities?.[q]||Object.values(d.entities||{})[0];if(!e)return {ev:[],cat:null};
+  const C=e.claims||{},ev=[],need=new Set();
+  const tv=s=>s?.mainsnak?.datavalue?.value,qual=(s,p)=>s?.qualifiers?.[p]?.[0]?.datavalue?.value;
+  for(const s of C.P571||[]){const y=yearOf(tv(s));if(y){ev.push({...y,k:'built'});break}}
+  for(const s of C.P1619||[]){const y=yearOf(tv(s));if(y){ev.push({...y,k:'opened'});break}}
+  for(const s of C.P793||[]){const id=tv(s)?.id,y=yearOf(qual(s,'P585')||qual(s,'P580'));if(id&&y){ev.push({...y,id});need.add(id)}}
+  for(const s of C.P1435||[]){const id=tv(s)?.id,y=yearOf(qual(s,'P580'));if(id&&y){ev.push({...y,id,k:'heritage'});need.add(id)}}
+  for(const s of C.P576||[]){const y=yearOf(tv(s));if(y){ev.push({...y,k:'ended'});break}}
+  const arch=(C.P84||[]).map(s=>tv(s)?.id).filter(Boolean).slice(0,2);arch.forEach(a=>need.add(a));
+  const lb=await labels([...need]);
+  for(const x of ev)x.label=x.k==='heritage'?`${T('heritage')}${lb[x.id]?` (${lb[x.id]})`:''}`:x.id?lb[x.id]:T(x.k);
+  const seen=new Set(),out=ev.filter(x=>x.label&&!seen.has(x.y+x.label)&&seen.add(x.y+x.label)).sort((a,b)=>a.y-b.y);
+  return {ev:out,cat:tv((C.P373||[])[0])||null,arch:arch.map(a=>lb[a]).filter(Boolean),acc:tv((C.P2846||[])[0])?.id||null};
+}
+/* ---- Commons: eski görseller ---- */
+const CAPI='https://commons.wikimedia.org/w/api.php?';
+const plain=h=>{const d=document.createElement('div');d.innerHTML=String(h||'');return d.textContent.replace(/\s+/g,' ').trim()};
+const OLDCAT=/\b(1[0-8]\d\ds?|19[0-5]\ds?|1[0-9]th[ -]century|history|historical|old (photo|image|view|postcard)s?|postcards?|engravings?|lithographs?|drawings?|paintings?|in art|photochrom|antique)\b/i;
+async function oldImages(cat){
+  let cats=[cat];
+  try{const d=await getJSON(CAPI+new URLSearchParams({action:'query',list:'categorymembers',cmtitle:'Category:'+cat,cmtype:'subcat',cmlimit:'200',format:'json',origin:'*'}));
+    const sub=(d.query?.categorymembers||[]).map(x=>x.title.replace(/^Category:/,'')).filter(t=>OLDCAT.test(t));
+    // bir kat daha: "History of X" gibi alt kategorilerin yıl alt kategorileri
+    cats=cats.concat(sub.slice(0,16));
+  }catch{}
+  const files=new Map();
+  for(let i=0;i<cats.length;i+=8){
+    const sr=`filetype:bitmap incategory:${cats.slice(i,i+8).map(c=>'"'+c.replace(/"/g,'')+'"').join('|')}`;
+    try{const d=await getJSON(CAPI+new URLSearchParams({action:'query',generator:'search',gsrnamespace:'6',gsrlimit:'50',gsrsearch:sr,prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:'640',
+      iiextmetadatafilter:'DateTimeOriginal|ObjectName|ImageDescription|Artist|LicenseShortName|Credit',iiextmetadatalanguage:lg(),format:'json',origin:'*'}));
+      for(const p of Object.values(d.query?.pages||{}))files.set(p.title,p)}catch{}
+  }
+  const out=[];
+  for(const p of files.values()){
+    const ii=p.imageinfo?.[0],m=ii?.extmetadata||{};if(!ii?.thumburl)continue;
+    const dt=plain(m.DateTimeOriginal?.value),ym=/\b(1[0-8]\d\d|19[0-5]\d)\b/.exec(dt);if(!ym)continue;
+    const y=+ym[1];if(y<1000||y>1959)continue;
+    if(/\b(map|plan|harita|coat|seal|stamp|pul|banknote|coin|para|diagram|section|kesit)\b/i.test(p.title))continue;
+    const cap=plain(m.ObjectName?.value)||plain(m.ImageDescription?.value)||p.title.replace(/^File:|\.[a-z]+$/gi,'');
+    out.push({y,dt:/ca\.|circa|c\.|~|yaklaşık/i.test(dt)?`~${y}`:String(y),src:ii.thumburl,page:ii.descriptionurl,cap:cap.slice(0,140),
+      by:plain(m.Artist?.value).slice(0,60),lic:plain(m.LicenseShortName?.value)});
+  }
+  out.sort((a,b)=>a.y-b.y);
+  // aynı yıldan en fazla 2, toplam 10
+  const per={},sel=[];for(const x of out){per[x.y]=(per[x.y]||0)+1;if(per[x.y]<=2)sel.push(x);if(sel.length>=10)break}
+  return sel;
+}
+async function dataFor(i){
+  const key='gz-zaman-'+i.id+'-'+lg();
+  try{const c=JSON.parse(store.get(key,'null'));if(c&&Date.now()-c.ts<7*864e5)return c.v}catch{}
+  let q=i.wd||i.qid||'';
+  if(!q){try{const s=await G.summaryFor(i);q=s?.w?.wikibase_item||''}catch{}}
+  if(!q)return null;
+  const tl=await timeline(q).catch(()=>({ev:[]}));
+  const imgs=tl.cat?await oldImages(tl.cat).catch(()=>[]):[];
+  const v={q,...tl,imgs};store.set(key,JSON.stringify({ts:Date.now(),v}));return v;
+}
+
+function html(v,todaySrc){
+  const cards=v.imgs.map((x,k)=>`<button type="button" class="cd${k===0?' on':''}" data-k="${k}"><img loading="lazy" alt="${esc(x.cap)}" src="${esc(x.src)}"><b>${esc(x.dt)}</b><span>${esc(x.cap)}</span></button>`).join('')
+    +(todaySrc?`<div class="cd now"><img alt="" src="${esc(todaySrc)}"><b>${esc(T('today'))}</b></div>`:'');
+  const o=v.imgs[0];
+  return `<h4>${esc(T('h'))}</h4><p class="sb2">${esc(T('sub'))}</p>
+    ${v.imgs.length?`<div class="rail">${cards}</div>`:`<p class="sb2">${esc(T('none'))}</p>`}
+    ${o&&todaySrc?`<div class="cmp" style="--x:50%"><img class="new" alt="" src="${esc(todaySrc)}"><img class="old" alt="" src="${esc(o.src)}"><div class="bar"></div>
+      <span class="lb" style="left:8px">${esc(o.dt)}</span><span class="lb" style="right:8px">${esc(T('today'))}</span>
+      <input type="range" min="0" max="100" value="50" aria-label="${esc(T('cmp'))}"></div><p class="cr">${esc(T('cmpNote'))}</p>`:''}
+    ${o?`<p class="cr cap">${esc(o.cap)} · ${esc(o.by||'')} · ${esc(o.lic||'')} · <a href="${esc(o.page)}" target="_blank" rel="noopener">Commons</a></p>`:''}
+    ${v.ev.length||v.arch?.length?`<h4 style="margin-top:14px;font-size:16px">${esc(T('tl'))}</h4><ol>${v.ev.map(x=>`<li><b>${esc(x.txt)}</b> ${esc(x.label)}</li>`).join('')}${v.arch?.length?`<li><b>${esc(T('architect'))}</b> ${esc(v.arch.join(', '))}</li>`:''}</ol>`:''}
+    ${v.acc&&L().acc[v.acc]?`<p class="acc">${esc(L().acc[v.acc])} <span class="cr">(Vikiveri)</span></p>`:''}
+    <p class="cr">${esc(T('src'))}</p>`;
+}
+async function inject(){
+  const sh=$('#sheet'),cur=sh?.dataset.cur||'';if(!cur.startsWith('item:'))return;
+  const id=cur.slice(5),i=G.REG.get(id);if(!i||i.cat!=='hist'&&i.cat!=='museum'||$('#sheetBody .gzt'))return;
+  const anchor=$('#sheetBody .gzs')||$('#sheetBody .actions');if(!anchor)return;
+  const box=document.createElement('section');box.className='gzt';box.innerHTML=`<h4>${esc(T('h'))}</h4><div class="spin" style="margin:10px 0"></div>`;
+  anchor.before(box);
+  const v=await dataFor(i).catch(()=>null);
+  if(!box.isConnected)return;
+  if(!v||(!v.imgs.length&&!v.ev.length&&!v.acc)){box.remove();return}
+  const today=$('#sheetBody .hero-img')?.src||'';
+  box.innerHTML=html(v,today);box._v=v;
+}
+new MutationObserver(()=>{clearTimeout(inject.t);inject.t=setTimeout(inject,60)}).observe($('#sheetBody'),{childList:true});
+document.addEventListener('input',e=>{const r=e.target.closest('.gzt .cmp input');if(r)r.closest('.cmp').style.setProperty('--x',r.value+'%')});
+document.addEventListener('click',e=>{const c=e.target.closest('.gzt .cd[data-k]');if(!c)return;const box=c.closest('.gzt'),x=box._v?.imgs[+c.dataset.k];if(!x)return;
+  box.querySelectorAll('.cd').forEach(b=>b.classList.toggle('on',b===c));
+  const cm=box.querySelector('.cmp');if(cm){cm.querySelector('.old').src=x.src;cm.querySelector('.lb').textContent=x.dt}
+  const cp=box.querySelector('.cap');if(cp)cp.innerHTML=`${esc(x.cap)} · ${esc(x.by||'')} · ${esc(x.lic||'')} · <a href="${esc(x.page)}" target="_blank" rel="noopener">Commons</a>`});
+}
+if(window.GZ)start();else window.addEventListener('gz-ready',start,{once:true});
+})();
