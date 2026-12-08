@@ -9,7 +9,7 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const TX={
 tr:{
  nav:'Planla',title:'Gezini planla',sub:'Nereye, ne kadar süre, neler seviyorsun? Sitedeki gerçek yerlerden saatli bir gün planı çıkaralım.',
- tAi:'Gezgin AI',tQuick:'Hızlı plan',tToday:'Bugün nereye gitsem?',
+ tAi:'Gezgin AI',tQuick:'Hızlı plan',tToday:'Bugün nereye gitsem?',tGem:'💎 Gizli cennetler',gemLead:'Kalabalıktan uzak, az bilinen tarihi yerler. Ekşi Sözlük yazarlarının önerilerinden seçildi, Vikipedi ve Vikiveri ile doğrulandı.',gemTag:'💎 Gizli cennet',gemNone:'Liste hazırlanıyor.',
  city:'Şehir ya da ülke',cityPick:'Seç…',world:'Dünya',turkey:'Türkiye',
  aiPh:'Örn: Sevgilimle hafta sonu, bütçemiz 3.000 TL. Müzeleri ve manzarayı seviyoruz, çok yürümek istemiyoruz.',
  aiEx:['Ailemle yarım gün, çocuklar küçük','Tarih meraklısıyım, tam gün yoğun program','Yağmurlu bir gün, kapalı mekânlar'],
@@ -36,7 +36,7 @@ tr:{
 },
 en:{
  nav:'Plan',title:'Plan your trip',sub:'Where, for how long, and what do you love? We build a timed day plan from real places on Gezgin.',
- tAi:'Gezgin AI',tQuick:'Quick plan',tToday:'Where should I go today?',
+ tAi:'Gezgin AI',tQuick:'Quick plan',tToday:'Where should I go today?',tGem:'💎 Hidden gems',gemLead:'Lesser-known historic places, away from the crowds. Picked from Turkish travellers’ suggestions and checked against Wikipedia and Wikidata.',gemTag:'💎 Hidden gem',gemNone:'List coming soon.',
  city:'City or country',cityPick:'Choose…',world:'World',turkey:'Türkiye',
  aiPh:'E.g. A weekend with my partner, budget 3,000 TL. We love museums and views, and don’t want to walk too much.',
  aiEx:['Half a day with my family, young kids','History lover, full and busy day','Rainy day, indoor places'],
@@ -138,9 +138,12 @@ function renderSec(){
       <label>${esc(T('pace'))}<select id="plPace"><option value="slow">${esc(T('slow'))}</option><option value="normal" selected>${esc(T('normal'))}</option><option value="fast">${esc(T('fast'))}</option></select></label></div>
       <label class="ck"><input type="checkbox" id="plWalk"> ${esc(T('walk'))}</label>
       <button class="pl-go" type="button" id="plQuickGo">${esc(T('quickGo'))}</button><p class="pl-err" id="plQErr" hidden></p><p class="pl-note">${esc(T('planNote'))}</p></div>`,
+    get gizli(){const cityName=gid=>{const g=G.findG(gid);return g?G.gName(g):''},km=(a,b)=>G.dist(a.lat,a.lon,b.lat,b.lon)/1000;const it=G.GUIDES().flatMap(g=>G.GP(g)).filter(i=>i.gizli),me=G.S().me;
+      const l=it.map(i=>({i,d:me?km(me,i):null})).sort((a,b)=>a.d!=null?a.d-b.d:cityName(a.i.guide).localeCompare(cityName(b.i.guide),'tr'));
+      return `<div class="pl-box" role="tabpanel" style="max-width:none"><p style="margin:0">${esc(T('gemLead'))}</p>${l.length?`<div class="pl-cards">${l.map(o=>`<button type="button" class="pl-card" data-id="${esc(o.i.id)}"><b>${esc(G.nameOf(o.i))}</b><span>${esc(cityName(o.i.guide))}${o.d!=null?` · ${Math.round(o.d)} km`:''}</span><span>${esc((G.L2(o.i.note)||'').slice(0,110))}</span></button>`).join('')}</div>`:`<p class="pl-note">${esc(T('gemNone'))}</p>`}</div>`},
     today:`<div class="pl-box" role="tabpanel"><p style="margin:0">${esc(T('todayLead'))}</p><button class="pl-go" type="button" id="plToday">${esc(T('todayGo'))}</button><div id="plTodayOut"></div></div>`};
   sec.innerHTML=`<div class="wrap"><div class="sec-h"><div><h2>${esc(T('title'))}</h2><p>${esc(T('sub'))}</p></div></div>
-    <div class="pl-tabs" role="tablist">${[['ai','tAi'],['quick','tQuick'],['today','tToday']].map(([k,l])=>`<button type="button" role="tab" data-pltab="${k}" aria-selected="${tab===k}">${esc(T(l))}</button>`).join('')}</div>
+    <div class="pl-tabs" role="tablist">${[['ai','tAi'],['quick','tQuick'],['today','tToday'],['gizli','tGem']].map(([k,l])=>`<button type="button" role="tab" data-pltab="${k}" aria-selected="${tab===k}">${esc(T(l))}</button>`).join('')}</div>
     ${panes[tab]}</div>`;
 }
 renderSec();
@@ -367,6 +370,7 @@ async function addRating(){
   const draw=(o)=>{const mine=o?.benim||0;box.innerHTML=`<div class="stars" role="group" aria-label="${esc(T('rate'))}">${[1,2,3,4,5].map(n=>`<button type="button" data-star="${n}" class="${n<=(mine||Math.round(o?.ort||0))?'on':''}" aria-label="${esc(T('star',n))}" aria-pressed="${n===mine}">★</button>`).join('')}</div>
     <span>${o&&o.n?esc(T('rateN',String(o.ort).replace('.',G.lang()==='tr'?',':'.'),o.n)):esc(T('rateNone'))}${mine?' · '+esc(T('rateMine',mine)):''}</span>`};
   draw(null);anchor.after(box);
+  if(i.gizli&&!$('#sheetBody .gz-gem')){const t=document.createElement('span');t.className='tag gz-gem';t.style.cssText='background:#2e6b5e;margin-inline-start:6px';t.textContent=T('gemTag');($('#sheetBody .sb .tag')||anchor).after(t)}
   // Konaklama: iş birliği (ortaklık) bağlantısı belirlenince KONAKLAMA_URL değiştirilir
   const act=$('#sheetBody .actions');if(act&&!act.querySelector('.gz-hotel')){const a=document.createElement('a');a.className='sec gz-hotel';a.target='_blank';a.rel='noopener';
     a.href=KONAKLAMA_URL(i);a.textContent=T('hotels');act.appendChild(a)}

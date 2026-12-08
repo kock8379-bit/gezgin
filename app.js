@@ -31,6 +31,8 @@ const wikiCat=s=>{if(BAD.test(s)||(WNOT.test(s)&&!WBLD.test(s)))return null;for(
 
 // Vikidata'dan gelen müze ve tarihi yerleri rehberlere ekle (elle seçilenler başta kalır)
 if(window.EXTRA&&!window.__extraMerged){window.__extraMerged=true;for(const g of GUIDES){const x=EXTRA[g.id];if(x){g.nCur=g.p.length;g.p.push(...x)}}}
+/* Gizli cennetler (gizli.js): EXTRA'dan sonra eklenir ki mevcut yer kimlikleri değişmesin */
+if(window.GIZLI&&!window.__gizliMerged){window.__gizliMerged=true;for(const g of GUIDES){const x=GIZLI[g.id];if(x){g.nGiz=g.p.length;g.p.push(...x)}}}
 const REG=new Map();
 let S={me:null,center:null,place:'',items:[],filter:'all',wx:null,wxOff:false,sort:store.get('gz-sort','dist'),note:'',hasTM:false,started:false,route:null};
 let FAVS=[];try{FAVS=JSON.parse(store.get('gz-favs','[]'))||[]}catch{FAVS=[]}
@@ -591,7 +593,7 @@ async function share(i){
 
 /* ---------- rehberler ---------- */
 const GPC=new Map();
-const GP=g=>{if(GPC.has(g.id))return GPC.get(g.id);const a=g.p.map((p,k)=>{const it={id:p[11]?`g-${g.id}-${p[11]}`:`g-${g.id}-${k}`,guide:g.id,name:[p[0],p[1]],cat:p[2],lat:p[3],lon:p[4],note:[p[5],p[6]],wtr:p[7]||'',wen:p[8]||'',qid:p[11]||'',auto:k>=(g.nCur??g.p.length),kindKey:p[2]==='museum'?'museumK':'histPlace'};REG.set(it.id,it);return it});GPC.set(g.id,a);return a};
+const GP=g=>{if(GPC.has(g.id))return GPC.get(g.id);const a=g.p.map((p,k)=>{const it={id:p[11]?`g-${g.id}-${p[11]}`:`g-${g.id}-${k}`,guide:g.id,name:[p[0],p[1]],cat:p[2],lat:p[3],lon:p[4],note:[p[5],p[6]],wtr:p[7]||'',wen:p[8]||'',qid:p[11]||'',auto:k>=(g.nCur??g.p.length),kindKey:p[2]==='museum'?'museumK':'histPlace',gizli:(g.nGiz!=null&&k>=g.nGiz)||!!window.GIZLI_ISARET?.some(x=>x[0]===g.id&&x[1]===p[0])};REG.set(it.id,it);return it});GPC.set(g.id,a);return a};
 /* ---------- dünya rehberleri (world.js, ihtiyaç olunca yüklenir) ---------- */
 let WLOAD=null;
 const WORLD=()=>window.WORLD||[];

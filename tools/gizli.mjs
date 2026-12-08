@@ -35,7 +35,9 @@ const ADAY = [
   ['Kral Kaya Mezarları', 'Amasya'],
   ['Sardes', 'Manisa'],
   ['Kayaköy', 'Muğla'],
-  ['Nevali Çori', 'Şanlıurfa'],
+  ['Gümüşler Manastırı', 'Niğde'], ['Metropolis', 'İzmir'], ['Kanytelis', 'Mersin'], ['Nysa', 'Aydın'], ['Magnesia ad Maeandrum', 'Aydın'],
+  ['Doğanbey', 'Aydın'], ['Gerger Kalesi', 'Adıyaman'], ['Harşena Kalesi', 'Amasya'], ['Ortahisar Kalesi', 'Nevşehir'], ['Öküzlü', 'Mersin'],
+  ['Pompeiopolis', 'Mersin'],
 ];
 
 const ctx = { window: {} };
@@ -47,7 +49,8 @@ const km = (a, b, c, d) => { const r = x => x * Math.PI / 180, R = 6371; return 
 const ilAlias = { 'Muğla': ['Muğla'], 'İzmir': ['İzmir'], 'Denizli': ['Denizli'], 'Nevşehir': ['Nevşehir'], 'Karabük': ['Karabük'] };
 const guideOf = il => GUIDES.find(g => fold(g.il) === fold(il)) || GUIDES.find(g => fold(g.n[0]) === fold(il));
 const mevcut = [];
-for (const g of GUIDES) for (const p of g.p.concat(EXTRA[g.id] || [])) mevcut.push({ n: [fold(p[0]), fold(p[1])], lat: p[3], lon: p[4] });
+for (const g of GUIDES) for (const p of g.p.concat(EXTRA[g.id] || [])) mevcut.push({ g: g.id, ad: p[0], n: [fold(p[0]), fold(p[1])], lat: p[3], lon: p[4] });
+const isaret = [];
 
 async function entities(ids, props = 'claims|sitelinks|labels|descriptions') {
   const d = await J(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids.join('|')}&props=${props}&languages=tr|en&format=json`);
@@ -94,7 +97,8 @@ for (const [ad, il] of ADAY) {
     if (!sec) throw new Error(neden);
     const { e, co } = sec;
     const trA = e.labels?.tr?.value || ad, enA = e.labels?.en?.value || trA;
-    if (mevcut.some(m => (m.n.includes(fold(trA)) || m.n.includes(fold(enA))) && km(m.lat, m.lon, co.latitude, co.longitude) < 2)) throw new Error('sitede zaten var');
+    const var_ = mevcut.find(m => (m.n.includes(fold(trA)) || m.n.includes(fold(enA))) && km(m.lat, m.lon, co.latitude, co.longitude) < 2);
+    if (var_) { if (!isaret.some(x => x[0] === var_.g && x[1] === var_.ad)) isaret.push([var_.g, var_.ad]); throw new Error(`sitede zaten var (${var_.ad}) – gizli cennet olarak işaretlendi`) }
     const p31 = claim(e, 'P31').map(v => v.id);
     const cat = p31.includes('Q33506') || p31.includes('Q207694') ? 'museum' : 'hist';
     const ntr = (sec.wtr ? await ozet('tr', sec.wtr) : '') || e.descriptions?.tr?.value || '';
@@ -111,8 +115,10 @@ for (const k of kabul) (by[k.g] ||= []).push(k.row);
 fs.writeFileSync('gizli.js', `/* Gezgin – Gizli cennetler: Ekşi Sözlük yazarlarının önerdiği az bilinen yerler; Vikiveri ve Vikipedi ile doğrulandı (tools/gizli.mjs).
    Biçim extra.js ile aynı: [ad, İngilizce ad, tür, enlem, boylam, not, İngilizce not, trwiki, enwiki, -, -, Vikiveri] */
 window.GIZLI=${JSON.stringify(by)};
+/* sitede zaten olan ama aynı başlıklarda önerilen yerler: [rehber, ad] */
+window.GIZLI_ISARET=${JSON.stringify(isaret)};
 `);
 fs.writeFileSync('tools/gizli-rapor.md', `# Gizli cennetler doğrulama raporu (${new Date().toISOString().slice(0, 10)})\n\n` +
   `## Eklenenler (${kabul.length})\n${kabul.map(k => `- ${k.row[0]} — ${k.ilce} — https://www.wikidata.org/wiki/${k.row[11]}`).join('\n')}\n\n` +
   `## Eklenmeyenler (${red.length})\n${red.map(r => `- ${r[0]} (${r[1]}): ${r[2]}`).join('\n')}\n`);
-console.log(`\nEklenen: ${kabul.length}, eklenmeyen: ${red.length}`);
+console.log(`\nEklenen: ${kabul.length}, işaretlenen: ${isaret.length}, eklenmeyen: ${red.length - isaret.length}`);
