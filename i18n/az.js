@@ -58,5 +58,6 @@ window.I18N=window.I18N||{};I18N.az={
  nfTitle:"Günün xəzinəsi",nfToggle:"Hər səhər bir tarixi yer təklif et (bildiriş)",nfOn:"Oldu: hər səhər saat 10:00-da bir xəzinə təklif edəcəyəm.",nfOff:"Gündəlik bildirişlər söndürüldü.",nfDenied:"Bildiriş icazəsi verilmədi. Telefon ayarlarından aça bilərsən.",nfBody:n=>`${n}: hekayəsini oxumaq üçün toxun.`,
  tabTr:"Türkiyə",tabWorld:"Dünya",allWorld:"Bütün dünya",ct_eu:"Avropa",ct_as:"Asiya",ct_af:"Afrika",ct_na:"Şimali Amerika",ct_sa:"Cənubi Amerika",ct_oc:"Okeaniya",worldFilter:"Ölkə və ya yer axtar… (məs. İtaliya, Luvr)",allCountries:n=>`Bütün ölkələri göstər (daha ${n} ölkə)`,wTitle:"Dünyanın möcüzələri",wSub:"Hər ölkənin ən məşhur tarixi yerləri və muzeyləri. Hekayəsini oxumaq üçün toxun.",statCountry:"ölkə",
  videos:"Videolar",video:"Video",ytWatch:"YouTube-da izlə",
- play:"Oynat"
+ play:"Oynat",
+ gvLabel:"Gezgin videosu (türkcə)"
 };

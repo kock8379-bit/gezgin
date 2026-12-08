@@ -1,5 +1,5 @@
 name: Video fotoğrafları
-# Elle çalıştırılır: bir yerin Commons fotoğraflarını lisans bilgisiyle video/kaynak/<kısa-ad>/ klasörüne indirir.
+# Elle çalıştırılır: bir yerin Commons fotoğraflarını lisans bilgisiyle indirir ve indirilebilir paket olarak saklar.
 on:
   workflow_dispatch:
     inputs:
@@ -10,7 +10,7 @@ on:
         description: "Commons kategorisi (ör. Hagia Sophia)"
         required: true
 permissions:
-  contents: write
+  contents: read
 concurrency: video-kaynak
 jobs:
   indir:
@@ -26,14 +26,9 @@ jobs:
           KISA_AD: ${{ inputs.kisa_ad }}
           KATEGORI: ${{ inputs.kategori }}
         run: node tools/video-kaynak.mjs "$KISA_AD" "$KATEGORI"
-      - name: Kaydet
-        env:
-          KISA_AD: ${{ inputs.kisa_ad }}
-        run: |
-          git add -A "video/kaynak/$KISA_AD"
-          if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
-          git config user.name "gezgin-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Video fotoğrafları: $KISA_AD"
-          git pull --rebase origin main
-          git push
+      - name: Paket olarak kaydet (depoya eklenmez; 14 gün indirilebilir)
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-kaynak-${{ inputs.kisa_ad }}
+          path: video/kaynak/${{ inputs.kisa_ad }}
+          retention-days: 14

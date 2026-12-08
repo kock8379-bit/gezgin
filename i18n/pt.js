@@ -58,5 +58,6 @@ window.I18N=window.I18N||{};I18N.pt={
  nfTitle:"O tesouro do dia",nfToggle:"Sugerir um lugar histórico toda manhã (notificação)",nfOn:"Pronto: vou sugerir um tesouro toda manhã às 10:00.",nfOff:"Notificações diárias desativadas.",nfDenied:"A permissão de notificações não foi concedida. Você pode ativá-la nos ajustes do celular.",nfBody:n=>`${n}: toque para ler a história.`,
  tabTr:"Turquia",tabWorld:"Mundo",allWorld:"Mundo todo",ct_eu:"Europa",ct_as:"Ásia",ct_af:"África",ct_na:"América do Norte",ct_sa:"América do Sul",ct_oc:"Oceania",worldFilter:"Busque um país ou lugar… (ex.: Itália, Louvre)",allCountries:n=>`Ver todos os países (mais ${n})`,wTitle:"Maravilhas do mundo",wSub:"Os sítios históricos e museus mais conhecidos de cada país. Toque para ler a história.",statCountry:"países",
  videos:"Vídeos",video:"Vídeo",ytWatch:"Ver no YouTube",
- play:"Reproduzir"
+ play:"Reproduzir",
+ gvLabel:"Vídeo do Gezgin (em turco)"
 };

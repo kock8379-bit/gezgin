@@ -58,5 +58,6 @@ window.I18N=window.I18N||{};I18N.fr={
  nfTitle:"Le trésor du jour",nfToggle:"Proposer un lieu historique chaque matin (notification)",nfOn:"C’est fait : je proposerai un trésor chaque matin à 10 h.",nfOff:"Notifications quotidiennes désactivées.",nfDenied:"Les notifications n’ont pas été autorisées. Vous pouvez les activer dans les réglages du téléphone.",nfBody:n=>`${n}: touchez pour lire son histoire.`,
  tabTr:"Turquie",tabWorld:"Monde",allWorld:"Monde entier",ct_eu:"Europe",ct_as:"Asie",ct_af:"Afrique",ct_na:"Amérique du Nord",ct_sa:"Amérique du Sud",ct_oc:"Océanie",worldFilter:"Chercher un pays ou un lieu… (ex. Italie, Louvre)",allCountries:n=>`Voir tous les pays (${n} de plus)`,wTitle:"Merveilles du monde",wSub:"Les sites historiques et musées les plus connus de chaque pays. Touchez pour lire leur histoire.",statCountry:"pays",
  videos:"Vidéos",video:"Vidéo",ytWatch:"Voir sur YouTube",
- play:"Lire"
+ play:"Lire",
+ gvLabel:"Vidéo Gezgin (en turc)"
 };

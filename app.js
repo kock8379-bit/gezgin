@@ -423,10 +423,17 @@ document.addEventListener('click',e=>{const b=e.target.closest('.ytf');if(!b)ret
   f.src=`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1&hl=${LANG}`;
   f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.title='YouTube';
   b.replaceWith(f)});
-/* video bölümü: önce YouTube, sonra Commons; hangisi önce gelirse bölüm onunla açılır */
+/* Gezgin'in kendi tanıtım videoları (dikey, Türkçe seslendirme): rehber + yer adı → dosya */
+const GVID={'istanbul|Ayasofya':{f:'ayasofya',t:'Ayasofya'}};
+const gvFor=i=>i.guide&&GVID[`${i.guide}|${Array.isArray(i.name)?i.name[0]:i.name}`];
+const gvHTML=v=>{const b=`${NATIVE?'https://gezginharita.com/':''}video/${v.f}`;
+  return `<figure class="vid gv"><video controls preload="none" playsinline poster="${b}.jpg"><source src="${b}.mp4" type="video/mp4"></video>
+  <figcaption><b>${esc(t('gvLabel'))}</b><br>${esc(v.t)}</figcaption></figure>`};
+/* video bölümü: önce Gezgin videosu, sonra YouTube, sonra Commons; hangisi önce gelirse bölüm onunla açılır */
 function vidAdd(i,html,first){if($('#sheet').dataset.cur!=='item:'+i.id||!html)return;const box=$('#vidBox');if(!box)return;
   if(!box.firstChild)box.innerHTML=`<h4>${esc(t('videos'))}</h4><div class="vids"></div>`;
-  box.querySelector('.vids').insertAdjacentHTML(first?'afterbegin':'beforeend',html)}
+  const row=box.querySelector('.vids'),gv=row.querySelector('.gv');
+  if(first&&gv)gv.insertAdjacentHTML('afterend',html);else row.insertAdjacentHTML(first?'afterbegin':'beforeend',html)}
 const ytURL=i=>{const g=i.guide&&findG(i.guide),ctx=g?(isW(g)?gName(g):(g.il||L2(g.n))):'';return`https://www.youtube.com/results?search_query=${encodeURIComponent([nameOf(i),ctx].filter(Boolean).join(' '))}`};
 
 /* ---------- sesli rehber ---------- */
@@ -498,7 +505,8 @@ async function openItem(id){
   <div id="galBox"></div><div id="vidBox"></div>
   ${near.length?`<h4>${esc(t('nearby'))}</h4><div class="near">${near.map(o=>`<button data-open="${esc(o.x.id)}">${esc(nameOf(o.x))} · ${fmtD(o.d)}</button>`).join('')}</div>`:''}
   ${i.cat!=='event'&&window.Comments?Comments.html(Comments.placeTerm(i),LANG):''}</div>`;
-  if(i.cat!=='event'){ytFor(i).then(v=>v.length&&vidAdd(i,v.map(ytHTML).join(''),true)).catch(()=>{});
+  if(i.cat!=='event'){{const g=gvFor(i);if(g)vidAdd(i,gvHTML(g),true)}
+    ytFor(i).then(v=>v.length&&vidAdd(i,v.map(ytHTML).join(''),true)).catch(()=>{});
     videosFor(i,w).then(vs=>vs.length&&vidAdd(i,videosHTML(vs),false))}
   const pics=(await gallery(w)).filter(u=>!img||u.split('/').pop().replace(/^\d+px-/,'')!==img.split('/').pop().replace(/^\d+px-/,''));
   if($('#sheet').dataset.cur!=='item:'+i.id||pics.length<2)return;
