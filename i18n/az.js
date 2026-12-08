@@ -10,7 +10,7 @@ window.I18N=window.I18N||{};I18N.az={
  routeNone:'Burada marşrut üçün kifayət qədər yer yoxdur. Daha böyük ərazi sına.',routeHint:'Piyada məsafədəki ən maraqlı yerlər, ən qısa sıra ilə.',hrs:(h,m)=>h?`${h} saat ${m} dəq`:`${m} dəq`,
  sort:'Sırala',sortDist:'Ən yaxın',sortTop:'Seçilənlər',searchArea:'Bu ərazidə axtar',share:'Paylaş',shared:'Keçid kopyalandı',
  visitedOn:'✓ Gəzdim',visitedOff:'Gəzdim kimi işarələ',nearby:'Yaxınlıqda',progress:(a,b)=>`${a}/${b} gəzildi`,visitedCount:n=>`İndiyə qədər ${n} yer gəzmisən`,
- photos:'Fotolar',guideFilter:'İl və ya yer axtar… (məs. Sivas)',allAdded:'Marşrut dayanacaqları siyahına əlavə edildi',noSuggest:'Təklif yoxdur',
+ photos:'Fotolar',sfPh:'Bu siyahıda axtar…',sfNone:'Uyğun yer tapılmadı.',guideFilter:'İl və ya yer axtar… (məs. Sivas)',allAdded:'Marşrut dayanacaqları siyahına əlavə edildi',noSuggest:'Təklif yoxdur',
  navExplore:'Kəşf et',navGuides:'Bələdçilər',navList:'Siyahım',
  heroTitle:'Harada olursan ol, tarix yanı başındadır.',
  heroLead:'Olduğun və ya gedəcəyin yerdəki tarixi tikililəri, muzeyləri və həmin günün konsertlərini xəritədə, məsafələri ilə gör. Toxun, qısa hekayəsini oxu, siyahına əlavə et.',

@@ -10,7 +10,7 @@ window.I18N=window.I18N||{};I18N.it={
  routeNone:'Qui non ci sono abbastanza luoghi per un itinerario. Prova un’area più ampia.',routeHint:'I luoghi più interessanti raggiungibili a piedi, nell’ordine più breve.',hrs:(h,m)=>h?`${h} h ${m} min`:`${m} min`,
  sort:'Ordina',sortDist:'Più vicini',sortTop:'Da non perdere',searchArea:'Cerca in quest’area',share:'Condividi',shared:'Link copiato',
  visitedOn:'✓ Visitato',visitedOff:'Segna come visitato',nearby:'Nelle vicinanze',progress:(a,b)=>`${a}/${b} visitati`,visitedCount:n=>`Finora hai visitato ${n} luoghi`,
- photos:'Foto',guideFilter:'Cerca una provincia o un luogo… (es. Sivas)',allAdded:'Tappe aggiunte alla tua lista',noSuggest:'Nessun suggerimento',
+ photos:'Foto',sfPh:'Cerca in questo elenco…',sfNone:'Nessun luogo corrispondente.',guideFilter:'Cerca una provincia o un luogo… (es. Sivas)',allAdded:'Tappe aggiunte alla tua lista',noSuggest:'Nessun suggerimento',
  navExplore:'Esplora',navGuides:'Guide',navList:'La mia lista',
  heroTitle:'Ovunque tu sia, la storia è a due passi.',
  heroLead:'Scopri siti storici, musei e i concerti del giorno intorno a te o dove stai andando, su una mappa con le distanze. Tocca per leggere la loro storia e salvali nella tua lista.',

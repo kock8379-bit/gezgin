@@ -10,7 +10,7 @@ window.I18N=window.I18N||{};I18N.fr={
  routeNone:'Pas assez de lieux ici pour un itinéraire. Essayez une zone plus large.',routeHint:'Les lieux les plus intéressants à distance de marche, dans l’ordre le plus court.',hrs:(h,m)=>h?`${h} h ${m} min`:`${m} min`,
  sort:'Trier',sortDist:'Les plus proches',sortTop:'Incontournables',searchArea:'Chercher dans cette zone',share:'Partager',shared:'Lien copié',
  visitedOn:'✓ Visité',visitedOff:'Marquer comme visité',nearby:'À proximité',progress:(a,b)=>`${a}/${b} visités`,visitedCount:n=>`Vous avez visité ${n} lieux jusqu’ici`,
- photos:'Photos',guideFilter:'Chercher une province ou un lieu… (ex. Sivas)',allAdded:'Étapes ajoutées à votre liste',noSuggest:'Aucune suggestion',
+ photos:'Photos',sfPh:'Rechercher dans cette liste…',sfNone:'Aucun lieu correspondant.',guideFilter:'Chercher une province ou un lieu… (ex. Sivas)',allAdded:'Étapes ajoutées à votre liste',noSuggest:'Aucune suggestion',
  navExplore:'Explorer',navGuides:'Guides',navList:'Ma liste',
  heroTitle:'Où que vous soyez, l’histoire est à deux pas.',
  heroLead:'Découvrez les sites historiques, les musées et les concerts du jour autour de vous ou là où vous allez, sur une carte avec les distances. Touchez pour lire leur histoire, ajoutez-les à votre liste.',

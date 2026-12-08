@@ -10,7 +10,7 @@ window.I18N=window.I18N||{};I18N.de={
  routeNone:'Hier gibt es nicht genug Orte für eine Route. Versuche ein größeres Gebiet.',routeHint:'Die interessantesten Orte in Gehweite, in kürzester Reihenfolge.',hrs:(h,m)=>h?`${h} Std. ${m} Min.`:`${m} Min.`,
  sort:'Sortieren',sortDist:'Am nächsten',sortTop:'Highlights',searchArea:'In diesem Gebiet suchen',share:'Teilen',shared:'Link kopiert',
  visitedOn:'✓ Besucht',visitedOff:'Als besucht markieren',nearby:'In der Nähe',progress:(a,b)=>`${a}/${b} besucht`,visitedCount:n=>`Du hast bisher ${n} Orte besucht`,
- photos:'Fotos',guideFilter:'Provinz oder Ort suchen… (z. B. Sivas)',allAdded:'Routenstopps zu deiner Liste hinzugefügt',noSuggest:'Keine Vorschläge',
+ photos:'Fotos',sfPh:'In dieser Liste suchen…',sfNone:'Keine passenden Orte.',guideFilter:'Provinz oder Ort suchen… (z. B. Sivas)',allAdded:'Routenstopps zu deiner Liste hinzugefügt',noSuggest:'Keine Vorschläge',
  navExplore:'Entdecken',navGuides:'Reiseführer',navList:'Meine Liste',
  heroTitle:'Wo du auch bist, Geschichte ist ganz nah.',
  heroLead:'Sieh historische Stätten, Museen und die Konzerte des Tages in deiner Nähe oder an deinem Reiseziel – auf einer Karte mit Entfernungen. Antippen, kurze Geschichte lesen, auf deine Liste setzen.',

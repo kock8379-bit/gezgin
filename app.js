@@ -259,8 +259,15 @@ function renderChips(){
   $('#chips').innerHTML=['all','hist','museum','event'].map(k=>`<button class="chip" data-f="${k}" aria-pressed="${S.filter===k}">${k==='all'?'':`<i style="background:${CAT[k].c}"></i>`}${esc(t(k))} <b>${k==='all'?S.items.length:cnt[k]||0}</b></button>`).join('');
 }
 const rowHTML=(i,sub2)=>{const c=CAT[i.cat],d=dFrom(i);const sub=(typeof sub2==='string'&&sub2)||(i.cat==='event'?[fmtDate(i.date),i.venue].filter(Boolean).join(' · '):kindOf(i));
-  return `<li><button class="item" data-id="${esc(i.id)}"><span class="ic" style="background:${c.c}">${i.thumb?`<img loading="lazy" alt="" src="${esc(i.thumb)}">`:svg(c.p)}${isFav(i.id)?'<span class="fav-dot">♥</span>':''}${VIS.has(i.id)?'<span class="ok-dot">✓</span>':''}</span>
+  return `<li data-q="${esc(Array.isArray(i.name)?i.name.join(' '):i.name||'')}"><button class="item" data-id="${esc(i.id)}"><span class="ic" style="background:${c.c}">${i.thumb?`<img loading="lazy" alt="" src="${esc(i.thumb)}">`:svg(c.p)}${isFav(i.id)?'<span class="fav-dot">♥</span>':''}${VIS.has(i.id)?'<span class="ok-dot">✓</span>':''}</span>
   <span><span class="t">${esc(nameOf(i))}</span><span class="s">${esc(sub)}</span>${ohBadge(i)}</span>${d==null?'<span></span>':`<span class="d">${fmtD(d)}<small>${esc(howLong(d))}</small></span>`}</button></li>`};
+/* liste içi arama (müzeler, kategoriler, il/ülke rehberleri) */
+let SFQ='';const fold=s=>norm(s).replace(/[çğıöşü]/g,c=>'cgiosu'['çğıöşü'.indexOf(c)]);
+const sfHTML=cap=>`<div class="sfwrap"><input class="sfilter" type="search" enterkeyhint="search" autocomplete="off" data-sf="${cap||0}" value="${esc(SFQ)}" placeholder="${esc(t('sfPh'))}" aria-label="${esc(t('sfPh'))}"></div>`;
+function sfRun(){const inp=$('#sheetBody .sfilter');if(!inp)return;const q=fold(inp.value),cap=+inp.dataset.sf||0;let k=0,n=0;
+  for(const li of $$('#sheetBody .gl > li')){const ok=q?fold(li.textContent+' '+(li.dataset.q||'')).includes(q):(!cap||k<cap);li.hidden=!ok;k++;if(ok)n++}
+  const e=$('#sheetBody .sfempty');if(e)e.hidden=!(q&&!n);const m=$('#sheetBody .catmore');if(m)m.hidden=!!q}
+document.addEventListener('input',e=>{if(e.target.matches?.('.sfilter')){SFQ=e.target.value;sfRun()}});
 const indoor=(a,b)=>wetNow()?(b.cat==='museum')-(a.cat==='museum'):0;
 const sorted=list=>list.sort(S.sort==='top'?(a,b)=>indoor(a,b)||score(b)-score(a)||dFrom(a)-dFrom(b):(a,b)=>indoor(a,b)||dFrom(a)-dFrom(b));
 function render(){
@@ -651,7 +658,7 @@ const gChips=items=>{const n=k=>k==='all'?items.length:items.filter(i=>i.cat===k
 function wHero(g){const k=g.p.findIndex(p=>p[8]);if(k<0)return'';const ph=PHOTOS[g.p[k][8]];if(!ph)return'';const alt=L2([g.p[k][0],g.p[k][1]]);
   return `<figure class="ghero"><img src="${esc(ph.src)}" alt="${esc(alt)}" decoding="async" onerror="this.parentNode.remove()"><figcaption>${esc(alt)} · ${window.Covers.credit(ph,LANG)} · Wikimedia Commons</figcaption></figure>`}
 function openGuide(id,keep){
-  if(!keep)GF='all';
+  if(!keep){GF='all';SFQ=''}
   const g=findG(id);if(!g){if(/^w-/.test(id))loadWorld().then(()=>findG(id)&&openGuide(id,keep)).catch(()=>{});return}
   if(isW(g)&&!g.full){
     $('#sheetBody').innerHTML=`${wHero(g)}<div class="sb"><span class="tag" style="background:${g.col}">${esc(gSub(g))}</span><h2><span class="flag" aria-hidden="true">${flag(g.iso)}</span> ${esc(gName(g))}</h2><p class="note">${esc(t('searching'))}</p></div>`;
@@ -661,9 +668,9 @@ function openGuide(id,keep){
   $('#sheetBody').innerHTML=`${isW(g)?wHero(g):window.Covers?.heroHTML(g.id,LANG)||''}<div class="sb"><span class="tag" style="background:${g.col}">${esc(gSub(g))}</span><h2>${isW(g)?`<span class="flag" aria-hidden="true">${flag(g.iso)}</span> `:''}${esc(gName(g))}</h2>
    <div class="meta">${esc(t('progress',v,items.length))}</div>
    <div class="actions" style="margin:8px 0 4px"><button data-goguide="${g.id}">${esc(t('showMap'))}</button><button class="sec" data-close>${esc(t('close'))}</button></div>
-   ${gChips(items)}<ul class="gl">${gList(items).map(rowHTML).join('')}</ul>${items.some(i=>i.auto)?`<p class="note" style="margin-top:12px">${esc(t('autoNote'))}</p>`:''}</div>`;
-  if(!keep){openSheet('guide:'+id);$('#sheet').scrollTop=0}
-  guideHours(g).then(ch=>{if(ch&&$('#sheet').dataset.cur==='guide:'+id)$('#sheetBody .gl').innerHTML=gList(items).map(rowHTML).join('')});
+   ${gChips(items)}${items.length>8?sfHTML(0):''}<ul class="gl">${gList(items).map(rowHTML).join('')}</ul><p class="note sfempty" hidden>${esc(t('sfNone'))}</p>${items.some(i=>i.auto)?`<p class="note" style="margin-top:12px">${esc(t('autoNote'))}</p>`:''}</div>`;
+  sfRun();if(!keep){openSheet('guide:'+id);$('#sheet').scrollTop=0}
+  guideHours(g).then(ch=>{if(ch&&$('#sheet').dataset.cur==='guide:'+id){$('#sheetBody .gl').innerHTML=gList(items).map(rowHTML).join('');sfRun()}});
 }
 /* rehberdeki müzelerin ziyaret saatlerini OSM'den bir kez çek, 7 gün sakla */
 async function guideHours(g){
@@ -891,14 +898,15 @@ function renderCats(){
     <span class="ct-t"><b>${esc(t('c_'+k))}</b><small>${esc(t('nPlaces',catList(k).length))}</small></span></button>`).join('');
 }
 function openCat(k){
+  SFQ='';
   const list=catList(k).sort((a,b)=>(a.i.auto-b.i.auto)||a.g.il.localeCompare(b.g.il,'tr')),N=150;
   const ph=CATS.find(x=>x[0]===k)[2];
   $('#sheetBody').innerHTML=`${PHOTOS[ph]?`<img class="hero-img" alt="" src="${esc(PHOTOS[ph].src)}" onerror="this.remove()">`:''}<div class="sb"><span class="tag" style="background:${k==='museum'?CAT.museum.c:CAT.hist.c}">${esc(t('catAllTr',list.length))}</span><h2>${esc(t('c_'+k))}</h2>
     <div class="actions" style="margin:8px 0 4px"><button class="sec" data-close>${esc(t('close'))}</button></div>
-    <ul class="gl">${list.slice(0,N).map(({i,g})=>rowHTML(i,`${g.il} · ${kindOf(i)}`)).join('')}</ul>
-    ${list.length>N?`<p class="note" style="margin-top:12px">${esc(t('catMore',N,list.length))}</p>`:''}
+    ${sfHTML(N)}<ul class="gl">${list.map(({i,g})=>rowHTML(i,`${g.il} · ${kindOf(i)}`)).join('')}</ul><p class="note sfempty" hidden>${esc(t('sfNone'))}</p>
+    ${list.length>N?`<p class="note catmore" style="margin-top:12px">${esc(t('catMore',N,list.length))}</p>`:''}
     ${PHOTOS[ph]?`<p class="note">${Covers.credit(PHOTOS[ph],LANG)}</p>`:''}</div>`;
-  openSheet('cat:'+k);$('#sheet').scrollTop=0;
+  sfRun();openSheet('cat:'+k);$('#sheet').scrollTop=0;
 }
 let showT=0;
 function heroShow(){

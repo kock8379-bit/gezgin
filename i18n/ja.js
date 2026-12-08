@@ -10,7 +10,7 @@ window.I18N=window.I18N||{};I18N.ja={
  routeNone:'ルートを作るには場所が足りません。範囲を広げてみてください。',routeHint:'歩いて行ける範囲の見どころを、最短の順番で。',hrs:(h,m)=>h?`${h}時間${m}分`:`${m}分`,
  sort:'並べ替え',sortDist:'近い順',sortTop:'おすすめ',searchArea:'このエリアで検索',share:'共有',shared:'リンクをコピーしました',
  visitedOn:'✓ 行った',visitedOff:'行ったことにする',nearby:'近くの場所',progress:(a,b)=>`${a}/${b} 訪問済み`,visitedCount:n=>`これまでに${n}か所を訪れました`,
- photos:'写真',guideFilter:'県名や場所を検索…（例：シヴァス）',allAdded:'ルートの場所をリストに追加しました',noSuggest:'候補がありません',
+ photos:'写真',sfPh:'このリストを検索…',sfNone:'該当する場所はありません。',guideFilter:'県名や場所を検索…（例：シヴァス）',allAdded:'ルートの場所をリストに追加しました',noSuggest:'候補がありません',
  navExplore:'探す',navGuides:'ガイド',navList:'マイリスト',
  heroTitle:'どこにいても、歴史はすぐそばに。',
  heroLead:'あなたの周りや行き先の史跡・博物館、その日のコンサートを、距離つきの地図で。タップして短い物語を読み、リストに保存しよう。',

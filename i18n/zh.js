@@ -10,7 +10,7 @@ window.I18N=window.I18N||{};I18N.zh={
  routeNone:'这里的地点不足以规划路线。请尝试更大的范围。',routeHint:'步行范围内最有意思的地点，按最短顺序排列。',hrs:(h,m)=>h?`${h} 小时 ${m} 分钟`:`${m} 分钟`,
  sort:'排序',sortDist:'最近',sortTop:'精选',searchArea:'搜索此区域',share:'分享',shared:'链接已复制',
  visitedOn:'✓ 已去过',visitedOff:'标记为已去过',nearby:'附近',progress:(a,b)=>`已去过 ${a}/${b}`,visitedCount:n=>`你已经去过 ${n} 个地点`,
- photos:'照片',guideFilter:'搜索省份或地点…（如：锡瓦斯）',allAdded:'路线站点已加入你的清单',noSuggest:'没有建议',
+ photos:'照片',sfPh:'在此列表中搜索…',sfNone:'没有匹配的地点。',guideFilter:'搜索省份或地点…（如：锡瓦斯）',allAdded:'路线站点已加入你的清单',noSuggest:'没有建议',
  navExplore:'探索',navGuides:'指南',navList:'我的清单',
  heroTitle:'无论你在哪里，历史就在身边。',
  heroLead:'在地图上查看你身边或目的地的历史古迹、博物馆和当天的音乐会，并显示距离。点按阅读简短故事，加入你的清单。',

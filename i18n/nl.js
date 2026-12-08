@@ -10,7 +10,7 @@ window.I18N=window.I18N||{};I18N.nl={
  routeNone:'Hier zijn niet genoeg plekken voor een route. Probeer een groter gebied.',routeHint:'De interessantste plekken op loopafstand, in de kortste volgorde.',hrs:(h,m)=>h?`${h} u ${m} min`:`${m} min`,
  sort:'Sorteren',sortDist:'Dichtstbij',sortTop:'Hoogtepunten',searchArea:'Zoek in dit gebied',share:'Delen',shared:'Link gekopieerd',
  visitedOn:'✓ Bezocht',visitedOff:'Markeer als bezocht',nearby:'In de buurt',progress:(a,b)=>`${a}/${b} bezocht`,visitedCount:n=>`Je hebt tot nu toe ${n} plekken bezocht`,
- photos:'Foto’s',guideFilter:'Zoek een provincie of plek… (bijv. Sivas)',allAdded:'Routestops aan je lijst toegevoegd',noSuggest:'Geen suggesties',
+ photos:'Foto’s',sfPh:'Zoek in deze lijst…',sfNone:'Geen overeenkomende plekken.',guideFilter:'Zoek een provincie of plek… (bijv. Sivas)',allAdded:'Routestops aan je lijst toegevoegd',noSuggest:'Geen suggesties',
  navExplore:'Ontdekken',navGuides:'Gidsen',navList:'Mijn lijst',
  heroTitle:'Waar je ook bent, geschiedenis is dichtbij.',
  heroLead:'Bekijk historische plekken, musea en de concerten van de dag om je heen of waar je naartoe gaat, op een kaart met afstanden. Tik om het verhaal te lezen en bewaar het in je lijst.',
