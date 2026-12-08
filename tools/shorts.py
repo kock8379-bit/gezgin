@@ -12,6 +12,11 @@ slug, lang = A['slug'], A['lang']
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(os.environ.get("SHORTS_OUT", "/home/claude/vid/out"), f"{slug}-{lang}")
 os.makedirs(OUT + '/cap', exist_ok=True); os.makedirs(OUT + '/scenes', exist_ok=True)
+# Gemini TTS seslerinin sonundaki kısa 'tık' sesini temizle
+sys.path.insert(0, '/home/claude/repo/tools'); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ses_temizle import temizle
+_kes = temizle(A['ses'], OUT + '/ses.wav'); A['ses'] = OUT + '/ses.wav'
+if _kes: print(f'ses sonundaki {_kes:.2f} sn tık sesi kesildi')
 SRC = A['kaynak'].rstrip('/') + '/'
 # fotoğraflar "klasör/dosya.jpg" biçiminde birden çok indirmeden gelebilir; tek klasörse "dosya.jpg" de olur
 meta = {}
