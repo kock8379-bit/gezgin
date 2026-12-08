@@ -10,10 +10,114 @@
 "at": [
 41.00539,
 28.97682,
-300,
+150,
 [
 "Sultan Ahmed Camii",
 "Blue Mosque"
+]
+],
+"tarih": "2026-12-08"
+},
+{
+"id": "Aspendos Antik Tiyatrosu",
+"f": "aspendos",
+"en": "aspendos-en",
+"t": [
+"Aspendos Antik Tiyatrosu",
+"Aspendos Theatre"
+],
+"at": [
+36.9389,
+31.1722,
+400,
+[
+"Aspendos",
+"Aspendos Antik Tiyatrosu",
+"Aspendos Theatre"
+]
+],
+"tarih": "2026-12-08"
+},
+{
+"id": "Bergama",
+"f": "bergama",
+"en": "bergama-en",
+"t": [
+"Bergama",
+"Pergamon"
+],
+"at": [
+39.1325,
+27.1842,
+1200,
+[
+"Bergama",
+"Pergamon",
+"Bergama Akropolü",
+"Pergamon Akropolis",
+"Asklepion"
+]
+],
+"tarih": "2026-12-08"
+},
+{
+"id": "İshak Paşa Sarayı",
+"f": "ishakpasa",
+"en": "ishakpasa-en",
+"t": [
+"İshak Paşa Sarayı",
+"İshak Pasha Palace"
+],
+"at": [
+39.5222,
+44.13,
+300,
+[
+"İshak Paşa Sarayı",
+"İshak Pasha Palace",
+"Ishak Pasha Palace"
+]
+],
+"tarih": "2026-12-08"
+},
+{
+"id": "Truva",
+"f": "truva",
+"en": "truva-en",
+"t": [
+"Truva",
+"Troy"
+],
+"at": [
+39.9575,
+26.239,
+700,
+[
+"Truva",
+"Troya",
+"Troy",
+"Troya Antik Kenti",
+"Troia"
+]
+],
+"tarih": "2026-12-08"
+},
+{
+"id": "Kız Kulesi",
+"f": "kizkulesi",
+"en": "kizkulesi-en",
+"t": [
+"Kız Kulesi",
+"Maiden's Tower"
+],
+"at": [
+41.0211,
+29.0041,
+120,
+[
+"Kız Kulesi",
+"Maiden's Tower",
+"Leandros Kulesi"
 ]
 ],
 "tarih": "2026-12-08"

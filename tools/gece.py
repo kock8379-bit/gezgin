@@ -313,7 +313,7 @@ def yap(o, model):
         os.replace(os.path.join(vd, ad + '-shorts.mp4'), os.path.join(PAKET, ad + '.mp4'))
         sonuc[l] = {'dosya': ad + '.mp4', 'baslik': L['baslik'], 'aciklama': L['aciklama']}
         log(f'    ✓ {l} videosu hazır')
-    return {'id': k['qid'], 'f': slug, 'en': slug + '-en', 't': [o['tr'], o['en']], 'at': [round(o['lat'], 5), round(o['lon'], 5), 300, [o['tr'], o['en']]],
+    return {'id': k['qid'], 'f': slug, 'en': slug + '-en', 't': [o['tr'], o['en']], 'at': [round(o['lat'], 5), round(o['lon'], 5), 150, [o['tr'], o['en']]],
             'tarih': time.strftime('%Y-%m-%d')}, sonuc
 
 
