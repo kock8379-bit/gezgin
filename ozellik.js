@@ -3,6 +3,7 @@
    Sunucu: Cloudflare Worker (worker/src/index.js). Planlar yalnızca sitedeki gerçek yerlerden yapılır. */
 (function(){
 const API='https://gezgin-api.gezginharita.workers.dev';
+const KONAKLAMA_URL=i=>`https://www.google.com/maps/search/${encodeURIComponent(document.documentElement.lang==='tr'?'otel':'hotel')}/@${i.lat},${i.lon},14z`;
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 
 const TX={
@@ -31,7 +32,7 @@ tr:{
  sync:'Cihazlar arası eşitle',syncLead:'Listeni ve gittiğin yerleri bir kodla telefonun ve bilgisayarın arasında eşitle. Giriş gerekmez.',
  syncMake:'Eşitleme kodu oluştur',syncCode:'Eşitleme kodun',syncAuto:'Bu cihazdaki değişiklikler bu koda otomatik kaydedilir. Diğer cihazda bu kodu gir.',
  syncEnter:'Başka cihazdaki kodu gir',syncGet:'Bağlan',syncOk:'Liste eşitlendi',syncBad:'Kod bulunamadı',syncOff:'Bu cihazı ayır',syncErr:'Sunucuya ulaşılamadı',
- rate:'Puanla',rateNone:'Henüz puan yok, ilk puanı sen ver.',rateN:(a,n)=>`${a} · ${n} oy`,rateMine:y=>`Senin puanın: ${y}`,rateThanks:'Teşekkürler!',star:n=>`${n} yıldız`
+ rate:'Puanla',hotels:'Yakındaki oteller',rateNone:'Henüz puan yok, ilk puanı sen ver.',rateN:(a,n)=>`${a} · ${n} oy`,rateMine:y=>`Senin puanın: ${y}`,rateThanks:'Teşekkürler!',star:n=>`${n} yıldız`
 },
 en:{
  nav:'Plan',title:'Plan your trip',sub:'Where, for how long, and what do you love? We build a timed day plan from real places on Gezgin.',
@@ -58,7 +59,7 @@ en:{
  sync:'Sync between devices',syncLead:'Sync your list and visited places between your phone and computer with a code. No sign-in needed.',
  syncMake:'Create a sync code',syncCode:'Your sync code',syncAuto:'Changes on this device are saved to this code automatically. Enter it on your other device.',
  syncEnter:'Enter a code from another device',syncGet:'Connect',syncOk:'List synced',syncBad:'Code not found',syncOff:'Unlink this device',syncErr:'Couldn’t reach the server',
- rate:'Rate',rateNone:'No ratings yet, be the first.',rateN:(a,n)=>`${a} · ${n} ratings`,rateMine:y=>`Your rating: ${y}`,rateThanks:'Thanks!',star:n=>`${n} stars`
+ rate:'Rate',hotels:'Hotels nearby',rateNone:'No ratings yet, be the first.',rateN:(a,n)=>`${a} · ${n} ratings`,rateMine:y=>`Your rating: ${y}`,rateThanks:'Thanks!',star:n=>`${n} stars`
 }};
 
 function start(){
@@ -366,6 +367,9 @@ async function addRating(){
   const draw=(o)=>{const mine=o?.benim||0;box.innerHTML=`<div class="stars" role="group" aria-label="${esc(T('rate'))}">${[1,2,3,4,5].map(n=>`<button type="button" data-star="${n}" class="${n<=(mine||Math.round(o?.ort||0))?'on':''}" aria-label="${esc(T('star',n))}" aria-pressed="${n===mine}">★</button>`).join('')}</div>
     <span>${o&&o.n?esc(T('rateN',String(o.ort).replace('.',G.lang()==='tr'?',':'.'),o.n)):esc(T('rateNone'))}${mine?' · '+esc(T('rateMine',mine)):''}</span>`};
   draw(null);anchor.after(box);
+  // Konaklama: iş birliği (ortaklık) bağlantısı belirlenince KONAKLAMA_URL değiştirilir
+  const act=$('#sheetBody .actions');if(act&&!act.querySelector('.gz-hotel')){const a=document.createElement('a');a.className='sec gz-hotel';a.target='_blank';a.rel='noopener';
+    a.href=KONAKLAMA_URL(i);a.textContent=T('hotels');act.appendChild(a)}
   try{const r=await fetch(`${API}/puan?yer=${encodeURIComponent(id)}`);const j=await r.json();if(box.isConnected)draw(j[id]||null)}catch{}
 }
 new MutationObserver(()=>addRating()).observe($('#sheetBody'),{childList:true});
