@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Gezgin · Paylaşım paneli</title>
+<link rel="icon" href="icon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sakin bir çalışma aracı · IDEA: yayın takvimi / sıradaki gönderi kartı · PICTURE: sıradaki videonun kapağı büyük
+   COLOUR: Gezgin bordo + krem, yeşil "paylaşıldı" · TYPE: Fraunces başlık, Figtree gövde · LAYOUT: sıradaki kart üstte, liste altta */
+:root{color-scheme:light dark;--bg:light-dark(#f6efe4,#17120e);--card:light-dark(#fffaf2,#241b15);--ink:light-dark(#2a1a12,#f3e9dc);--mute:light-dark(#7a6a5d,#b3a291);--line:light-dark(#e6d9c6,#3a2d24);--brand:#7a2e1d;--brand2:light-dark(#b9542f,#e58a5e);--ok:light-dark(#2f7a4a,#6fcf97)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0;text-wrap:balance}
+button,a.btn{font:600 15px Figtree,sans-serif;min-height:44px;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+button:focus-visible,a.btn:focus-visible,input:focus-visible{outline:3px solid var(--brand2);outline-offset:2px}
+.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--brand);color:#fbeee0;padding:22px max(5vw,16px) 26px}
+header .row{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:end;justify-content:space-between}
+header h1{font-size:clamp(28px,5vw,42px)}
+header p{margin:6px 0 0;opacity:.85}
+.stats{display:flex;gap:18px;flex-wrap:wrap}
+.stats b{display:block;font:700 26px Fraunces,serif}
+.stats span{font-size:13px;opacity:.85}
+.lang{display:flex;gap:6px}
+.lang button{background:transparent;color:#fbeee0;border-color:rgba(251,238,224,.45)}
+.lang button[aria-pressed=true]{background:#fbeee0;color:var(--brand);border-color:#fbeee0}
+</style>
+<header><div class="row">
+  <div><h1>Paylaşım paneli</h1><p>Her gün sıradaki videoyu Instagram ve TikTok'a yükle, açıklamayı kopyala-yapıştır.</p></div>
+  <div class="stats" id="stats"></div>
+  <div class="lang" role="group" aria-label="Video dili"><button data-lang="tr" aria-pressed="true">Türkçe</button><button data-lang="en" aria-pressed="false">English</button></div>
+</div></header>
+
+<style>
+main{max-width:1100px;margin:0 auto;padding:24px max(5vw,16px) 60px}
+.next{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px;background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:20px}
+.next .poster{border-radius:16px;overflow:hidden;aspect-ratio:9/16;background:#3a2d24;max-height:540px}
+.next .poster img{width:100%;height:100%;object-fit:cover;display:block}
+.tag{display:inline-block;font:700 13px Figtree,sans-serif;color:var(--brand2);margin-bottom:6px}
+.next h2{font-size:clamp(28px,4vw,40px);margin-bottom:14px}
+.cap{background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin:8px 0 10px;white-space:pre-wrap;font-size:16px}
+.lbl{font:700 13px Figtree,sans-serif;color:var(--mute);margin-top:12px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.done{border-color:var(--ok);color:var(--ok)}
+.done[aria-pressed=true]{background:var(--ok);color:#fff}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media(max-width:640px){.next{grid-template-columns:1fr}.next .poster{max-height:360px;aspect-ratio:auto;height:360px}}
+</style>
+<main>
+<section class="next" id="next" aria-live="polite"><p>Yükleniyor…</p></section>
+
+<style>
+.listhead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:34px 0 12px}
+.listhead h2{font-size:28px}
+#q{font:16px Figtree,sans-serif;padding:11px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);width:min(100%,320px)}
+.list{display:grid;gap:10px}
+.it{background:var(--card);border:1.5px solid var(--line);border-radius:16px}
+.it summary{list-style:none;display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 14px;cursor:pointer}
+.it summary::-webkit-details-marker{display:none}
+.it img{width:52px;height:70px;object-fit:cover;border-radius:8px;background:#3a2d24}
+.it .n{font-weight:700}.it .s{font-size:13px;color:var(--mute)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;justify-content:end}
+.chip{font:700 12px Figtree,sans-serif;padding:4px 10px;border-radius:999px;border:1.5px solid var(--line);color:var(--mute);white-space:nowrap}
+.chip.on{border-color:var(--ok);color:var(--ok)}
+.it .body{padding:0 14px 14px}
+.empty{color:var(--mute);padding:20px 0}
+</style>
+<div class="listhead"><h2>Tüm videolar</h2><input id="q" type="search" placeholder="Yer ara…" aria-label="Yer ara"></div>
+<div class="list" id="list"></div>
+<p class="note">Paylaşıldı işaretleri sadece bu tarayıcıda saklanır. Gece hazırlanan yeni videolar her sabah bu listeye kendiliğinden eklenir.</p>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const KEY='gz-panel-v1';
+let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+let lang='tr';try{lang=localStorage.getItem('gz-panel-lang')||'tr'}catch{}
+let items=[];
+const today=()=>{const d=new Date();return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const k=(it)=>`${it.f}|${lang}`;
+const done=(it,p)=>!!(st[k(it)]||{})[p];
+const vid=it=>lang==='en'?(it.en||it.f+'-en'):it.f;
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1600)};
+
+function details(it){
+  const P=it.paylas||{},cap=P[lang]||'',loc=(P.konum||it.t||[])[lang==='en'?1:0]||'';
+  const big=it.paket?`<a href="https://github.com/kock8379-bit/gezgin/releases/tag/${esc(it.paket)}" target="_blank" rel="noopener">GitHub paketinde</a>`:'sohbette gönderilen dosyalarda';
+  return`<div class="lbl">Açıklama ve etiketler</div><div class="cap">${esc(cap)}</div>
+  <div class="acts"><button class="pri" data-copy="${esc(cap)}">Açıklamayı kopyala</button><button data-copy="${esc(loc)}">Konumu kopyala: ${esc(loc)}</button>
+  <a class="btn" href="video/${esc(vid(it))}.mp4" download="gezgin-${esc(vid(it))}.mp4">Videoyu indir</a></div>
+  <div class="lbl">Paylaştın mı?</div>
+  <div class="acts"><button class="done" data-mark="${esc(it.f)}" data-p="ig" aria-pressed="${done(it,'ig')}">Instagram ${done(it,'ig')?'✓':''}</button><button class="done" data-mark="${esc(it.f)}" data-p="tt" aria-pressed="${done(it,'tt')}">TikTok ${done(it,'tt')?'✓':''}</button></div>
+  <p class="note">Buradaki video site sürümüdür (720p). En net hâli (1080p) ${big}.</p>`}
+
+function render(){
+  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
+  const both=it=>done(it,'ig')&&done(it,'tt');
+  const nx=items.find(it=>!both(it));
+  const nIg=items.filter(it=>done(it,'ig')).length,nTt=items.filter(it=>done(it,'tt')).length;
+  $('#stats').innerHTML=`<div><b>${items.length}</b><span>video (${lang==='en'?'İngilizce':'Türkçe'})</span></div><div><b>${nIg}</b><span>Instagram'da</span></div><div><b>${nTt}</b><span>TikTok'ta</span></div>`;
+  $('#next').innerHTML=nx?`<div class="poster"><img alt="" src="video/${esc(vid(nx))}.jpg"></div><div><span class="tag">Sıradaki · bugün paylaş</span><h2>${esc(nx.t[lang==='en'?1:0])}</h2>${details(nx)}</div>`
+    :`<div><h2>Hepsi paylaşıldı 🎉</h2><p>Yeni videolar her sabah gece görevinden gelir.</p></div>`;
+  const q=($('#q').value||'').toLocaleLowerCase('tr');
+  const vis=items.filter(it=>!q||it.t.join(' ').toLocaleLowerCase('tr').includes(q));
+  $('#list').innerHTML=vis.length?vis.map((it,i)=>`<details class="it"><summary><img loading="lazy" alt="" src="video/${esc(vid(it))}.jpg"><div><div class="n">${esc(it.t[lang==='en'?1:0])}</div><div class="s">${it.tarih?esc(it.tarih.split('-').reverse().join('.'))+' · gece':'elle hazırlandı'}</div></div>
+    <div class="chips"><span class="chip ${done(it,'ig')?'on':''}">IG${done(it,'ig')?' ✓':''}</span><span class="chip ${done(it,'tt')?'on':''}">TT${done(it,'tt')?' ✓':''}</span></div></summary><div class="body">${details(it)}</div></details>`).join(''):'<p class="empty">Bu aramayla eşleşen yer yok.</p>';
+}
+
+document.addEventListener('click',async e=>{
+  const c=e.target.closest('[data-copy]');
+  if(c){try{await navigator.clipboard.writeText(c.dataset.copy);toast('Kopyalandı')}catch{toast('Kopyalanamadı; metni basılı tutup seç')}return}
+  const m=e.target.closest('[data-mark]');
+  if(m){const it=items.find(x=>x.f===m.dataset.mark);if(!it)return;const s=st[k(it)]||(st[k(it)]={});
+    if(s[m.dataset.p])delete s[m.dataset.p];else s[m.dataset.p]=today();save();
+    const open=[...document.querySelectorAll('details.it')].map(d=>d.open);render();
+    document.querySelectorAll('details.it').forEach((d,i)=>d.open=open[i]);return}
+  const l=e.target.closest('[data-lang]');
+  if(l){lang=l.dataset.lang;try{localStorage.setItem('gz-panel-lang',lang)}catch{};render()}
+});
+$('#q').addEventListener('input',render);
+
+const h=Math.floor(Date.now()/36e5);
+Promise.all([fetch(`video/paylasim.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch(`video/liste.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[])])
+.then(([elle,gece])=>{
+  const seen=new Set(elle.map(x=>x.f));
+  items=elle.concat(gece.filter(x=>x&&x.f&&!seen.has(x.f)&&x.paylas).sort((a,b)=>String(a.tarih).localeCompare(String(b.tarih))));
+  render();
+}).catch(()=>{$('#next').innerHTML='<p>Liste yüklenemedi. Sayfayı yenile.</p>'});
+}
+</script>
+</body>
+</html>

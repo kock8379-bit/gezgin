@@ -314,7 +314,8 @@ def yap(o, model):
         sonuc[l] = {'dosya': ad + '.mp4', 'baslik': L['baslik'], 'aciklama': L['aciklama']}
         log(f'    ✓ {l} videosu hazır')
     return {'id': k['qid'], 'f': slug, 'en': slug + '-en', 't': [o['tr'], o['en']], 'at': [round(o['lat'], 5), round(o['lon'], 5), 150, [o['tr'], o['en']]],
-            'tarih': time.strftime('%Y-%m-%d')}, sonuc
+            'tarih': time.strftime('%Y-%m-%d'), 'paket': f"gece-{time.strftime('%Y-%m-%d')}-{os.environ.get('GITHUB_RUN_NUMBER', '')}",
+            'paylas': {'tr': s['tr']['aciklama'], 'en': s['en']['aciklama'], 'konum': [o['tr'], o['en']]}}, sonuc
 
 
 def main():
