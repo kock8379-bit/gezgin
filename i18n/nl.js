@@ -59,5 +59,5 @@ window.I18N=window.I18N||{};I18N.nl={
  tabTr:"Turkije",tabWorld:"Wereld",allWorld:"Hele wereld",ct_eu:"Europa",ct_as:"Azië",ct_af:"Afrika",ct_na:"Noord-Amerika",ct_sa:"Zuid-Amerika",ct_oc:"Oceanië",worldFilter:"Zoek een land of plek… (bijv. Italië, Louvre)",allCountries:n=>`Alle landen tonen (nog ${n})`,wTitle:"Wonderen van de wereld",wSub:"De bekendste historische plekken en musea van elk land. Tik om hun verhaal te lezen.",statCountry:"landen",
  videos:"Video’s",video:"Video",ytWatch:"Bekijk op YouTube",
  play:"Afspelen",
- gvLabel:"Gezgin-video (Turks)"
+ gvLabel:"Gezgin-video (Engels)"
 };

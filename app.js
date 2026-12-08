@@ -424,11 +424,11 @@ document.addEventListener('click',e=>{const b=e.target.closest('.ytf');if(!b)ret
   f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.title='YouTube';
   b.replaceWith(f)});
 /* Gezgin'in kendi tanıtım videoları (dikey, Türkçe seslendirme): rehber + yer adı → dosya */
-const GVID={'istanbul|Ayasofya':{f:'ayasofya',t:'Ayasofya'}};
+const GVID={'istanbul|Ayasofya':{f:'ayasofya',en:'ayasofya-en',t:['Ayasofya','Hagia Sophia']}};
 const gvFor=i=>i.guide&&GVID[`${i.guide}|${Array.isArray(i.name)?i.name[0]:i.name}`];
-const gvHTML=v=>{const b=`${NATIVE?'https://gezginharita.com/':''}video/${v.f}`;
+const gvHTML=v=>{const f=LANG!=='tr'&&v.en?v.en:v.f,b=`${NATIVE?'https://gezginharita.com/':''}video/${f}`;
   return `<figure class="vid gv"><video controls preload="none" playsinline poster="${b}.jpg"><source src="${b}.mp4" type="video/mp4"></video>
-  <figcaption><b>${esc(t('gvLabel'))}</b><br>${esc(v.t)}</figcaption></figure>`};
+  <figcaption><b>${esc(t('gvLabel'))}</b><br>${esc(L2(v.t))}</figcaption></figure>`};
 /* video bölümü: önce Gezgin videosu, sonra YouTube, sonra Commons; hangisi önce gelirse bölüm onunla açılır */
 function vidAdd(i,html,first){if($('#sheet').dataset.cur!=='item:'+i.id||!html)return;const box=$('#vidBox');if(!box)return;
   if(!box.firstChild)box.innerHTML=`<h4>${esc(t('videos'))}</h4><div class="vids"></div>`;

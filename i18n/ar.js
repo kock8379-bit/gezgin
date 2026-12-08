@@ -59,5 +59,5 @@ window.I18N=window.I18N||{};I18N.ar={
  tabTr:"تركيا",tabWorld:"العالم",allWorld:"العالم كله",ct_eu:"أوروبا",ct_as:"آسيا",ct_af:"أفريقيا",ct_na:"أمريكا الشمالية",ct_sa:"أمريكا الجنوبية",ct_oc:"أوقيانوسيا",worldFilter:"ابحث عن دولة أو مكان… (مثل إيطاليا، اللوفر)",allCountries:n=>`عرض كل الدول (${n} أخرى)`,wTitle:"عجائب العالم",wSub:"أشهر المواقع التاريخية والمتاحف في كل دولة. اضغط لقراءة قصتها.",statCountry:"دولة",
  videos:"مقاطع فيديو",video:"فيديو",ytWatch:"شاهد على YouTube",
  play:"تشغيل",
- gvLabel:"فيديو Gezgin (بالتركية)"
+ gvLabel:"فيديو Gezgin (بالإنجليزية)"
 };

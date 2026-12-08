@@ -59,5 +59,5 @@ window.I18N=window.I18N||{};I18N.de={
  tabTr:"Türkei",tabWorld:"Welt",allWorld:"Ganze Welt",ct_eu:"Europa",ct_as:"Asien",ct_af:"Afrika",ct_na:"Nordamerika",ct_sa:"Südamerika",ct_oc:"Ozeanien",worldFilter:"Land oder Ort suchen… (z. B. Italien, Louvre)",allCountries:n=>`Alle Länder zeigen (${n} weitere)`,wTitle:"Wunder der Welt",wSub:"Die bekanntesten historischen Orte und Museen jedes Landes. Tippe, um ihre Geschichte zu lesen.",statCountry:"Länder",
  videos:"Videos",video:"Video",ytWatch:"Auf YouTube ansehen",
  play:"Abspielen",
- gvLabel:"Gezgin-Video (auf Türkisch)"
+ gvLabel:"Gezgin-Video (auf Englisch)"
 };

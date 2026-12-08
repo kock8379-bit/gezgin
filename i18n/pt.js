@@ -59,5 +59,5 @@ window.I18N=window.I18N||{};I18N.pt={
  tabTr:"Turquia",tabWorld:"Mundo",allWorld:"Mundo todo",ct_eu:"Europa",ct_as:"Ásia",ct_af:"África",ct_na:"América do Norte",ct_sa:"América do Sul",ct_oc:"Oceania",worldFilter:"Busque um país ou lugar… (ex.: Itália, Louvre)",allCountries:n=>`Ver todos os países (mais ${n})`,wTitle:"Maravilhas do mundo",wSub:"Os sítios históricos e museus mais conhecidos de cada país. Toque para ler a história.",statCountry:"países",
  videos:"Vídeos",video:"Vídeo",ytWatch:"Ver no YouTube",
  play:"Reproduzir",
- gvLabel:"Vídeo do Gezgin (em turco)"
+ gvLabel:"Vídeo do Gezgin (em inglês)"
 };

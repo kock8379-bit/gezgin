@@ -69,7 +69,7 @@ tr:{
  mosque:'Cami',church:'Kilise',synagogue:'Sinagog',worship:'Tarihi ibadethane',histPlace:'Tarihi yer',museumK:'Müze',concert:'Konser',
  routeLimit:'Google Haritalar en fazla 10 durak alır; ilk 10 yer kullanıldı.'},
 en:{
- gvLabel:"Gezgin video (in Turkish)",
+ gvLabel:"Gezgin video",
  play:"Play",
  videos:"Videos",video:"Video",ytWatch:"Watch on YouTube",
  tabTr:"Türkiye",tabWorld:"World",allWorld:"Whole world",ct_eu:"Europe",ct_as:"Asia",ct_af:"Africa",ct_na:"North America",ct_sa:"South America",ct_oc:"Oceania",worldFilter:"Search a country or place… (e.g. Italy, Louvre)",allCountries:n=>`Show all countries (${n} more)`,wTitle:"Wonders of the world",wSub:"The best-known historic places and museums of every country. Tap to read their story.",statCountry:"countries",

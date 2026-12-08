@@ -59,5 +59,5 @@ window.I18N=window.I18N||{};I18N.ja={
  tabTr:"トルコ",tabWorld:"世界",allWorld:"全世界",ct_eu:"ヨーロッパ",ct_as:"アジア",ct_af:"アフリカ",ct_na:"北アメリカ",ct_sa:"南アメリカ",ct_oc:"オセアニア",worldFilter:"国や場所を検索…（例：イタリア、ルーヴル）",allCountries:n=>`すべての国を表示（あと${n}か国）`,wTitle:"世界の驚異",wSub:"各国で最も有名な史跡と博物館。タップして物語を読もう。",statCountry:"か国",
  videos:"動画",video:"動画",ytWatch:"YouTubeで見る",
  play:"再生",
- gvLabel:"Gezgin の動画（トルコ語）"
+ gvLabel:"Gezgin の動画（英語）"
 };

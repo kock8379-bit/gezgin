@@ -59,5 +59,5 @@ window.I18N=window.I18N||{};I18N.zh={
  tabTr:"土耳其",tabWorld:"世界",allWorld:"全世界",ct_eu:"欧洲",ct_as:"亚洲",ct_af:"非洲",ct_na:"北美洲",ct_sa:"南美洲",ct_oc:"大洋洲",worldFilter:"搜索国家或地点…（如：意大利、卢浮宫）",allCountries:n=>`显示所有国家（还有 ${n} 个）`,wTitle:"世界奇观",wSub:"每个国家最著名的历史古迹和博物馆。点按阅读它们的故事。",statCountry:"个国家",
  videos:"视频",video:"视频",ytWatch:"在 YouTube 上观看",
  play:"播放",
- gvLabel:"Gezgin 视频（土耳其语）"
+ gvLabel:"Gezgin 视频（英语）"
 };

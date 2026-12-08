@@ -59,5 +59,5 @@ window.I18N=window.I18N||{};I18N.fa={
  tabTr:"ترکیه",tabWorld:"جهان",allWorld:"سراسر جهان",ct_eu:"اروپا",ct_as:"آسیا",ct_af:"آفریقا",ct_na:"آمریکای شمالی",ct_sa:"آمریکای جنوبی",ct_oc:"اقیانوسیه",worldFilter:"جست‌وجوی کشور یا مکان… (مثلاً ایتالیا، لوور)",allCountries:n=>`نمایش همهٔ کشورها (${n} کشور دیگر)`,wTitle:"شگفتی‌های جهان",wSub:"مشهورترین جاهای تاریخی و موزه‌های هر کشور. برای خواندن داستانشان لمس کنید.",statCountry:"کشور",
  videos:"ویدیوها",video:"ویدیو",ytWatch:"تماشا در YouTube",
  play:"پخش",
- gvLabel:"ویدیوی Gezgin (به ترکی)"
+ gvLabel:"ویدیوی Gezgin (به انگلیسی)"
 };
