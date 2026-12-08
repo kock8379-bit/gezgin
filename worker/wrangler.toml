@@ -1,0 +1,15 @@
+name = "gezgin-api"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# database_id dağıtım sırasında GitHub görevi tarafından doldurulur (.github/workflows/sunucu.yml)
+[[d1_databases]]
+binding = "DB"
+database_name = "gezgin"
+database_id = "__D1_ID__"
+
+[vars]
+IZINLI = "https://gezginharita.com,capacitor://localhost,https://localhost,http://localhost"
+AI_GUNLUK_KISI = "15"
+AI_GUNLUK_TOPLAM = "400"
