@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#7a2e1d">
+<title>Gezgin · İşletmeler için</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6efe4,#17120e);--card:light-dark(#fffaf2,#241b15);--ink:light-dark(#2a1a12,#f3e9dc);
+--mute:light-dark(#7a6a5d,#b3a291);--brand:#7a2e1d;--brand2:light-dark(#b9542f,#e58a5e);--line:light-dark(#e6d9c6,#3a2d24);--cream:#fbeee0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 .4em}
+header{background:var(--brand);color:var(--cream);padding:14px 20px}header a{color:var(--cream);font-weight:700;text-decoration:none}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.hero{padding:48px 0 24px}.hero h1{font-size:clamp(30px,5vw,46px)}.hero p{font-size:18px;color:var(--mute);max-width:640px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:24px 0}
+.why div,.pk{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:18px}
+.why b{display:block;font-size:17px;margin-bottom:4px}
+.pks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:18px 0 8px}
+.pk.on{border-color:var(--brand2);box-shadow:0 0 0 2px var(--brand2)}
+.pk ul{padding-left:20px;margin:10px 0 14px}.pk .pr{font-weight:700;color:var(--brand2)}
+.pk button,.go{min-height:46px;padding:0 20px;border-radius:23px;border:0;background:var(--brand);color:var(--cream);font-weight:800;font-size:16px;cursor:pointer}
+.note{font-size:14px;color:var(--mute)}
+form{display:grid;gap:12px;background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:22px;margin:16px 0 50px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+label{display:grid;gap:5px;font-weight:700;font-size:14px;color:var(--mute)}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;min-height:46px;width:100%}
+textarea{min-height:110px}.hp{position:absolute;left:-9999px}
+.msg{font-weight:700}.ok{color:#2e7d32}.err{color:#b3261e}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card)}td,th{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="./">← Gezgin</a></div></header>
+<main class="wrap" id="app">
+<section class="hero">
+<h1>İşletmeni gezginlerin haritasına taşı</h1>
+<p>Gezgin; tarihi yerleri, müzeleri ve etkinlikleri haritada gösteren, 14 dilde çalışan bir gezi rehberi. Müzeni, restoranını, otelini ya da tur firmanı o bölgeyi gezen ziyaretçilere göster.</p>
+</section>
+<div class="why">
+<div><b>Doğru anda görünürlük</b>Ziyaretçi yakınındaki yerlere bakarken işletmen de karşısına çıkar.</div>
+<div><b>14 dil</b>Yabancı turistlere kendi dillerinde ulaş.</div>
+<div><b>Açık etiket</b>Öne çıkan işletmeler her zaman “Sponsorlu” olarak işaretlenir; ziyaretçi güveni korunur.</div>
+<div><b>İstatistik</b>Kaç kişinin işletmeni gördüğünü ve tıkladığını aylık raporla öğren.</div>
+</div>
+<h2>Paketler</h2>
+<p class="note">Fiyatlar şehir ve süreye göre görüşmede belirlenir. Başvurunu bırak, sana ulaşalım.</p>
+<div class="pks" id="pks">
+<div class="pk" data-p="Başlangıç"><h3>Başlangıç</h3><div class="pr">Görüşmede belirlenir</div><ul><li>İşletme profili (fotoğraf, saatler, iletişim)</li><li>Haritada işaret</li><li>Aylık görüntülenme raporu</li></ul><button type="button">Bu paketi seç</button></div>
+<div class="pk" data-p="Öne çıkan"><h3>Öne çıkan</h3><div class="pr">Görüşmede belirlenir</div><ul><li>Başlangıç paketindeki her şey</li><li>Yakındaki yer kartlarında “Sponsorlu” öneri</li><li>Şehir rehberinde öne çıkma</li></ul><button type="button">Bu paketi seç</button></div>
+<div class="pk" data-p="Premium"><h3>Premium</h3><div class="pr">Görüşmede belirlenir</div><ul><li>Öne çıkan paketindeki her şey</li><li>Instagram ve TikTok tanıtım videosu</li><li>Etkinlik takviminde yer</li></ul><button type="button">Bu paketi seç</button></div>
+</div>
+<form id="f" novalidate>
+<h2>Başvuru formu</h2>
+<div class="row"><label>İşletme adı *<input name="ad" required maxlength="120"></label><label>Şehir<input name="sehir" maxlength="80"></label></div>
+<div class="row"><label>Tür<select name="tur"><option>Müze / ören yeri</option><option>Restoran / kafe</option><option>Otel / pansiyon</option><option>Tur / rehberlik</option><option>Etkinlik / konser</option><option>Diğer</option></select></label>
+<label>Paket<select name="paket" id="paket"><option value="">Henüz karar vermedim</option><option>Başlangıç</option><option>Öne çıkan</option><option>Premium</option></select></label></div>
+<div class="row"><label>Yetkili adı<input name="yetkili" maxlength="80"></label><label>Telefon ya da e-posta *<input name="iletisim" required maxlength="120"></label></div>
+<label>Web sitesi ya da Instagram<input name="web" maxlength="200"></label>
+<label>Mesajın<textarea name="mesaj" maxlength="1500"></textarea></label>
+<input class="hp" name="tuzak" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="note">Bilgilerin yalnızca seninle iletişim kurmak için kullanılır.</p>
+<div><button class="go" type="submit">Başvuruyu gönder</button></div>
+<p class="msg" id="m" role="status"></p>
+</form>
+</main>
+<script>
+const API='https://gezgin-api.gezginharita.workers.dev',$=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.querySelectorAll('.pk button').forEach(b=>b.onclick=()=>{const p=b.closest('.pk');document.querySelectorAll('.pk').forEach(x=>x.classList.toggle('on',x===p));$('#paket').value=p.dataset.p;$('#f').scrollIntoView({behavior:'smooth'})});
+$('#f').onsubmit=async e=>{e.preventDefault();const f=e.target,m=$('#m'),d=Object.fromEntries(new FormData(f));
+  if(!d.ad.trim()||!d.iletisim.trim()){m.className='msg err';m.textContent='İşletme adı ve iletişim bilgisi gerekli.';return}
+  m.className='msg';m.textContent='Gönderiliyor…';
+  try{const r=await fetch(API+'/isletme',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(d)});const j=await r.json().catch(()=>({}));
+    if(!r.ok)throw new Error(j.hata||'Gönderilemedi');f.reset();m.className='msg ok';m.textContent='Teşekkürler! Başvurun alındı, en kısa sürede sana ulaşacağız.'}
+  catch(err){m.className='msg err';m.textContent=err.message||'Gönderilemedi, biraz sonra tekrar dene.'}};
+// Yönetim ekranı: isletme.html#yonetim
+if(location.hash==='#yonetim'){
+  $('#app').innerHTML=`<section class="hero"><h1>Başvurular</h1><p>Yönetici anahtarını gir. Anahtar yalnızca bu cihazda, bu oturumda tutulur.</p>
+  <form id="k"><label>Yönetici anahtarı<input type="password" id="key" autocomplete="off"></label><div><button class="go">Göster</button></div><p class="msg" id="km"></p></form><div id="list"></div></section>`;
+  const load=async key=>{const m=$('#km');m.textContent='Yükleniyor…';
+    try{const r=await fetch(API+'/isletme',{headers:{authorization:'Bearer '+key}});const j=await r.json();if(!r.ok)throw new Error(j.hata||'Hata');
+      sessionStorage.setItem('gz-adm',key);m.textContent=`${j.basvurular.length} başvuru · Son 7 günde Gezgin AI: ${j.ai_7gun?.n||0} istek (${j.ai_7gun?.ok||0} başarılı)`;
+      $('#list').innerHTML=j.basvurular.length?`<table><tr><th>Tarih</th><th>İşletme</th><th>Şehir / tür</th><th>Paket</th><th>Yetkili</th><th>İletişim</th><th>Web</th><th>Mesaj</th></tr>${j.basvurular.map(b=>`<tr><td>${new Date(b.zaman*1000).toLocaleString('tr-TR')}</td><td>${esc(b.ad)}</td><td>${esc(b.sehir)}<br>${esc(b.tur)}</td><td>${esc(b.paket)}</td><td>${esc(b.yetkili)}</td><td>${esc(b.iletisim)}</td><td>${esc(b.web)}</td><td>${esc(b.mesaj)}</td></tr>`).join('')}</table>`:'<p>Henüz başvuru yok.</p>'}
+    catch(e){m.className='msg err';m.textContent=e.message==='yetki yok'?'Anahtar yanlış.':e.message}};
+  $('#k').onsubmit=e=>{e.preventDefault();load($('#key').value.trim())};
+  const s=sessionStorage.getItem('gz-adm');if(s)load(s);
+}
+</script>
+</body>
+</html>

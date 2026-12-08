@@ -959,6 +959,8 @@ if(q0){$('#heroQ').value=q0;search(q0)}
 const g0=new URLSearchParams(location.search).get('g');
 if(g0&&GUIDES.some(g=>g.id===g0)){document.getElementById('rehberler').scrollIntoView();openGuide(g0)}
 else if(g0&&/^w-[a-z]{2}$/.test(g0))loadWorld().then(()=>{if(findG(g0)){GTAB='world';renderRegions();renderGuides();document.getElementById('rehberler').scrollIntoView();openGuide(g0)}}).catch(()=>{});
+const y0=new URLSearchParams(location.search).get('yer');
+if(y0){const m=/^g-([a-z0-9-]+)-\d+$/.exec(y0),g=m&&GUIDES.find(x=>x.id===m[1]);if(g){GP(g);if(REG.has(y0))setTimeout(()=>openItem(y0),50)}}
 const l0=new URLSearchParams(location.search).get('liste');
 if(l0){try{history.replaceState(null,'',location.pathname+location.hash)}catch{}
   readListParam(l0).then(a=>a.length?openIncoming(a):toast(t('sharedBad'))).catch(()=>toast(t('sharedBad')))}
