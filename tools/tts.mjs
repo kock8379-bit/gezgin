@@ -8,6 +8,9 @@ const STYLE = {
   tr: 'Sakin, sıcak bir belgesel anlatıcısı gibi, Türkçe, acele etmeden oku:',
   en: 'Read this as a calm, warm documentary narrator, in unhurried, clear English:'
 };
+// İsteğe bağlı üslup: STIL (Türkçe) ve STIL_EN (İngilizce) ortam değişkenleri varsayılanın yerine geçer
+if (process.env.STIL) STYLE.tr = process.env.STIL;
+if (process.env.STIL_EN) STYLE.en = process.env.STIL_EN;
 const API = 'https://generativelanguage.googleapis.com/v1beta';
 const H = { 'x-goog-api-key': KEY, 'content-type': 'application/json' };
 const sleep = ms => new Promise(r => setTimeout(r, ms));

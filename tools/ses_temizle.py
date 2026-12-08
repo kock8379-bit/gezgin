@@ -26,6 +26,18 @@ def temizle(src, dst, sr=24000):
             i = j
         else: i -= 1
         if (e - i) > 60: break
+    # baştaki tık: konuşmadan önce en fazla 0,12 sn'lik kısa bir ses ve ardından kısa bir boşluk varsa atılır
+    b0 = 0
+    while b0 < n and sessiz[b0]: b0 += 1
+    b1 = b0
+    while b1 < n and not sessiz[b1]: b1 += 1
+    b2 = b1
+    while b2 < n and sessiz[b2]: b2 += 1
+    if b0 < n and b1 - b0 <= 12 and b2 - b1 >= 2 and b2 < n:
+        a = a[max(0, b2 - 2) * w:].copy()
+    else:
+        a = a[max(0, b0 - 2) * w:].copy()
+    g = min(len(a), int(0.015 * sr)); a[:g] *= np.linspace(0, 1, g)
     f = min(len(a), int(0.03 * sr)); a[len(a) - f:] *= np.linspace(1, 0, f)
     pad = np.zeros(int(0.4 * sr), np.float32)
     out = np.concatenate([a, pad]).clip(-32768, 32767).astype(np.int16).tobytes()

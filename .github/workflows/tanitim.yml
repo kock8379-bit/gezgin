@@ -33,6 +33,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           METIN: tools/ses/tanitim.txt
           SES: Bodi
+          STIL: 'Enerjik, neşeli ve heyecanlı bir tanıtım sunucusu gibi; gülümseyerek, canlı ve akıcı bir tempoyla, Türkçe oku'
+          STIL_EN: 'Read like an upbeat, excited and friendly promo host; smiling, lively and with a brisk, flowing pace, in clear English'
         run: node tools/tts.mjs
       - name: Video
         env:
