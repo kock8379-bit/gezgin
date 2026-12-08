@@ -10,7 +10,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 
-const UA = { 'user-agent': 'GezginHarita/1.0 (https://gezginharita.com; gizli cennet doğrulama)' };
+const UA = { 'user-agent': 'GezginHarita/1.0 (https://gezginharita.com; hidden-gems check)' };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function J(u) { for (let t = 0; t < 4; t++) { const r = await fetch(u, { headers: UA }); if (r.ok) return r.json(); if (r.status === 429 || r.status >= 500) { await sleep(3000 * (t + 1)); continue } throw new Error(r.status + ' ' + u) } throw new Error('tekrar ' + u) }
 
