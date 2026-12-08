@@ -1,6 +1,6 @@
 # Gizli cennetler doğrulama raporu (2026-12-08)
 
-## Eklenenler (7)
+## Eklenenler (9)
 - Bathonea — İstanbul — https://www.wikidata.org/wiki/Q810796
 - Kargı Han — Manavgat, Antalya — https://www.wikidata.org/wiki/Q6024089
 - Olba — Silifke, Mersin — https://www.wikidata.org/wiki/Q157816
@@ -8,47 +8,57 @@
 - Harpasa — Nazilli, Aydın — https://www.wikidata.org/wiki/Q1586010
 - Varda Köprüsü — Karaisalı, Adana — https://www.wikidata.org/wiki/Q1522793
 - Kayaköy — Fethiye (ilçe), Muğla — https://www.wikidata.org/wiki/Q1168408
+- Doğanbey — Söke İlçesi, Aydın — https://www.wikidata.org/wiki/Q4824211
+- Öküzlü ören yeri — Erdemli, Mersin — https://www.wikidata.org/wiki/Q15437964
 
-## Eklenmeyenler (42)
-- Pinara (Muğla): sitede zaten var
-- Oinoanda (Muğla): sitede zaten var
-- Iasos (Muğla): sitede zaten var
-- Kyzikos (Balıkesir): sitede zaten var
-- Parion (Çanakkale): sitede zaten var
-- Limyra (Antalya): sitede zaten var
-- Rhodiapolis (Antalya): sitede zaten var
+## Eklenmeyenler (50)
+- Pinara (Muğla): sitede zaten var (Pinara) – gizli cennet olarak işaretlendi
+- Oinoanda (Muğla): sitede zaten var (Oinoanda) – gizli cennet olarak işaretlendi
+- Iasos (Muğla): sitede zaten var (İassos) – gizli cennet olarak işaretlendi
+- Kyzikos (Balıkesir): sitede zaten var (Kyzikos) – gizli cennet olarak işaretlendi
+- Parion (Çanakkale): sitede zaten var (Parion) – gizli cennet olarak işaretlendi
+- Limyra (Antalya): sitede zaten var (Limyra) – gizli cennet olarak işaretlendi
+- Rhodiapolis (Antalya): sitede zaten var (Rhodiapolis) – gizli cennet olarak işaretlendi
 - Kırkgöz Han (Antalya): Vikipedi maddesi yok
 - Evdir Han (Antalya): Vikipedi maddesi yok
-- Alahan Manastırı (Mersin): sitede zaten var
-- Uzuncaburç (Mersin): sitede zaten var
+- Alahan Manastırı (Mersin): sitede zaten var (Alahan Manastırı) – gizli cennet olarak işaretlendi
+- Uzuncaburç (Mersin): sitede zaten var (Uzuncaburç) – gizli cennet olarak işaretlendi
 - Kanlıdivane (Mersin): Vikipedi maddesi yok
-- Yumuktepe (Mersin): sitede zaten var
-- Anemurium (Mersin): sitede zaten var
-- Ayatekla (Mersin): sitede zaten var
-- Kelenderis (Mersin): sitede zaten var
-- Korykos (Mersin): sitede zaten var
+- Yumuktepe (Mersin): sitede zaten var (Yumuktepe) – gizli cennet olarak işaretlendi
+- Anemurium (Mersin): sitede zaten var (Anemurium Antik Kenti) – gizli cennet olarak işaretlendi
+- Ayatekla (Mersin): sitede zaten var (Aya Tekla Yeraltı Kilisesi) – gizli cennet olarak işaretlendi
+- Kelenderis (Mersin): sitede zaten var (Kelenderis) – gizli cennet olarak işaretlendi
+- Korykos (Mersin): sitede zaten var (Korykos) – gizli cennet olarak işaretlendi
 - Soli Pompeiopolis (Mersin): koordinat yok
-- Kastabala (Osmaniye): sitede zaten var
-- Perperene (İzmir): sitede zaten var
-- Kyme (İzmir): sitede zaten var
+- Kastabala (Osmaniye): sitede zaten var (Kastabala) – gizli cennet olarak işaretlendi
+- Perperene (İzmir): sitede zaten var (Perperene) – gizli cennet olarak işaretlendi
+- Kyme (İzmir): sitede zaten var (Kyme) – gizli cennet olarak işaretlendi
 - Metropolis antik kenti (İzmir): Vikiveri’de bulunamadı
-- Hypaipa (İzmir): sitede zaten var
-- Klaros (İzmir): sitede zaten var
-- Mastaura (Aydın): sitede zaten var
+- Hypaipa (İzmir): sitede zaten var (Hypaipa) – gizli cennet olarak işaretlendi
+- Klaros (İzmir): sitede zaten var (Klaros) – gizli cennet olarak işaretlendi
+- Mastaura (Aydın): sitede zaten var (Mastaura) – gizli cennet olarak işaretlendi
 - Nysa antik kenti (Aydın): koordinat yok
 - Menderes Magnesiası (Aydın): koordinat yok
 - Eski Doğanbey (Aydın): Vikiveri’de bulunamadı
-- Aizanoi (Kütahya): sitede zaten var
-- Laodikeia (Denizli): sitede zaten var
-- Hadrianapolis (Karabük): sitede zaten var
-- Anavarza (Adana): sitede zaten var
-- Yılankale (Adana): sitede zaten var
+- Aizanoi (Kütahya): sitede zaten var (Aizanoi) – gizli cennet olarak işaretlendi
+- Laodikeia (Denizli): sitede zaten var (Laodikeia) – gizli cennet olarak işaretlendi
+- Hadrianapolis (Karabük): sitede zaten var (Hadrianapolis (Paflagonya)) – gizli cennet olarak işaretlendi
+- Anavarza (Adana): sitede zaten var (Anavarza Kalesi) – gizli cennet olarak işaretlendi
+- Yılankale (Adana): sitede zaten var (Yılanlıkale) – gizli cennet olarak işaretlendi
 - Feke Kalesi (Adana): Vikipedi maddesi yok
-- Arsameia (Adıyaman): sitede zaten var
-- Cendere Köprüsü (Adıyaman): sitede zaten var
-- Şeytan Kalesi (Ardahan): sitede zaten var
+- Arsameia (Adıyaman): sitede zaten var (Arsameia) – gizli cennet olarak işaretlendi
+- Cendere Köprüsü (Adıyaman): sitede zaten var (Cendere Köprüsü) – gizli cennet olarak işaretlendi
+- Şeytan Kalesi (Ardahan): sitede zaten var (Şeytan Kalesi) – gizli cennet olarak işaretlendi
 - Eski Gümüşler Manastırı (Niğde): Vikiveri’de bulunamadı
-- Yılanlı Kilise (Aksaray): sitede zaten var
-- Kral Kaya Mezarları (Amasya): sitede zaten var
-- Sardes (Manisa): sitede zaten var
-- Nevali Çori (Şanlıurfa): koordinat yok
+- Yılanlı Kilise (Aksaray): tekrar https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1004503&props=claims|labels&languages=tr|en&format=json
+- Kral Kaya Mezarları (Amasya): sitede zaten var (Kral Kaya Mezarları) – gizli cennet olarak işaretlendi
+- Sardes (Manisa): sitede zaten var (Sardes) – gizli cennet olarak işaretlendi
+- Gümüşler Manastırı (Niğde): sitede zaten var (Gümüşler Manastırı) – gizli cennet olarak işaretlendi
+- Metropolis (İzmir): sitede zaten var (Metropolis) – gizli cennet olarak işaretlendi
+- Kanytelis (Mersin): koordinat yok
+- Nysa (Aydın): sitede zaten var (Nysa) – gizli cennet olarak işaretlendi
+- Magnesia ad Maeandrum (Aydın): sitede zaten var (Magnesia) – gizli cennet olarak işaretlendi
+- Gerger Kalesi (Adıyaman): sitede zaten var (Gerger Kalesi) – gizli cennet olarak işaretlendi
+- Harşena Kalesi (Amasya): sitede zaten var (Amasya Kalesi) – gizli cennet olarak işaretlendi
+- Ortahisar Kalesi (Nevşehir): Vikipedi maddesi yok
+- Pompeiopolis (Mersin): sitede zaten var (Soli) – gizli cennet olarak işaretlendi
