@@ -137,15 +137,29 @@ function goTo(lat,lon,place,q){S.started=true;S.center={lat,lon};S.place=place;h
 /* ---------- arama önerileri ---------- */
 const SUG=[];let sugT,sugReq=0;
 function hideSug(){$$('.sugg').forEach(u=>{u.hidden=true;u.innerHTML=''});$$('[role=combobox]').forEach(i=>i.setAttribute('aria-expanded','false'))}
+/* yerel arama: rehberlerdeki yerler ve şehirler internet beklemeden önerilir */
+const LIDX=[];let LIDXn=-1;
+function localIdx(){const W=WORLD().filter(g=>g.full),n=GUIDES.length*1000+W.length;if(n===LIDXn)return LIDX;LIDX.length=0;LIDXn=n;
+  for(const g of GUIDES.concat(W)){LIDX.push({g,k:fold([].concat(g.n||[]).join(' ')+' '+gName(g))});
+    for(const i of GP(g))if(i.cat!=='event')LIDX.push({i,k:fold(i.name.join(' '))})}
+  return LIDX}
+function localHits(q,max=6){const f=fold(q).trim();if(f.length<2)return[];const w=f.split(/\s+/);const out=[];
+  for(const e of localIdx()){if(!w.every(x=>e.k.includes(x)))continue;const st=e.k.startsWith(f)||e.k.includes(' '+f)?0:1;out.push({...e,sc:(e.g?-1:0)+st})}
+  return out.sort((a,b)=>a.sc-b.sc).slice(0,max)}
+function bestLocal(q){const h=localHits(q,1)[0];return h||null}
+function openLocal(h){hideSug();if(h.g){document.getElementById('rehberler').scrollIntoView();openGuide(h.g.id)}else openItem(h.i.id)}
 function attachSuggest(inp,list){
   let items=[],sel=-1;
-  const draw=()=>{list.innerHTML=items.length?items.map((r,k)=>`<li role="option" id="${list.id}-${k}" aria-selected="${k===sel}" data-k="${k}">${esc(placeName(r))}<small>${esc(r.display_name)}</small></li>`).join(''):'';
+  const lab=r=>r.loc?(r.g?gName(r.g):nameOf(r.i)):placeName(r);
+  const sub=r=>r.loc?(r.g?t('navGuides'):`${kindOf(r.i)} · ${(()=>{const g=findG(r.i.guide);return g?gName(g):''})()}`):r.display_name;
+  const draw=()=>{list.innerHTML=items.length?items.map((r,k)=>`<li role="option" id="${list.id}-${k}" aria-selected="${k===sel}" data-k="${k}">${r.loc?'<span aria-hidden="true">📍 </span>':''}${esc(lab(r))}<small>${esc(sub(r))}</small></li>`).join(''):'';
     list.hidden=!items.length;inp.setAttribute('aria-expanded',String(!!items.length));if(sel>=0)inp.setAttribute('aria-activedescendant',`${list.id}-${sel}`)};
-  const pick=k=>{const r=items[k];if(!r)return;inp.value=placeName(r);items=[];draw();goTo(+r.lat,+r.lon,placeName(r),inp.value)};
+  const pick=k=>{const r=items[k];if(!r)return;items=[];draw();if(r.loc){inp.value=lab(r);inp.blur();return openLocal(r)}inp.value=placeName(r);goTo(+r.lat,+r.lon,placeName(r),inp.value)};
   inp.addEventListener('input',()=>{clearTimeout(sugT);const q=inp.value.trim();if(q.length<2){items=[];return draw()}
+    const loc=localHits(q).map(h=>({...h,loc:true}));items=loc;sel=-1;draw();
     sugT=setTimeout(async()=>{const my=++sugReq;
-      try{const r=await getJSON(`https://nominatim.openstreetmap.org/search?format=json&limit=5&addressdetails=1&accept-language=${LANG}&q=${encodeURIComponent(q)}`);
-        if(my!==sugReq||document.activeElement!==inp)return;items=r;sel=-1;draw()}catch{}},380)});
+      try{const r=await getJSON(`https://nominatim.openstreetmap.org/search?format=json&limit=${loc.length>=4?2:5}&addressdetails=1&accept-language=${LANG}&q=${encodeURIComponent(q)}`);
+        if(my!==sugReq||document.activeElement!==inp)return;items=loc.concat(r);draw()}catch{}},380)});
   inp.addEventListener('keydown',e=>{if(list.hidden)return;
     if(e.key==='ArrowDown'){e.preventDefault();sel=(sel+1)%items.length;draw()}
     else if(e.key==='ArrowUp'){e.preventDefault();sel=(sel-1+items.length)%items.length;draw()}
@@ -792,7 +806,7 @@ function openSettings(){
 $('#date').value=today();$('#date').min=today();
 $('#radius').value=store.get('gz-radius','5000');
 attachSuggest($('#heroQ'),$('#heroSug'));attachSuggest($('#q'),$('#qSug'));
-$('#heroForm').addEventListener('submit',e=>{e.preventDefault();const q=$('#heroQ').value.trim();if(q){$('#heroQ').blur();search(q)}});
+$('#heroForm').addEventListener('submit',e=>{e.preventDefault();const q=$('#heroQ').value.trim();if(!q)return;$('#heroQ').blur();const h=bestLocal(q);if(h&&!h.g)return openLocal(h);search(q)});
 $('#searchForm').addEventListener('submit',e=>{e.preventDefault();const q=$('#q').value.trim();if(q){$('#q').blur();search(q)}});
 $('#heroLoc').addEventListener('click',locate);$('#locBtn').addEventListener('click',locate);
 $('#setBtn').addEventListener('click',openSettings);
