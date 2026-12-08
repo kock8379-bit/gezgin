@@ -95,7 +95,7 @@ async function oldImages(cat){
   const out=[];
   for(const p of files.values()){
     const ii=p.imageinfo?.[0],m=ii?.extmetadata||{};if(!ii?.thumburl)continue;
-    if(/\b(map|plan|harita|coat|seal|stamp|banknote|coin|diagram|section|kesit|floor)\b/i.test(p.title))continue;
+    if(/\b(map|plan|harita|coat|seal|stamp|banknote|coin|diagram|section|kesit|floor|index|chronicle|manuscript|book|kitap|bd\.|pg\d+|page|sayfa|letter|document|belge)\b/i.test(p.title))continue;
     const dt=plain(m.DateTimeOriginal?.value),ym=/\b(1[0-8]\d\d|19[0-5]\d)\b/.exec(dt);
     const cc=(p.categories||[]).map(c=>info.get(c.title.replace(/^Category:/,''))).find(x=>x&&x.y!=null);
     let y,lab;
@@ -106,12 +106,13 @@ async function oldImages(cat){
   }
   out.sort((a,b)=>a.y-b.y);
   // dönemlere yay: her on yıldan en fazla 1, toplam 10
-  const per={},sel=[];for(const x of out){const k=Math.floor(x.y/10);per[k]=(per[k]||0)+1;if(per[k]<=1)sel.push(x)}
-  if(sel.length<10)for(const x of out){if(sel.length>=10)break;if(!sel.includes(x))sel.push(x)}
-  return sel.sort((a,b)=>a.y-b.y).slice(0,10);
+  const per={},D=[];for(const x of out){const k=Math.floor(x.y/10);if(!per[k]){per[k]=1;D.push(x)}}
+  // tüm zaman aralığına eşit yay (en eski ve en yeni dahil)
+  const N=Math.min(10,D.length),sel=[];for(let i=0;i<N;i++){const x=D[Math.round(i*(D.length-1)/Math.max(1,N-1))];if(!sel.includes(x))sel.push(x)}
+  return sel;
 }
 async function dataFor(i){
-  const key='gz-zaman2-'+i.id+'-'+lg();
+  const key='gz-zaman3-'+i.id+'-'+lg();
   try{const c=JSON.parse(store.get(key,'null'));if(c&&Date.now()-c.ts<7*864e5)return c.v}catch{}
   let q=i.wd||i.qid||'';
   if(!q){try{const s=await G.summaryFor(i);q=s?.w?.wikibase_item||''}catch{}}
