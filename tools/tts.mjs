@@ -1,0 +1,75 @@
+// Gezgin tanıtım videoları için seslendirme üretir (Gemini TTS).
+// Girdi: tools/ses/<dosya>.txt — her bölüm "# <ad>" satırıyla başlar, altında okunacak metin.
+// Çıktı: ses/<ad>.wav (24 kHz, mono, 16 bit). Anahtar yalnızca GEMINI_API_KEY ortam değişkeninden okunur.
+import fs from 'node:fs';
+const KEY = process.env.GEMINI_API_KEY, FILE = process.env.METIN, VOICE = process.env.SES || 'Kore';
+if (!KEY) { console.error('GEMINI_API_KEY yok'); process.exit(1) }
+const STYLE = {
+  tr: 'Sakin, sıcak bir belgesel anlatıcısı gibi, Türkçe, acele etmeden oku:',
+  en: 'Read this as a calm, warm documentary narrator, in unhurried, clear English:'
+};
+const API = 'https://generativelanguage.googleapis.com/v1beta';
+const H = { 'x-goog-api-key': KEY, 'content-type': 'application/json' };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+async function models() {
+  if (process.env.MODEL) return [process.env.MODEL];
+  const r = await fetch(`${API}/models?pageSize=200`, { headers: H });
+  if (!r.ok) throw new Error(`model listesi alınamadı: ${r.status} ${(await r.text()).slice(0, 300)}`);
+  const all = ((await r.json()).models || []).map(m => m.name.replace('models/', '')).filter(n => /tts/i.test(n));
+  // tam sürüm > önizleme, flash > lite > pro; en yeni sürüm önce
+  const ver = n => parseFloat((n.match(/gemini-([\d.]+)/) || [])[1] || 0);
+  const pen = n => (/preview/.test(n) ? 1 : 0) + (/lite/.test(n) ? 2 : 0) + (/pro/.test(n) ? 3 : 0);
+  all.sort((a, b) => ver(b) - ver(a) || pen(a) - pen(b));
+  console.log('TTS modelleri:', all.join(', '));
+  return all;
+}
+
+function wav(pcm, rate = 24000) {
+  const h = Buffer.alloc(44);
+  h.write('RIFF', 0); h.writeUInt32LE(36 + pcm.length, 4); h.write('WAVE', 8); h.write('fmt ', 12);
+  h.writeUInt32LE(16, 16); h.writeUInt16LE(1, 20); h.writeUInt16LE(1, 22); h.writeUInt32LE(rate, 24);
+  h.writeUInt32LE(rate * 2, 28); h.writeUInt16LE(2, 32); h.writeUInt16LE(16, 34); h.write('data', 36); h.writeUInt32LE(pcm.length, 40);
+  return Buffer.concat([h, pcm]);
+}
+
+async function say(model, text, lang) {
+  const bodies = [
+    { contents: [{ parts: [{ text: `${STYLE[lang]}\n\n${text}` }] }],
+      generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: VOICE } } } } },
+    { contents: [{ role: 'user', parts: [{ text, speech_metadata: { style: STYLE[lang].replace(/:$/, '') } }] }],
+      generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { voice: VOICE } } } }
+  ];
+  let last = '';
+  for (const body of bodies) {
+    for (let t = 0; t < 4; t++) {
+      const r = await fetch(`${API}/models/${model}:generateContent`, { method: 'POST', headers: H, body: JSON.stringify(body) });
+      if (r.status === 429 || r.status >= 500) { last = `${r.status}`; console.log(`  ${r.status}, bekleniyor…`); await sleep(20000 * (t + 1)); continue }
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) { last = `${r.status} ${JSON.stringify(j).slice(0, 300)}`; break }
+      const p = (j.candidates?.[0]?.content?.parts || []).find(x => x.inlineData?.data);
+      if (p) return Buffer.from(p.inlineData.data, 'base64');
+      last = 'ses dönmedi: ' + JSON.stringify(j).slice(0, 300); break;
+    }
+  }
+  throw new Error(last);
+}
+
+const parts = fs.readFileSync(FILE, 'utf8').split(/^# +/m).map(s => s.trim()).filter(Boolean)
+  .map(s => { const [ad, ...rest] = s.split('\n'); return { ad: ad.trim(), text: rest.join('\n').trim() } });
+fs.mkdirSync('ses', { recursive: true });
+const list = await models();
+if (!list.length) throw new Error('Bu anahtarla TTS modeli bulunamadı');
+let ok = 0, bad = [];
+for (const { ad, text } of parts) {
+  const lang = /-en$/.test(ad) ? 'en' : 'tr';
+  let done = false;
+  for (const m of list) {
+    try { const pcm = await say(m, text, lang); fs.writeFileSync(`ses/${ad}.wav`, wav(pcm)); console.log(`✓ ${ad} (${m}, ${(pcm.length / 48000).toFixed(1)} sn)`); done = true; ok++; break }
+    catch (e) { console.log(`  ${ad} / ${m}: ${e.message}`) }
+  }
+  if (!done) bad.push(ad);
+  await sleep(4000);
+}
+console.log(`Bitti: ${ok} ses üretildi${bad.length ? `, üretilemeyen: ${bad.join(', ')}` : ''}`);
+if (!ok) process.exit(1);
