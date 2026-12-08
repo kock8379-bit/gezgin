@@ -49,8 +49,8 @@ def shots(lang, pw):
         try: pg.wait_for_function("document.querySelectorAll('.leaflet-marker-icon,.marker-cluster').length>4", timeout=60000)
         except Exception as e: print('harita işaretleri gelmedi:', e)
         pg.wait_for_timeout(3500)
-        pg.evaluate("document.getElementById('map')?.scrollIntoView({block:'start'})"); pg.evaluate("scrollBy(0,-62)"); pg.wait_for_timeout(1500); snap(2)
-        pg.evaluate("scrollBy(0,380)"); pg.wait_for_timeout(1200); snap(2)
+        pg.evaluate("document.getElementById('map')?.scrollIntoView({block:'center',behavior:'instant'})"); pg.wait_for_timeout(2500); snap(2)
+        pg.evaluate("scrollBy({top:420,behavior:'instant'})"); pg.wait_for_timeout(1200); snap(2)
     except Exception as e: print('harita sahnesi:', e)
     # 3: arama
     try:
@@ -77,16 +77,17 @@ def shots(lang, pw):
             pg.fill('#gzaiIn', a[:i]); pg.wait_for_timeout(60); snap(5)
         pg.fill('#gzaiIn', a); snap(5)
         pg.click('#gzaiF button[type=submit]'); pg.wait_for_timeout(900); snap(5)
-        pg.wait_for_selector('.gzai-pl', timeout=60000); pg.wait_for_timeout(800); snap(5)
+        pg.wait_for_selector('.gzai-pl', timeout=60000); pg.wait_for_timeout(800)
+        pg.evaluate("(()=>{const m=document.getElementById('gzaiM'),b=[...m.querySelectorAll('.gz-me')].pop();if(b)m.scrollTop=b.offsetTop-12})()"); pg.wait_for_timeout(300); snap(5)
         pg.evaluate("document.getElementById('gzaiM').scrollTop=1e5"); pg.wait_for_timeout(500); snap(5)
     except Exception as e: print('AI sahnesi:', e)
     pg.evaluate("document.body.classList.remove('gzai-on')"); pg.add_style_tag(content='.gzai-fab{display:none!important}'); pg.wait_for_timeout(500)
     # 6: pasaport
     try:
         pg.evaluate("""(()=>{const ids=[];for(const g of GZ.GUIDES())if(['istanbul','kapadokya','efes','mardin','pamukkale','safranbolu','trabzon'].includes(g.id))ids.push(...GZ.GP(g).slice(0,4).map(i=>i.id));
-          GZ.setVis(new Set(ids));GZ.refreshViews()})()"""); pg.wait_for_timeout(1500)
-        pg.evaluate("document.getElementById('gzPass').scrollIntoView({block:'start'})"); pg.evaluate("scrollBy(0,-62)"); pg.wait_for_timeout(1500); snap(6)
-        pg.evaluate("scrollBy(0,260)"); pg.wait_for_timeout(900); snap(6)
+          GZ.setVis(new Set(ids));const F=GZ.GP(GZ.GUIDES().find(g=>g.id==='istanbul')).slice(0,3).map(GZ.slim);GZ.setFavs(F);GZ.refreshViews()})()"""); pg.wait_for_timeout(1500)
+        pg.evaluate("document.getElementById('gzPass').scrollIntoView({block:'start',behavior:'instant'})"); pg.evaluate("scrollBy({top:-62,behavior:'instant'})"); pg.wait_for_timeout(1500); snap(6)
+        pg.evaluate("scrollBy({top:260,behavior:'instant'})"); pg.wait_for_timeout(900); snap(6)
     except Exception as e: print('pasaport sahnesi:', e)
     br.close()
     for k in S:
