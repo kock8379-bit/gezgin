@@ -80,3 +80,6 @@ jobs:
            {"id":"e","ad":"Sultan Ahmed Camii","tur":"Tarihi yer","not":"17. yüzyıl camisi","lat":41.0054,"lon":28.9768},
            {"id":"f","ad":"Galata Kulesi","tur":"Tarihi yer","not":"Ceneviz kulesi","lat":41.0256,"lon":28.9742}]}'
           curl -s --max-time 90 -H "origin: https://gezginharita.com" -H "content-type: application/json" -d "$body" "https://gezgin-api.$sub.workers.dev/ai/plan" | jq -c '{baslik:.plan.baslik, duraklar:[.plan.gunler[]?.duraklar[]? | "\(.saat) \(.id) \(.neden)"], hata}' | cut -c1-900
+          echo "--- sohbet ---"
+          sb='{"dil":"tr","sehir":"İstanbul","mesajlar":[{"rol":"k","metin":"İstanbul’da yarım günüm var, ne görmeliyim?"}],"yerler":[{"id":"a","ad":"Ayasofya","tur":"Tarihi yer","lat":41.0086,"lon":28.9802},{"id":"c","ad":"Yerebatan Sarnıcı","tur":"Tarihi yer","lat":41.0084,"lon":28.9779},{"id":"b","ad":"Topkapı Sarayı","tur":"Müze","lat":41.0115,"lon":28.9834}]}'
+          curl -s --max-time 90 -H "origin: https://gezginharita.com" -H "content-type: application/json" -d "$sb" "https://gezgin-api.$sub.workers.dev/ai/sohbet" | cut -c1-900
