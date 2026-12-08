@@ -968,4 +968,9 @@ navigator.permissions?.query({name:'geolocation'}).then(p=>{if(p.state==='grante
 /* uygulama (iOS/Android) eklentisi için küçük köprü: yer açma, vitrin listesi, metinler */
 window.Gezgin={open:id=>openItem(id),showcase:()=>VITRIN.map(f=>{const i=featItem(f);return i?{id:i.id,name:nameOf(i)}:null}).filter(Boolean),t:(k,...a)=>t(k,...a),lang:()=>LANG,toast};
 window.GezginNative?.ready?.();
+/* yeni özellikler (ozellik.js: plan, Gezgin AI, pasaport, puan, eşitleme) için iç köprü */
+window.GZ={GUIDES:()=>GUIDES,WORLD,findG,isW,gName,loadWorld,loadCountry,GP,REG,openItem,openSheet,closeSheet,
+  FAVS:()=>FAVS,setFavs:a=>{FAVS=a;saveFavs()},VIS:()=>VIS,setVis:v=>{VIS=v;saveVis()},isFav,slim,toggleFav,refreshViews,
+  t,lang:()=>LANG,esc,dist,S:()=>S,nameOf,kindOf,L2,CAT,toast,store,photo:title=>PHOTOS[title]};
+window.dispatchEvent(new Event('gz-ready'));
 }

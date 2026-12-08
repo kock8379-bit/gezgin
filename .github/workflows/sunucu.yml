@@ -68,3 +68,15 @@ jobs:
           url="https://gezgin-api.$sub.workers.dev"
           for i in $(seq 1 18); do r=$(curl -s --max-time 10 "$url/saglik" || true); echo "$r" | grep -q tamam && break; sleep 20; done
           echo "Adres: $url"; echo "Yanıt: $r"
+      - name: Gezgin AI denemesi
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          sub=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain | jq -r .result.subdomain)
+          body='{"istek":"Sevgilimle tam gün, müzeleri seviyoruz, çok yürümek istemiyoruz","dil":"tr","sehir":"İstanbul","yerler":[
+           {"id":"a","ad":"Ayasofya","tur":"Tarihi yer","not":"6. yüzyıl Bizans bazilikası","lat":41.0086,"lon":28.9802},
+           {"id":"b","ad":"Topkapı Sarayı","tur":"Müze","not":"Osmanlı sarayı","lat":41.0115,"lon":28.9834},
+           {"id":"c","ad":"Yerebatan Sarnıcı","tur":"Tarihi yer","not":"Bizans sarnıcı","lat":41.0084,"lon":28.9779},
+           {"id":"d","ad":"İstanbul Arkeoloji Müzeleri","tur":"Müze","not":"Türkiye ilk müzesi","lat":41.0117,"lon":28.9814},
+           {"id":"e","ad":"Sultan Ahmed Camii","tur":"Tarihi yer","not":"17. yüzyıl camisi","lat":41.0054,"lon":28.9768},
+           {"id":"f","ad":"Galata Kulesi","tur":"Tarihi yer","not":"Ceneviz kulesi","lat":41.0256,"lon":28.9742}]}'
+          curl -s --max-time 90 -H "origin: https://gezginharita.com" -H "content-type: application/json" -d "$body" "https://gezgin-api.$sub.workers.dev/ai/plan" | jq -c '{baslik:.plan.baslik, duraklar:[.plan.gunler[]?.duraklar[]? | "\(.saat) \(.id) \(.neden)"], hata}' | cut -c1-900
