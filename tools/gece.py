@@ -251,11 +251,15 @@ def denetle(s, n):
 
 
 # ---------------- ana akış ----------------
+class KotaBitti(Exception): pass
+
+
 def tts(ad, metin):
     f = os.path.join(SES, ad + '.txt'); open(f, 'w', encoding='utf8').write(f'# {ad}\n{metin}\n')
     r = subprocess.run(['node', os.path.join(ROOT, 'tools', 'tts.mjs')], cwd=SES, env={**os.environ, 'METIN': f, 'SES': VOICE},
                        capture_output=True, text=True, timeout=1200)
     log('   ', r.stdout.strip().splitlines()[-1] if r.stdout.strip() else r.stderr[-300:])
+    if r.returncode == 3: raise KotaBitti('Gemini ses kotası doldu')
     w = os.path.join(SES, 'ses', ad + '.wav')
     if not os.path.exists(w): raise RuntimeError('ses üretilemedi: ' + (r.stdout + r.stderr)[-300:])
     return w
@@ -329,6 +333,8 @@ def main():
             liste.append(kayit); json.dump(liste, open(LISTE, 'w', encoding='utf8'), ensure_ascii=False, indent=0)
             basarili += 1
             rapor.append(f"## {o['tr']} / {o['en']}\n\n**Türkçe** — `{sonuc['tr']['dosya']}`\n\n{sonuc['tr']['aciklama']}\n\n**English** — `{sonuc['en']['dosya']}`\n\n{sonuc['en']['aciklama']}\n")
+        except KotaBitti as e:
+            log('   ⏸', e, '— kalan yerler sonraki geceye kaldı'); rapor.append(f"## ⏸ {o['tr']}\n\nGoogle ses kotası doldu; bu yer ve kalanlar sonraki geceye kaldı.\n"); break
         except Exception as e:
             log('   ✗', str(e)[:300]); key = o.get('qid') or o['tr']; atla[key] = atla.get(key, 0) + 1
             rapor.append(f"## ✗ {o['tr']}\n\nHazırlanamadı: {str(e)[:200]}\n")

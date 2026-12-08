@@ -50,7 +50,11 @@ async function say(model, text, lang) {
       let r;
       try { r = await fetch(`${API}/models/${model}:generateContent`, { method: 'POST', headers: H, body: JSON.stringify(body), signal: AbortSignal.timeout(240000) }) }
       catch (e) { last = 'zaman aşımı/bağlantı: ' + e.message; console.log('  ' + last); continue }
-      if (r.status === 429 || r.status >= 500) { last = `${r.status}`; console.log(`  ${r.status}, bekleniyor…`); await sleep(20000 * (t + 1)); continue }
+      if (r.status === 429 || r.status >= 500) {
+        const body = await r.text().catch(() => ''); last = `${r.status} ${body.slice(0, 200)}`;
+        // günlük kota bittiyse beklemek boşuna: hemen dur (gece görevi kalan yerleri ertesi geceye bırakır)
+        if (r.status === 429 && /per.?day|PerDay|daily/i.test(body)) { console.log('  GÜNLÜK KOTA DOLDU: ' + body.slice(0, 300)); process.exit(3) }
+        console.log(`  ${r.status}, bekleniyor… ${body.slice(0, 160).replace(/\s+/g, ' ')}`); await sleep(20000 * (t + 1)); continue }
       const j = await r.json().catch(() => ({}));
       if (!r.ok) { last = `${r.status} ${JSON.stringify(j).slice(0, 300)}`; console.log('  biçim reddedildi:', last.slice(0, 160)); break }
       const p = (j.candidates?.[0]?.content?.parts || []).find(x => x.inlineData?.data);
