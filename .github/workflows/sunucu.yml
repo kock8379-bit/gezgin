@@ -49,7 +49,7 @@ jobs:
           if [ -z "$id" ]; then npx wrangler d1 create gezgin > /dev/null; id=$(npx wrangler d1 list --json | jq -r '.[] | select(.name=="gezgin") | .uuid' | head -1); fi
           [ -n "$id" ] || { echo "::error::D1 veritabanı oluşturulamadı"; exit 1; }
           sed -i "s/__D1_ID__/$id/" wrangler.toml
-          npx wrangler d1 execute gezgin --remote --file=schema.sql --yes > /dev/null && echo "Şema uygulandı"
+          npx wrangler d1 execute gezgin --remote --file=schema.sql > /dev/null && echo "Şema uygulandı"
       - name: Dağıt
         run: npx wrangler deploy 2>&1 | grep -vE "^\s*$" | tail -8
       - name: Gizli anahtarlar
@@ -59,12 +59,12 @@ jobs:
         run: |
           have=$(npx wrangler secret list --format json 2>/dev/null | jq -r '.[].name' | tr '\n' ' ')
           echo "Mevcut: $have"
-          [ -n "$GEMINI_API_KEY" ] && printf '%s' "$GEMINI_API_KEY" | npx wrangler secret put GEMINI_API_KEY > /dev/null && echo "GEMINI_API_KEY ayarlandı"
-          [ -n "$ADMIN_KEY" ] && printf '%s' "$ADMIN_KEY" | npx wrangler secret put ADMIN_KEY > /dev/null && echo "ADMIN_KEY ayarlandı"
+          if [ -n "$GEMINI_API_KEY" ]; then printf '%s' "$GEMINI_API_KEY" | npx wrangler secret put GEMINI_API_KEY > /dev/null && echo "GEMINI_API_KEY ayarlandı"; fi
+          if [ -n "$ADMIN_KEY" ]; then printf '%s' "$ADMIN_KEY" | npx wrangler secret put ADMIN_KEY > /dev/null && echo "ADMIN_KEY ayarlandı"; fi
           case " $have " in *" TUZ "*) ;; *) openssl rand -hex 24 | tr -d '\n' | npx wrangler secret put TUZ > /dev/null && echo "TUZ ayarlandı";; esac
       - name: Sağlık kontrolü
         run: |
           sub=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain | jq -r .result.subdomain)
           url="https://gezgin-api.$sub.workers.dev"
-          for i in 1 2 3 4 5 6; do r=$(curl -s "$url/saglik"); echo "$r" | grep -q tamam && break; sleep 10; done
+          for i in $(seq 1 18); do r=$(curl -s --max-time 10 "$url/saglik" || true); echo "$r" | grep -q tamam && break; sleep 20; done
           echo "Adres: $url"; echo "Yanıt: $r"
