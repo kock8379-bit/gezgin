@@ -83,3 +83,21 @@ jobs:
           echo "--- sohbet ---"
           sb='{"dil":"tr","sehir":"İstanbul","mesajlar":[{"rol":"k","metin":"İstanbul’da yarım günüm var, ne görmeliyim?"}],"yerler":[{"id":"a","ad":"Ayasofya","tur":"Tarihi yer","lat":41.0086,"lon":28.9802},{"id":"c","ad":"Yerebatan Sarnıcı","tur":"Tarihi yer","lat":41.0084,"lon":28.9779},{"id":"b","ad":"Topkapı Sarayı","tur":"Müze","lat":41.0115,"lon":28.9834}]}'
           curl -s --max-time 90 -H "origin: https://gezginharita.com" -H "content-type: application/json" -d "$sb" "https://gezgin-api.$sub.workers.dev/ai/sohbet" | cut -c1-900
+      - name: Paylaşım denemesi
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+        run: |
+          api="https://gezgin-api.gezginharita.workers.dev"
+          u=$(curl -s -A "GezginTest/1.0 (gezginharita.com)" https://en.wikipedia.org/api/rest_v1/page/summary/Hagia_Sophia | jq -r .thumbnail.source)
+          curl -s -A "GezginTest/1.0 (gezginharita.com)" -o f.jpg "$u"; ls -la f.jpg
+          printf '{"yer":"deneme-yer","yerad":"Ayasofya","ad":"Deneme","yildiz":5,"metin":"Çok güzeldi, sabah erken gitmenizi öneririm.","fotolar":["data:image/jpeg;base64,%s"]}' "$(base64 -w0 f.jpg)" > p.json
+          r=$(curl -s --max-time 90 -H "origin: https://gezginharita.com" -H "content-type: application/json" --data @p.json "$api/paylasim"); echo "Gönderim: $r"
+          curl -s "$api/paylasim?yer=deneme-yer" | cut -c1-300; echo
+          id=$(echo "$r" | jq -r '.id // empty')
+          printf '{"yer":"deneme-yer","yerad":"Ayasofya","yildiz":1,"metin":"Ucuz tatil için hemen ara: 0555 123 45 67 www.spam-site.com"}' > s.json
+          echo "Spam denemesi: $(curl -s --max-time 90 -H 'content-type: application/json' --data @s.json "$api/paylasim")"
+          # deneme kayıtlarını sil
+          for x in $(curl -s -H "authorization: Bearer $ADMIN_KEY" "$api/yonetim/paylasim" | jq -r '.liste[] | select(.yer=="deneme-yer") | .id') $id; do
+            curl -s -X POST -H "authorization: Bearer $ADMIN_KEY" -H "content-type: application/json" -d '{"durum":"sil"}' "$api/yonetim/paylasim/$x" > /dev/null; done
+          echo "Silindikten sonra: $(curl -s "$api/paylasim?yer=deneme-yer")"

@@ -79,12 +79,28 @@ $('#f').onsubmit=async e=>{e.preventDefault();const f=e.target,m=$('#m'),d=Objec
 // Yönetim ekranı: isletme.html#yonetim
 if(location.hash==='#yonetim'){
   $('#app').innerHTML=`<section class="hero"><h1>Başvurular</h1><p>Yönetici anahtarını gir. Anahtar yalnızca bu cihazda, bu oturumda tutulur.</p>
-  <form id="k"><label>Yönetici anahtarı<input type="password" id="key" autocomplete="off"></label><div><button class="go">Göster</button></div><p class="msg" id="km"></p></form><div id="list"></div></section>`;
+  <form id="k"><label>Yönetici anahtarı<input type="password" id="key" autocomplete="off"></label><div><button class="go">Göster</button></div><p class="msg" id="km"></p></form><div id="list"></div>
+  <h2 style="margin-top:36px">Ziyaretçi paylaşımları</h2><p class="note">Yapay zekânın reddettiği, kontrol edemediği ya da şikâyet edilen paylaşımlar. Yayındakiler burada görünmez.</p><div id="pay"></div></section>`;
   const load=async key=>{const m=$('#km');m.textContent='Yükleniyor…';
     try{const r=await fetch(API+'/isletme',{headers:{authorization:'Bearer '+key}});const j=await r.json();if(!r.ok)throw new Error(j.hata||'Hata');
       sessionStorage.setItem('gz-adm',key);m.textContent=`${j.basvurular.length} başvuru · Son 7 günde Gezgin AI: ${j.ai_7gun?.n||0} istek (${j.ai_7gun?.ok||0} başarılı)`;
       $('#list').innerHTML=j.basvurular.length?`<table><tr><th>Tarih</th><th>İşletme</th><th>Şehir / tür</th><th>Paket</th><th>Yetkili</th><th>İletişim</th><th>Web</th><th>Mesaj</th></tr>${j.basvurular.map(b=>`<tr><td>${new Date(b.zaman*1000).toLocaleString('tr-TR')}</td><td>${esc(b.ad)}</td><td>${esc(b.sehir)}<br>${esc(b.tur)}</td><td>${esc(b.paket)}</td><td>${esc(b.yetkili)}</td><td>${esc(b.iletisim)}</td><td>${esc(b.web)}</td><td>${esc(b.mesaj)}</td></tr>`).join('')}</table>`:'<p>Henüz başvuru yok.</p>'}
-    catch(e){m.className='msg err';m.textContent=e.message==='yetki yok'?'Anahtar yanlış.':e.message}};
+    catch(e){m.className='msg err';m.textContent=e.message==='yetki yok'?'Anahtar yanlış.':e.message;return}
+    loadPay(key)};
+  const DUR={'1':'Yayında','0':'Bekliyor','-1':'Reddedildi'};
+  const loadPay=async key=>{const box=$('#pay');box.innerHTML='<p>Yükleniyor…</p>';
+    try{const r=await fetch(API+'/yonetim/paylasim',{headers:{authorization:'Bearer '+key}});const j=await r.json();if(!r.ok)throw new Error(j.hata);
+      const say=Object.fromEntries((j.sayilar||[]).map(x=>[x.durum,x.n]));
+      box.innerHTML=`<p class="note">Toplam: ${say[1]||0} yayında · ${say[0]||0} bekliyor · ${say[-1]||0} reddedildi</p>`+(j.liste.length?j.liste.map(p=>`<div class="pk" style="margin:10px 0" data-id="${p.id}">
+        <b>${esc(p.yerad||p.yer)}</b> · ${'★'.repeat(p.yildiz||0)} · ${esc(p.ad||'Gezgin')} · ${new Date(p.zaman*1000).toLocaleString('tr-TR')}<br>
+        <span class="note">Durum: ${DUR[p.durum]}${p.neden?' – '+esc(p.neden):''}${p.sikayet?` · ${p.sikayet} şikâyet`:''}</span>
+        ${p.metin?`<p>${esc(p.metin)}</p>`:''}<div class="ph" style="display:flex;gap:8px;flex-wrap:wrap">${p.fotolar.map(f=>`<img data-f="${f}" alt="" style="height:140px;border-radius:10px;background:#ddd">`).join('')}</div>
+        <div style="display:flex;gap:8px;margin-top:10px"><button class="go" data-k="1">Yayınla</button><button class="go" style="background:#555" data-k="-1">Gizle</button><button class="go" style="background:#b3261e" data-k="sil">Sil</button></div></div>`).join(''):'<p>Kontrol bekleyen paylaşım yok.</p>');
+      box.querySelectorAll('img[data-f]').forEach(async im=>{try{const r=await fetch(API+'/foto/'+im.dataset.f,{headers:{authorization:'Bearer '+key}});im.src=URL.createObjectURL(await r.blob())}catch{}});
+      box.onclick=async e=>{const b=e.target.closest('[data-k]');if(!b)return;const id=b.closest('[data-id]').dataset.id;
+        if(b.dataset.k==='sil'&&!confirm('Bu paylaşım ve fotoğrafları kalıcı olarak silinsin mi?'))return;
+        await fetch(API+'/yonetim/paylasim/'+id,{method:'POST',headers:{authorization:'Bearer '+key,'content-type':'application/json'},body:JSON.stringify({durum:b.dataset.k==='sil'?'sil':+b.dataset.k})});loadPay(key)}}
+    catch(e){box.innerHTML='<p class="msg err">Paylaşımlar alınamadı.</p>'}};
   $('#k').onsubmit=e=>{e.preventDefault();load($('#key').value.trim())};
   const s=sessionStorage.getItem('gz-adm');if(s)load(s);
 }

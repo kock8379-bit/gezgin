@@ -8,6 +8,11 @@
 //   GET  /puan?yer=…     Ortalama ve oy sayısı (virgülle birden çok yer)
 //   POST /esitle         Gezi listesini kaydet → 8 haneli eşitleme kodu
 //   GET  /esitle/:kod    Kayıtlı listeyi getir
+//   POST /paylasim       Ziyaretçi paylaşımı: yıldız + yorum + en fazla 3 fotoğraf (Gemini ile otomatik denetlenir)
+//   GET  /paylasim?yer=… Yayındaki paylaşımlar
+//   GET  /foto/:id       Paylaşım fotoğrafı
+//   POST /paylasim/:id/sikayet   Uygunsuz içerik bildir (2 bildirimde gizlenir)
+//   GET  /yonetim/paylasim       Bekleyen/gizlenen paylaşımlar (ADMIN_KEY); POST /yonetim/paylasim/:id {durum}
 //   GET  /saglik         Çalışıyor mu
 // Gizli anahtarlar (wrangler secret): GEMINI_API_KEY, ADMIN_KEY, TUZ
 
@@ -173,6 +178,86 @@ async function puanAl(req, env, h, url) {
   return json(o, 200, { ...h, 'cache-control': 'no-store' });
 }
 
+
+// ---------------- Ziyaretçi paylaşımları (yorum + fotoğraf) ----------------
+const yonetici = (req, env) => { const a = (req.headers.get('authorization') || '').replace(/^Bearer\s+/i, ''); return !!env.ADMIN_KEY && a === env.ADMIN_KEY };
+function resimCoz(d) {
+  const m = /^data:(image\/(?:jpeg|webp));base64,([A-Za-z0-9+/=]+)$/.exec(String(d || ''));
+  if (!m) return null;
+  const bin = atob(m[2]); if (bin.length > 700000 || bin.length < 2000) return null;
+  const u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+  const jpeg = u[0] === 0xff && u[1] === 0xd8, webp = bin.slice(0, 4) === 'RIFF' && bin.slice(8, 12) === 'WEBP';
+  if (!(jpeg || webp)) return null;
+  return { tur: jpeg ? 'image/jpeg' : 'image/webp', veri: u, b64: m[2] };
+}
+async function denetle(env, yerad, metin, resimler) {
+  const sistem = `Bir gezi sitesinde ziyaretçilerin bir yer hakkında paylaştığı yorum ve fotoğrafları denetliyorsun. Yer: "${yerad}".
+REDDET: çıplaklık/cinsellik, şiddet/kan, nefret söylemi, hakaret/küfür, yasa dışı içerik, reklam/spam/link, telefon numarası/adres/e-posta gibi kişisel bilgi, çocukların ön planda olduğu fotoğraflar, kimlik/plaka/belge fotoğrafları, gezi ve mekânla ilgisi olmayan içerik (meme, ekran görüntüsü, yazı resmi).
+KABUL ET: mekânın, manzaranın, yapının, sergilerin, yemeğin fotoğrafları; mekânda çekilmiş insanlı fotoğraflar; olumlu ya da olumsuz ama saygılı yorumlar (eleştiri serbesttir).
+Yalnızca JSON döndür: {"uygun":true|false,"neden":"reddedildiyse kullanıcıya gösterilecek kısa Türkçe açıklama"}`;
+  const parts = [{ text: `Yorum: ${metin || '(yok)'}\nFotoğraf sayısı: ${resimler.length}` }, ...resimler.map(r => ({ inline_data: { mime_type: r.tur, data: r.b64 } }))];
+  const txt = await gemini(env, { systemInstruction: { parts: [{ text: sistem }] }, contents: [{ role: 'user', parts }],
+    generationConfig: { responseMimeType: 'application/json', temperature: 0, maxOutputTokens: 200 } });
+  const j = JSON.parse(txt); return { uygun: j.uygun === true, neden: temiz(j.neden, 200) };
+}
+async function paylasimEkle(req, env, h) {
+  const b = await req.json().catch(() => null);
+  if (!b) return json({ hata: 'istek okunamadı' }, 400, h);
+  const yer = temiz(b.yer, 80), yerad = temiz(b.yerad, 120), ad = temiz(b.ad, 40), metin = temiz(b.metin, 600), y = Math.round(+b.yildiz);
+  const fotolar = (Array.isArray(b.fotolar) ? b.fotolar : []).slice(0, 3);
+  if (!yer || !(y >= 1 && y <= 5)) return json({ hata: 'Lütfen 1–5 yıldız ver.' }, 400, h);
+  if (!metin && !fotolar.length) return json({ hata: 'Bir yorum yaz ya da fotoğraf ekle.' }, 400, h);
+  const resimler = fotolar.map(resimCoz);
+  if (resimler.some(r => !r)) return json({ hata: 'Fotoğraf okunamadı ya da çok büyük.' }, 400, h);
+  const k = await kim(req, env), gun = new Date().toISOString().slice(0, 10);
+  if (!await sinir(env, `pay:${k}:${gun}`, 10, 86400)) return json({ hata: 'Bugün çok fazla paylaşım yaptın, yarın tekrar dene.' }, 429, h);
+  let durum = 0, neden = '';
+  try { const d = await denetle(env, yerad, metin, resimler); durum = d.uygun ? 1 : -1; neden = d.neden } catch (e) { durum = 0; neden = 'otomatik denetim yapılamadı' }
+  const r = await env.DB.prepare('INSERT INTO paylasim (yer,yerad,kim,ad,yildiz,metin,zaman,durum,neden) VALUES (?,?,?,?,?,?,?,?,?) RETURNING id')
+    .bind(yer, yerad, k, ad, y, metin, now(), durum, neden).first();
+  for (const im of resimler) await env.DB.prepare('INSERT INTO foto (paylasim,veri,tur) VALUES (?,?,?)').bind(r.id, im.veri, im.tur).run();
+  await env.DB.prepare('INSERT OR REPLACE INTO puan (yer,kim,yildiz,zaman) VALUES (?,?,?,?)').bind(yer, k, y, now()).run();
+  if (durum === -1) return json({ durum, hata: neden || 'Paylaşımın kurallara uymadığı için yayınlanmadı.' }, 422, h);
+  return json({ durum, id: r.id }, 200, h);
+}
+async function paylasimListe(req, env, h, url) {
+  const yer = temiz(url.searchParams.get('yer'), 80);
+  if (!yer) return json({ liste: [] }, 200, h);
+  const r = await env.DB.prepare(`SELECT p.id, p.ad, p.yildiz, p.metin, p.zaman, (SELECT group_concat(f.id) FROM foto f WHERE f.paylasim=p.id) fotolar
+    FROM paylasim p WHERE p.yer=? AND p.durum=1 ORDER BY p.zaman DESC LIMIT 40`).bind(yer).all();
+  const liste = r.results.map(x => ({ id: x.id, ad: x.ad, yildiz: x.yildiz, metin: x.metin, zaman: x.zaman, fotolar: x.fotolar ? String(x.fotolar).split(',').map(Number) : [] }));
+  return json({ liste }, 200, { ...h, 'cache-control': 'no-store' });
+}
+async function fotoAl(req, env, h, id) {
+  const r = await env.DB.prepare('SELECT f.veri, f.tur, p.durum FROM foto f JOIN paylasim p ON p.id=f.paylasim WHERE f.id=?').bind(+id || 0).first();
+  if (!r || (r.durum !== 1 && !yonetici(req, env))) return new Response('yok', { status: 404, headers: h });
+  return new Response(new Uint8Array(r.veri), { headers: { ...h, 'content-type': r.tur, 'cache-control': r.durum === 1 ? 'public, max-age=86400' : 'no-store', 'x-content-type-options': 'nosniff' } });
+}
+async function sikayetEt(req, env, h, id) {
+  const k = await kim(req, env);
+  if (!await sinir(env, `sik:${k}`, 30, 86400)) return json({ hata: 'çok fazla' }, 429, h);
+  await env.DB.prepare('INSERT OR IGNORE INTO sikayet (paylasim,kim) VALUES (?,?)').bind(+id || 0, k).run();
+  const n = await env.DB.prepare('SELECT COUNT(*) n FROM sikayet WHERE paylasim=?').bind(+id || 0).first();
+  await env.DB.prepare('UPDATE paylasim SET sikayet=?, durum=CASE WHEN ?>=2 AND durum=1 THEN 0 ELSE durum END WHERE id=?').bind(n.n, n.n, +id || 0).run();
+  return json({ tamam: true }, 200, h);
+}
+async function yonetimListe(req, env, h) {
+  if (!yonetici(req, env)) return json({ hata: 'yetki yok' }, 401, h);
+  const r = await env.DB.prepare(`SELECT p.*, (SELECT group_concat(f.id) FROM foto f WHERE f.paylasim=p.id) fotolar FROM paylasim p
+    WHERE p.durum<>1 OR p.sikayet>0 ORDER BY p.zaman DESC LIMIT 200`).all();
+  const s = await env.DB.prepare('SELECT durum, COUNT(*) n FROM paylasim GROUP BY durum').all();
+  return json({ liste: r.results.map(x => ({ ...x, kim: undefined, fotolar: x.fotolar ? String(x.fotolar).split(',').map(Number) : [] })), sayilar: s.results }, 200, h);
+}
+async function yonetimKarar(req, env, h, id) {
+  if (!yonetici(req, env)) return json({ hata: 'yetki yok' }, 401, h);
+  const b = await req.json().catch(() => ({}));
+  if (b.durum === 'sil') { await env.DB.prepare('DELETE FROM foto WHERE paylasim=?').bind(+id).run(); await env.DB.prepare('DELETE FROM paylasim WHERE id=?').bind(+id).run(); return json({ tamam: true }, 200, h) }
+  const d = b.durum === 1 ? 1 : -1;
+  await env.DB.prepare('UPDATE paylasim SET durum=?, sikayet=CASE WHEN ?=1 THEN 0 ELSE sikayet END WHERE id=?').bind(d, d, +id).run();
+  if (d === 1) await env.DB.prepare('DELETE FROM sikayet WHERE paylasim=?').bind(+id).run();
+  return json({ tamam: true }, 200, h);
+}
+
 // ---------------- Liste eşitleme ----------------
 const KODHARF = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 async function esitleKaydet(req, env, h) {
@@ -207,6 +292,12 @@ export default {
       if (p === '/isletme' && req.method === 'GET') return await isletmeListe(req, env, h);
       if (p === '/puan' && req.method === 'POST') return await puanVer(req, env, h);
       if (p === '/puan' && req.method === 'GET') return await puanAl(req, env, h, url);
+      if (p === '/paylasim' && req.method === 'POST') return await paylasimEkle(req, env, h);
+      if (p === '/paylasim' && req.method === 'GET') return await paylasimListe(req, env, h, url);
+      if (p.startsWith('/foto/') && req.method === 'GET') return await fotoAl(req, env, h, p.slice(6));
+      { const m = /^\/paylasim\/(\d+)\/sikayet$/.exec(p); if (m && req.method === 'POST') return await sikayetEt(req, env, h, m[1]) }
+      if (p === '/yonetim/paylasim' && req.method === 'GET') return await yonetimListe(req, env, h);
+      { const m = /^\/yonetim\/paylasim\/(\d+)$/.exec(p); if (m && req.method === 'POST') return await yonetimKarar(req, env, h, m[1]) }
       if (p === '/esitle' && req.method === 'POST') return await esitleKaydet(req, env, h);
       if (p.startsWith('/esitle/') && req.method === 'GET') return await esitleAl(req, env, h, p.slice(8));
       return json({ hata: 'bulunamadı' }, 404, h);
