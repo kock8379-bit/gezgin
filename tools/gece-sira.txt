@@ -1,0 +1,76 @@
+# Gece görevinin Türkiye sırası (üstten alta). Biçim: "Rehberdeki ad" ya da "TR adı|EN adı|enlem|boylam|İl"
+# Yapılmış yerler otomatik atlanır. Her gece 3 Türkiye + 2 dünya yeri hazırlanır.
+Sultan Ahmed Camii
+Süleymaniye Camii
+Yerebatan Sarnıcı
+Dolmabahçe Sarayı
+Galata Kulesi
+Selimiye Camii
+Hattuşa|Hattusa|40.0190|34.6150|Çorum
+Afrodisias|Aphrodisias|37.7086|28.7236|Aydın
+Perge Antik Kenti
+Side Antik Kenti|Side|36.7675|31.3889|Antalya
+Xanthos|Xanthos|36.3567|29.3186|Antalya
+Myra Antik Kenti|Myra|36.2592|29.9850|Antalya
+Termessos|Termessos|36.9822|30.4644|Antalya
+Olympos Antik Kenti|Olympos|36.3958|30.4725|Antalya
+Patara Antik Kenti|Patara|36.2622|29.3153|Antalya
+Çatalhöyük
+Mevlana Müzesi
+Akdamar Kilisesi
+Van Kalesi
+Zeugma Mozaik Müzesi
+Harran
+Balıklıgöl
+Divriği Ulu Camii ve Darüşşifası|Great Mosque and Hospital of Divriği|39.3712|38.1197|Sivas
+Hasankeyf|Hasankeyf|37.7136|41.4142|Batman
+Alanya Kalesi|Alanya Castle|36.5361|31.9892|Antalya
+Bodrum Kalesi
+Halikarnas Mozolesi
+Knidos|Knidos|36.6858|27.3747|Muğla
+Milet Antik Kenti|Miletus|37.5303|27.2783|Aydın
+Didim Apollon Tapınağı|Didyma|37.3850|27.2561|Aydın
+Priene Antik Kenti|Priene|37.6594|27.2978|Aydın
+Sardes Antik Kenti|Sardis|38.4881|28.0403|Manisa
+Assos
+Laodikeia
+Sagalassos|Sagalassos|37.6772|30.5169|Burdur
+Kaunos Antik Kenti|Kaunos|36.8269|28.6236|Muğla
+Derinkuyu Yeraltı Şehri
+Uçhisar Kalesi
+Ihlara Vadisi|Ihlara Valley|38.2456|34.2981|Aksaray
+Rumeli Hisarı|Rumelihisarı|41.0847|29.0567|İstanbul
+Kariye Camii|Chora Church|41.0314|28.9389|İstanbul
+Beylerbeyi Sarayı|Beylerbeyi Palace|41.0425|29.0400|İstanbul
+Bursa Ulu Camii
+Yeşil Camii
+Cumalıkızık
+Anıtkabir
+Anadolu Medeniyetleri Müzesi
+Ankara Kalesi
+Amasya Kral Kaya Mezarları|Tombs of the Kings of Pontus|40.6531|35.8317|Amasya
+Amasra Kalesi|Amasra Castle|41.7472|32.3878|Bartın
+Rumkale|Rumkale|37.2756|37.8436|Gaziantep
+Gaziantep Kalesi
+Dara Antik Kenti
+Mor Gabriel Manastırı|Mor Gabriel Monastery|37.3214|41.5447|Mardin
+Diyarbakır Surları|Diyarbakır Fortress|37.9125|40.2397|Diyarbakır
+Malabadi Köprüsü|Malabadi Bridge|38.1531|41.2033|Diyarbakır
+Ahlat Selçuklu Meydan Mezarlığı|Ahlat Seljuk Cemetery|38.7653|42.4689|Bitlis
+Erzurum Çifte Minareli Medrese|Double Minaret Madrasa|39.9036|41.2783|Erzurum
+Kars Kalesi|Kars Castle|40.6114|43.0950|Kars
+Yazılıkaya|Yazılıkaya|40.0256|34.6253|Çorum
+Alacahöyük|Alacahöyük|40.2350|34.6956|Çorum
+Arslantepe Höyüğü|Arslantepe|38.3825|38.3611|Malatya
+Karatepe-Aslantaş|Karatepe|37.2964|36.2533|Osmaniye
+Kızkalesi|Maiden's Castle|36.4558|34.1500|Mersin
+Anemurium Antik Kenti|Anemurium|36.0233|32.8033|Mersin
+Mamure Kalesi|Mamure Castle|36.0811|32.8939|Mersin
+Phaselis Antik Kenti|Phaselis|36.5233|30.5517|Antalya
+Tlos Antik Kenti|Tlos|36.5536|29.4211|Muğla
+Fethiye Kaya Mezarları|Tomb of Amyntas|36.6203|29.1233|Muğla
+Hatay Arkeoloji Müzesi|Hatay Archaeology Museum|36.2264|36.1408|Hatay
+Kapalıçarşı
+Kaleiçi
+Antalya Müzesi
+Hadrian Kapısı

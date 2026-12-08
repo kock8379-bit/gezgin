@@ -27,8 +27,12 @@ const BILGI = { prop: 'imageinfo', iiprop: 'url|size|extmetadata|mime', iiurlwid
 
 // Önce kalite seçilmiş fotoğraflar, sonra kategorinin tamamında büyük fotoğraflar
 const adaylar = new Map();
-for (const q of [`incategory:"Quality_images_of_${kat.replace(/ /g, '_')}"`, `incategory:"Featured_pictures_of_${kat.replace(/ /g, '_')}"`,
-                 `deepcat:"${kat}" filetype:bitmap assessment:quality`, `deepcat:"${kat}" filetype:bitmap`]) {
+// "ara:<ad>" verilirse kategori yerine Commons'ta adla arar (kategorisi bilinmeyen yerler için; seçimi sonra Gemini süzer)
+const ARA = kat.startsWith('ara:') ? kat.slice(4).trim() : '';
+const SORGU = ARA ? [`"${ARA}" filetype:bitmap assessment:quality`, `"${ARA}" filetype:bitmap`, `${ARA} filetype:bitmap`]
+  : [`incategory:"Quality_images_of_${kat.replace(/ /g, '_')}"`, `incategory:"Featured_pictures_of_${kat.replace(/ /g, '_')}"`,
+     `deepcat:"${kat}" filetype:bitmap assessment:quality`, `deepcat:"${kat}" filetype:bitmap`, `incategory:"${kat.replace(/ /g, '_')}" filetype:bitmap`];
+for (const q of SORGU) {
   if (adaylar.size >= MAX * 2) break;
   try {
     const d = await api({ action: 'query', generator: 'search', gsrnamespace: '6', gsrlimit: '50', gsrsearch: q, ...BILGI });
@@ -44,7 +48,7 @@ for (const q of [`incategory:"Quality_images_of_${kat.replace(/ /g, '_')}"`, `in
   } catch (e) { console.log(`${q}: ${e.message}`); }
   await sleep(1500);
 }
-const DIR = path.join(ROOT, 'video', 'kaynak', slug);
+const DIR = process.env.KAYNAK_DIR ? path.join(process.env.KAYNAK_DIR, slug) : path.join(ROOT, 'video', 'kaynak', slug);
 fs.rmSync(DIR, { recursive: true, force: true }); fs.mkdirSync(DIR, { recursive: true });
 const liste = [...adaylar.values()].slice(0, MAX), meta = [];
 for (const [k, a] of liste.entries()) {

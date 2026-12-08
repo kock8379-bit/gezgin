@@ -449,7 +449,9 @@ at('safranbolu','Safranbolu','Safranbolu',41.2432,32.6930,700,['Safranbolu']);
 at('mardin','Mardin','Mardin',37.3129,40.7350,900,['Mardin','Eski Mardin'])}
 // Rehber kartı dışındaki kartlar (dünya verisi, keşfet, arama) için: aynı ad ya da alanın içinde kalan yer
 const GVR={'istanbul|Ayasofya':120,'istanbul|Topkapı Sarayı':350,'efes|Efes Antik Kenti':1600,'efes|Celsus Kütüphanesi':150,'pamukkale|Hierapolis':900,'pamukkale|Hierapolis Tiyatrosu':200,'pamukkale|Antik Havuz':150,'sanliurfa|Göbeklitepe':600,'kapadokya|Göreme Açık Hava Müzesi':400,'kapadokya|Uçhisar Kalesi':300,'kapadokya|Derinkuyu Yeraltı Şehri':400,'kapadokya|Kaymaklı Yeraltı Şehri':400,'kapadokya|Zelve Açık Hava Müzesi':500,'kapadokya|Paşabağları':400};
-let GVP=null;const gvNorm=x=>String(x||'').toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9ıçşğüö]+/g,'');
+let GVP=null;
+/* gece görevinin eklediği videolar: video/liste.json → [{f,en,t:[tr,en],at:[lat,lon,r,[adlar]]}] */
+const GVL=fetch(`${NATIVE?'https://gezginharita.com/':''}video/liste.json?d=${Math.floor(Date.now()/36e5)}`).then(r=>r.ok?r.json():[]).then(l=>{for(const v of l||[])if(v&&v.f&&v.at&&!GVID['@'+v.f])GVID['@'+v.f]={f:v.f,en:v.en||v.f+'-en',t:v.t,at:v.at};GVP=null}).catch(()=>{});const gvNorm=x=>String(x||'').toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9ıçşğüö]+/g,'');
 const gvPlaces=()=>GVP||(GVP=Object.keys(GVID).map(k=>{const A=GVID[k].at;if(A)return{k,lat:A[0],lon:A[1],r:A[2],n:A[3].map(gvNorm)};const[gid,tr]=k.split('|'),g=GUIDES.find(x=>x.id===gid),p=g&&g.p.find(x=>x[0]===tr);return p&&{k,lat:p[3],lon:p[4],r:GVR[k]||200,n:[gvNorm(p[0]),gvNorm(p[1])]}}).filter(Boolean));
 const gvFor=i=>{const nm=Array.isArray(i.name)?i.name:[i.name];
   if(i.guide){const v=GVID[`${i.guide}|${nm[0]}`];if(v)return v}
@@ -536,7 +538,7 @@ async function openItem(id){
   <div id="galBox"></div><div id="vidBox"></div>
   ${near.length?`<h4>${esc(t('nearby'))}</h4><div class="near">${near.map(o=>`<button data-open="${esc(o.x.id)}">${esc(nameOf(o.x))} · ${fmtD(o.d)}</button>`).join('')}</div>`:''}
   ${i.cat!=='event'&&window.Comments?Comments.html(Comments.placeTerm(i),LANG):''}</div>`;
-  if(i.cat!=='event'){{const g=gvFor(i);if(g)vidAdd(i,gvHTML(g),true)}
+  if(i.cat!=='event'){GVL.then(()=>{const g=gvFor(i);if(g&&!$('#vidBox .gv'))vidAdd(i,gvHTML(g),true)});
     ytFor(i).then(v=>v.length&&vidAdd(i,v.map(ytHTML).join(''),true)).catch(()=>{});
     videosFor(i,w).then(vs=>vs.length&&vidAdd(i,videosHTML(vs),false))}
   const pics=(await gallery(w)).filter(u=>!img||u.split('/').pop().replace(/^\d+px-/,'')!==img.split('/').pop().replace(/^\d+px-/,''));
