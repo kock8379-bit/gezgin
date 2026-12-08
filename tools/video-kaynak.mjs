@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const [slug, kat] = process.argv.slice(2);
 if (!/^[a-z0-9-]+$/.test(slug || '') || !kat) { console.error('Kullanım: node tools/video-kaynak.mjs <kisa-ad> "<Commons kategorisi>"'); process.exit(1); }
-const UA = 'GezginRehber/1.0 (https://gezginharita.com/; tanıtım videoları)';
+const UA = 'GezginRehber/1.0 (https://gezginharita.com/; promo videos)';
 const MAX = 24, GEN = 2160;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const temiz = h => String(h || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
