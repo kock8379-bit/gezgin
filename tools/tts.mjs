@@ -61,6 +61,7 @@ async function say(model, text, lang) {
   throw new Error(last);
 }
 
+if (process.env.KONTROL) { const l = await models(); console.log(l.length ? 'ANAHTAR GECERLI, TTS modeli sayisi: ' + l.length : 'TTS modeli yok'); process.exit(l.length ? 0 : 1) }
 const parts = fs.readFileSync(FILE, 'utf8').split(/^# +/m).map(s => s.trim()).filter(Boolean)
   .map(s => { const [ad, ...rest] = s.split('\n'); return { ad: ad.trim(), text: rest.join('\n').trim() } });
 fs.mkdirSync('ses', { recursive: true });
