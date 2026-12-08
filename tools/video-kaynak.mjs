@@ -31,7 +31,9 @@ const adaylar = new Map();
 const ARA = kat.startsWith('ara:') ? kat.slice(4).trim() : '';
 const SORGU = ARA ? [`"${ARA}" filetype:bitmap assessment:quality`, `"${ARA}" filetype:bitmap`, `${ARA} filetype:bitmap`]
   : [`incategory:"Quality_images_of_${kat.replace(/ /g, '_')}"`, `incategory:"Featured_pictures_of_${kat.replace(/ /g, '_')}"`,
-     `deepcat:"${kat}" filetype:bitmap assessment:quality`, `deepcat:"${kat}" filetype:bitmap`, `incategory:"${kat.replace(/ /g, '_')}" filetype:bitmap`];
+     `incategory:"${kat.replace(/ /g, '_')}" filetype:bitmap`,
+     // alt kategoriler en sona: geniş kategorilerde (ör. "Troy") mitoloji tabloları gibi alakasız görseller gelebiliyor
+     `deepcat:"${kat}" filetype:bitmap assessment:quality`, `deepcat:"${kat}" filetype:bitmap`];
 for (const q of SORGU) {
   if (adaylar.size >= MAX * 2) break;
   try {

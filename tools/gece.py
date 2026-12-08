@@ -204,7 +204,7 @@ KURALLAR:
 - 1. cümle yerin nerede olduğunu söyleyip yerin adıyla bitsin (örnek biçim: "..., bir manastır var: Sümela."). Son (9.) cümle kısa ve akılda kalıcı bir kapanış olsun.
 - Türkçe ve İngilizce metin aynı bilgileri versin.
 - Her cümlenin iki biçimi olsun: "yazi" (altyazı; sayılar rakamla, ör. 1985'te, 12.000) ve "soz" (seslendirme; Türkçede sayılar ve yıllar yazıyla, ör. "bin dokuz yüz seksen beşte"; İngilizcede rakam kalabilir).
-- Fotoğraflar: her cümleye o cümleyi en iyi gösteren bir fotoğrafın numarasını seç. Yalnızca bu yeri gerçekten gösteren fotoğrafları kullan; harita, çizim, plan, başka yer, yakın plan insan portresi, belge ya da alakasız fotoğrafları kullanma. Aynı fotoğraf en fazla 2 kez kullanılabilir. "son_foto" kapanış ekranının arka planı içindir (yerin genel görünümü).
+- Fotoğraflar: her cümleye o cümleyi en iyi gösteren bir fotoğrafın numarasını seç. Yalnızca bu yeri gerçekten gösteren fotoğrafları kullan; harita, çizim, plan, tablo/gravür/heykel reprodüksiyonu (yerin kendisinde değilse), başka yer, yakın plan insan portresi, belge, çıplaklık ya da müstehcen içerik ve alakasız fotoğrafları KESİNLİKLE kullanma. Aynı fotoğraf en fazla 2 kez kullanılabilir. "son_foto" kapanış ekranının arka planı içindir (yerin genel görünümü).
 - Bu yeri gösteren uygun fotoğraf 5'ten azsa ya da Vikipedi metni 9 cümleye yetmiyorsa sadece {{"yetersiz": true, "neden": "..."}} döndür.
 - "kesfet_tr": yerin adının Türkçe belirtme hâli (ör. "Sümela'yı", "Efes'i", "Topkapı Sarayı'nı").
 - "baslik": videonun başlığı, BÜYÜK HARFLE ve kısa (en fazla 18 karakter). "alt": il/şehir (TR) ya da ülke, BÜYÜK HARFLE.
