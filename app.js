@@ -425,6 +425,12 @@ document.addEventListener('click',e=>{const b=e.target.closest('.ytf');if(!b)ret
   b.replaceWith(f)});
 /* Gezgin'in kendi tanıtım videoları (dikey, Türkçe seslendirme): rehber + yer adı → dosya */
 const GVID={'istanbul|Ayasofya':{f:'ayasofya',en:'ayasofya-en',t:['Ayasofya','Hagia Sophia']}};
+{const v=(f,tr,en,keys)=>{for(const k of keys)GVID[k]={f,en:f.endsWith('-en')?f:f+'-en',t:[tr,en]}};
+v('topkapi','Topkapı Sarayı','Topkapı Palace',['istanbul|Topkapı Sarayı']);
+v('kapadokya','Kapadokya','Cappadocia',['kapadokya|Göreme Açık Hava Müzesi','kapadokya|Uçhisar Kalesi','kapadokya|Derinkuyu Yeraltı Şehri','kapadokya|Kaymaklı Yeraltı Şehri','kapadokya|Zelve Açık Hava Müzesi','kapadokya|Paşabağları']);
+v('efes','Efes','Ephesus',['efes|Efes Antik Kenti','efes|Celsus Kütüphanesi']);
+v('pamukkale','Pamukkale','Pamukkale',['pamukkale|Hierapolis','pamukkale|Hierapolis Tiyatrosu','pamukkale|Antik Havuz']);
+v('gobeklitepe-en','Göbeklitepe','Göbekli Tepe',['sanliurfa|Göbeklitepe'])}
 const gvFor=i=>i.guide&&GVID[`${i.guide}|${Array.isArray(i.name)?i.name[0]:i.name}`];
 const gvHTML=v=>{const f=LANG!=='tr'&&v.en?v.en:v.f,b=`${NATIVE?'https://gezginharita.com/':''}video/${f}`;
   return `<figure class="vid gv"><video controls preload="none" playsinline poster="${b}.jpg"><source src="${b}.mp4" type="video/mp4"></video>
