@@ -1,0 +1,16 @@
+{
+ "aspect": "16:9",
+ "refs": [
+  "tools/resim/ref/elif_b.png"
+ ],
+ "items": [
+  {
+   "name": "elif_yetiskin_a",
+   "prompt": "Character turnaround sheet in exactly the same simple stylized 3D cartoon look as the reference (soft matte shading, clean simple shapes, minimal detail, soft studio light, muted palette). Same character Elif as the reference: same face shape, big dark brown eyes, dark brown hair in a low loose ponytail with a few strands, navy-blue long-sleeve pajamas with tiny white dots, barefoot. BUT make her clearly an ADULT WOMAN of about 25: adult body proportions, taller and slimmer, longer neck and limbs, slightly more defined jaw and cheekbones, slightly smaller eyes relative to the face than a child, mature calm expression. Show: full body front, three-quarter, back view, plus head close-ups neutral, worried, scared. Plain neutral background, no text."
+  },
+  {
+   "name": "elif_yetiskin_b",
+   "prompt": "Character turnaround sheet in exactly the same simple stylized 3D cartoon look as the reference (soft matte shading, clean simple shapes, minimal detail, soft studio light, muted palette). Same character Elif as the reference: same face shape, big dark brown eyes, dark brown hair in a low loose ponytail with a few strands, navy-blue long-sleeve pajamas with tiny white dots, barefoot. BUT make her clearly an ADULT WOMAN of about 25: adult body proportions, taller and slimmer, longer neck and limbs, slightly more defined jaw and cheekbones, slightly smaller eyes relative to the face than a child, mature calm expression. Show: full body front, three-quarter, back view, plus head close-ups neutral, worried, scared. Plain neutral background, no text. Hair slightly longer, reaching the shoulder blades."
+  }
+ ]
+}
