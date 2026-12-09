@@ -491,13 +491,16 @@ const TTS='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
 let ttsId=null;
 const ttsVoice=l=>{const vs=speechSynthesis.getVoices();
   return vs.find(v=>v.lang.toLowerCase().startsWith(l)&&v.localService)||vs.find(v=>v.lang.toLowerCase().startsWith(l))||null};
-const ttsBtn=i=>TTS?`<button class="sec" data-speak="${esc(i.id)}" aria-pressed="false">${esc(t('listen'))}</button>`:'';
-function ttsMark(on){$$('[data-speak]').forEach(b=>{const p=on&&b.dataset.speak===ttsId;b.className=p?'on':'sec';b.setAttribute('aria-pressed',String(p));b.textContent=p?t('stopListen'):t('listen')})}
-function stopSpeak(){if(!TTS)return;ttsId=null;speechSynthesis.cancel();ttsMark(false)}
-function speak(id,text,lang){
+const ttsBtn=i=>TTS||i._sayTitle?`<button class="sec" data-speak="${esc(i.id)}" aria-pressed="false">${esc(t('listen'))}</button>`:'';
+const SESAPI='https://gezgin-api.gezginharita.workers.dev/dinle';
+let ttsAudio=null,ttsHazir=false;
+function ttsMark(on){$$('[data-speak]').forEach(b=>{const p=on&&b.dataset.speak===ttsId;b.className=p?'on':'sec';b.setAttribute('aria-pressed',String(p));
+  b.textContent=p?(ttsHazir?t('stopListen'):(LANG==='tr'?'Ses hazırlanıyor…':'Preparing audio…')):t('listen')})}
+function stopSpeak(){ttsId=null;if(ttsAudio){ttsAudio.pause();ttsAudio.src='';ttsAudio=null}if(TTS)speechSynthesis.cancel();ttsMark(false)}
+function speakTarayici(id,text,lang){
   const l=lang||LANG,ul=(LANGS[l]||LANGS.en)[1];
-  if(!TTS)return;if(ttsId===id)return stopSpeak();
-  speechSynthesis.cancel();ttsId=id;
+  if(!TTS){ttsId=null;ttsMark(false);return}
+  speechSynthesis.cancel();ttsId=id;ttsHazir=true;
   const v=ttsVoice(l);if(!v&&speechSynthesis.getVoices().length)toast(t('noVoice'));
   // Uzun metinler bazı tarayıcılarda yarıda kesildiği için cümle cümle okunur
   const parts=text.match(/[^.!?…]+[.!?…]*\s*/g)||[text];
@@ -506,6 +509,22 @@ function speak(id,text,lang){
     u.onerror=e=>{if(e.error!=='interrupted'&&e.error!=='canceled'&&ttsId===id){ttsId=null;ttsMark(false)}};
     speechSynthesis.speak(u)});
   ttsMark(true);
+}
+/* Sesli rehber: önce doğal ses (Gemini, sunucuda bir kez üretilip saklanır), olmazsa tarayıcının sesi */
+function speak(id,text,lang){
+  if(ttsId===id)return stopSpeak();
+  stopSpeak();
+  const i=REG.get(id);
+  if(!i?._sayTitle)return speakTarayici(id,text,lang);
+  ttsId=id;ttsHazir=false;ttsMark(true);
+  const a=new Audio(`${SESAPI}?dil=${encodeURIComponent(i._sayLang||LANG)}&baslik=${encodeURIComponent(i._sayTitle)}&ad=${encodeURIComponent(nameOf(i))}`);
+  a.preload='auto';ttsAudio=a;
+  let bitti=false;const yedek=()=>{if(bitti||ttsId!==id)return;bitti=true;if(ttsAudio===a)ttsAudio=null;speakTarayici(id,text,lang)};
+  const zaman=setTimeout(yedek,45000);
+  a.addEventListener('playing',()=>{clearTimeout(zaman);bitti=true;ttsHazir=true;if(ttsId===id)ttsMark(true)});
+  a.addEventListener('ended',()=>{if(ttsId===id){ttsId=null;ttsAudio=null;ttsMark(false)}});
+  a.addEventListener('error',()=>{clearTimeout(zaman);yedek()});
+  a.play().catch(()=>{clearTimeout(zaman);yedek()});
 }
 if(TTS){speechSynthesis.getVoices();addEventListener('pagehide',stopSpeak)}
 
@@ -542,7 +561,7 @@ async function openItem(id){
   if(w?.thumbnail?.source&&!i.thumb){i.thumb=w.thumbnail.source;const f=FAVS.find(x=>x.id===i.id);if(f){f.thumb=i.thumb;saveFavs()}}
   const web=i.url||i.tags?.website||i.tags?.['contact:website'],wurl=w?.content_urls?.mobile?.page;
   const near=nearbyOf(i);
-  i._say=desc?`${nameOf(i)}. ${desc}`:'';i._sayLang=w?.extract?w._lang:(LANG==='tr'?'tr':'en');
+  i._say=desc?`${nameOf(i)}. ${desc}`:'';i._sayLang=w?.extract?w._lang:(LANG==='tr'?'tr':'en');i._sayTitle=w?.extract&&w.title?w.title:'';
   $('#sheetBody').innerHTML=`${img?`<img class="hero-img" alt="" src="${esc(img)}" onerror="this.remove()">`:''}${head}
   <p>${desc?esc(desc):`<span style="color:var(--mute)">${esc(t('noDesc'))}</span>`}</p>
   <dl class="notes">${notesFrom(i).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>

@@ -15,6 +15,7 @@
 //   GET  /yonetim/paylasim       Bekleyen/gizlenen paylaşımlar (ADMIN_KEY); POST /yonetim/paylasim/:id {durum}
 //   POST /oneri          Gizli cennet önerisi (yönetici onayından sonra yayınlanır); GET /oneri onaylananlar; GET /oneri/:id/foto
 //   GET  /yonetim/oneri, POST /yonetim/oneri/:id {durum}
+//   GET  /dinle?dil=&baslik=&ad=  Sesli rehber: Vikipedi özetini Gemini sesiyle okur (ilk istekte üretilir, sonra saklanır)
 //   GET  /saglik         Çalışıyor mu
 // Gizli anahtarlar (wrangler secret): GEMINI_API_KEY, ADMIN_KEY, TUZ
 
@@ -308,6 +309,67 @@ async function yonetimOneriKarar(req, env, h, id) {
   return json({ tamam: true }, 200, h);
 }
 
+
+// ---------------- Sesli rehber ----------------
+const SES_MODELLER = ['gemini-3.8-flash-lite-tts', 'gemini-3.8-flash-tts', 'gemini-3.1-flash-preview-tts', 'gemini-2.5-flash-preview-tts'];
+const SES_USLUP = { tr: 'Sakin, sıcak ve samimi bir müze rehberi gibi, Türkçe, net ve akıcı oku', en: 'Read like a calm, warm and friendly museum guide, in clear, flowing English' };
+function wavBasligi(n, hz) {
+  const b = new ArrayBuffer(44), v = new DataView(b), y = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)) };
+  y(0, 'RIFF'); v.setUint32(4, 36 + n, true); y(8, 'WAVE'); y(12, 'fmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, hz, true); v.setUint32(28, hz * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); y(36, 'data'); v.setUint32(40, n, true);
+  return new Uint8Array(b);
+}
+function sesYanit(pcm, hz, h) {
+  const out = new Uint8Array(44 + pcm.length); out.set(wavBasligi(pcm.length, hz)); out.set(pcm, 44);
+  return new Response(out, { headers: { ...h, 'content-type': 'audio/wav', 'cache-control': 'public, max-age=2592000' } });
+}
+function kisalt(t, n) {
+  t = String(t || '').replace(/\s+/g, ' ').trim(); if (t.length <= n) return t;
+  const c = t.slice(0, n), k = Math.max(c.lastIndexOf('. '), c.lastIndexOf('! '), c.lastIndexOf('? '));
+  return k > n * 0.5 ? c.slice(0, k + 1) : c.replace(/\s+\S*$/, '') + '…';
+}
+async function dinle(req, env, h, url, ctx) {
+  const dil = /^[a-z]{2,3}$/.test(url.searchParams.get('dil') || '') ? url.searchParams.get('dil') : 'tr';
+  const baslik = temiz(url.searchParams.get('baslik'), 200), ad = temiz(url.searchParams.get('ad'), 100);
+  if (!baslik) return json({ hata: 'başlık yok' }, 400, h);
+  const anahtar = `${dil}|${baslik}`;
+  const cache = caches.default, ck = new Request(`https://gezgin-ses.cache/${encodeURIComponent(anahtar)}`);
+  const c = await cache.match(ck); if (c) return new Response(c.body, { headers: { ...h, 'content-type': 'audio/wav', 'cache-control': 'public, max-age=2592000' } });
+  const var_ = await env.DB.prepare('SELECT veri, hz FROM ses WHERE anahtar=?').bind(anahtar).first();
+  if (var_) {
+    const r = sesYanit(new Uint8Array(var_.veri), var_.hz, h);
+    ctx.waitUntil(cache.put(ck, r.clone())); ctx.waitUntil(env.DB.prepare('UPDATE ses SET dinlenme=dinlenme+1 WHERE anahtar=?').bind(anahtar).run());
+    return r;
+  }
+  const k = await kim(req, env), gun = new Date().toISOString().slice(0, 10);
+  if (!await sinir(env, `ses:${k}:${gun}`, +env.SES_GUNLUK_KISI || 15, 86400)) return json({ hata: 'kişi sınırı' }, 429, h);
+  if (!await sinir(env, `ses:toplam:${gun}`, +env.SES_GUNLUK_TOPLAM || 60, 86400)) return json({ hata: 'günlük sınır' }, 429, h);
+  let ozet = '';
+  try {
+    const w = await fetch(`https://${dil}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(baslik.replace(/ /g, '_'))}`, { headers: { 'user-agent': 'GezginHarita/1.0 (https://gezginharita.com)' } });
+    if (w.ok) ozet = (await w.json()).extract || '';
+  } catch (e) {}
+  if (!ozet) return json({ hata: 'metin yok' }, 404, h);
+  const metin = kisalt(`${ad ? ad + '. ' : ''}${ozet}`, 480);
+  const us = SES_USLUP[dil === 'tr' ? 'tr' : 'en'];
+  const govdeler = [
+    { contents: [{ role: 'user', parts: [{ text: metin, speech_metadata: { style: us } }] }], generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { voice: env.SES_ADI || 'Bodi' } } } },
+    { contents: [{ role: 'user', parts: [{ text: metin, speech_metadata: { style: us } }] }], generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: env.SES_ADI || 'Bodi' } } } } }
+  ];
+  let b64 = '', mime = '', son = '';
+  dis: for (const m of SES_MODELLER) for (const g of govdeler) {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, { method: 'POST', headers: { 'x-goog-api-key': env.GEMINI_API_KEY, 'content-type': 'application/json' }, body: JSON.stringify(g) });
+    if (r.ok) { const j = await r.json(); const p = (j.candidates?.[0]?.content?.parts || []).find(x => x.inlineData || x.inline_data); const d = p?.inlineData || p?.inline_data; if (d?.data) { b64 = d.data; mime = d.mimeType || d.mime_type || ''; break dis } son = m + ': ses yok'; continue }
+    son = `${m}: ${r.status}`; if (r.status === 404 || r.status === 400) continue; if (r.status === 429) continue dis; break dis;
+  }
+  if (!b64) return json({ hata: 'ses üretilemedi', ayrinti: son }, 502, h);
+  const hz = +((/rate=(\d+)/.exec(mime) || [])[1] || 24000);
+  const bin = atob(b64), pcm = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) pcm[i] = bin.charCodeAt(i);
+  if (pcm.length < 1900000) ctx.waitUntil(env.DB.prepare('INSERT OR REPLACE INTO ses (anahtar,veri,hz,zaman) VALUES (?,?,?,?)').bind(anahtar, pcm, hz, now()).run());
+  const r = sesYanit(pcm, hz, h); ctx.waitUntil(cache.put(ck, r.clone()));
+  return r;
+}
+
 // ---------------- Liste eşitleme ----------------
 const KODHARF = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 async function esitleKaydet(req, env, h) {
@@ -331,7 +393,7 @@ async function esitleAl(req, env, h, kod) {
 }
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const url = new URL(req.url), h = cors(req, env), p = url.pathname.replace(/\/+$/, '') || '/';
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: h });
     try {
@@ -346,6 +408,7 @@ export default {
       if (p === '/paylasim' && req.method === 'GET') return await paylasimListe(req, env, h, url);
       if (p.startsWith('/foto/') && req.method === 'GET') return await fotoAl(req, env, h, p.slice(6));
       { const m = /^\/paylasim\/(\d+)\/sikayet$/.exec(p); if (m && req.method === 'POST') return await sikayetEt(req, env, h, m[1]) }
+      if (p === '/dinle' && req.method === 'GET') return await dinle(req, env, h, url, ctx);
       if (p === '/oneri' && req.method === 'POST') return await oneriEkle(req, env, h);
       if (p === '/oneri' && req.method === 'GET') return await oneriListe(req, env, h);
       { const m = /^\/oneri\/(\d+)\/foto$/.exec(p); if (m && req.method === 'GET') return await oneriFoto(req, env, h, m[1]) }
