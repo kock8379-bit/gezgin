@@ -37,7 +37,7 @@ metne hizalar (`pip install --break-system-packages faster-whisper`). Kesim zama
 1. **Somerton Adamı TEKRAR:** Bu vaka 8 Aralık'ta zaten yayınlandı (TR ve EN). suc_tr.txt satır 25–32 (Per 17 Ara) yerine YENİ bir vaka yaz
    (öneri: 1909 SS Waratah'ın kayboluşu ya da 1872 Mary Celeste), suc_en.txt'te de aynı değişikliği yap. TR için sadece bu 8 satırı ayrı bir bölüm
    olarak yeniden seslendir (1 istek), EN zaten yarın seslendirilecek.
-2. **Görseller:** Bu haftanın konuları için Wikimedia Commons görselleri ana sohbette indirildi ve `kanal/img/w1214/` altına kondu (44 görsel, gözle kontrol edildi; Max Headroom için sadece WGN-TV tabelası var, gerisini metin kartı/statik efektle yap — karakterin kendisini ÇİZME; Le Prince için 2 görsel; Cooper için 2)
+2. **Görseller:** Bu haftanın konuları için Wikimedia Commons görselleri ana sohbette indirildi ve `kanal/img/w1214/` altına kondu (49 görsel, gözle kontrol edildi; Max Headroom için sadece WGN-TV tabelası var, gerisini metin kartı/statik efektle yap — karakterin kendisini ÇİZME; Le Prince için 2 görsel; Cooper için 2)
    (credits.json kredi listesi). Konteynerden Commons'a erişim yoksa bunları kullan.
 3. **Araçlar:** Tüm üretim kodları `kanal/` altında (shorts/render.py, landscape.py, sound.py, bounce/, sleep/, kanal3/art.py).
    Kurulum: `cp -r kanal/shorts /home/claude/shorts; cp -r kanal/bounce /home/claude/bounce; cp -r kanal/sleep /home/claude/sleep; cp -r kanal/kanal3 /home/claude/kanal3;
