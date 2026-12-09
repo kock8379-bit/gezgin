@@ -1,0 +1,28 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b.png"
+ ],
+ "items": [
+  {
+   "name": "k07",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference image: soft matte shading, clean simple shapes, minimal detail. Use the reference ONLY for the visual style. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. No text, no letters, no watermark. Scene: an EMPTY dark narrow apartment hallway seen from a bedroom doorway, completely empty, NO people, nobody in the frame. At the far end a kitchen door stands slightly ajar with darkness beyond."
+  },
+  {
+   "name": "k08",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference image: soft matte shading, clean simple shapes, minimal detail. Use the reference ONLY for the visual style. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. No text, no letters, no watermark. Scene: an EMPTY dark hallway, NO people, nobody in the frame. At the end a closed kitchen door, with a thin line of pale cold light glowing under the door on the floor."
+  },
+  {
+   "name": "k11",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail with a few loose strands, navy-blue long-sleeve pajamas with tiny white dots. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no subtitles, no watermark. Scene: Elif sitting in bed under the grey blanket, close-up of her hands holding the smartphone as its screen lights up again in the dark, small vibration lines around the phone. Absolutely no text or title anywhere."
+  },
+  {
+   "name": "k12",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail with a few loose strands, navy-blue long-sleeve pajamas with tiny white dots. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no subtitles, no watermark. Scene: Elif sitting in bed under the grey blanket in the dark bedroom, holding the phone to her ear, eyes looking sideways, worried, barely breathing. Medium close-up."
+  },
+  {
+   "name": "k14",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail with a few loose strands, navy-blue long-sleeve pajamas with tiny white dots. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no subtitles, no watermark. Scene: extreme close-up of a black, switched-off smartphone screen held in Elif's hand, used as a mirror: the dark glass reflects Elif's frightened face, and behind her shoulder in the reflection a faint blurry silhouette of a person standing in a doorway. Only the phone fills the frame."
+  }
+ ]
+}
