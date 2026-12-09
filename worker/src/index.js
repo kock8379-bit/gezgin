@@ -311,6 +311,16 @@ async function yonetimOneriKarar(req, env, h, id) {
 
 
 // ---------------- Sesli rehber ----------------
+// TTS'in cümle sonuna bıraktığı kısa hışırtıyı keser (yalnızca son 2,5 sn incelenir; işlemci süresi düşük kalır)
+function sonuTemizle(pcm, hz) {
+  const n = pcm.length >> 1, v = new DataView(pcm.buffer, pcm.byteOffset, n * 2), w = hz / 100 | 0, bas = Math.max(0, n - Math.round(hz * 2.5));
+  const kare = []; for (let s = bas; s + w <= n; s += w) { let e = 0, z = 0, p = 0; for (let i = s; i < s + w; i++) { const x = v.getInt16(i * 2, true); e += x * x; if ((x >= 0) !== (p >= 0)) z++; p = x } kare.push({ db: 10 * Math.log10(e / w / 1073741824 + 1e-12), z: z / w }) }
+  let e = kare.length - 1; while (e > 0 && kare[e].db < -40) e--;
+  let b = e; while (b > 0 && kare[b].db > -40) b--;
+  if (b > 0 && e - b > 0 && e - b <= 36) { let z = 0; for (let k = b + 1; k <= e; k++) z += kare[k].z; z /= (e - b); if (z > 0.18) { const kes = (bas + (b + 1) * w) * 2; const o = new Uint8Array(kes); o.set(pcm.subarray(0, kes)); return o } }
+  return pcm;
+}
+
 const SES_MODELLER = ['gemini-3.8-flash-lite-tts', 'gemini-3.8-flash-tts', 'gemini-3.1-flash-preview-tts', 'gemini-2.5-flash-preview-tts'];
 const SES_USLUP = { tr: 'Sakin, sıcak ve samimi bir müze rehberi gibi, Türkçe, net ve akıcı oku', en: 'Read like a calm, warm and friendly museum guide, in clear, flowing English' };
 function wavBasligi(n, hz) {
@@ -332,7 +342,7 @@ async function dinle(req, env, h, url, ctx) {
   const dil = /^[a-z]{2,3}$/.test(url.searchParams.get('dil') || '') ? url.searchParams.get('dil') : 'tr';
   const baslik = temiz(url.searchParams.get('baslik'), 200), ad = temiz(url.searchParams.get('ad'), 100);
   if (!baslik) return json({ hata: 'başlık yok' }, 400, h);
-  const anahtar = `${dil}|${baslik}`;
+  const anahtar = `v2|${dil}|${baslik}`;
   const cache = caches.default, ck = new Request(`https://gezgin-ses.cache/${encodeURIComponent(anahtar)}`);
   const c = await cache.match(ck); if (c) return new Response(c.body, { headers: { ...h, 'content-type': 'audio/wav', 'cache-control': 'public, max-age=2592000' } });
   const var_ = await env.DB.prepare('SELECT veri, hz FROM ses WHERE anahtar=?').bind(anahtar).first();
@@ -364,7 +374,8 @@ async function dinle(req, env, h, url, ctx) {
   }
   if (!b64) return json({ hata: 'ses üretilemedi', ayrinti: son }, 502, h);
   const hz = +((/rate=(\d+)/.exec(mime) || [])[1] || 24000);
-  const bin = atob(b64), pcm = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) pcm[i] = bin.charCodeAt(i);
+  const bin = atob(b64); let pcm = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) pcm[i] = bin.charCodeAt(i);
+  pcm = sonuTemizle(pcm, hz);
   if (pcm.length < 1900000) ctx.waitUntil(env.DB.prepare('INSERT OR REPLACE INTO ses (anahtar,veri,hz,zaman) VALUES (?,?,?,?)').bind(anahtar, pcm, hz, now()).run());
   const r = sesYanit(pcm, hz, h); ctx.waitUntil(cache.put(ck, r.clone()));
   return r;
