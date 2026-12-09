@@ -1,0 +1,17 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b.png",
+  "tools/resim/ref/oda_k12.png"
+ ],
+ "items": [
+  {
+   "name": "k13",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail with a few loose strands, navy-blue long-sleeve pajamas with tiny white dots. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no subtitles, no watermark. Scene: Medium shot. Elif sits on the edge of her bed FACING THE CAMERA, frozen, staring down at the phone in her hands whose screen just went dark, scared. Directly behind her back the bedroom door stands open, the doorway dark and empty. Use the SECOND reference image as the exact same bedroom: same bed, same blue bedding, same open door behind her, same camera angle and framing. Elif keeps the same navy pajamas with tiny white dots and is barefoot."
+  },
+  {
+   "name": "k15",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail with a few loose strands, navy-blue long-sleeve pajamas with tiny white dots. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no subtitles, no watermark. Scene: Medium shot. In the foreground Elif sits on the edge of her bed FACING THE CAMERA, frozen in fear, eyes wide, not turning around. Directly behind her, standing in the open bedroom doorway, is a second Elif, identical, same navy dotted pajamas and low ponytail, perfectly still, her face hidden in shadow. The second Elif also wears navy pajamas with tiny white dots and is barefoot. Calm and eerie, not gory. Use the SECOND reference image as the exact same bedroom: same bed, same blue bedding, same open door behind her, same camera angle and framing. Elif keeps the same navy pajamas with tiny white dots and is barefoot."
+  }
+ ]
+}
