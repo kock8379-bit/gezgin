@@ -1,153 +1,237 @@
 [
- {
-  "id": "Q80541",
-  "f": "blue-mosque",
-  "en": "blue-mosque-en",
-  "t": [
-   "Sultan Ahmed Camii",
-   "Blue Mosque"
-  ],
-  "at": [
-   41.00539,
-   28.97682,
-   150,
-   [
-    "Sultan Ahmed Camii",
-    "Blue Mosque"
-   ]
-  ],
-  "tarih": "2026-12-08"
- },
- {
-  "id": "Aspendos Antik Tiyatrosu",
-  "f": "aspendos",
-  "en": "aspendos-en",
-  "t": [
-   "Aspendos Antik Tiyatrosu",
-   "Aspendos Theatre"
-  ],
-  "at": [
-   36.9389,
-   31.1722,
-   400,
-   [
-    "Aspendos",
-    "Aspendos Antik Tiyatrosu",
-    "Aspendos Theatre"
-   ]
-  ],
-  "tarih": "2026-12-08"
- },
- {
-  "id": "Bergama",
-  "f": "bergama",
-  "en": "bergama-en",
-  "t": [
-   "Bergama",
-   "Pergamon"
-  ],
-  "at": [
-   39.1325,
-   27.1842,
-   1200,
-   [
-    "Bergama",
-    "Pergamon",
-    "Bergama Akropolü",
-    "Pergamon Akropolis",
-    "Asklepion"
-   ]
-  ],
-  "tarih": "2026-12-08"
- },
- {
-  "id": "İshak Paşa Sarayı",
-  "f": "ishakpasa",
-  "en": "ishakpasa-en",
-  "t": [
-   "İshak Paşa Sarayı",
-   "İshak Pasha Palace"
-  ],
-  "at": [
-   39.5222,
-   44.13,
-   300,
-   [
-    "İshak Paşa Sarayı",
-    "İshak Pasha Palace",
-    "Ishak Pasha Palace"
-   ]
-  ],
-  "tarih": "2026-12-08"
- },
- {
-  "id": "Truva",
-  "f": "truva",
-  "en": "truva-en",
-  "t": [
-   "Truva",
-   "Troy"
-  ],
-  "at": [
-   39.9575,
-   26.239,
-   700,
-   [
-    "Truva",
-    "Troya",
-    "Troy",
-    "Troya Antik Kenti",
-    "Troia"
-   ]
-  ],
-  "tarih": "2026-12-08"
- },
- {
-  "id": "Kız Kulesi",
-  "f": "kizkulesi",
-  "en": "kizkulesi-en",
-  "t": [
-   "Kız Kulesi",
-   "Maiden's Tower"
-  ],
-  "at": [
-   41.0211,
-   29.0041,
-   120,
-   [
-    "Kız Kulesi",
-    "Maiden's Tower",
-    "Leandros Kulesi"
-   ]
-  ],
-  "tarih": "2026-12-08"
- },
- {
-  "id": "Q274141",
-  "f": "dolmabahce-palace",
-  "en": "dolmabahce-palace-en",
-  "t": [
-   "Dolmabahçe Sarayı",
-   "Dolmabahçe Palace"
-  ],
-  "at": [
-   41.03944,
-   29.00167,
-   150,
-   [
-    "Dolmabahçe Sarayı",
-    "Dolmabahçe Palace"
-   ]
-  ],
-  "tarih": "2026-12-09",
-  "paket": "gece-2026-12-09-5",
-  "paylas": {
-   "tr": "İstanbul Boğazı'nın kıyısında yükselen Dolmabahçe Sarayı'nın büyüleyici tarihini ve zarafetini keşfedin. #gezgin #dolmabahce #istanbul #tarih #saray #turkiye",
-   "en": "Discover the grandeur and history of Dolmabahçe Palace standing proudly along the Bosporus. #gezgin #dolmabahcepalace #istanbul #turkey #history #palace",
-   "konum": [
-    "Dolmabahçe Sarayı",
-    "Dolmabahçe Palace"
-   ]
-  }
- }
+{
+"id": "Q80541",
+"f": "blue-mosque",
+"en": "blue-mosque-en",
+"t": [
+"Sultan Ahmed Camii",
+"Blue Mosque"
+],
+"at": [
+41.00539,
+28.97682,
+150,
+[
+"Sultan Ahmed Camii",
+"Blue Mosque"
+]
+],
+"tarih": "2026-12-08"
+},
+{
+"id": "Aspendos Antik Tiyatrosu",
+"f": "aspendos",
+"en": "aspendos-en",
+"t": [
+"Aspendos Antik Tiyatrosu",
+"Aspendos Theatre"
+],
+"at": [
+36.9389,
+31.1722,
+400,
+[
+"Aspendos",
+"Aspendos Antik Tiyatrosu",
+"Aspendos Theatre"
+]
+],
+"tarih": "2026-12-08"
+},
+{
+"id": "Bergama",
+"f": "bergama",
+"en": "bergama-en",
+"t": [
+"Bergama",
+"Pergamon"
+],
+"at": [
+39.1325,
+27.1842,
+1200,
+[
+"Bergama",
+"Pergamon",
+"Bergama Akropolü",
+"Pergamon Akropolis",
+"Asklepion"
+]
+],
+"tarih": "2026-12-08"
+},
+{
+"id": "İshak Paşa Sarayı",
+"f": "ishakpasa",
+"en": "ishakpasa-en",
+"t": [
+"İshak Paşa Sarayı",
+"İshak Pasha Palace"
+],
+"at": [
+39.5222,
+44.13,
+300,
+[
+"İshak Paşa Sarayı",
+"İshak Pasha Palace",
+"Ishak Pasha Palace"
+]
+],
+"tarih": "2026-12-08"
+},
+{
+"id": "Truva",
+"f": "truva",
+"en": "truva-en",
+"t": [
+"Truva",
+"Troy"
+],
+"at": [
+39.9575,
+26.239,
+700,
+[
+"Truva",
+"Troya",
+"Troy",
+"Troya Antik Kenti",
+"Troia"
+]
+],
+"tarih": "2026-12-08"
+},
+{
+"id": "Kız Kulesi",
+"f": "kizkulesi",
+"en": "kizkulesi-en",
+"t": [
+"Kız Kulesi",
+"Maiden's Tower"
+],
+"at": [
+41.0211,
+29.0041,
+120,
+[
+"Kız Kulesi",
+"Maiden's Tower",
+"Leandros Kulesi"
+]
+],
+"tarih": "2026-12-08"
+},
+{
+"id": "Q274141",
+"f": "dolmabahce-palace",
+"en": "dolmabahce-palace-en",
+"t": [
+"Dolmabahçe Sarayı",
+"Dolmabahçe Palace"
+],
+"at": [
+41.03944,
+29.00167,
+150,
+[
+"Dolmabahçe Sarayı",
+"Dolmabahçe Palace"
+]
+],
+"tarih": "2026-12-09",
+"paket": "gece-2026-12-09-5",
+"paylas": {
+"tr": "İstanbul Boğazı'nın kıyısında yükselen Dolmabahçe Sarayı'nın büyüleyici tarihini ve zarafetini keşfedin. #gezgin #dolmabahce #istanbul #tarih #saray #turkiye",
+"en": "Discover the grandeur and history of Dolmabahçe Palace standing proudly along the Bosporus. #gezgin #dolmabahcepalace #istanbul #turkey #history #palace",
+"konum": [
+"Dolmabahçe Sarayı",
+"Dolmabahçe Palace"
+]
+}
+},
+{
+"id": "Q216511",
+"f": "basilica-cistern",
+"en": "basilica-cistern-en",
+"t": [
+"Yerebatan Sarnıcı",
+"Basilica Cistern"
+],
+"at": [
+41.0084,
+28.97792,
+150,
+[
+"Yerebatan Sarnıcı",
+"Basilica Cistern"
+]
+],
+"tarih": "2026-12-09",
+"paket": "gece-2026-12-09-6",
+"paylas": {
+"tr": "Yüzlerce sütunun sulardan yükseldiği gizemli bir yeraltı sarayına adım atın! Yerebatan Sarnıcı'nın yüzyıllara meydan okuyan büyüleyici tarihini keşfedin. #gezgin #yerebatansarnıcı #istanbul #tarih #kültürelmiras #unesco",
+"en": "Step into a breathtaking subterranean palace where hundreds of ancient marble columns rise above the water! Discover the mystical history of the Basilica Cistern. #gezgin #basilicacistern #istanbul #history #heritagesite #unesco",
+"konum": [
+"Yerebatan Sarnıcı",
+"Basilica Cistern"
+]
+}
+},
+{
+"id": "Q178643",
+"f": "suleymaniye-mosque",
+"en": "suleymaniye-mosque-en",
+"t": [
+"Süleymaniye Camii",
+"Süleymaniye Mosque"
+],
+"at": [
+41.01611,
+28.96389,
+150,
+[
+"Süleymaniye Camii",
+"Süleymaniye Mosque"
+]
+],
+"tarih": "2026-12-09",
+"paket": "gece-2026-12-09-6",
+"paylas": {
+"tr": "Mimar Sinan'ın imzasını taşıyan Süleymaniye Camii'nin asırlara meydan okuyan mimari sırlarını keşfedin! #gezgin #suleymaniyecamii #istanbul #mimarsinan #tarih #turkiye",
+"en": "Discover the architectural wonders and centuries-old secrets of the iconic Süleymaniye Mosque in Istanbul. #gezgin #suleymaniyemosque #istanbul #mimarsinan #history #turkey",
+"konum": [
+"Süleymaniye Camii",
+"Süleymaniye Mosque"
+]
+}
+},
+{
+"id": "Q9141",
+"f": "taj-mahal",
+"en": "taj-mahal-en",
+"t": [
+"Tac Mahal",
+"Taj Mahal"
+],
+"at": [
+27.175,
+78.04194,
+150,
+[
+"Tac Mahal",
+"Taj Mahal"
+]
+],
+"tarih": "2026-12-09",
+"paket": "gece-2026-12-09-6",
+"paylas": {
+"tr": "Hindistan'ın Agra kentinde yükselen fildişi beyazı mermer şaheser Tac Mahal'in büyüleyici tarihini keşfedin. #gezgin #tacmahal #hindistan #agra #dünyamirası #tarih",
+"en": "Discover the fascinating history and timeless architecture of the Taj Mahal in Agra, India. #gezgin #tajmahal #india #agra #worldheritage #travel",
+"konum": [
+"Tac Mahal",
+"Taj Mahal"
+]
+}
+}
 ]
