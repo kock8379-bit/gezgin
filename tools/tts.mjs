@@ -76,10 +76,13 @@ if (!list.length) throw new Error('Bu anahtarla TTS modeli bulunamadı');
 let ok = 0, bad = [];
 console.log(`${parts.length} bölüm seslendirilecek`);
 for (const { ad, text } of parts) {
+  // önbellek: aynı metin daha önce seslendirildiyse tekrar istek atma (günlük kotayı korur)
+  const key = `${VOICE}|${STYLE[/-en$/.test(ad) ? 'en' : 'tr']}|${text}`;
+  try { if (fs.readFileSync(`ses/${ad}.key`, 'utf8') === key && fs.existsSync(`ses/${ad}.wav`)) { console.log(`= ${ad} (önbellekten)`); ok++; continue } } catch {}
   const lang = /-en$/.test(ad) ? 'en' : 'tr';
   let done = false;
   for (const m of list) {
-    try { const pcm = await say(m, text, lang); fs.writeFileSync(`ses/${ad}.wav`, wav(pcm)); console.log(`✓ ${ad} (${m}, ${(pcm.length / 48000).toFixed(1)} sn)`); done = true; ok++; break }
+    try { const pcm = await say(m, text, lang); fs.writeFileSync(`ses/${ad}.wav`, wav(pcm)); fs.writeFileSync(`ses/${ad}.key`, key); console.log(`✓ ${ad} (${m}, ${(pcm.length / 48000).toFixed(1)} sn)`); done = true; ok++; break }
     catch (e) { console.log(`  ${ad} / ${m}: ${e.message}`) }
   }
   if (!done) bad.push(ad);

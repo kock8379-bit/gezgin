@@ -40,6 +40,12 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
           pip install -q pillow playwright numpy
           python -m playwright install --with-deps chromium > /dev/null
+      - name: Ses önbelleği
+        uses: actions/cache@v4
+        with:
+          path: ses
+          key: tts-${{ github.run_id }}
+          restore-keys: tts-
       - name: Seslendirme
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -48,6 +54,12 @@ jobs:
           STIL: 'Enerjik, neşeli ve heyecanlı bir tanıtım sunucusu gibi; gülümseyerek, canlı ve akıcı bir tempoyla, Türkçe oku'
           STIL_EN: 'Read like an upbeat, excited and friendly promo host; smiling, lively and with a brisk, flowing pace, in clear English'
         run: node tools/tts.mjs
+      - name: Sesleri kaydet (kota dolsa bile)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ses
+          key: tts-${{ github.run_id }}-k
       - name: Video
         env:
           DILLER: ${{ inputs.diller || 'tr,en' }}
