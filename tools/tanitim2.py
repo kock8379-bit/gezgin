@@ -29,22 +29,22 @@ CFG = {
     'cap': ['💎 Gizli cennetler<br>tek listede', 'Doğrulanmış bilgi,<br>tek dokunuşta', 'Sen de öner!'], 'end': '💎 Gizli cennetler'},
    'en': {'fact': 'Right next to Fethiye lies a ghost village with hundreds of <b>empty</b> stone houses: <b>Kayaköy</b>.',
     'cap': ['💎 Hidden gems<br>in one list', 'Verified info,<br>one tap away', 'Suggest one too!'], 'end': '💎 Hidden gems'}},
- 'ai': {'bg': '#ece6f6', 'acc': '#5b3f99', 'hook': 'video/kapadokya.jpg', 'tr': {
+ 'ai': {'bg': '#ece6f6', 'acc': '#5b3f99', 'hook': 'wiki:Cappadocia', 'tr': {
     'fact': 'Gezgin’de <b>2.200’den fazla</b> tarihi yer ve müze var. Hepsinden plan çıkarmak saatler sürebilir.',
     'cap': ['Gezgin AI’a sor', 'Yalnızca gerçek<br>yerlerden öneri', 'Saat saat<br>gün planı'], 'end': '✨ Gezgin AI'},
    'en': {'fact': 'Gezgin has <b>more than 2,200</b> historic places and museums. Planning from all of them could take hours.',
     'cap': ['Ask Gezgin AI', 'Only real places,<br>never made up', 'An hour-by-hour<br>day plan'], 'end': '✨ Gezgin AI'}},
- 'rehber': {'bg': '#f6e9dc', 'acc': '#9a4a1f', 'hook': 'video/safranbolu.jpg', 'tr': {
+ 'rehber': {'bg': '#f6e9dc', 'acc': '#9a4a1f', 'hook': 'wiki:Safranbolu', 'tr': {
     'fact': 'Safranbolu’nun tarihi kenti <b>1994’ten beri</b> UNESCO Dünya Mirası listesinde.',
     'cap': ['81 ilin hepsine<br>şehir rehberi', 'Görülecek yerler,<br>kısa hikâyeleriyle', 'Listene ekle,<br>rotanı aç'], 'end': 'Şehir rehberleri'},
    'en': {'fact': 'The historic town of Safranbolu has been a UNESCO World Heritage Site <b>since 1994</b>.',
     'cap': ['A city guide for all<br>81 provinces', 'Must-see places<br>with short stories', 'Save them, open<br>your route'], 'end': 'City guides'}},
- 'pasaport': {'bg': '#e6ecf5', 'acc': '#1d2a44', 'hook': 'video/ani.jpg', 'tr': {
+ 'pasaport': {'bg': '#e6ecf5', 'acc': '#1d2a44', 'hook': 'wiki:Ani', 'tr': {
     'fact': 'Türkiye’de UNESCO Dünya Mirası listesinde <b>20’den fazla</b> yer var. Sen kaçını gezdin?',
     'cap': ['Gezgin Pasaportu', 'Yerinde damga al,<br>rozet topla', 'Cihazların arasında<br>eşitle'], 'end': 'Gezgin Pasaportu'},
    'en': {'fact': 'Türkiye has <b>more than 20</b> UNESCO World Heritage Sites. How many have you visited?',
     'cap': ['Gezgin Passport', 'Get stamps on the spot,<br>collect badges', 'Sync across<br>your devices'], 'end': 'Gezgin Passport'}},
- 'topluluk': {'bg': '#f7ecd9', 'acc': '#b9542f', 'hook': 'video/gobeklitepe.jpg', 'tr': {
+ 'topluluk': {'bg': '#f7ecd9', 'acc': '#b9542f', 'hook': 'wiki:Göbekli_Tepe', 'tr': {
     'fact': 'Göbeklitepe, Stonehenge’den yaklaşık <b>6 bin yıl</b> daha eski.',
     'cap': ['Deneyimini paylaş', 'Yıldız, yorum<br>ve fotoğraf', 'Yerel hikâyeni<br>anlat'], 'end': 'Gezgin topluluğu'},
    'en': {'fact': 'Göbekli Tepe is about <b>6,000 years</b> older than Stonehenge.',
@@ -179,7 +179,18 @@ def capture(name, lang, pw):
     try: CAP[name](c, lang)
     except Exception as e: print(f'{name}/{lang} çekim hatası:', str(e)[:300])
     if not c.S: c.snap(1)
-    if not c.hook and CFG[name]['hook']: c.hook = SITE + CFG[name]['hook']
+    h = CFG[name]['hook']
+    if not c.hook and h.startswith('wiki:'):
+        try:
+            import json, urllib.parse
+            rq = urllib.request.Request('https://en.wikipedia.org/api/rest_v1/page/summary/' + urllib.parse.quote(h[5:]), headers={'user-agent': 'GezginHarita/1.0 (gezginharita.com)'})
+            d = json.load(urllib.request.urlopen(rq, timeout=30))
+            src = (d.get('originalimage') or d.get('thumbnail') or {}).get('source', '')
+            if src and '/thumb/' not in src and (d.get('originalimage') or {}).get('width', 0) > 1600:
+                fn = src.rsplit('/', 1)[1]; src = src.replace('/commons/', '/commons/thumb/') + f'/1600px-{fn}'
+            c.hook = src
+        except Exception as ex: print('kanca fotoğrafı alınamadı:', ex)
+    elif not c.hook and h: c.hook = SITE + h
     br.close(); return c
 
 # ---------------- çizim ----------------
