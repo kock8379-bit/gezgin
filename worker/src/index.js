@@ -6,6 +6,7 @@
 //   GET  /isletme        Başvuruları listele (Authorization: Bearer ADMIN_KEY)
 //   POST /puan           Bir yere 1–5 yıldız ver (kişi başına bir oy, değiştirilebilir)
 //   GET  /puan?yer=…     Ortalama ve oy sayısı (virgülle birden çok yer)
+//   POST /tikla          Bağlantı tıklamasını say (ör. {ad:'otel'}); GET /yonetim/tiklama (ADMIN_KEY)
 //   POST /esitle         Gezi listesini kaydet → 8 haneli eşitleme kodu
 //   GET  /esitle/:kod    Kayıtlı listeyi getir
 //   POST /paylasim       Ziyaretçi paylaşımı: yıldız + yorum + en fazla 3 fotoğraf (Gemini ile otomatik denetlenir)
@@ -250,6 +251,24 @@ async function sikayetEt(req, env, h, id) {
   await env.DB.prepare('UPDATE paylasim SET sikayet=?, durum=CASE WHEN ?>=2 AND durum=1 THEN 0 ELSE durum END WHERE id=?').bind(n.n, n.n, +id || 0).run();
   return json({ tamam: true }, 200, h);
 }
+// ---------------- Tıklama sayacı (ör. otel bağlantısı) ----------------
+// Kişisel veri tutmaz: yalnızca bağlantı adı + gün + sayı.
+async function tikla(req, env, h) {
+  const b = await req.json().catch(() => null);
+  const ad = temiz(b?.ad, 30);
+  if (!/^[a-z0-9-]{2,30}$/.test(ad)) return json({ hata: 'geçersiz' }, 400, h);
+  const k = await kim(req, env);
+  if (!await sinir(env, `tik:${k}`, 100, 86400)) return json({ tamam: true }, 200, h);
+  await env.DB.prepare('CREATE TABLE IF NOT EXISTS tiklama (ad TEXT NOT NULL, gun TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (ad, gun))').run();
+  await env.DB.prepare('INSERT INTO tiklama (ad,gun,n) VALUES (?,?,1) ON CONFLICT(ad,gun) DO UPDATE SET n=n+1').bind(ad, new Date().toISOString().slice(0, 10)).run();
+  return json({ tamam: true }, 200, h);
+}
+async function tiklamaRapor(req, env, h) {
+  if (!yonetici(req, env)) return json({ hata: 'yetki yok' }, 401, h);
+  await env.DB.prepare('CREATE TABLE IF NOT EXISTS tiklama (ad TEXT NOT NULL, gun TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (ad, gun))').run();
+  const r = await env.DB.prepare('SELECT ad, gun, n FROM tiklama ORDER BY gun DESC LIMIT 400').all();
+  return json({ liste: r.results }, 200, { ...h, 'cache-control': 'no-store' });
+}
 async function yonetimListe(req, env, h) {
   if (!yonetici(req, env)) return json({ hata: 'yetki yok' }, 401, h);
   const r = await env.DB.prepare(`SELECT p.*, (SELECT group_concat(f.id) FROM foto f WHERE f.paylasim=p.id) fotolar FROM paylasim p
@@ -421,6 +440,8 @@ export default {
       if (p === '/ai/sohbet' && req.method === 'POST') return await aiSohbet(req, env, h);
       if (p === '/isletme' && req.method === 'POST') return await isletmeEkle(req, env, h);
       if (p === '/isletme' && req.method === 'GET') return await isletmeListe(req, env, h);
+      if (p === '/tikla' && req.method === 'POST') return await tikla(req, env, h);
+      if (p === '/yonetim/tiklama' && req.method === 'GET') return await tiklamaRapor(req, env, h);
       if (p === '/puan' && req.method === 'POST') return await puanVer(req, env, h);
       if (p === '/puan' && req.method === 'GET') return await puanAl(req, env, h, url);
       if (p === '/paylasim' && req.method === 'POST') return await paylasimEkle(req, env, h);

@@ -3,7 +3,17 @@
    Sunucu: Cloudflare Worker (worker/src/index.js). Planlar yalnızca sitedeki gerçek yerlerden yapılır. */
 (function(){
 const API='https://gezgin-api.gezginharita.workers.dev';
-const KONAKLAMA_URL=i=>`https://www.google.com/maps/search/${encodeURIComponent(document.documentElement.lang==='tr'?'otel':'hotel')}/@${i.lat},${i.lon},14z`;
+/* Konaklama ortaklığı (Travelpayouts).
+   ORTAKLIK.sablon boşken düğme Google Haritalar'da yakındaki otelleri açar ve destek notu görünmez.
+   Etkinleştirmek için: Travelpayouts'un bağlantı oluşturucusundan alınan örnek bağlantıda hedef adresin yerine {URL} yaz,
+   ORTAKLIK.hedef'i onaylanan programa göre 'booking' ya da 'trivago' yap. */
+const ORTAKLIK={sablon:'',hedef:'booking'};
+const otelHedef=i=>{const dil=document.documentElement.lang||'tr',ad=encodeURIComponent(window.GZ?.nameOf?window.GZ.nameOf(i):'');
+  if(ORTAKLIK.hedef==='trivago')return`https://www.trivago.com.tr/${dil==='tr'?'tr':'en-US'}/srl?search=${ad}`;
+  return`https://www.booking.com/searchresults.html?ss=${ad}&latitude=${i.lat}&longitude=${i.lon}&dest_type=latlong&lang=${dil}`};
+const ORTAK_ACIK=()=>ORTAKLIK.sablon.includes('{URL}');
+const KONAKLAMA_URL=i=>ORTAK_ACIK()?ORTAKLIK.sablon.replace('{URL}',encodeURIComponent(otelHedef(i)))
+  :`https://www.google.com/maps/search/${encodeURIComponent(document.documentElement.lang==='tr'?'otel':'hotel')}/@${i.lat},${i.lon},14z`;
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 
 const TX={
@@ -32,7 +42,7 @@ tr:{
  sync:'Cihazlar arası eşitle',syncLead:'Listeni ve gittiğin yerleri bir kodla telefonun ve bilgisayarın arasında eşitle. Giriş gerekmez.',
  syncMake:'Eşitleme kodu oluştur',syncCode:'Eşitleme kodun',syncAuto:'Bu cihazdaki değişiklikler bu koda otomatik kaydedilir. Diğer cihazda bu kodu gir.',
  syncEnter:'Başka cihazdaki kodu gir',syncGet:'Bağlan',syncOk:'Liste eşitlendi',syncBad:'Kod bulunamadı',syncOff:'Bu cihazı ayır',syncErr:'Sunucuya ulaşılamadı',
- rate:'Puanla',hotels:'Yakındaki oteller',rateNone:'Henüz puan yok, ilk puanı sen ver.',rateN:(a,n)=>`${a} · ${n} oy`,rateMine:y=>`Senin puanın: ${y}`,rateV:(a,n)=>`✓ ziyaretçiler: ${a} · ${n} oy`,rateVT:'Damga basıp puan verenlerin ortalaması',rateThanks:'Teşekkürler!',star:n=>`${n} yıldız`
+ rate:'Puanla',hotels:'Yakındaki oteller',hotelNote:'Rezervasyonunu buradan yaparsan, sana hiçbir ek ücret olmadan Gezgin’in ücretsiz kalmasına destek olursun 💛',rateNone:'Henüz puan yok, ilk puanı sen ver.',rateN:(a,n)=>`${a} · ${n} oy`,rateMine:y=>`Senin puanın: ${y}`,rateV:(a,n)=>`✓ ziyaretçiler: ${a} · ${n} oy`,rateVT:'Damga basıp puan verenlerin ortalaması',rateThanks:'Teşekkürler!',star:n=>`${n} yıldız`
 },
 en:{
  nav:'Plan',title:'Plan your trip',sub:'Where, for how long, and what do you love? We build a timed day plan from real places on Gezgin.',
@@ -59,7 +69,7 @@ en:{
  sync:'Sync between devices',syncLead:'Sync your list and visited places between your phone and computer with a code. No sign-in needed.',
  syncMake:'Create a sync code',syncCode:'Your sync code',syncAuto:'Changes on this device are saved to this code automatically. Enter it on your other device.',
  syncEnter:'Enter a code from another device',syncGet:'Connect',syncOk:'List synced',syncBad:'Code not found',syncOff:'Unlink this device',syncErr:'Couldn’t reach the server',
- rate:'Rate',hotels:'Hotels nearby',rateNone:'No ratings yet, be the first.',rateN:(a,n)=>`${a} · ${n} ratings`,rateMine:y=>`Your rating: ${y}`,rateV:(a,n)=>`✓ visitors: ${a} · ${n} votes`,rateVT:'Average of people who stamped their passport here',rateThanks:'Thanks!',star:n=>`${n} stars`
+ rate:'Rate',hotels:'Hotels nearby',hotelNote:'Book through this link and you help keep Gezgin free, at no extra cost to you 💛',rateNone:'No ratings yet, be the first.',rateN:(a,n)=>`${a} · ${n} ratings`,rateMine:y=>`Your rating: ${y}`,rateV:(a,n)=>`✓ visitors: ${a} · ${n} votes`,rateVT:'Average of people who stamped their passport here',rateThanks:'Thanks!',star:n=>`${n} stars`
 }};
 
 function start(){
@@ -110,7 +120,7 @@ const css=document.createElement('style');css.textContent=`
 .sy .code{font:800 26px/1.2 Fraunces,serif;letter-spacing:3px;color:var(--brand2)}
 .gzp{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 2px}
 .gzp .stars{display:flex}.gzp .stars button{width:36px;height:36px;border:0;background:none;padding:0;cursor:pointer;color:var(--line);font-size:26px;line-height:1}
-.gzp .stars button.on{color:#e0a100}.gzp span{font-size:13px;color:var(--mute)}.gzp .gzv{font-weight:700;color:light-dark(#1f6b3a,#7fd49b)}
+.gz-hnote{flex-basis:100%;margin:0;font-size:12.5px;color:var(--mute)}.gzp .stars button.on{color:#e0a100}.gzp span{font-size:13px;color:var(--mute)}.gzp .gzv{font-weight:700;color:light-dark(#1f6b3a,#7fd49b)}
 `;document.head.appendChild(css);
 
 /* ---------- bölüm ---------- */
@@ -429,7 +439,9 @@ async function addRating(){
   if(i.gizli&&!$('#sheetBody .gz-gem')){const t=document.createElement('span');t.className='tag gz-gem';t.style.cssText='background:#2e6b5e;margin-inline-start:6px';t.textContent=T('gemTag');($('#sheetBody .sb .tag')||anchor).after(t)}
   // Konaklama: iş birliği (ortaklık) bağlantısı belirlenince KONAKLAMA_URL değiştirilir
   if(act&&!act.querySelector('.gz-hotel')){const a=document.createElement('a');a.className='sec gz-hotel';a.target='_blank';a.rel='noopener';
-    a.href=KONAKLAMA_URL(i);a.textContent=T('hotels');act.appendChild(a)}
+    a.href=KONAKLAMA_URL(i);a.textContent=T('hotels');act.appendChild(a);
+    a.addEventListener('click',()=>{try{navigator.sendBeacon(API+'/tikla',new Blob([JSON.stringify({ad:ORTAK_ACIK()?'otel-ortak':'otel'})],{type:'text/plain'}))}catch{}});
+    if(ORTAK_ACIK()&&!$('#sheetBody .gz-hnote')){const n=document.createElement('p');n.className='gz-hnote';n.textContent=T('hotelNote');act.appendChild(n)}}
   try{const r=await fetch(`${API}/puan?yer=${encodeURIComponent(id)}`);const j=await r.json();if(box.isConnected)draw(j[id]||null)}catch{}
 }
 new MutationObserver(()=>addRating()).observe($('#sheetBody'),{childList:true});
