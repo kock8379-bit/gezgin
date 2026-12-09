@@ -51,7 +51,7 @@ def temizle(src, dst, sr=24000):
             for j in range(e, max(0, e - 40), -1):
                 run = run + 1 if db[j] <= -40 else 0
                 if run >= 3: g0 = j; break
-            if g0 is not None and db[g0 + 3:e + 1].max() > med + 8 and (e - g0) <= 38:
+            if g0 is not None and 3 < (e - g0) <= 38 and db[g0 + 3:e + 1].max() > med + 8:
                 a = a[:(g0 + 2) * w2].copy(); kes += (e - g0) / 100
     g = min(len(a), int(0.015 * sr)); a[:g] *= np.linspace(0, 1, g)
     f = min(len(a), int(0.03 * sr)); a[len(a) - f:] *= np.linspace(1, 0, f)
