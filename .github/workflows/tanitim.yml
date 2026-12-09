@@ -16,6 +16,14 @@ on:
         description: 'Seslendirme metni'
         required: false
         default: 'tools/ses/tanitim.txt'
+      ses:
+        description: 'Ses adı'
+        required: false
+        default: 'Bodi'
+      model:
+        description: 'TTS modeli (boşsa otomatik)'
+        required: false
+        default: ''
       videolar:
         description: 'tanitim2 için videolar (zaman,gizli,ai,rehber,pasaport,topluluk)'
         required: false
@@ -50,7 +58,8 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           METIN: ${{ inputs.metin || 'tools/ses/tanitim.txt' }}
-          SES: Bodi
+          SES: ${{ inputs.ses || 'Bodi' }}
+          MODEL: ${{ inputs.model }}
           STIL: 'Enerjik, neşeli ve heyecanlı bir tanıtım sunucusu gibi; gülümseyerek, canlı ve akıcı bir tempoyla, Türkçe oku'
           STIL_EN: 'Read like an upbeat, excited and friendly promo host; smiling, lively and with a brisk, flowing pace, in clear English'
         run: node tools/tts.mjs
