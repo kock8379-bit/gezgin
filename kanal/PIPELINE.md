@@ -8,6 +8,12 @@
 - Sesi bozuk ama görüntüsü doğru video: sesi düzelt, `python3 remux_w.py slug,...` ile sadece sesi yeniden birleştir (contentW modülünü düzenle).
 - Uyku/ninni üretimi kullanıcı kararıyla şimdilik DURDURULDU (pazartesi raporuna göre karar verilecek). Sorulmadan üretme.
 
+## !! GEMINI TTS SONUNDAKİ CIZIRTI (2026-12-09) !!
+- Gemini TTS her kaydın SONUNA 0.1–0.6 sn yüksek sesli gürültü (cızırtı) ekleyebiliyor. Bu, her kaydın son sahnesine/son cümlesine biner.
+- Her kaydın son sahnesini kesince sondaki gürültüyü at (son 0.5 sn'de rms>0.2 olan ilk pencereden 20 ms önce kes, 8 ms fade).
+- TESLİMDEN ÖNCE ZORUNLU: `python3 burst_check.py work/<slug>/voice.wav ...` — "CIZIRTI" çıkan videoyu gönderme.
+- Parçaları birleştirirken her parçanın başına/sonuna 8 ms fade koy (tık sesi olmasın). ffmpeg alimiter kullanırsan `level=0` ver (yoksa sesi 0 dB'e şişirip patlatır).
+
 ## SES EFEKTLERİ
 - Kalem/tüy kalem (quill) sesi AZ olacak (kullanıcı isteği 2026-12-09). sound.py'de varsayılan tarih videosu sadece 1. sahnede 3 kısa, kısık çizik kullanır.
   Sürekli kalem sesi ekleme; yeni efekt eklerken de abartma.

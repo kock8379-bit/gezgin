@@ -18,4 +18,4 @@ for i in $(seq 120); do S=$(gh run view $RID -R kock8379-bit/gezgin --json statu
 echo "run $RID: $S"
 gh run view $RID -R kock8379-bit/gezgin --log 2>/dev/null | grep -E "✓|Bitti|429|reddedildi|üretilemeyen" | cut -c1-200 | sed -E 's/AIza[0-9A-Za-z_-]+/***/g'
 D=/tmp/tts_$RID; mkdir -p $D; gh run download $RID -R kock8379-bit/gezgin -D $D
-mkdir -p /home/claude/shorts/vo_bodi; cp "$D"/*/"$AD.wav" "/home/claude/shorts/vo_bodi/$AD.wav" && echo "OK /home/claude/shorts/vo_bodi/$AD.wav"
+mkdir -p /home/claude/shorts/vo_bodi; cp "$(find "$D" -name "$AD.wav" | head -1)" "/home/claude/shorts/vo_bodi/$AD.wav" && echo "OK /home/claude/shorts/vo_bodi/$AD.wav"
