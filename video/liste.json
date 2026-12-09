@@ -121,5 +121,117 @@
 ]
 ],
 "tarih": "2026-12-08"
+},
+{
+"id": "Q178643",
+"f": "suleymaniye-mosque",
+"en": "suleymaniye-mosque-en",
+"t": [
+"Süleymaniye Camii",
+"Süleymaniye Mosque"
+],
+"at": [
+41.01611,
+28.96389,
+150,
+[
+"Süleymaniye Camii",
+"Süleymaniye Mosque"
+]
+],
+"tarih": "2026-12-09",
+"paket": "gece-2026-12-09-2",
+"paylas": {
+"tr": "Mimar Sinan'ın dehasıyla yükselen Süleymaniye Camii'nin büyüleyici mimarisini keşfedin. #gezgin #süleymaniyecamii #istanbul #mimarsinan #tarih #mimari",
+"en": "Discover the architectural brilliance and timeless legacy of Istanbul's iconic Süleymaniye Mosque. #gezgin #suleymaniyemosque #istanbul #mimarsinan #history #travel",
+"konum": [
+"Süleymaniye Camii",
+"Süleymaniye Mosque"
+]
+}
+},
+{
+"id": "Q216511",
+"f": "basilica-cistern",
+"en": "basilica-cistern-en",
+"t": [
+"Yerebatan Sarnıcı",
+"Basilica Cistern"
+],
+"at": [
+41.0084,
+28.97792,
+150,
+[
+"Yerebatan Sarnıcı",
+"Basilica Cistern"
+]
+],
+"tarih": "2026-12-09",
+"paket": "gece-2026-12-09-2",
+"paylas": {
+"tr": "İstanbul'un kalbinde yükselen 336 mermer sütun ve gizemli Medusa başlarıyla Yerebatan Sarnıcı'nın büyüleyici yeraltı dünyasını keşfedin. #gezgin #yerebatansarnıcı #istanbul #tarih #arkeoloji #gezi",
+"en": "Discover the mesmerizing underground world of the Basilica Cistern with its 336 marble columns and mysterious Medusa heads. #gezgin #basilicacistern #istanbul #turkey #history #travel",
+"konum": [
+"Yerebatan Sarnıcı",
+"Basilica Cistern"
+]
+}
+},
+{
+"id": "Q274141",
+"f": "dolmabahce-palace",
+"en": "dolmabahce-palace-en",
+"t": [
+"Dolmabahçe Sarayı",
+"Dolmabahçe Palace"
+],
+"at": [
+41.03944,
+29.00167,
+150,
+[
+"Dolmabahçe Sarayı",
+"Dolmabahçe Palace"
+]
+],
+"tarih": "2026-12-09",
+"paket": "gece-2026-12-09-2",
+"paylas": {
+"tr": "İstanbul Boğazı'nın kıyısında yükselen Dolmabahçe Sarayı, Osmanlı'nın son dönem ihtişamını ve Atatürk'ün anılarını yaşatıyor. #dolmabahçe #istanbul #tarih #saray #gezgin",
+"en": "Rising along the shores of the Bosporus, Dolmabahçe Palace reflects late Ottoman splendor and Atatürk's legacy. #dolmabahce #istanbul #history #palace #gezgin",
+"konum": [
+"Dolmabahçe Sarayı",
+"Dolmabahçe Palace"
+]
+}
+},
+{
+"id": "Q9141",
+"f": "taj-mahal",
+"en": "taj-mahal-en",
+"t": [
+"Tac Mahal",
+"Taj Mahal"
+],
+"at": [
+27.175,
+78.04194,
+150,
+[
+"Tac Mahal",
+"Taj Mahal"
+]
+],
+"tarih": "2026-12-09",
+"paket": "gece-2026-12-09-2",
+"paylas": {
+"tr": "Aşkın ve Babür mimarisinin abideleştiği Tac Mahal'in büyüleyici tarihini keşfedin. Beyaz mermerin zarafetiyle tanışmaya hazır mısınız? #gezgin #tacmahal #hindistan #agra #unesco #tarih #seyahat",
+"en": "Discover the timeless elegance and imperial history behind India's architectural wonder, the Taj Mahal. Step into the heart of Mughal artistry! #gezgin #tajmahal #india #agra #unesco #travel #history",
+"konum": [
+"Tac Mahal",
+"Taj Mahal"
+]
+}
 }
 ]
