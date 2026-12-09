@@ -10,6 +10,8 @@
 
 ## !! GEMINI TTS SONUNDAKİ CIZIRTI (2026-12-09) !!
 - Gemini TTS her kaydın SONUNA 0.1–0.6 sn yüksek sesli gürültü (cızırtı) ekleyebiliyor. Bu, her kaydın son sahnesine/son cümlesine biner.
+- KESİN ÇÖZÜM: Her seslendirme metninin SONUNA atılacak bir cümle ekle (ör. "Görüşmek üzere."). Cızırtı bazen son kelimenin üstüne biniyor
+  (03.17'de "yaz" kelimesini yedi). Bölerken bu ekstra satırı ayrı bir sahne say ve kullanma.
 - Her kaydın son sahnesini kesince sondaki gürültüyü at (son 0.5 sn'de rms>0.2 olan ilk pencereden 20 ms önce kes, 8 ms fade).
 - TESLİMDEN ÖNCE ZORUNLU: `python3 burst_check.py work/<slug>/voice.wav ...` — "CIZIRTI" çıkan videoyu gönderme.
 - Parçaları birleştirirken her parçanın başına/sonuna 8 ms fade koy (tık sesi olmasın). ffmpeg alimiter kullanırsan `level=0` ver (yoksa sesi 0 dB'e şişirip patlatır).

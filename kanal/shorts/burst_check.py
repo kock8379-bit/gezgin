@@ -15,5 +15,5 @@ for p in sys.argv[1:]:
         S = np.abs(np.fft.rfft(w * np.hanning(W))) + 1e-9
         flat = np.exp(np.log(S).mean()) / S.mean()
         if flat > 0.3: hits.append(round(k / sr, 2))
-    print(("CIZIRTI " if hits else "temiz   ") + p.split("/")[-2] + "/" + p.split("/")[-1], hits[:6]); bad += bool(hits)
+    print(("CIZIRTI " if hits else "temiz   ") + p, hits[:6]); bad += bool(hits)
 sys.exit(1 if bad else 0)
