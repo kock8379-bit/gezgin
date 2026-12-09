@@ -60,8 +60,8 @@ jobs:
           METIN: ${{ inputs.metin || 'tools/ses/tanitim.txt' }}
           SES: ${{ inputs.ses || 'Bodi' }}
           MODEL: ${{ inputs.model }}
-          STIL: 'Enerjik, neşeli ve heyecanlı bir tanıtım sunucusu gibi; gülümseyerek, canlı ve akıcı bir tempoyla, Türkçe oku'
-          STIL_EN: 'Read like an upbeat, excited and friendly promo host; smiling, lively and with a brisk, flowing pace, in clear English'
+          STIL: 'Sıcak, canlı ve samimi bir tanıtım sunucusu gibi, gülümseyerek ve akıcı bir tempoyla oku; ama bağırma, ses seviyen baştan sona dengeli ve yumuşak olsun'
+          STIL_EN: 'Read like a warm, lively and friendly promo host, smiling with a flowing pace; never shout, keep the volume even and soft throughout'
         run: node tools/tts.mjs
       - name: Sesleri kaydet (kota dolsa bile)
         if: always()
