@@ -1,0 +1,40 @@
+name: Resim (Gemini görüntü)
+on:
+  workflow_dispatch:
+    inputs:
+      tanim:
+        description: 'tools/resim altındaki JSON tanım dosyası'
+        required: false
+        default: ''
+      model:
+        description: 'İsteğe bağlı model adı'
+        required: false
+        default: ''
+      kontrol:
+        description: 'Sadece modelleri listele'
+        required: false
+        default: ''
+permissions:
+  contents: read
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Resimleri üret
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_YT }}
+          TANIM: tools/resim/${{ inputs.tanim }}
+          MODEL: ${{ inputs.model }}
+          KONTROL: ${{ inputs.kontrol }}
+        run: node tools/img.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: resim-${{ github.run_id }}
+          path: resim/
+          retention-days: 14
+          if-no-files-found: ignore
