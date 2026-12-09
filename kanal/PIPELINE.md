@@ -8,6 +8,10 @@
 - Sesi bozuk ama görüntüsü doğru video: sesi düzelt, `python3 remux_w.py slug,...` ile sadece sesi yeniden birleştir (contentW modülünü düzenle).
 - Uyku/ninni üretimi kullanıcı kararıyla şimdilik DURDURULDU (pazartesi raporuna göre karar verilecek). Sorulmadan üretme.
 
+## SES EFEKTLERİ
+- Kalem/tüy kalem (quill) sesi AZ olacak (kullanıcı isteği 2026-12-09). sound.py'de varsayılan tarih videosu sadece 1. sahnede 3 kısa, kısık çizik kullanır.
+  Sürekli kalem sesi ekleme; yeni efekt eklerken de abartma.
+
 ## 0. KURULUM (her zamanlanmış çalıştırmada ÖNCE bunu yap — konteyner her seferinde sıfırdır)
 Her şey `kock8379-bit/gezgin` reposunun `seslendirme` dalında. Ana dala ASLA dokunma.
 ```

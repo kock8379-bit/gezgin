@@ -176,10 +176,9 @@ def sfx_track(slug, starts, durs, total):
         if "lizzie" in slug: put(s, starts[5] + 0.2, stamp(), 0.45)
     else:
         put(s, 0, waves(total), 0.12)
-        for si in (1, 2):
-            t = 0.3
-            while t < durs[si] - 0.4:
-                put(s, starts[si] + t, quill(), 0.10); t += rng.uniform(0.12, 0.35)
+        # kalem sesi azaltıldı (kullanıcı isteği 2026-12-09): sadece 1. sahnede 3 kısa, kısık çizik
+        for k in range(3):
+            put(s, starts[1] + 0.4 + k * 0.45, quill(), 0.04)
         put(s, starts[4] + 0.15, stamp(), 0.45)
         put(s, starts[6] + 0.3, rustle(2.5), 0.25)
     return s
