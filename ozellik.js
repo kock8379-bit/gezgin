@@ -32,7 +32,7 @@ tr:{
  sync:'Cihazlar arası eşitle',syncLead:'Listeni ve gittiğin yerleri bir kodla telefonun ve bilgisayarın arasında eşitle. Giriş gerekmez.',
  syncMake:'Eşitleme kodu oluştur',syncCode:'Eşitleme kodun',syncAuto:'Bu cihazdaki değişiklikler bu koda otomatik kaydedilir. Diğer cihazda bu kodu gir.',
  syncEnter:'Başka cihazdaki kodu gir',syncGet:'Bağlan',syncOk:'Liste eşitlendi',syncBad:'Kod bulunamadı',syncOff:'Bu cihazı ayır',syncErr:'Sunucuya ulaşılamadı',
- rate:'Puanla',hotels:'Yakındaki oteller',rateNone:'Henüz puan yok, ilk puanı sen ver.',rateN:(a,n)=>`${a} · ${n} oy`,rateMine:y=>`Senin puanın: ${y}`,rateThanks:'Teşekkürler!',star:n=>`${n} yıldız`
+ rate:'Puanla',hotels:'Yakındaki oteller',rateNone:'Henüz puan yok, ilk puanı sen ver.',rateN:(a,n)=>`${a} · ${n} oy`,rateMine:y=>`Senin puanın: ${y}`,rateV:(a,n)=>`✓ ziyaretçiler: ${a} · ${n} oy`,rateVT:'Damga basıp puan verenlerin ortalaması',rateThanks:'Teşekkürler!',star:n=>`${n} yıldız`
 },
 en:{
  nav:'Plan',title:'Plan your trip',sub:'Where, for how long, and what do you love? We build a timed day plan from real places on Gezgin.',
@@ -59,7 +59,7 @@ en:{
  sync:'Sync between devices',syncLead:'Sync your list and visited places between your phone and computer with a code. No sign-in needed.',
  syncMake:'Create a sync code',syncCode:'Your sync code',syncAuto:'Changes on this device are saved to this code automatically. Enter it on your other device.',
  syncEnter:'Enter a code from another device',syncGet:'Connect',syncOk:'List synced',syncBad:'Code not found',syncOff:'Unlink this device',syncErr:'Couldn’t reach the server',
- rate:'Rate',hotels:'Hotels nearby',rateNone:'No ratings yet, be the first.',rateN:(a,n)=>`${a} · ${n} ratings`,rateMine:y=>`Your rating: ${y}`,rateThanks:'Thanks!',star:n=>`${n} stars`
+ rate:'Rate',hotels:'Hotels nearby',rateNone:'No ratings yet, be the first.',rateN:(a,n)=>`${a} · ${n} ratings`,rateMine:y=>`Your rating: ${y}`,rateV:(a,n)=>`✓ visitors: ${a} · ${n} votes`,rateVT:'Average of people who stamped their passport here',rateThanks:'Thanks!',star:n=>`${n} stars`
 }};
 
 function start(){
@@ -110,7 +110,7 @@ const css=document.createElement('style');css.textContent=`
 .sy .code{font:800 26px/1.2 Fraunces,serif;letter-spacing:3px;color:var(--brand2)}
 .gzp{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 2px}
 .gzp .stars{display:flex}.gzp .stars button{width:36px;height:36px;border:0;background:none;padding:0;cursor:pointer;color:var(--line);font-size:26px;line-height:1}
-.gzp .stars button.on{color:#e0a100}.gzp span{font-size:13px;color:var(--mute)}
+.gzp .stars button.on{color:#e0a100}.gzp span{font-size:13px;color:var(--mute)}.gzp .gzv{font-weight:700;color:light-dark(#1f6b3a,#7fd49b)}
 `;document.head.appendChild(css);
 
 /* ---------- bölüm ---------- */
@@ -408,17 +408,20 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-stamp]');i
   navigator.geolocation.getCurrentPosition(p=>{b.disabled=false;const d=G.dist(p.coords.latitude,p.coords.longitude,i.lat,i.lon),lim=big(i)?1500:600;
     if(d>lim+Math.min(p.coords.accuracy||0,300))return G.toast(T('stampFar',Math.max(1,Math.round(d/1000))));
     let D={};try{D=JSON.parse(store.get('gz-damga','{}'))||{}}catch{}D[id]=Date.now();store.set('gz-damga',JSON.stringify(D));
-    const V=new Set(G.VIS());if(!V.has(id)){V.add(id);G.setVis(V)}G.refreshViews();b.className='ok gz-stamp';b.textContent=T('stampHave');G.toast(T('stampOk'));renderPass()},
+    const V=new Set(G.VIS());if(!V.has(id)){V.add(id);G.setVis(V)}G.refreshViews();b.className='ok gz-stamp';b.textContent=T('stampHave');G.toast(T('stampOk'));renderPass();
+    const gp=document.querySelector('#sheetBody .gzp');if(gp&&gp.dataset.yer===id&&gp.dataset.mine)fetch(API+'/puan',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({yer:id,yildiz:+gp.dataset.mine,ziyaret:true})}).then(r=>r.json()).then(j=>gp._draw(j)).catch(()=>{})},
    ()=>{b.disabled=false;G.toast(T('stampNo'))},{enableHighAccuracy:true,timeout:20000,maximumAge:60000})});
 /* ---------- puanlama (yer kartı) ---------- */
+const num=v=>String(v).replace('.',G.lang()==='tr'?',':'.');
+const damgali=id=>{try{return !!(JSON.parse(store.get('gz-damga','{}'))||{})[id]}catch{return false}};
 const sheet=$('#sheet');
 async function addRating(){
   const cur=sheet.dataset.cur||'';if(!cur.startsWith('item:'))return;
   const id=cur.slice(5),i=G.REG.get(id);if(!i||i.cat==='event'||$('#sheetBody .gzp'))return;
   const anchor=$('#sheetBody .sb .meta');if(!anchor)return;
-  const box=document.createElement('div');box.className='gzp';box.dataset.yer=id;
+  const box=document.createElement('div');box.className='gzp';box.dataset.yer=id;box._draw=o=>draw(o);
   const draw=(o)=>{const mine=o?.benim||0;box.innerHTML=`<div class="stars" role="group" aria-label="${esc(T('rate'))}">${[1,2,3,4,5].map(n=>`<button type="button" data-star="${n}" class="${n<=(mine||Math.round(o?.ort||0))?'on':''}" aria-label="${esc(T('star',n))}" aria-pressed="${n===mine}">★</button>`).join('')}</div>
-    <span>${o&&o.n?esc(T('rateN',String(o.ort).replace('.',G.lang()==='tr'?',':'.'),o.n)):esc(T('rateNone'))}${mine?' · '+esc(T('rateMine',mine)):''}</span>`};
+    <span>${o&&o.n?esc(T('rateN',num(o.ort),o.n)):esc(T('rateNone'))}${mine?' · '+esc(T('rateMine',mine)):''}</span>${o&&o.zn?`<span class="gzv" title="${esc(T('rateVT'))}">${esc(T('rateV',num(o.zort),o.zn))}</span>`:''}`;box.dataset.mine=mine||''};
   draw(null);anchor.after(box);
   const act=$('#sheetBody .actions');
   if((i.cat==='hist'||i.cat==='museum')&&act&&!act.querySelector('.gz-stamp')){const D=(()=>{try{return JSON.parse(store.get('gz-damga','{}'))||{}}catch{return {}}})();
@@ -431,9 +434,8 @@ async function addRating(){
 }
 new MutationObserver(()=>addRating()).observe($('#sheetBody'),{childList:true});
 document.addEventListener('click',async e=>{const b=e.target.closest('.gzp [data-star]');if(!b)return;const box=b.closest('.gzp'),y=+b.dataset.star;
-  try{const r=await fetch(API+'/puan',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({yer:box.dataset.yer,yildiz:y})});const j=await r.json();
-    if(r.ok){box.querySelectorAll('[data-star]').forEach(s=>{s.classList.toggle('on',+s.dataset.star<=y);s.setAttribute('aria-pressed',String(+s.dataset.star===y))});
-      box.querySelector('span').textContent=`${T('rateN',String(j.ort).replace('.',G.lang()==='tr'?',':'.'),j.n)} · ${T('rateMine',y)}`;G.toast(T('rateThanks'))}}catch{G.toast(T('syncErr'))}});
+  try{const r=await fetch(API+'/puan',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({yer:box.dataset.yer,yildiz:y,ziyaret:damgali(box.dataset.yer)})});const j=await r.json();
+    if(r.ok){box._draw(j);G.toast(T('rateThanks'))}}catch{G.toast(T('syncErr'))}});
 }
 if(window.GZ)start();else window.addEventListener('gz-ready',start,{once:true});
 })();

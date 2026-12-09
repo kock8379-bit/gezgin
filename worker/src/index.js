@@ -164,20 +164,23 @@ async function isletmeListe(req, env, h) {
 // ---------------- Puan ----------------
 async function puanVer(req, env, h) {
   const b = await req.json().catch(() => null);
-  const yer = temiz(b?.yer, 80), y = Math.round(+b?.yildiz);
+  const yer = temiz(b?.yer, 80), y = Math.round(+b?.yildiz), z = b?.ziyaret ? 1 : 0;
   if (!yer || !(y >= 1 && y <= 5)) return json({ hata: 'geçersiz' }, 400, h);
   const k = await kim(req, env);
   if (!await sinir(env, `puan:${k}`, 60, 86400)) return json({ hata: 'çok fazla' }, 429, h);
-  await env.DB.prepare('INSERT OR REPLACE INTO puan (yer,kim,yildiz,zaman) VALUES (?,?,?,?)').bind(yer, k, y, now()).run();
-  const r = await env.DB.prepare('SELECT AVG(yildiz) ort, COUNT(*) n FROM puan WHERE yer=?').bind(yer).first();
-  return json({ yer, ort: r.ort ? Math.round(r.ort * 10) / 10 : null, n: r.n, benim: y }, 200, h);
+  await turKolon(env);
+  await env.DB.prepare('INSERT OR REPLACE INTO puan (yer,kim,yildiz,zaman,ziyaret) VALUES (?,?,?,?,?)').bind(yer, k, y, now(), z).run();
+  const r = await env.DB.prepare('SELECT AVG(yildiz) ort, COUNT(*) n, AVG(CASE WHEN ziyaret=1 THEN yildiz END) zort, SUM(CASE WHEN ziyaret=1 THEN 1 ELSE 0 END) zn FROM puan WHERE yer=?').bind(yer).first();
+  const yuv = v => v ? Math.round(v * 10) / 10 : null;
+  return json({ yer, ort: yuv(r.ort), n: r.n, zort: yuv(r.zort), zn: r.zn || 0, benim: y }, 200, h);
 }
 async function puanAl(req, env, h, url) {
   const yerler = temiz(url.searchParams.get('yer'), 2000).split(',').map(s => s.trim()).filter(Boolean).slice(0, 40);
   if (!yerler.length) return json({}, 200, h);
   const k = await kim(req, env), q = yerler.map(() => '?').join(',');
-  const r = await env.DB.prepare(`SELECT yer, AVG(yildiz) ort, COUNT(*) n, MAX(CASE WHEN kim=? THEN yildiz END) benim FROM puan WHERE yer IN (${q}) GROUP BY yer`).bind(k, ...yerler).all();
-  const o = {}; for (const x of r.results) o[x.yer] = { ort: Math.round(x.ort * 10) / 10, n: x.n, benim: x.benim };
+  await turKolon(env);
+  const r = await env.DB.prepare(`SELECT yer, AVG(yildiz) ort, COUNT(*) n, AVG(CASE WHEN ziyaret=1 THEN yildiz END) zort, SUM(CASE WHEN ziyaret=1 THEN 1 ELSE 0 END) zn, MAX(CASE WHEN kim=? THEN yildiz END) benim FROM puan WHERE yer IN (${q}) GROUP BY yer`).bind(k, ...yerler).all();
+  const o = {}; for (const x of r.results) o[x.yer] = { ort: Math.round(x.ort * 10) / 10, n: x.n, zort: x.zort ? Math.round(x.zort * 10) / 10 : null, zn: x.zn || 0, benim: x.benim };
   return json(o, 200, { ...h, 'cache-control': 'no-store' });
 }
 
@@ -207,7 +210,7 @@ async function paylasimEkle(req, env, h) {
   const b = await req.json().catch(() => null);
   if (!b) return json({ hata: 'istek okunamadı' }, 400, h);
   const yer = temiz(b.yer, 80), yerad = temiz(b.yerad, 120), ad = temiz(b.ad, 40), metin = temiz(b.metin, 600), y = Math.round(+b.yildiz);
-  const tur = ['deneyim', 'ani', 'efsane'].includes(b.tur) ? b.tur : 'deneyim';
+  const tur = ['deneyim', 'ani', 'efsane'].includes(b.tur) ? b.tur : 'deneyim', z = b.ziyaret ? 1 : 0;
   await turKolon(env);
   const fotolar = (Array.isArray(b.fotolar) ? b.fotolar : []).slice(0, 3);
   if (!yer || !(y >= 1 && y <= 5)) return json({ hata: 'Lütfen 1–5 yıldız ver.' }, 400, h);
@@ -218,10 +221,10 @@ async function paylasimEkle(req, env, h) {
   if (!await sinir(env, `pay:${k}:${gun}`, 10, 86400)) return json({ hata: 'Bugün çok fazla paylaşım yaptın, yarın tekrar dene.' }, 429, h);
   let durum = 0, neden = '';
   try { const d = await denetle(env, yerad, metin, resimler); durum = d.uygun ? 1 : -1; neden = d.neden } catch (e) { durum = 0; neden = 'otomatik denetim yapılamadı' }
-  const r = await env.DB.prepare('INSERT INTO paylasim (yer,yerad,kim,ad,yildiz,metin,zaman,durum,neden,tur) VALUES (?,?,?,?,?,?,?,?,?,?) RETURNING id')
-    .bind(yer, yerad, k, ad, y, metin, now(), durum, neden, tur).first();
+  const r = await env.DB.prepare('INSERT INTO paylasim (yer,yerad,kim,ad,yildiz,metin,zaman,durum,neden,tur,ziyaret) VALUES (?,?,?,?,?,?,?,?,?,?,?) RETURNING id')
+    .bind(yer, yerad, k, ad, y, metin, now(), durum, neden, tur, z).first();
   for (const im of resimler) await env.DB.prepare('INSERT INTO foto (paylasim,veri,tur) VALUES (?,?,?)').bind(r.id, im.veri, im.tur).run();
-  await env.DB.prepare('INSERT OR REPLACE INTO puan (yer,kim,yildiz,zaman) VALUES (?,?,?,?)').bind(yer, k, y, now()).run();
+  await env.DB.prepare('INSERT OR REPLACE INTO puan (yer,kim,yildiz,zaman,ziyaret) VALUES (?,?,?,?,?)').bind(yer, k, y, now(), z).run();
   if (durum === -1) return json({ durum, hata: neden || 'Paylaşımın kurallara uymadığı için yayınlanmadı.' }, 422, h);
   return json({ durum, id: r.id }, 200, h);
 }
@@ -229,9 +232,9 @@ async function paylasimListe(req, env, h, url) {
   const yer = temiz(url.searchParams.get('yer'), 80);
   if (!yer) return json({ liste: [] }, 200, h);
   await turKolon(env);
-  const r = await env.DB.prepare(`SELECT p.id, p.ad, p.yildiz, p.metin, p.zaman, p.tur, (SELECT group_concat(f.id) FROM foto f WHERE f.paylasim=p.id) fotolar
+  const r = await env.DB.prepare(`SELECT p.id, p.ad, p.yildiz, p.metin, p.zaman, p.tur, p.ziyaret, (SELECT group_concat(f.id) FROM foto f WHERE f.paylasim=p.id) fotolar
     FROM paylasim p WHERE p.yer=? AND p.durum=1 ORDER BY p.zaman DESC LIMIT 40`).bind(yer).all();
-  const liste = r.results.map(x => ({ id: x.id, ad: x.ad, yildiz: x.yildiz, metin: x.metin, zaman: x.zaman, tur: x.tur || 'deneyim', fotolar: x.fotolar ? String(x.fotolar).split(',').map(Number) : [] }));
+  const liste = r.results.map(x => ({ id: x.id, ad: x.ad, yildiz: x.yildiz, metin: x.metin, zaman: x.zaman, tur: x.tur || 'deneyim', ziyaret: !!x.ziyaret, fotolar: x.fotolar ? String(x.fotolar).split(',').map(Number) : [] }));
   return json({ liste }, 200, { ...h, 'cache-control': 'no-store' });
 }
 async function fotoAl(req, env, h, id) {
@@ -266,7 +269,12 @@ async function yonetimKarar(req, env, h, id) {
 
 
 let turHazir = false;
-async function turKolon(env) { if (turHazir) return; try { await env.DB.prepare('ALTER TABLE paylasim ADD COLUMN tur TEXT').run() } catch (e) {} turHazir = true }
+async function turKolon(env) {
+  if (turHazir) return;
+  for (const s of ['ALTER TABLE paylasim ADD COLUMN tur TEXT', 'ALTER TABLE paylasim ADD COLUMN ziyaret INTEGER NOT NULL DEFAULT 0', 'ALTER TABLE puan ADD COLUMN ziyaret INTEGER NOT NULL DEFAULT 0'])
+    try { await env.DB.prepare(s).run() } catch (e) {}
+  turHazir = true;
+}
 
 // ---------------- Gizli cennet önerileri ----------------
 async function oneriEkle(req, env, h) {

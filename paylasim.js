@@ -10,19 +10,20 @@ tr:{h:'Gezginlerin paylaşımları',add:'📷 Puanla, yorum yaz, fotoğraf payla
  ok:'Teşekkürler! Paylaşımın yayında.',pending:'Teşekkürler! Paylaşımın kontrolden sonra yayınlanacak.',needStar:'Lütfen yıldız ver.',needSome:'Bir yorum yaz ya da fotoğraf ekle.',
  rules:'Paylaşımın herkese açık olur. Fotoğraflardaki konum bilgisi silinir. Yüzü görünen kişilerin iznini al; uygunsuz içerik otomatik olarak engellenir.',
  report:'Bildir',reported:'Bildirimin alındı, teşekkürler.',err:'Gönderilemedi, biraz sonra tekrar dene.',more:'Daha fazla göster',anon:'Gezgin',remove:'Kaldır',
- star:n=>`${n} yıldız`,photo:'Fotoğraf',kind:'Paylaşım türü',k_deneyim:'Deneyimim',k_ani:'Bir anım',k_efsane:'Yerel hikâye / efsane',b_ani:'💭 Kişisel anı',b_efsane:'📜 Yerel hikâye – doğrulanmamış'},
+ star:n=>`${n} yıldız`,photo:'Fotoğraf',kind:'Paylaşım türü',k_deneyim:'Deneyimim',k_ani:'Bir anım',k_efsane:'Yerel hikâye / efsane',b_ani:'💭 Kişisel anı',b_efsane:'📜 Yerel hikâye – doğrulanmamış',v:'✓ Ziyaret etti',vT:'Bu kişi orada damga basmış'},
 en:{h:'Travellers’ posts',add:'📷 Rate, review, share photos',none:'No posts yet. Been here? Be the first to share!',
  stars:'Your rating',name:'Your name or nickname (optional)',text:'Your experience (optional)',textPh:'How was it? When to go, what to know?',
  photos:'Photos (up to 3)',pick:'Choose photos',send:'Share',cancel:'Cancel',sending:'Sending and checking…',
  ok:'Thanks! Your post is live.',pending:'Thanks! Your post will appear after review.',needStar:'Please choose a star rating.',needSome:'Write a review or add a photo.',
  rules:'Your post is public. Location data is removed from photos. Ask people in your photos for permission; inappropriate content is blocked automatically.',
  report:'Report',reported:'Thanks, we got your report.',err:'Couldn’t send, please try again shortly.',more:'Show more',anon:'Traveller',remove:'Remove',
- star:n=>`${n} stars`,photo:'Photo',kind:'Type of post',k_deneyim:'My experience',k_ani:'A memory',k_efsane:'Local story / legend',b_ani:'💭 Personal memory',b_efsane:'📜 Local story – unverified'}};
+ star:n=>`${n} stars`,photo:'Photo',kind:'Type of post',k_deneyim:'My experience',k_ani:'A memory',k_efsane:'Local story / legend',b_ani:'💭 Personal memory',b_efsane:'📜 Local story – unverified',v:'✓ Visited',vT:'This person stamped their passport here'}};
 
 function start(){
 const G=window.GZ;if(!G)return;
 const T=(k,...a)=>{const v=(G.lang()==='tr'?TX.tr:TX.en)[k];return typeof v==='function'?v(...a):v};
 const esc=G.esc,$=s=>document.querySelector(s),store=G.store;
+const damgali=id=>{try{return !!(JSON.parse(store.get('gz-damga','{}'))||{})[id]}catch{return false}};
 
 const css=document.createElement('style');css.textContent=`
 .gzs{margin:18px 0 6px;border-top:1px solid var(--line);padding-top:14px}
@@ -47,6 +48,7 @@ const css=document.createElement('style');css.textContent=`
 .gzs li .ph{display:flex;gap:6px;margin-top:8px;overflow-x:auto}.gzs li .ph button{border:0;padding:0;background:none;cursor:zoom-in;flex:none}
 .gzs li .ph img{height:110px;width:auto;max-width:200px;object-fit:cover;border-radius:10px;display:block;background:var(--line)}
 .gzs li .rp{margin-inline-start:auto;border:0;background:none;color:var(--mute);font-size:12.5px;cursor:pointer;text-decoration:underline;min-height:32px}
+.gzs .vz{font-size:12.5px;font-weight:700;color:light-dark(#1f6b3a,#7fd49b);background:light-dark(#dff1e5,#173826);border-radius:10px;padding:1px 8px}
 .gzlb{position:fixed;inset:0;z-index:3000;background:rgba(0,0,0,.88);display:grid;place-items:center;padding:16px;cursor:zoom-out}
 .gzlb img{max-width:100%;max-height:100%;border-radius:8px}
 `;document.head.appendChild(css);
@@ -64,7 +66,7 @@ async function shrink(file){
 
 function listHTML(l){
   if(!l.length)return `<p class="rl" style="font-size:14px">${esc(T('none'))}</p>`;
-  return `<ul>${l.map(p=>`<li><div class="hd"><b>${esc(p.ad||T('anon'))}</b><span class="y" aria-label="${esc(T('star',p.yildiz))}">${'★'.repeat(p.yildiz)}${'☆'.repeat(5-p.yildiz)}</span><time>${esc(fmtD(p.zaman))}</time>${p.tur==='ani'||p.tur==='efsane'?`<span style="font-size:12.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1px 8px">${esc(T('b_'+p.tur))}</span>`:''}
+  return `<ul>${l.map(p=>`<li><div class="hd"><b>${esc(p.ad||T('anon'))}</b><span class="y" aria-label="${esc(T('star',p.yildiz))}">${'★'.repeat(p.yildiz)}${'☆'.repeat(5-p.yildiz)}</span>${p.ziyaret?`<span class="vz" title="${esc(T('vT'))}">${esc(T('v'))}</span>`:''}<time>${esc(fmtD(p.zaman))}</time>${p.tur==='ani'||p.tur==='efsane'?`<span style="font-size:12.5px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1px 8px">${esc(T('b_'+p.tur))}</span>`:''}
     <button type="button" class="rp" data-rp="${p.id}">${esc(T('report'))}</button></div>${p.metin?`<p>${esc(p.metin)}</p>`:''}
     ${p.fotolar.length?`<div class="ph">${p.fotolar.map(f=>`<button type="button" data-lb="${API}/foto/${f}"><img loading="lazy" alt="${esc(T('photo'))}" src="${API}/foto/${f}"></button>`).join('')}</div>`:''}</li>`).join('')}</ul>`;
 }
@@ -116,7 +118,7 @@ document.addEventListener('submit',async e=>{
   if(!metin&&!photos.length){msg.classList.add('err');msg.textContent=T('needSome');return}
   store.set('gz-ad',ad);go.disabled=true;msg.textContent=T('sending');
   const id=box.dataset.yer,i=G.REG.get(id);
-  try{const r=await fetch(API+'/paylasim',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({yer:id,yerad:i?G.nameOf(i):'',ad,metin,yildiz:stars,fotolar:photos,tur:f.tur.value})});
+  try{const r=await fetch(API+'/paylasim',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({yer:id,yerad:i?G.nameOf(i):'',ad,metin,yildiz:stars,fotolar:photos,tur:f.tur.value,ziyaret:damgali(id)})});
     const j=await r.json().catch(()=>({}));
     if(!r.ok)throw new Error(j.hata||T('err'));
     box.querySelector('.fm').innerHTML=`<p class="msg ok">${esc(j.durum===1?T('ok'):T('pending'))}</p>`;
