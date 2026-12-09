@@ -39,11 +39,19 @@ jobs:
           MODEL: ${{ inputs.model }}
           STIL: ${{ inputs.stil }}
           KONTROL: ${{ inputs.kontrol }}
-        run: node tools/tts.mjs
+        run: |
+          if [ "${KONTROL#resim}" != "$KONTROL" ]; then
+            # resim modu: kontrol=resim (üret) ya da kontrol=resimliste (sadece modelleri listele); metin = tools/resim altındaki JSON
+            if [ "$KONTROL" = "resimliste" ]; then KONTROL=1 node tools/img.mjs; else KONTROL= TANIM="tools/resim/${{ inputs.metin }}" node tools/img.mjs; fi
+          else
+            node tools/tts.mjs
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: ses-${{ github.run_id }}
-          path: ses/
+          path: |
+            ses/
+            resim/
           retention-days: 14
           if-no-files-found: ignore
