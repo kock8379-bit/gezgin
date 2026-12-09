@@ -14,6 +14,14 @@ const otelHedef=i=>{const dil=document.documentElement.lang||'tr',ad=encodeURICo
 const ORTAK_ACIK=()=>ORTAKLIK.sablon.includes('{URL}');
 const KONAKLAMA_URL=i=>ORTAK_ACIK()?ORTAKLIK.sablon.replace('{URL}',encodeURIComponent(otelHedef(i)))
   :`https://www.google.com/maps/search/${encodeURIComponent(document.documentElement.lang==='tr'?'otel':'hotel')}/@${i.lat},${i.lon},14z`;
+/* Klook (Travelpayouts) bilet ve turlar. Bağlantı Travelpayouts'un kendi yönlendirmesinden geçer, böylece her tıklama hesaba sayılır.
+   Türkiye'de yalnızca Klook'ta tur/bilet bulunan turistik bölgelerde, dünyada her ünlü yerde gösterilir. */
+const KLOOK_SABLON='https://tp.media/r?campaign_id=137&marker=819740&p=4110&trs=614594&u={URL}';
+const KLOOK_TR={istanbul:'Istanbul',kapadokya:'Cappadocia',efes:'Ephesus',pamukkale:'Pamukkale',antalya:'Antalya',bodrum:'Bodrum',canakkale:'Troy',ankara:'Ankara',trabzon:'Trabzon',bursa:'Bursa',konya:'Konya'};
+const klookSorgu=i=>{if(!i||i.cat==='event'||!i.guide)return '';const Z=window.GZ,g=Z?.findG?.(i.guide);if(!g)return '';
+  if(Z.isW?.(g))return (i.cat==='hist'||i.cat==='museum')&&Array.isArray(i.name)?(i.name[1]||i.name[0]):'';
+  return KLOOK_TR[g.id]||''};
+const klookURL=q=>KLOOK_SABLON.replace('{URL}',encodeURIComponent(`https://www.klook.com/${(document.documentElement.lang||'tr')==='tr'?'tr':'en-US'}/search/result/?query=${encodeURIComponent(q)}`));
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 
 const TX={
@@ -42,7 +50,7 @@ tr:{
  sync:'Cihazlar arası eşitle',syncLead:'Listeni ve gittiğin yerleri bir kodla telefonun ve bilgisayarın arasında eşitle. Giriş gerekmez.',
  syncMake:'Eşitleme kodu oluştur',syncCode:'Eşitleme kodun',syncAuto:'Bu cihazdaki değişiklikler bu koda otomatik kaydedilir. Diğer cihazda bu kodu gir.',
  syncEnter:'Başka cihazdaki kodu gir',syncGet:'Bağlan',syncOk:'Liste eşitlendi',syncBad:'Kod bulunamadı',syncOff:'Bu cihazı ayır',syncErr:'Sunucuya ulaşılamadı',
- rate:'Puanla',hotels:'Yakındaki oteller',hotelNote:'Rezervasyonunu buradan yaparsan, sana hiçbir ek ücret olmadan Gezgin’in ücretsiz kalmasına destek olursun 💛',rateNone:'Henüz puan yok, ilk puanı sen ver.',rateN:(a,n)=>`${a} · ${n} oy`,rateMine:y=>`Senin puanın: ${y}`,rateV:(a,n)=>`✓ ziyaretçiler: ${a} · ${n} oy`,rateVT:'Damga basıp puan verenlerin ortalaması',rateThanks:'Teşekkürler!',star:n=>`${n} yıldız`
+ rate:'Puanla',hotels:'Yakındaki oteller',tickets:'🎟 Bilet ve turlar',hotelNote:'Bilet ya da rezervasyonunu buradan alırsan, sana hiçbir ek ücret olmadan Gezgin’in ücretsiz kalmasına destek olursun 💛',rateNone:'Henüz puan yok, ilk puanı sen ver.',rateN:(a,n)=>`${a} · ${n} oy`,rateMine:y=>`Senin puanın: ${y}`,rateV:(a,n)=>`✓ ziyaretçiler: ${a} · ${n} oy`,rateVT:'Damga basıp puan verenlerin ortalaması',rateThanks:'Teşekkürler!',star:n=>`${n} yıldız`
 },
 en:{
  nav:'Plan',title:'Plan your trip',sub:'Where, for how long, and what do you love? We build a timed day plan from real places on Gezgin.',
@@ -69,7 +77,7 @@ en:{
  sync:'Sync between devices',syncLead:'Sync your list and visited places between your phone and computer with a code. No sign-in needed.',
  syncMake:'Create a sync code',syncCode:'Your sync code',syncAuto:'Changes on this device are saved to this code automatically. Enter it on your other device.',
  syncEnter:'Enter a code from another device',syncGet:'Connect',syncOk:'List synced',syncBad:'Code not found',syncOff:'Unlink this device',syncErr:'Couldn’t reach the server',
- rate:'Rate',hotels:'Hotels nearby',hotelNote:'Book through this link and you help keep Gezgin free, at no extra cost to you 💛',rateNone:'No ratings yet, be the first.',rateN:(a,n)=>`${a} · ${n} ratings`,rateMine:y=>`Your rating: ${y}`,rateV:(a,n)=>`✓ visitors: ${a} · ${n} votes`,rateVT:'Average of people who stamped their passport here',rateThanks:'Thanks!',star:n=>`${n} stars`
+ rate:'Rate',hotels:'Hotels nearby',tickets:'🎟 Tickets & tours',hotelNote:'Book through these links and you help keep Gezgin free, at no extra cost to you 💛',rateNone:'No ratings yet, be the first.',rateN:(a,n)=>`${a} · ${n} ratings`,rateMine:y=>`Your rating: ${y}`,rateV:(a,n)=>`✓ visitors: ${a} · ${n} votes`,rateVT:'Average of people who stamped their passport here',rateThanks:'Thanks!',star:n=>`${n} stars`
 }};
 
 function start(){
@@ -437,11 +445,16 @@ async function addRating(){
   if((i.cat==='hist'||i.cat==='museum')&&act&&!act.querySelector('.gz-stamp')){const D=(()=>{try{return JSON.parse(store.get('gz-damga','{}'))||{}}catch{return {}}})();
     const sb=document.createElement('button');sb.type='button';sb.className=(D[id]?'ok':'sec')+' gz-stamp';sb.dataset.stamp=id;sb.textContent=D[id]?T('stampHave'):T('stamp');act.prepend(sb)}
   if(i.gizli&&!$('#sheetBody .gz-gem')){const t=document.createElement('span');t.className='tag gz-gem';t.style.cssText='background:#2e6b5e;margin-inline-start:6px';t.textContent=T('gemTag');($('#sheetBody .sb .tag')||anchor).after(t)}
-  // Konaklama: iş birliği (ortaklık) bağlantısı belirlenince KONAKLAMA_URL değiştirilir
-  if(act&&!act.querySelector('.gz-hotel')){const a=document.createElement('a');a.className='sec gz-hotel';a.target='_blank';a.rel='noopener';
+  // Ortaklık düğmeleri: otel (KONAKLAMA_URL) ve Klook bilet/tur. Not yalnızca bir ortaklık bağlantısı gösterildiğinde çıkar.
+  const tikla=ad=>{try{navigator.sendBeacon(API+'/tikla',new Blob([JSON.stringify({ad})],{type:'text/plain'}))}catch{}};
+  if(act&&!act.querySelector('.gz-hotel')){let ortak=false;
+    const kq=klookSorgu(i);
+    if(kq){const k=document.createElement('a');k.className='sec gz-klook';k.target='_blank';k.rel='noopener sponsored';
+      k.href=klookURL(kq);k.textContent=T('tickets');act.appendChild(k);k.addEventListener('click',()=>tikla('klook'));ortak=true}
+    const a=document.createElement('a');a.className='sec gz-hotel';a.target='_blank';a.rel='noopener'+(ORTAK_ACIK()?' sponsored':'');
     a.href=KONAKLAMA_URL(i);a.textContent=T('hotels');act.appendChild(a);
-    a.addEventListener('click',()=>{try{navigator.sendBeacon(API+'/tikla',new Blob([JSON.stringify({ad:ORTAK_ACIK()?'otel-ortak':'otel'})],{type:'text/plain'}))}catch{}});
-    if(ORTAK_ACIK()&&!$('#sheetBody .gz-hnote')){const n=document.createElement('p');n.className='gz-hnote';n.textContent=T('hotelNote');act.appendChild(n)}}
+    a.addEventListener('click',()=>tikla(ORTAK_ACIK()?'otel-ortak':'otel'));if(ORTAK_ACIK())ortak=true;
+    if(ortak&&!$('#sheetBody .gz-hnote')){const n=document.createElement('p');n.className='gz-hnote';n.textContent=T('hotelNote');act.appendChild(n)}}
   try{const r=await fetch(`${API}/puan?yer=${encodeURIComponent(id)}`);const j=await r.json();if(box.isConnected)draw(j[id]||null)}catch{}
 }
 new MutationObserver(()=>addRating()).observe($('#sheetBody'),{childList:true});
