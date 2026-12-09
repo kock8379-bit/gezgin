@@ -21,7 +21,8 @@ const KLOOK_TR={istanbul:'Istanbul',kapadokya:'Cappadocia',efes:'Ephesus',pamukk
 const klookSorgu=i=>{if(!i||i.cat==='event'||!i.guide)return '';const Z=window.GZ,g=Z?.findG?.(i.guide);if(!g)return '';
   if(Z.isW?.(g))return (i.cat==='hist'||i.cat==='museum')&&Array.isArray(i.name)?(i.name[1]||i.name[0]):'';
   return KLOOK_TR[g.id]||''};
-const klookURL=q=>KLOOK_SABLON.replace('{URL}',encodeURIComponent(`https://www.klook.com/${(document.documentElement.lang||'tr')==='tr'?'tr':'en-US'}/search/result/?query=${encodeURIComponent(q)}`));
+// Klook'ta Türkçe sürüm yok (/tr/ ana sayfaya atıyor); arama sayfası en-US ile açılır, Klook dili ve para birimini sonra kendisi önerir.
+const klookURL=q=>KLOOK_SABLON.replace('{URL}',encodeURIComponent(`https://www.klook.com/en-US/search/result/?query=${encodeURIComponent(q)}`));
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 
 const TX={
