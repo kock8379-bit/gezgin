@@ -568,6 +568,16 @@ let sheetReturn=null;
 function openSheet(cur){const sh=$('#sheet');if(!sh.classList.contains('open'))sheetReturn=document.activeElement;
   sh.dataset.cur=cur||'';sh.setAttribute('aria-label',sh.querySelector('h2')?.textContent.trim()||t('details'));
   sh.classList.add('open');$('#bg').classList.add('open');sh.focus({preventScroll:true})}
+/* kartı aşağı çekerek kapatma (telefon): en üstteyken parmakla aşağı sürüklenince kart izler, yeterince çekilince kapanır */
+{const sh=$('#sheet'),bg=$('#bg');let y0=0,x0=0,t0=0,dy=0,drag=false,can=false;
+ sh.addEventListener('touchstart',e=>{if(!sh.classList.contains('open')||e.touches.length>1)return;const t=e.touches[0];y0=t.clientY;x0=t.clientX;t0=Date.now();dy=0;drag=false;
+   can=sh.scrollTop<=0||!!e.target.closest('.grab')},{passive:true});
+ sh.addEventListener('touchmove',e=>{if(!can)return;const t=e.touches[0],d=t.clientY-y0,dx=Math.abs(t.clientX-x0);
+   if(!drag){if(d>8&&d>dx*1.2&&sh.scrollTop<=0)drag=true;else{if(d<-4||dx>12)can=false;return}}
+   e.preventDefault();dy=Math.max(0,d);sh.style.transition='none';sh.style.transform=`translateY(${dy}px)`;bg.style.opacity=String(Math.max(0,1-dy/(sh.offsetHeight||600)))},{passive:false});
+ const end=()=>{if(!drag){can=false;return}drag=false;can=false;const v=dy/Math.max(1,Date.now()-t0);sh.style.transition='';bg.style.opacity='';
+   if(dy>Math.min(140,sh.offsetHeight*.25)||(v>.6&&dy>40)){sh.style.transform='';closeSheet()}else sh.style.transform=''};
+ sh.addEventListener('touchend',end);sh.addEventListener('touchcancel',end);}
 function closeSheet(){stopSpeak();document.querySelectorAll('#sheet video').forEach(v=>v.pause());const sh=$('#sheet'),was=sh.classList.contains('open');sh.classList.remove('open');$('#bg').classList.remove('open');sh.dataset.cur='';
   if(was&&sheetReturn?.isConnected)sheetReturn.focus({preventScroll:true});sheetReturn=null}
 function refreshViews(){renderFavs();renderGuides();if(S.started)render()}
