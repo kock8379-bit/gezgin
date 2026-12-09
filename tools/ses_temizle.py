@@ -37,22 +37,22 @@ def temizle(src, dst, sr=24000):
         a = a[max(0, b2 - 2) * w:].copy()
     else:
         a = a[max(0, b0 - 2) * w:].copy()
-    # sondaki gürültü patlaması: konuşmanın en sonunda, kısa bir boşluktan sonra gelen ve konuşmadan çok daha yüksek
-    # 0,35 sn'den kısa bir ses varsa (TTS'in bıraktığı bozuk son) kesilir
-    w2 = sr // 100; m = len(a) // w2
-    if m > 50:
+    # sondaki gürültü patlaması: konuşmanın en sonundaki kısa (≤0,36 sn), hışırtı gibi (yüksek frekanslı) parçalar kesilir.
+    # Konuşma seslerinde 4 kHz üstü enerji oranı ~0,05-0,15; TTS'in bıraktığı bozuk sonlarda ~0,5.
+    w2 = sr // 100
+    for _ in range(3):
+        m = len(a) // w2
+        if m < 50: break
         db = 20 * np.log10(np.sqrt((a[:m * w2].reshape(m, w2) ** 2).mean(1)) / 32768 + 1e-9)
-        konusma = db[db > -40]
-        if len(konusma) > 20:
-            med = float(np.median(konusma)); e = m - 1
-            while e > 0 and db[e] < -45: e -= 1
-            # e'den geriye 40 kare içinde en az 3 kare süren sessizlik ara; patlama onun ardından başlar
-            g0 = None; run = 0
-            for j in range(e, max(0, e - 40), -1):
-                run = run + 1 if db[j] <= -40 else 0
-                if run >= 3: g0 = j; break
-            if g0 is not None and 3 < (e - g0) <= 38 and db[g0 + 3:e + 1].max() > med + 8:
-                a = a[:(g0 + 2) * w2].copy(); kes += (e - g0) / 100
+        e = m - 1
+        while e > 0 and db[e] < -40: e -= 1
+        b = e
+        while b > 0 and db[b] > -40: b -= 1
+        if not (0 < e - b <= 36) or b <= 0: break
+        x = a[(b + 1) * w2:(e + 1) * w2]
+        sp = np.abs(np.fft.rfft(x)); fq = np.fft.rfftfreq(len(x), 1 / sr)
+        if sp.sum() <= 0 or sp[fq > 4000].sum() / sp.sum() < 0.35: break
+        a = a[:(b + 1) * w2].copy(); kes += (len(x)) / sr
     g = min(len(a), int(0.015 * sr)); a[:g] *= np.linspace(0, 1, g)
     f = min(len(a), int(0.03 * sr)); a[len(a) - f:] *= np.linspace(1, 0, f)
     pad = np.zeros(int(0.4 * sr), np.float32)
