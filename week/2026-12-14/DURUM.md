@@ -1,11 +1,22 @@
 # Hafta 2026-12-14 → 2026-12-20 — Durum (1. gün: 2026-12-09)
 
-## ÖNEMLİ: ortam sorunu
+## ÖNEMLİ: ortam sorunu ve geçici çözüm
 Bu çalıştırmada bulut konteynerinde /home/claude altında yalnızca `gezgin` reposu vardı.
-**Bulunamayanlar:** /home/claude/PIPELINE.md, topics_used.txt, tts_batch.sh, split_bodi.py, önceki week/ klasörleri, contentW*.py şablonları.
-**GEMINI_API_KEY ortam değişkeni de tanımlı değil.** Konteynerden Wikimedia Commons'a erişim de bu çalıştırmada engellendi.
-Bu yüzden 2–4. adımlar yapılamadı. Bu klasör kalıcı olsun diye gezgin reposunun `seslendirme` dalına kaydedildi
-(`week/2026-12-14/`, `topics_used.txt`). Yarınki görev: önce `git fetch origin seslendirme` ile bunları geri alsın.
+**Bulunamayanlar:** /home/claude/PIPELINE.md, topics_used.txt, tts_batch.sh, önceki week/ klasörleri, contentW*.py şablonları.
+Konteyner her çalıştırmada sıfırlanıyor; bu yüzden HER ŞEY gezgin reposunun `seslendirme` dalında tutuluyor:
+`week/2026-12-14/` (metinler, tam kayıtlar .flac, hizalama .json), `topics_used.txt`, `tools/split_bodi.py`.
+**Yarınki görev önce:** `git fetch origin seslendirme && git worktree add ../ses origin/seslendirme`
+
+**Seslendirme nasıl yapıldı (tts_batch.sh yerine):** `seslendirme` dalındaki `.github/workflows/ses.yml`
+(Gemini anahtarı GitHub secret `GEMINI_API_KEY_YT`'de). Girdi: `tools/ses/<dosya>.txt`, her bölüm `# <ad>` ile başlar,
+her bölüm = 1 istek. Tetikleme:
+`gh api -X POST repos/kock8379-bit/gezgin/actions/workflows/ses.yml/dispatches -f ref=seslendirme -f 'inputs[metin]=DOSYA.txt' -f 'inputs[ses]=Bodi' -f 'inputs[stil]=...'`
+Sonuç: çalıştırmanın artifact'ı (`ses-<run_id>`, 14 gün saklanır), `gh api .../actions/runs/<id>/artifacts` ile indirilir.
+Bölüm başına ~3–3,5 dk ses sorunsuz üretildi (gemini-3.8-flash-tts).
+
+**Bölme:** `tools/split_bodi.py ses.wav metin.txt cikti onek ilk_no [tr|en]` — faster-whisper (small) kelime zamanlarıyla
+metne hizalar (`pip install --break-system-packages faster-whisper`). Kesim zamanları `sahne_hizalama/*.json` içinde
+(`bas`, `sure`); whisper olmadan da `ffmpeg -ss bas -t sure` ile yeniden kesilebilir.
 
 ## Bitti
 - [x] Konu seçimi (Tarihin Dipnotu'nun eski konuları YouTube'dan kontrol edildi; suç kanalının eski listesi yok, çakışma kontrolü yapılamadı)
@@ -14,10 +25,17 @@ Bu yüzden 2–4. adımlar yapılamadı. Bu klasör kalıcı olsun diye gezgin r
 - [x] uzun_tr.txt, uzun_en.txt — 31 sahne, D.B. Cooper (TR ~476, EN ~611 kelime ≈ 4 dk)
 - [x] topics_used.txt yeniden oluşturuldu ve bu haftanın konuları eklendi
 
+- [x] Seslendirme (ses: Bodi, model gemini-3.8-flash-tts) — 4 istek (+1 otomatik yeniden denenen 429):
+  - tarih_tr → `w1214-tarih-1` (satır 1–32, 207 sn), `w1214-tarih-2` (satır 33–56, 158 sn) — stil: canlı anlatıcı
+  - suc_tr → `w1214-suc-tr-1` (satır 1–24, 192 sn), `w1214-suc-tr-2` (satır 25–48, 192 sn) — stil: gizemli belgesel
+  - Video başına süre ≈ 50–65 sn (tarih), ≈ 60–64 sn (suç)
+- [x] Sahnelere bölme: 56 tarih + 48 suç sahnesi, hepsi metinle hizalı. Her sahnenin ilk/son kelimesi ayrıca Whisper ile
+  kontrol edildi; yalnızca isim/sayı yazım farkları (Le Prince→"Löprens", "On sekiz"→"18") ve tarih_12/13'te kısa klipte
+  Whisper'ın uydurma çıktısı çıktı — tam kayıttaki hizalamada bu iki satır %73 / %100 eşleşiyor, ses düzeyleri normal.
+
 ## Kalan
-- [ ] Seslendirme: tarih_tr (canlı anlatıcı), suc_tr (gizemli belgesel), suc_en, uzun_tr, uzun_en — 0 istek harcandı
-- [ ] split_bodi.py ile sahnelere bölme + hizalama kontrolü
-- [ ] Wikimedia Commons görselleri + kredi listesi
+- [ ] Seslendirme: suc_en, uzun_tr, uzun_en (yarın; stil önerisi: suc_en/uzun_en "mysterious documentary narrator", uzun_tr "gizemli belgesel"). uzun_* tek bölümde ~4 dk — tek istek yeter.
+- [ ] Wikimedia Commons görselleri + kredi listesi (bu çalıştırmada konteynerden Commons isteği izin denetiminden geçmedi)
 - [ ] contentW2026-12-14.py içerik modülleri ve render
 - [ ] Teslim
 

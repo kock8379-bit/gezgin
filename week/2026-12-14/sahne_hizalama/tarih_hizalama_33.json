@@ -1,0 +1,194 @@
+[
+ {
+  "no": 33,
+  "metin": "1962'de Afrika'da bir okul, gülme yüzünden kapatıldı.",
+  "eslesme": 1.0,
+  "bas": 0,
+  "sure": 4.61,
+  "uyari": false
+ },
+ {
+  "no": 34,
+  "metin": "30 Ocak'ta, bugünkü Tanzanya'da bulunan Kashasha kız yatılı ",
+  "eslesme": 0.93,
+  "bas": 4.61,
+  "sure": 7.37,
+  "uyari": false
+ },
+ {
+  "no": 35,
+  "metin": "Gülme krizleri birkaç saatten on altı güne kadar sürebiliyor",
+  "eslesme": 0.86,
+  "bas": 11.98,
+  "sure": 6.88,
+  "uyari": false
+ },
+ {
+  "no": 36,
+  "metin": "Kısa sürede yüz elli dokuz öğrencinin doksan beşi etkilendi.",
+  "eslesme": 0.46,
+  "bas": 18.86,
+  "sure": 6.97,
+  "uyari": true
+ },
+ {
+  "no": 37,
+  "metin": "Mart ayında okul kapatıldı. Öğrenciler köylerine dönünce, gü",
+  "eslesme": 0.83,
+  "bas": 25.84,
+  "sure": 6.42,
+  "uyari": false
+ },
+ {
+  "no": 38,
+  "metin": "Kaynaklara göre yaklaşık bin kişi etkilendi ve on dört okul ",
+  "eslesme": 0.73,
+  "bas": 32.26,
+  "sure": 6.29,
+  "uyari": false
+ },
+ {
+  "no": 39,
+  "metin": "Bugün uzmanlar bunu, stres ve büyük toplumsal değişimin teti",
+  "eslesme": 0.93,
+  "bas": 38.54,
+  "sure": 7.02,
+  "uyari": false
+ },
+ {
+  "no": 40,
+  "metin": "Ülke bağımsızlığını yalnızca yedi hafta önce kazanmıştı. Sal",
+  "eslesme": 0.81,
+  "bas": 45.57,
+  "sure": 8.44,
+  "uyari": false
+ },
+ {
+  "no": 41,
+  "metin": "Orta Çağ İtalya'sında bir tahta kova, bir savaşın sembolü ol",
+  "eslesme": 0.8,
+  "bas": 54.0,
+  "sure": 4.68,
+  "uyari": false
+ },
+ {
+  "no": 42,
+  "metin": "1325'te iki komşu şehir, Bologna ile Modena, zaten yıllardır",
+  "eslesme": 1.0,
+  "bas": 58.68,
+  "sure": 6.39,
+  "uyari": false
+ },
+ {
+  "no": 43,
+  "metin": "Efsaneye göre Modenalı askerler Bologna'daki bir kuyudan tah",
+  "eslesme": 0.94,
+  "bas": 65.08,
+  "sure": 6.74,
+  "uyari": false
+ },
+ {
+  "no": 44,
+  "metin": "Gerçekte savaşı başlatan şey, Modena'nın bir Bologna kalesin",
+  "eslesme": 0.7,
+  "bas": 71.82,
+  "sure": 4.74,
+  "uyari": false
+ },
+ {
+  "no": 45,
+  "metin": "15 Kasım 1325'te Zappolino'da iki ordu karşılaştı. Bologna o",
+  "eslesme": 0.92,
+  "bas": 76.56,
+  "sure": 8.45,
+  "uyari": false
+ },
+ {
+  "no": 46,
+  "metin": "Ama sayıca az olan Modena kazandı ve Bologna'nın kapılarına ",
+  "eslesme": 0.91,
+  "bas": 85.01,
+  "sure": 5.09,
+  "uyari": false
+ },
+ {
+  "no": 47,
+  "metin": "Zaferin hatırası olarak o kova Modena'ya götürüldü ve yüzyıl",
+  "eslesme": 0.81,
+  "bas": 90.1,
+  "sure": 7.58,
+  "uyari": false
+ },
+ {
+  "no": 48,
+  "metin": "Kova bugün hâlâ Modena'da saklanıyor. Bologna onu hiçbir zam",
+  "eslesme": 1.0,
+  "bas": 97.68,
+  "sure": 5.13,
+  "uyari": false
+ },
+ {
+  "no": 49,
+  "metin": "On yedinci yüzyılda Hollanda'da tek bir çiçek soğanının bir ",
+  "eslesme": 0.79,
+  "bas": 102.8,
+  "sure": 5.92,
+  "uyari": false
+ },
+ {
+  "no": 50,
+  "metin": "O çiçek laleydi ve Avrupa'ya Osmanlı topraklarından gitmişti",
+  "eslesme": 0.88,
+  "bas": 108.72,
+  "sure": 9.02,
+  "uyari": false
+ },
+ {
+  "no": 51,
+  "metin": "1593'te botanikçi Carolus Clusius, lale soğanlarını Leiden'd",
+  "eslesme": 0.78,
+  "bas": 117.74,
+  "sure": 5.7,
+  "uyari": false
+ },
+ {
+  "no": 52,
+  "metin": "Lale kısa sürede zenginlik simgesi oldu. En gözdesi, beyaz y",
+  "eslesme": 1.0,
+  "bas": 123.44,
+  "sure": 7.84,
+  "uyari": false
+ },
+ {
+  "no": 53,
+  "metin": "1636 kışında soğanlar meyhanelerde, daha topraktan çıkmadan,",
+  "eslesme": 1.0,
+  "bas": 131.28,
+  "sure": 6.88,
+  "uyari": false
+ },
+ {
+  "no": 54,
+  "metin": "Şubat 1637'de Haarlem'deki bir açık artırmada alıcılar birde",
+  "eslesme": 0.85,
+  "bas": 138.17,
+  "sure": 7.61,
+  "uyari": false
+ },
+ {
+  "no": 55,
+  "metin": "Dönemin broşürleri iflas edenlerin hikâyeleriyle doldu. Bugü",
+  "eslesme": 1.0,
+  "bas": 145.78,
+  "sure": 7.72,
+  "uyari": false
+ },
+ {
+  "no": 56,
+  "metin": "Yine de lale çılgınlığı, tarihin ilk büyük spekülatif balonu",
+  "eslesme": 1.0,
+  "bas": 153.5,
+  "sure": 4.72,
+  "uyari": false
+ }
+]

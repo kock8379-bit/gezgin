@@ -1,0 +1,194 @@
+[
+ {
+  "no": 1,
+  "metin": "18 Mart 1990 gecesi Boston'da polis üniforması giymiş iki ad",
+  "eslesme": 0.88,
+  "bas": 0,
+  "sure": 9.65,
+  "uyari": false
+ },
+ {
+  "no": 2,
+  "metin": "Gece bekçisi, bir ihbar olduğunu söyleyen bu adamları içeri ",
+  "eslesme": 1.0,
+  "bas": 9.65,
+  "sure": 7.83,
+  "uyari": false
+ },
+ {
+  "no": 3,
+  "metin": "Sahte polisler iki bekçiyi bağlayıp bodruma kapattı ve yakla",
+  "eslesme": 0.86,
+  "bas": 17.48,
+  "sure": 8.2,
+  "uyari": false
+ },
+ {
+  "no": 4,
+  "metin": "Rembrandt'ın tek deniz manzarası Celile Denizi'nde Fırtına v",
+  "eslesme": 0.56,
+  "bas": 25.68,
+  "sure": 8.58,
+  "uyari": true
+ },
+ {
+  "no": 5,
+  "metin": "Güvenlik kameralarının kayıtları da yanlarında götürüldü.",
+  "eslesme": 1.0,
+  "bas": 34.26,
+  "sure": 3.43,
+  "uyari": false
+ },
+ {
+  "no": 6,
+  "metin": "Bugünkü değeri yüz milyonlarca doları bulan bu eserler, tari",
+  "eslesme": 0.94,
+  "bas": 37.7,
+  "sure": 7.95,
+  "uyari": false
+ },
+ {
+  "no": 7,
+  "metin": "Müze, eserlerin geri dönmesini sağlayacak bilgi için on mily",
+  "eslesme": 0.92,
+  "bas": 45.64,
+  "sure": 5.57,
+  "uyari": false
+ },
+ {
+  "no": 8,
+  "metin": "Ve çalınan tabloların boş çerçeveleri, bir gün geri dönerler",
+  "eslesme": 1.0,
+  "bas": 51.22,
+  "sure": 7.11,
+  "uyari": false
+ },
+ {
+  "no": 9,
+  "metin": "22 Kasım 1987 akşamı Chicago'da televizyon izleyenler, ekran",
+  "eslesme": 0.93,
+  "bas": 58.32,
+  "sure": 8.39,
+  "uyari": false
+ },
+ {
+  "no": 10,
+  "metin": "WGN kanalının spor haberleri kesildi, yerine ünlü televizyon",
+  "eslesme": 0.81,
+  "bas": 66.71,
+  "sure": 8.75,
+  "uyari": false
+ },
+ {
+  "no": 11,
+  "metin": "Görüntü yarım dakika bile sürmedi. Ses yoktu, sadece bir uğu",
+  "eslesme": 1.0,
+  "bas": 75.46,
+  "sure": 9.54,
+  "uyari": false
+ },
+ {
+  "no": 12,
+  "metin": "İki saat sonra aynı maskeli adam, bu kez başka bir kanalda, ",
+  "eslesme": 0.95,
+  "bas": 85.0,
+  "sure": 7.85,
+  "uyari": false
+ },
+ {
+  "no": 13,
+  "metin": "Bu sefer yaklaşık bir buçuk dakika ekranda kaldı. Anlamsız s",
+  "eslesme": 0.71,
+  "bas": 92.86,
+  "sure": 8.66,
+  "uyari": false
+ },
+ {
+  "no": 14,
+  "metin": "Bir televizyon yayınını ele geçirmek, ciddi teknik bilgi ve ",
+  "eslesme": 1.0,
+  "bas": 101.52,
+  "sure": 5.67,
+  "uyari": false
+ },
+ {
+  "no": 15,
+  "metin": "Federal İletişim Komisyonu ve FBI soruşturma açtı, yüzlerce ",
+  "eslesme": 1.0,
+  "bas": 107.18,
+  "sure": 6.04,
+  "uyari": false
+ },
+ {
+  "no": 16,
+  "metin": "Ama maskenin arkasındaki kişi hiçbir zaman bulunamadı. Olay ",
+  "eslesme": 0.86,
+  "bas": 113.22,
+  "sure": 8.09,
+  "uyari": false
+ },
+ {
+  "no": 17,
+  "metin": "29 Kasım 1970'te Norveç'in Bergen şehri yakınındaki Isdalen ",
+  "eslesme": 0.86,
+  "bas": 121.32,
+  "sure": 9.24,
+  "uyari": false
+ },
+ {
+  "no": 18,
+  "metin": "Yanındaki eşyaların üzerindeki bütün etiketler sökülmüş ya d",
+  "eslesme": 1.0,
+  "bas": 130.56,
+  "sure": 4.58,
+  "uyari": false
+ },
+ {
+  "no": 19,
+  "metin": "Birkaç gün sonra tren garında ona ait iki bavul bulundu. Bir",
+  "eslesme": 0.67,
+  "bas": 135.14,
+  "sure": 10.07,
+  "uyari": false
+ },
+ {
+  "no": 20,
+  "metin": "Bavullardan peruklar, haritalar ve kodlu notlar çıktı. Polis",
+  "eslesme": 1.0,
+  "bas": 145.21,
+  "sure": 10.81,
+  "uyari": false
+ },
+ {
+  "no": 21,
+  "metin": "Kadın Avrupa'yı en az sekiz farklı sahte kimlikle dolaşmış, ",
+  "eslesme": 0.81,
+  "bas": 156.02,
+  "sure": 9.29,
+  "uyari": false
+ },
+ {
+  "no": 22,
+  "metin": "Polis ölümü intihar olarak kayda geçirdi. Ama bu açıklama pe",
+  "eslesme": 0.94,
+  "bas": 165.3,
+  "sure": 10.93,
+  "uyari": false
+ },
+ {
+  "no": 23,
+  "metin": "2017'de dişleri üzerinde yapılan analizler, 1930 civarında A",
+  "eslesme": 0.92,
+  "bas": 176.24,
+  "sure": 8.64,
+  "uyari": false
+ },
+ {
+  "no": 24,
+  "metin": "Yarım asrı aşkın süre geçti, ama Isdal Kadını'nın gerçek adı",
+  "eslesme": 0.67,
+  "bas": 184.88,
+  "sure": 7.3,
+  "uyari": false
+ }
+]
