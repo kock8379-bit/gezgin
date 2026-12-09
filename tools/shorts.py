@@ -81,8 +81,8 @@ for f in dict.fromkeys(A['fotolar'] + [A.get('son_foto', A['fotolar'][0])]):
 HEAD = '''<html><head><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800&family=Figtree:wght@600;700;800&display=swap" rel="stylesheet">
 <style>html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:Figtree,sans-serif;color:#fff}
 .brand{position:absolute;top:96px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:14px;font:800 44px Fraunces,serif;text-shadow:0 2px 12px rgba(0,0,0,.6)}
-.cap{position:absolute;left:70px;right:70px;bottom:330px;display:flex;justify-content:center}
-.cap span{background:rgba(20,8,3,.72);font-weight:800;font-size:64px;line-height:1.36;padding:6px 18px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.cap{position:absolute;left:110px;right:110px;bottom:360px;display:flex;justify-content:center;text-align:center}
+.cap span{font-weight:700;font-size:52px;line-height:1.3;letter-spacing:.2px;text-shadow:0 2px 4px rgba(0,0,0,.9),0 0 20px rgba(0,0,0,.7),0 0 48px rgba(0,0,0,.45)}
 .cap p{margin:0;text-align:center}
 .title{position:absolute;left:0;right:0;top:1090px;padding:46px 0 40px;background:linear-gradient(90deg,rgba(20,8,3,0),rgba(20,8,3,.72) 18%,rgba(20,8,3,.72) 82%,rgba(20,8,3,0));text-align:center;font:800 TSIZEpx/1 Fraunces,serif;letter-spacing:3px;text-shadow:0 6px 30px rgba(0,0,0,.7)}
 .title small{display:block;font:700 46px Figtree,sans-serif;letter-spacing:10px;margin-top:22px;opacity:.95}
