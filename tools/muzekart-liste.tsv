@@ -1,0 +1,349 @@
+# Kültür ve Turizm Bakanlığı müze ve ören yeri bilet tarifesi (2027, 1 Nisan 2027'den geçerli ücretler).
+# Kaynak: https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf (okundu: 9 Aralık 2026)
+# Sütunlar: il | ad | T.C. kimlik sahipleri (K=MüzeKart ile girilebilir, U=ücretsiz, başka metin aynen) | yabancı ücret (€)
+# Çelişkili ya da ili belirsiz satırlar çıkarıldı: Fethiye Müzesi (iki farklı kayıt), Aidesim Örenyeri, Atatürk ve Redif Müzesi, Sinema Müzesi, İzmir Resim Heykel Müzesi, boş satırlar 94-95.
+Adana|Adana Arkeoloji Müzesi|K|6
+Adana|Adana Atatürk Evi Müzesi|U|
+Adana|Kuruköprü Anıt Müzesi ve Geleneksel Adana Evi|U|
+Adana|Süleyman Kulesi|U|
+Adana|Anavarza Örenyeri|U|
+Adıyaman|Adıyaman Müzesi|U|
+Adıyaman|Arsemeia Örenyeri|U|
+Adıyaman|Nemrut Örenyeri|K|11
+Adıyaman|Perre Örenyeri|K|5
+Adıyaman|Sofraz Anıt Mezarı|U|
+Adıyaman|Kahta Yenikale|U|
+Afyonkarahisar|Afyonkarahisar Müzesi|K|5
+Ağrı|İshakpaşa Sarayı|K|5
+Aksaray|Aksaray Müzesi|U|
+Aksaray|Aşıklı Höyük|U|
+Aksaray|Aziz Mercuries Yeraltı Şehri|K|5
+Aksaray|Saratlı Kırkgöz Yeraltı Şehri|K|5
+Aksaray|Ihlara Vadisi Örenyeri|K|16
+Aksaray|Manastır Vadisi Örenyeri|K|5
+Amasya|Amasya Müzesi|K|5
+Amasya|Hazeranlar Konağı|K|5
+Ankara|Anadolu Medeniyetleri Müzesi|K|13
+Ankara|Gordion Müzesi ve Örenyeri|K|5
+Ankara|Roma Hamamı|K|5
+Ankara|Cumhuriyet Müzesi ve Kurtuluş Müzesi|K|7
+Ankara|Ankara Resim Heykel Müzesi|K|5
+Ankara|Ankara Etnografya Müzesi|K|5
+Ankara|Kahramankazan 15 Temmuz Şehitleri ve Demokrasi Müzesi|U|
+Ankara|Ankara 15 Temmuz Demokrasi Müzesi|U|
+Antalya|Antalya Müzesi|K|16
+Antalya|Antalya Atatürk Evi Müzesi|U|
+Antalya|Antalya Etnografya Müzesi|U|
+Antalya|Antalya Mevlevihane Müzesi|U|
+Antalya|Aspendos Örenyeri|K|16
+Antalya|Perge Örenyeri|K|12
+Antalya|Phaselis Örenyeri|K|11
+Antalya|Olympos Örenyeri|K|11
+Antalya|Karain Mağarası|K|6
+Antalya|Termessos Örenyeri|K|5
+Antalya|Limyra Örenyeri|K|5
+Antalya|Nekropol Müzesi|K|6
+Antalya|Arykanda Örenyeri|U|
+Antalya|Likya Uygarlıkları Müzesi ve Andriake Örenyeri|K|5
+Antalya|Aziz Nikolaos Anıt Müzesi|K|19
+Antalya|Myra Örenyeri|K|15
+Antalya|Simena Örenyeri|K|5
+Antalya|Patara Örenyeri|K|16
+Antalya|Ksanthos Örenyeri|K|5
+Antalya|Alanya Müzesi|K|5
+Antalya|Alanya Atatürk Evi Müzesi|U|
+Antalya|Alanya Kalesi|K|13
+Antalya|Syedra Antik Kenti|K|7
+Antalya|Side Müzesi|K|6
+Antalya|Side Örenyeri|K|8
+Antalya|Elmalı Müzesi|U|
+Aydın|Aydın Arkeoloji Müzesi|K|5
+Aydın|Aydın Etnografya Müzesi|U|
+Aydın|Yörük Ali Efe Müzesi|U|
+Aydın|Nysa Örenyeri|K|5
+Aydın|Alinda Örenyeri|U|
+Aydın|Magnesia Örenyeri|K|5
+Aydın|Alabanda Örenyeri|U|
+Aydın|Kadıkalesi Örenyeri|U|
+Aydın|Afrodisias Müzesi ve Örenyeri|K|13
+Aydın|Karacasu Etnografya Müzesi|U|
+Aydın|Milet Müzesi ve Örenyeri|K|7
+Aydın|Didim Apollon Tapınağı|K|7
+Aydın|Priene Örenyeri|K|5
+Balıkesir|Balıkesir Kuva-yi Milliye Müzesi|U|
+Balıkesir|Taksiyarhis Anıt Müzesi|K|5
+Balıkesir|Bandırma Müzesi|U|
+Bartın|Amasra Müzesi|K|5
+Batman|Batman Müzesi|U|
+Batman|Hasankeyf Müzesi ve Örenyeri|K|6
+Bilecik|Bilecik Müzesi|U|
+Bilecik|Söğüt Ertuğrul Gazi Müzesi|U|
+Bitlis|Ahlat Müzesi|K|5
+Bitlis|Bitlis Etnografya Müzesi|U|
+Bitlis|Ahlat Selçuklu Mezarlığı|U|
+Bolu|Bolu Müzesi|K|5
+Burdur|Burdur Müzesi|K|5
+Burdur|Doğa Tarihi Müzesi|K|5
+Burdur|Kibyra Örenyeri|K|5
+Burdur|Sagalassos Örenyeri|K|9
+Bursa|Bursa Arkeoloji Müzesi|U|
+Bursa|Bursa Türk-İslam Eserleri Müzesi|K|6
+Bursa|Osmanlı Evi Müzesi|U|
+Bursa|Bursa Atatürk Evi Müzesi|U|
+Bursa|Mudanya Mütareke Evi Müzesi|K|5
+Bursa|İznik Müzesi|K|5
+Bursa|İznik Göl Bazilikası|K|5
+Bursa|İznik Nilüfer Hatun İmareti Türk İslam Eserleri Müzesi|K|5
+Bursa|Yenişehir Şemaki Evi Müzesi|U|
+Çanakkale|Assos Örenyeri|K|12
+Çanakkale|Alexandria Troas Örenyeri|U|
+Çanakkale|Apollon Smintheion|K|5
+Çankırı|Çankırı Müzesi|U|
+Çorum|Çorum Müzesi|K|5
+Çorum|Alacahöyük Müzesi ve Örenyeri|K|5
+Çorum|Boğazköy Müzesi|K|5
+Çorum|Hattuşa Örenyeri|K|5
+Denizli|Hierapolis Arkeoloji Müzesi|K|
+Denizli|Hierapolis Pamukkale Örenyeri|K|35
+Denizli|Denizli Atatürk Evi ve Etnografya Müzesi|U|
+Denizli|Laodikeia Örenyeri|K|13
+Denizli|Denizli Kent Müzesi|K|6
+Denizli|Tripolis Örenyeri|U|
+Diyarbakır|Diyarbakır Arkeoloji Müzesi|K|5
+Diyarbakır|Diyarbakır Atatürk Evi Müzesi|U|
+Diyarbakır|Silvan Atatürk Evi Müzesi|U|
+Diyarbakır|Cahit Sıtkı Tarancı Evi Etnografya Müzesi|K|5
+Diyarbakır|Ziya Gökalp Müzesi|K|5
+Düzce|Konuralp Müzesi|U|
+Edirne|Edirne Müzesi|K|5
+Edirne|Edirne Türk-İslam Eserleri Müzesi|K|5
+Edirne|Hıdırlık Tabya Balkan Tarihi Müzesi|K|5
+Edirne|Necmi İğe Evi Etnografya Müzesi|K|5
+Edirne|Makedonya Kulesi|K|6
+Elazığ|Elazığ Müzesi|U|
+Elazığ|Harput Kalesi|U|
+Erzincan|Erzincan Müzesi|K|5
+Erzurum|Erzurum Müzesi|K|5
+Erzurum|Erzurum Türk-İslam Eserleri ve Etnografya Müzesi|K|5
+Erzurum|Erzurum Atatürk Evi Müzesi|U|
+Erzurum|Çat İslam Eserleri Müzesi|U|
+Erzurum|Erzurum Kalesi|K|5
+Erzurum|Erzurum Resim Heykel Müzesi|K|5
+Eskişehir|Eti Arkeoloji Müzesi|K|5
+Eskişehir|Pessinus Örenyeri|U|
+Eskişehir|Midas Yazılıkaya Örenyeri|U|
+Gaziantep|Zeugma Mozaik Müzesi|K|13
+Gaziantep|Gaziantep Arkeoloji Müzesi|K|5
+Gaziantep|Zeugma Örenyeri|K|6
+Gaziantep|Rumkale Örenyeri|U|
+Gaziantep|Yesemek Örenyeri|U|
+Giresun|Giresun Müzesi|U|
+Giresun|Giresun Adası|T.C. vatandaşları 100 TL|6
+Gümüşhane|Meryem Ana Manastırı|U|
+Gümüşhane|Gümüşhane Müzesi|U|
+Hatay|Hatay Arkeoloji Müzesi|K|12
+Hatay|Hatay Şehir Müzesi|K|5
+Hatay|Necmi Asfuroğlu Arkeoloji Müzesi|K|9
+Hatay|St. Pierre Anıt Müzesi|K|9
+Hatay|St. Simon Manastırı|U|
+Hatay|Çevlik Örenyeri|K|5
+Hatay|Antiocheia Örenyeri|K|5
+Isparta|Isparta Müzesi|U|
+Isparta|Uluborlu Müzesi|U|
+Isparta|Yalvaç Müzesi|U|
+İstanbul|İstanbul Arkeoloji Müzeleri|K|16
+İstanbul|İstanbul Havalimanı Müzesi|K|15
+İstanbul|Galata Kulesi|K|35
+İstanbul|Ayasofya Tarih ve Deneyim Müzesi|MüzeKart ile %50 indirimli|30
+İstanbul|Büyük Saray Mozaikleri Müzesi|K|11
+İstanbul|Galata Mevlevihanesi Müzesi|K|8
+İstanbul|Mehmet Akif Ersoy Hatıra Evi|U|
+İstanbul|Kız Kulesi|K|30
+İstanbul|Rumeli Hisarı|K|7
+İstanbul|Türk ve İslam Eserleri Müzesi|K|19
+İstanbul|Adam Mickiewicz Müzesi|U|
+İstanbul|Hafıza 15 Temmuz|U|
+İstanbul|İslam Bilim ve Teknoloji Tarihi Müzesi|K|11
+İzmir|Müze İzmir Kültür Sanat Fabrikası|K|11
+İzmir|İzmir Tarih ve Sanat Müzesi|K|5
+İzmir|İzmir Arkeoloji Müzesi|K|5
+İzmir|İzmir Etnografya Müzesi|U|
+İzmir|İzmir Atatürk Müzesi|U|
+İzmir|Agora Örenyeri|K|7
+İzmir|Teos Örenyeri|K|5
+İzmir|Metropolis Örenyeri|U|
+İzmir|Klazomenai Örenyeri|U|
+İzmir|Bergama Müzesi|K|5
+İzmir|Bergama Akropolü|K|16
+İzmir|Asklepion|K|15
+İzmir|Kızıl Avlu|K|5
+İzmir|Çeşme Müzesi|K|7
+İzmir|Efes Müzesi|K|11
+İzmir|Efes Örenyeri|MüzeKart ile girilebilir; Dijital Deneyim Müzesi ayrıca ücretli|45
+İzmir|Yamaç Evler|MüzeKart ile indirimli 225 TL|16
+İzmir|Ayasuluk St. Jean Örenyeri|K|7
+İzmir|Klaros Örenyeri|U|
+İzmir|Ödemiş Müzesi|K|5
+İzmir|Birgi Çakırağa Konağı|K|5
+İzmir|Tire Müzesi|U|
+Kahramanmaraş|Kahramanmaraş Müzesi|K|5
+Kahramanmaraş|Germanicia Mozaikli Alan|U|
+Kahramanmaraş|Elbistan Şehir Müzesi|K|5
+Karaman|Karaman Müzesi|U|
+Karaman|Ermenek Ahmet Keleşoğlu Arkeoloji ve Etnografya Müzesi|U|
+Karabük|Safranbolu Müzesi|K|5
+Karabük|Hadrianopolis Örenyeri|K|5
+Kars|Kars Müzesi|U|
+Kars|Kafkas Cephesi Harp Tarihi Müzesi|K|5
+Kars|Ani Örenyeri|K|9
+Kastamonu|Kastamonu Müzesi|U|
+Kastamonu|Livapaşa Konağı Etnografya Müzesi|U|
+Kayseri|Kayseri Arkeoloji Müzesi|K|5
+Kayseri|Güpgüpoğlu Konağı Etnografya Müzesi|K|5
+Kayseri|Kayseri Atatürk Evi Müzesi|U|
+Kayseri|Kültepe Örenyeri|U|
+Kayseri|Soğanlı Örenyeri|U|
+Kırıkkale|Keskin Sulu Mağara|U|
+Kırklareli|Kırklareli Müzesi|U|
+Kırşehir|Kırşehir Müzesi|K|5
+Kırşehir|Mucur Yeraltı Şehri|U|
+Kırşehir|Kaman Kalehöyük Arkeoloji Müzesi|K|5
+Kilis|Kilis Müzesi|K|5
+Kocaeli|Kocaeli Arkeoloji Müzesi|K|5
+Kocaeli|Av Köşkü Saray Müzesi|K|5
+Kocaeli|Osman Hamdi Bey Müzesi|U|
+Konya|Mevlana Müzesi|U|
+Konya|Konya Arkeoloji Müzesi|U|
+Konya|Konya Etnografya Müzesi|U|
+Konya|Konya Atatürk Evi Müzesi|U|
+Konya|İnce Minareli Medrese|K|5
+Konya|Karatay Medresesi|K|5
+Konya|Çatalhöyük|K|6
+Konya|Akşehir Nasreddin Hoca Arkeoloji ve Etnografya Müzesi|U|
+Konya|Batı Cephesi Karargahı Müzesi|U|
+Konya|Akşehir Taş Eserler Müzesi|U|
+Konya|Konya Ereğli Müzesi|U|
+Kütahya|Kütahya Müzesi|K|5
+Kütahya|Kossuth Evi Müzesi|U|
+Kütahya|Kütahya Çini Müzesi|U|
+Kütahya|Aizanoi Örenyeri|K|5
+Malatya|Malatya Müzesi|K|5
+Malatya|Beşkonaklar Etnografya Müzesi|U|
+Malatya|Malatya Atatürk Evi ve Etnografya Müzesi|U|
+Malatya|Arslantepe Örenyeri|K|5
+Manisa|Manisa Müzesi|K|5
+Manisa|Akhisar Müzesi ve Tepe Mezarları|K|5
+Manisa|Sardes Örenyeri|K|5
+Manisa|Alaşehir Örenyeri|U|
+Manisa|Aigai Örenyeri|U|
+Mardin|Mardin Müzesi|K|8
+Mardin|Dara Örenyeri|U|
+Mersin|Mersin Müzesi|K|5
+Mersin|Mersin Atatürk Evi Müzesi|U|
+Mersin|Kız Kalesi|K|5
+Mersin|Kanlıdivane Örenyeri|K|5
+Mersin|Gözne Kalesi|K|5
+Mersin|Anamur Müzesi|U|
+Mersin|Anemurium Örenyeri|K|5
+Mersin|Mamure Kalesi|K|5
+Mersin|Silifke Müzesi|K|5
+Mersin|Silifke Atatürk Evi ve Etnografya Müzesi|U|
+Mersin|Narlıkuyu Mozaik Müzesi|K|5
+Mersin|Cennet ve Cehennem Obrukları|K|13
+Mersin|Ayatekla Örenyeri|U|
+Mersin|Uzuncaburç Örenyeri|K|5
+Mersin|Alahan Manastırı|U|
+Mersin|Tarsus Müzesi|K|5
+Mersin|St. Paul Anıt Müzesi|K|5
+Mersin|St. Paul Kuyusu|K|5
+Muğla|Muğla Müzesi|U|
+Muğla|Sedir Adası|MüzeKart ile indirimli 275 TL|15
+Muğla|Lagina Örenyeri|U|
+Muğla|Stratonikeia Örenyeri|K|5
+Muğla|Bodrum Sualtı Arkeoloji Müzesi|K|22
+Muğla|Serçe Limanı Cam Batığı Sergi Salonu|MüzeKart ile indirimli 125 TL|7
+Muğla|Zeki Müren Sanat Müzesi|K|5
+Muğla|Mausoleum Anıt Müzesi|K|5
+Muğla|Bodrum Antik Tiyatrosu|U|
+Muğla|Uzunyuva Anıt Mezarı|K|5
+Muğla|Milas Taş Eserler Müzesi|U|
+Muğla|İasos Balık Pazarı Müzesi|U|
+Muğla|İasos Örenyeri|U|
+Muğla|Labraunda Örenyeri|U|
+Muğla|Beçin Kalesi|K|5
+Muğla|Euromos Örenyeri|K|5
+Muğla|Gemiler Adası|K|5
+Muğla|Letoon Örenyeri|K|5
+Muğla|Pınara Örenyeri|U|
+Muğla|Tlos Örenyeri|K|5
+Muğla|Amintas Kaya Mezarları|K|5
+Muğla|Kayaköy|K|5
+Muğla|Kaunos Örenyeri|K|5
+Muğla|Marmaris Müzesi|K|7
+Muğla|Knidos Örenyeri|K|6
+Muş|Muş Müzesi|U|
+Muş|Malazgirt Müzesi|U|
+Nevşehir|Nevşehir Müzesi|U|
+Nevşehir|Göreme Açık Hava Müzesi|K|22
+Nevşehir|Göreme Karanlık Kilise|MüzeKart ile indirimli 125 TL|7
+Nevşehir|Kaymaklı Yeraltı Şehri|K|15
+Nevşehir|Zelve Paşabağları Örenyeri|K|13
+Nevşehir|Çavuşin Örenyeri|K|5
+Nevşehir|Derinkuyu Yeraltı Şehri|K|15
+Nevşehir|Özkonak Yeraltı Şehri|K|7
+Nevşehir|Mazı Yeraltı Şehri|K|5
+Nevşehir|Tatlarin Yeraltı Şehri|U|
+Nevşehir|Gülşehir St. Jean Kilisesi|K|5
+Nevşehir|El Nazar Kilisesi|K|5
+Nevşehir|Hacıbektaş Müzesi|U|
+Nevşehir|Hacıbektaş Arkeoloji ve Etnografya Müzesi|U|
+Nevşehir|Hacıbektaş Atatürk Evi Müzesi|U|
+Nevşehir|Ürgüp Müzesi|U|
+Nevşehir|Sobessos Örenyeri|U|
+Niğde|Niğde Müzesi|K|5
+Niğde|Gümüşler Manastırı|K|5
+Niğde|Andaval Örenyeri|K|5
+Ordu|Ordu Müzesi|U|
+Osmaniye|Osmaniye Müzesi|U|
+Osmaniye|Karatepe-Aslantaş Müzesi ve Örenyeri|K|5
+Osmaniye|Kastabala Örenyeri|U|
+Rize|Rize Müzesi|U|
+Rize|Rize Atatürk Evi Müzesi|U|
+Sakarya|Sakarya Müzesi|U|
+Samsun|Samsun Müzesi|K|5
+Samsun|Gazi Müzesi|U|
+Samsun|Bafra Müzesi|U|
+Sinop|Sinop Müzesi|K|5
+Sinop|Aslantorunlar Etnografya Müzesi|U|
+Sinop|Sinop Tarihi Cezaevi|K|7
+Sivas|Sivas Arkeoloji Müzesi|K|5
+Sivas|Sivas Atatürk ve Kongre Müzesi|K|6
+Sivas|Aşık Veysel Müzesi|U|
+Şanlıurfa|Şanlıurfa Müzesi ve Haleplibahçe Mozaik Müzesi|K|11
+Şanlıurfa|Harran Örenyeri|U|
+Şanlıurfa|Göbeklitepe ve Karahantepe Örenyeri|K|22
+Şanlıurfa|Göbeklitepe Canlandırma Merkezi|K|5
+Tekirdağ|Tekirdağ Müzesi|U|
+Tekirdağ|Muratlı Atatürk Evi|U|
+Tokat|Tokat Müzesi|U|
+Tokat|Latifoğlu Konağı|U|
+Tokat|Tokat Atatürk Evi ve Etnografya Müzesi|U|
+Trabzon|Trabzon Müzesi|K|5
+Trabzon|Küçük Ayvasıl Kilisesi|U|
+Trabzon|Sümela Manastırı|K|22
+Tunceli|Tunceli Müzesi|K|5
+Uşak|Uşak Müzesi|K|5
+Uşak|Uşak Atatürk ve Etnografya Müzesi|U|
+Uşak|Blaundos Örenyeri|U|
+Van|Van Müzesi|K|5
+Van|Akdamar Anıt Müzesi|K|13
+Van|Çavuştepe Kalesi|U|
+Van|Hoşap Kalesi|U|
+Van|Van Kalesi|K|5
+Yalova|Atatürk ve Çocuk Müzesi|U|
+Yozgat|Yozgat Müzesi|U|
+Yozgat|Sarıkaya Roma Hamamı|U|
+Zonguldak|Maden Müzesi|K|5
+Zonguldak|Ereğli Müzesi|U|
+Zonguldak|Filyos Tios Örenyeri|U|
+Zonguldak|Cehennemağzı Mağaraları|K|5

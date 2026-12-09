@@ -65,7 +65,7 @@ tr:{
  copied:'Liste kopyalandı',copyFail:'Kopyalanamadı',up:'Yukarı taşı',down:'Aşağı taşı',remove:'Çıkar',confirmClear:'Emin misin? Tekrar dokun.',
  tmLabel:'Ticketmaster API anahtarı (isteğe bağlı; boş bırakırsan her gün güncellenen liste kullanılır)',tmPh:'developer.ticketmaster.com’dan ücretsiz',
  privacy:'Konumun yalnızca arama için kullanılır, hiçbir yere kaydedilmez. Listen sadece bu cihazda durur.',save:'Kaydet',
- ohOpen:'Şu an açık',ohClosed:'Kapalı',ohCloses:h=>`kapanış ${h}`,ohOpens:(d,h)=>`açılış ${d}${h}`,ohTmrw:'yarın ',ohWd:['Paz ','Pzt ','Sal ','Çar ','Per ','Cum ','Cmt '],ohAllDay:'24 saat açık',ohNote:'OpenStreetMap’teki ziyaret saatlerine göre; bayram ve tatillerde değişebilir.',
+ bilTitle:'Gitmeden önce bil',bilCit:'T.C. vatandaşı',bilKtb:'Kültür ve Turizm Bakanlığı 2027 tarifesi',bilHrsNo:'Saat bilgisi yok',bilMk:'Müzekart ile girilir (her yere yılda 2 giriş)',bilForeign:'Yabancı ziyaretçi',bilFrom:'(1 Nisan 2027’den itibaren)',bilSrc:a=>`Kaynak: ${a}. Bilgiler değişebilir; gitmeden kontrol etmekte fayda var.`,mkBadge:'Müzekart',mkUsed:n=>`Müzekart: son 12 ayda ${n}/2 giriş`,mkFull:'Bu yer için 2 Müzekart hakkını da kullandın',mkIn:'Müzekart ile girdim',mkUndo:'geri al',mkSaved:'Kaydedildi: Müzekart girişi',ohOpen:'Şu an açık',ohClosed:'Kapalı',ohCloses:h=>`kapanış ${h}`,ohOpens:(d,h)=>`açılış ${d}${h}`,ohTmrw:'yarın ',ohWd:['Paz ','Pzt ','Sal ','Çar ','Per ','Cum ','Cmt '],ohAllDay:'24 saat açık',ohNote:'OpenStreetMap’teki ziyaret saatlerine göre; bayram ve tatillerde değişebilir.',
  mosque:'Cami',church:'Kilise',synagogue:'Sinagog',worship:'Tarihi ibadethane',histPlace:'Tarihi yer',museumK:'Müze',concert:'Konser',
  routeLimit:'Google Haritalar en fazla 10 durak alır; ilk 10 yer kullanıldı.'},
 en:{
@@ -122,7 +122,7 @@ en:{
  copied:'List copied',copyFail:'Couldn’t copy',up:'Move up',down:'Move down',remove:'Remove',confirmClear:'Sure? Tap again.',
  tmLabel:'Ticketmaster API key (optional; leave empty to use the daily updated list)',tmPh:'Free at developer.ticketmaster.com',
  privacy:'Your location is only used to search and is never stored. Your list stays on this device only.',save:'Save',
- ohOpen:'Open now',ohClosed:'Closed',ohCloses:h=>`closes ${h}`,ohOpens:(d,h)=>`opens ${d}${h}`,ohTmrw:'tomorrow ',ohWd:['Sun ','Mon ','Tue ','Wed ','Thu ','Fri ','Sat '],ohAllDay:'open 24 hours',ohNote:'Based on OpenStreetMap opening hours; may differ on public holidays.',
+ bilTitle:'Know before you go',bilCit:'Turkish citizens',bilKtb:'Turkish Ministry of Culture and Tourism, 2027 price list',bilHrsNo:'Opening hours unknown',bilMk:'Entry with Müzekart (Turkish museum pass, 2 visits a year)',bilForeign:'Foreign visitors',bilFrom:'(from 1 April 2027)',bilSrc:a=>`Source: ${a}. Details can change, so check before you go.`,mkBadge:'Müzekart',mkUsed:n=>`Müzekart: ${n}/2 visits in the last 12 months`,mkFull:'Both Müzekart visits used here',mkIn:'I entered with Müzekart',mkUndo:'undo',mkSaved:'Saved: Müzekart visit',ohOpen:'Open now',ohClosed:'Closed',ohCloses:h=>`closes ${h}`,ohOpens:(d,h)=>`opens ${d}${h}`,ohTmrw:'tomorrow ',ohWd:['Sun ','Mon ','Tue ','Wed ','Thu ','Fri ','Sat '],ohAllDay:'open 24 hours',ohNote:'Based on OpenStreetMap opening hours; may differ on public holidays.',
  mosque:'Mosque',church:'Church',synagogue:'Synagogue',worship:'Historic place of worship',histPlace:'Historic site',museumK:'Museum',concert:'Concert',
  routeLimit:'Google Maps takes at most 10 stops; the first 10 places were used.'}
 };

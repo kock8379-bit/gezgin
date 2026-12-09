@@ -1,0 +1,262 @@
+# Gezgin yeri | Bakanlık listesindeki ad (muzekart-liste.tsv). Elle kontrol edildi (9 Aralık 2026).
+# Biçim: rehber kimliği|Gezgin'deki Türkçe ad|listedeki ad
+# Bilerek eşlenmeyenler: Ayasofya (cami, ücretsiz; listedeki "Ayasofya Tarih ve Deneyim Müzesi" ayrı bir yer), Topkapı ve Milli Saraylar (listede yok).
+adana|Adana Arkeoloji Müzesi|Adana Arkeoloji Müzesi
+adana|Adana Atatürk Evi Müzesi|Adana Atatürk Evi Müzesi
+adana|Kuruköprü Anıt Müzesi ve Geleneksel Adana Evi|Kuruköprü Anıt Müzesi ve Geleneksel Adana Evi
+adana|Anavarza Kalesi|Anavarza Örenyeri
+adana|Tarsus Müzesi|Tarsus Müzesi
+adiyaman|Adıyaman Müzesi|Adıyaman Müzesi
+adiyaman|Nemrut Dağı|Nemrut Örenyeri
+adiyaman|Perre|Perre Örenyeri
+adiyaman|Sofraz Anıt Mezarı|Sofraz Anıt Mezarı
+adiyaman|Kahta Kalesi|Kahta Yenikale
+afyon|Afyonkarahisar Arkeoloji Müzesi|Afyonkarahisar Müzesi
+agri|İshak Paşa Sarayı|İshakpaşa Sarayı
+aksaray|Aksaray Müzesi|Aksaray Müzesi
+aksaray|Aşıklı Höyük|Aşıklı Höyük
+aksaray|Ihlara Vadisi|Ihlara Vadisi Örenyeri
+aksaray|Manastır Vadisi|Manastır Vadisi Örenyeri
+amasya|Amasya Müzesi|Amasya Müzesi
+amasya|Hazeranlar Konağı|Hazeranlar Konağı
+ankara|Anadolu Medeniyetleri Müzesi|Anadolu Medeniyetleri Müzesi
+ankara|Roma Hamamı|Roma Hamamı
+ankara|Cumhuriyet Müzesi|Cumhuriyet Müzesi ve Kurtuluş Müzesi
+ankara|Kurtuluş Savaşı Müzesi|Cumhuriyet Müzesi ve Kurtuluş Müzesi
+ankara|Ankara Resim ve Heykel Müzesi|Ankara Resim Heykel Müzesi
+ankara|Ankara Etnografya Müzesi|Ankara Etnografya Müzesi
+eskisehir|Gordion Müzesi|Gordion Müzesi ve Örenyeri
+eskisehir|Gordion|Gordion Müzesi ve Örenyeri
+antalya|Antalya Müzesi|Antalya Müzesi
+antalya|Antalya Atatürk Müzesi|Antalya Atatürk Evi Müzesi
+antalya|Antalya Etnografya Müzesi|Antalya Etnografya Müzesi
+antalya|Aspendos Antik Tiyatrosu|Aspendos Örenyeri
+antalya|Perge Antik Kenti|Perge Örenyeri
+antalya|Karain Mağarası|Karain Mağarası
+antalya|Termessos|Termessos Örenyeri
+antalya|Limyra|Limyra Örenyeri
+antalya|Side Müzesi|Side Müzesi
+antalya|Side|Side Örenyeri
+burdur|Arykanda|Arykanda Örenyeri
+burdur|Andriake|Likya Uygarlıkları Müzesi ve Andriake Örenyeri
+burdur|Myra|Myra Örenyeri
+burdur|Simena|Simena Örenyeri
+burdur|Elmalı Müzesi|Elmalı Müzesi
+karaman|Alanya Arkeoloji Müzesi|Alanya Müzesi
+karaman|Alanya Kalesi|Alanya Kalesi
+karaman|Syedra|Syedra Antik Kenti
+aydin|Aydın Arkeoloji Müzesi|Aydın Arkeoloji Müzesi
+aydin|Yörük Ali Efe Müzesi|Yörük Ali Efe Müzesi
+aydin|Nysa|Nysa Örenyeri
+aydin|Alinda|Alinda Örenyeri
+aydin|Magnesia|Magnesia Örenyeri
+aydin|Alabanda|Alabanda Örenyeri
+aydin|Kadıkalesi|Kadıkalesi Örenyeri
+aydin|Afrodisias|Afrodisias Müzesi ve Örenyeri
+aydin|Milet|Milet Müzesi ve Örenyeri
+aydin|Didyma Apollon Tapınağı|Didim Apollon Tapınağı
+aydin|Priene|Priene Örenyeri
+aydin|Efes Müzesi|Efes Müzesi
+aydin|Ödemiş Müzesi|Ödemiş Müzesi
+aydin|Stratonikeia|Stratonikeia Örenyeri
+aydin|Lagina|Lagina Örenyeri
+aydin|Bodrum Sualtı Arkeoloji Müzesi|Bodrum Sualtı Arkeoloji Müzesi
+aydin|Zeki Müren Sanat Müzesi|Zeki Müren Sanat Müzesi
+aydin|Beçin Kalesi|Beçin Kalesi
+aydin|Euromos|Euromos Örenyeri
+balikesir|Balıkesir Kuvay-ı Milliye Müzesi|Balıkesir Kuva-yi Milliye Müzesi
+balikesir|Taksiyarhis Anıt Müzesi|Taksiyarhis Anıt Müzesi
+balikesir|Ayvalık Taksiyarhis Kilisesi|Taksiyarhis Anıt Müzesi
+balikesir|Bandırma Müzesi|Bandırma Müzesi
+bartin|Amasra Müzesi|Amasra Müzesi
+batman|Batman Müzesi|Batman Müzesi
+batman|Hasankeyf Müzesi|Hasankeyf Müzesi ve Örenyeri
+batman|Hasankeyf|Hasankeyf Müzesi ve Örenyeri
+bilecik|Bilecik Müzesi|Bilecik Müzesi
+bilecik|Söğüt Ertuğrul Gazi Müzesi|Söğüt Ertuğrul Gazi Müzesi
+bitlis|Bitlis Etnografya Müzesi|Bitlis Etnografya Müzesi
+bitlis|Ahlat Selçuklu Mezarlığı|Ahlat Selçuklu Mezarlığı
+bitlis|Ahlat Selçuklu Meydan Mezarlığı|Ahlat Selçuklu Mezarlığı
+bolu|Bolu Müzesi|Bolu Müzesi
+burdur|Burdur Müzesi|Burdur Müzesi
+burdur|Burdur Doğa Tarihi Müzesi|Doğa Tarihi Müzesi
+burdur|Kibyra|Kibyra Örenyeri
+burdur|Sagalassos|Sagalassos Örenyeri
+bursa|Osmanlı Evi Müzesi|Osmanlı Evi Müzesi
+bursa|Bursa Atatürk Müzesi|Bursa Atatürk Evi Müzesi
+bursa|Mudanya Mütareke Evi|Mudanya Mütareke Evi Müzesi
+kocaeli|İznik Türk İslam Eserleri Müzesi|İznik Nilüfer Hatun İmareti Türk İslam Eserleri Müzesi
+kocaeli|İznik Su Altı Bazilikası|İznik Göl Bazilikası
+canakkale|Assos|Assos Örenyeri
+canakkale|Alexandria Troas|Alexandria Troas Örenyeri
+canakkale|Smintheion|Apollon Smintheion
+cankiri|Çankırı Müzesi|Çankırı Müzesi
+corum|Çorum Müzesi|Çorum Müzesi
+corum|Alacahöyük|Alacahöyük Müzesi ve Örenyeri
+corum|Boğazköy Müzesi|Boğazköy Müzesi
+corum|Hattuşa|Hattuşa Örenyeri
+pamukkale|Hierapolis Arkeoloji Müzesi|Hierapolis Arkeoloji Müzesi
+pamukkale|Hierapolis|Hierapolis Pamukkale Örenyeri
+pamukkale|Atatürk ve Etnografya Müzesi|Denizli Atatürk Evi ve Etnografya Müzesi
+pamukkale|Laodikeia|Laodikeia Örenyeri
+pamukkale|Denizli Kent Müzesi|Denizli Kent Müzesi
+pamukkale|Tripolis ad Meaendrum|Tripolis Örenyeri
+diyarbakir|Diyarbakır Arkeoloji Müzesi|Diyarbakır Arkeoloji Müzesi
+diyarbakir|Atatürk Evi Müzesi|Diyarbakır Atatürk Evi Müzesi
+duzce|Konuralp Müzesi|Konuralp Müzesi
+edirne|Necmi İğe Evi|Necmi İğe Evi Etnografya Müzesi
+elazig|Elazığ Arkeoloji Ve Etnografya Müzesi|Elazığ Müzesi
+elazig|Harput Kalesi|Harput Kalesi
+erzincan|Erzincan Müzesi|Erzincan Müzesi
+erzurum|Erzurum Arkeoloji Müzesi|Erzurum Müzesi
+erzurum|Erzurum Atatürk Evi Müzesi|Erzurum Atatürk Evi Müzesi
+erzurum|Erzurum Kalesi|Erzurum Kalesi
+eskisehir|Pessinus|Pessinus Örenyeri
+eskisehir|Midas Anıtı|Midas Yazılıkaya Örenyeri
+gaziantep|Zeugma Mozaik Müzesi|Zeugma Mozaik Müzesi
+gaziantep|Zeugma Antik Kenti|Zeugma Örenyeri
+gaziantep|Rumkale|Rumkale Örenyeri
+kilis|Yesemek Taş Ocağı ve Heykel Atölyesi|Yesemek Örenyeri
+giresun|Giresun Müzesi|Giresun Müzesi
+giresun|Giresun Adası|Giresun Adası
+hatay|Hatay Arkeoloji Müzesi|Hatay Arkeoloji Müzesi
+hatay|Saint Pierre Kilisesi|St. Pierre Anıt Müzesi
+hatay|Aziz Simon Manastırı|St. Simon Manastırı
+isparta|Isparta Müzesi|Isparta Müzesi
+isparta|Yalvaç Müzesi|Yalvaç Müzesi
+istanbul|İstanbul Arkeoloji Müzeleri|İstanbul Arkeoloji Müzeleri
+istanbul|Galata Kulesi|Galata Kulesi
+istanbul|Kız Kulesi|Kız Kulesi
+istanbul|Rumeli Hisarı|Rumeli Hisarı
+istanbul|Adam Mickiewicz Müzesi|Adam Mickiewicz Müzesi
+efes|İzmir Kültür Sanat Fabrikası Arkeoloji ve Etnografya Müzesi|Müze İzmir Kültür Sanat Fabrikası
+efes|İzmir Arkeoloji Müzesi|İzmir Arkeoloji Müzesi
+efes|İzmir Atatürk Müzesi|İzmir Atatürk Müzesi
+efes|İzmir Agorası|Agora Örenyeri
+efes|Teos|Teos Örenyeri
+efes|Metropolis|Metropolis Örenyeri
+efes|Klazomenai|Klazomenai Örenyeri
+efes|Bergama Müzesi (İzmir)|Bergama Müzesi
+efes|Çeşme Müzesi|Çeşme Müzesi
+efes|Efes Antik Kenti|Efes Örenyeri
+efes|Klaros|Klaros Örenyeri
+efes|Aigai|Aigai Örenyeri
+kmaras|Kahramanmaraş Müzesi|Kahramanmaraş Müzesi
+kmaras|Germanicia Antik Kenti ve Taban Mozaikleri|Germanicia Mozaikli Alan
+safranbolu|Hadrianapolis (Paflagonya)|Hadrianopolis Örenyeri
+kars|Kars Müzesi|Kars Müzesi
+kars|Ani Örenyeri|Ani Örenyeri
+kastamonu|Kastamonu Arkeoloji Müzesi|Kastamonu Müzesi
+kayseri|Atatürk Evi Müzesi|Kayseri Atatürk Evi Müzesi
+kayseri|Kültepe|Kültepe Örenyeri
+kirklareli|Kırklareli Müzesi|Kırklareli Müzesi
+kirsehir|Kırşehir Müzesi|Kırşehir Müzesi
+kilis|Kilis Müzesi|Kilis Müzesi
+kocaeli|Kocaeli Müzesi|Kocaeli Arkeoloji Müzesi
+yalova|Osman Hamdi Bey Müzesi|Osman Hamdi Bey Müzesi
+konya|Mevlana Müzesi|Mevlana Müzesi
+konya|Konya Arkeoloji Müzesi|Konya Arkeoloji Müzesi
+konya|Konya Etnografya Müzesi|Konya Etnografya Müzesi
+konya|Atatürk Evi Müzesi|Konya Atatürk Evi Müzesi
+konya|İnce Minareli Medrese|İnce Minareli Medrese
+konya|Karatay Medresesi|Karatay Medresesi
+konya|Çatalhöyük|Çatalhöyük
+isparta|Batı Cephesi Karargahı Müzesi|Batı Cephesi Karargahı Müzesi
+isparta|Akşehir Taş Eserler Müzesi|Akşehir Taş Eserler Müzesi
+nigde|Konya Ereğli Müzesi|Konya Ereğli Müzesi
+kutahya|Kossuth Evi Müzesi|Kossuth Evi Müzesi
+kutahya|Kütahya Çini Müzesi|Kütahya Çini Müzesi
+kutahya|Aizanoi|Aizanoi Örenyeri
+malatya|Malatya Müzesi|Malatya Müzesi
+malatya|Arslantepe|Arslantepe Örenyeri
+manisa|Manisa Müzesi|Manisa Müzesi
+manisa|Akhisar Müzesi|Akhisar Müzesi ve Tepe Mezarları
+manisa|Sardes|Sardes Örenyeri
+mardin|Mardin Müzesi|Mardin Müzesi
+mardin|Dara Antik Kenti|Dara Örenyeri
+mersin|Mersin Arkeoloji Müzesi|Mersin Müzesi
+mersin|Mersin Atatürk Evi|Mersin Atatürk Evi Müzesi
+mersin|Kızkalesi|Kız Kalesi
+mersin|Kanlıdivane|Kanlıdivane Örenyeri
+mersin|Gözne Kalesi|Gözne Kalesi
+karaman|Anamur Müzesi|Anamur Müzesi
+karaman|Anemurium Antik Kenti|Anemurium Örenyeri
+mersin|Mamure Kalesi|Mamure Kalesi
+mersin|Silifke Müzesi|Silifke Müzesi
+mersin|Silifke Atatürk Evi ve Etnografya Müzesi|Silifke Atatürk Evi ve Etnografya Müzesi
+mersin|Silifke Atatürk Evi|Silifke Atatürk Evi ve Etnografya Müzesi
+mersin|Narlıkuyu Mozaik Müzesi|Narlıkuyu Mozaik Müzesi
+mersin|Cennet ve Cehennem Obrukları|Cennet ve Cehennem Obrukları
+mersin|Cennet ve Cehennem|Cennet ve Cehennem Obrukları
+mersin|Uzuncaburç|Uzuncaburç Örenyeri
+karaman|Alahan Manastırı|Alahan Manastırı
+mersin|Saint Paul Kuyusu|St. Paul Kuyusu
+bodrum|Muğla Müzesi|Muğla Müzesi
+bodrum|Sedir Adası|Sedir Adası
+bodrum|Bodrum Antik Tiyatrosu|Bodrum Antik Tiyatrosu
+bodrum|Gemiler Adası|Gemiler Adası
+bodrum|Letoon|Letoon Örenyeri
+bodrum|Tlos|Tlos Örenyeri
+bodrum|Amintas Kaya Mezarı|Amintas Kaya Mezarları
+bodrum|Kayaköy|Kayaköy
+bodrum|Kaunos|Kaunos Örenyeri
+bodrum|Marmaris Müzesi|Marmaris Müzesi
+bodrum|Knidos|Knidos Örenyeri
+kapadokya|Nevşehir Müzesi|Nevşehir Müzesi
+kapadokya|Göreme Açık Hava Müzesi|Göreme Açık Hava Müzesi
+kapadokya|Kaymaklı Yeraltı Şehri|Kaymaklı Yeraltı Şehri
+kapadokya|Derinkuyu Yeraltı Şehri|Derinkuyu Yeraltı Şehri
+kapadokya|Özkonak Yeraltı Şehri|Özkonak Yeraltı Şehri
+kapadokya|Mazı Yeraltı Şehri|Mazı Yeraltı Şehri
+kapadokya|Tatlarin Yeraltı Şehri|Tatlarin Yeraltı Şehri
+kapadokya|El Nazar Kilisesi|El Nazar Kilisesi
+kapadokya|Hacıbektaş Arkeoloji ve Etnografya Müzesi|Hacıbektaş Arkeoloji ve Etnografya Müzesi
+kapadokya|Hacıbektaş Atatürk Evi Müzesi|Hacıbektaş Atatürk Evi Müzesi
+kapadokya|Ürgüp Müzesi|Ürgüp Müzesi
+kapadokya|Sobesos Antik Kenti|Sobessos Örenyeri
+kapadokya|Zelve Açık Hava Müzesi|Zelve Paşabağları Örenyeri
+kapadokya|Paşabağları|Zelve Paşabağları Örenyeri
+nigde|Niğde Arkeoloji Müzesi|Niğde Müzesi
+nigde|Gümüşler Manastırı|Gümüşler Manastırı
+osmaniye|Karatepe-Aslantaş Açık Hava Müzesi|Karatepe-Aslantaş Müzesi ve Örenyeri
+osmaniye|Karatepe-Aslantaş|Karatepe-Aslantaş Müzesi ve Örenyeri
+osmaniye|Kastabala|Kastabala Örenyeri
+rize|Rize Müzesi|Rize Müzesi
+rize|Rize Atatürk Evi Müzesi|Rize Atatürk Evi Müzesi
+sakarya|Sakarya Müzesi|Sakarya Müzesi
+samsun|Samsun Müzesi|Samsun Müzesi
+samsun|Gazi Müzesi|Gazi Müzesi
+sinop|Sinop Arkeoloji Müzesi|Sinop Müzesi
+sinop|Sinop Tarihi Cezaevi|Sinop Tarihi Cezaevi
+sivas|Sivas Arkeoloji Müzesi|Sivas Arkeoloji Müzesi
+sivas|Aşık Veysel Müzesi|Aşık Veysel Müzesi
+sanliurfa|Şanlıurfa Arkeoloji ve Mozaik Müzesi|Şanlıurfa Müzesi ve Haleplibahçe Mozaik Müzesi
+sanliurfa|Haleplibahçe Mozaik Müzesi|Şanlıurfa Müzesi ve Haleplibahçe Mozaik Müzesi
+sanliurfa|Şanlıurfa Arkeoloji Müzesi|Şanlıurfa Müzesi ve Haleplibahçe Mozaik Müzesi
+sanliurfa|Harran|Harran Örenyeri
+sanliurfa|Göbeklitepe|Göbeklitepe ve Karahantepe Örenyeri
+sanliurfa|Karahantepe|Göbeklitepe ve Karahantepe Örenyeri
+tekirdag|Muratlı Atatürk Evi – Etnografya Müzesi|Muratlı Atatürk Evi
+tokat|Latifoğlu Konağı|Latifoğlu Konağı
+tokat|Tokat Latifoğlu Konağı Müze Ev|Latifoğlu Konağı
+tokat|Tokat Atatürk Evi ve Etnografya Müzesi|Tokat Atatürk Evi ve Etnografya Müzesi
+trabzon|Trabzon Müzesi|Trabzon Müzesi
+trabzon|Küçük Ayvasıl Kilisesi|Küçük Ayvasıl Kilisesi
+trabzon|Sümela Manastırı|Sümela Manastırı
+tunceli|Tunceli Müzesi|Tunceli Müzesi
+usak|Uşak Arkeoloji Müzesi|Uşak Müzesi
+usak|Uşak Atatürk ve Etnografya Müzesi|Uşak Atatürk ve Etnografya Müzesi
+usak|Blaundos|Blaundos Örenyeri
+van|Van Müzesi|Van Müzesi
+van|Akdamar Kilisesi|Akdamar Anıt Müzesi
+van|Çavuştepe|Çavuştepe Kalesi
+van|Hoşap Kalesi|Hoşap Kalesi
+van|Van Kalesi|Van Kalesi
+yalova|Atatürk ve Çocuk Müzesi|Atatürk ve Çocuk Müzesi
+yozgat|Yozgat Müzesi|Yozgat Müzesi
+yozgat|Sarıkaya Roma Hamamı|Sarıkaya Roma Hamamı
+zonguldak|Zonguldak Maden Müzesi|Maden Müzesi
+zonguldak|Karadeniz Ereğli Müzesi|Ereğli Müzesi
+zonguldak|Tios Antik Kenti|Filyos Tios Örenyeri
+zonguldak|Cehennemağzı Mağaraları|Cehennemağzı Mağaraları
+zonguldak|Cehennemağzı Mağarası|Cehennemağzı Mağaraları

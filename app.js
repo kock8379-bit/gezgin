@@ -90,6 +90,28 @@ const ohState=i=>i.cat==='museum'&&i.tags?.opening_hours&&window.OH?OH.state(i.t
 const ohBadge=i=>{const s=ohState(i);if(!s)return'';
   const more=s.open?(s.closes?t('ohCloses',s.closes):t('ohAllDay')):(s.opens?t('ohOpens',s.inDays===0?'':s.inDays===1?t('ohTmrw'):t('ohWd')[s.wd],s.opens):'');
   return `<span class="oh ${s.open?'on':'off'}" data-oh="${esc(i.id)}" title="${esc(t('ohNote'))}">${esc(s.open?t('ohOpen'):t('ohClosed'))}${more?' · '+esc(more):''}</span>`};
+/* Gitmeden önce bil: Müzekart ve giriş bilgisi (muzekart.js · Bakanlık tarifesi), saat (OSM), erişim */
+const mkOf=i=>i&&i.guide&&Array.isArray(i.name)&&window.MUZEKART?.y?.[i.guide+'|'+i.name[0]]||null;
+const mkBadge=i=>{const m=mkOf(i);if(!m)return'';if(m[0]==='U')return`<span class="mk free">${esc(t('free'))}</span>`;
+  if(LANG==='tr')return m[0]==='K'?`<span class="mk">${esc(t('mkBadge'))}</span>`:'';return m[1]?`<span class="mk">€${m[1]}</span>`:''};
+const MKU=(()=>{try{return JSON.parse(store.get('gz-mk')||'{}')||{}}catch{return{}}})();
+const MKY=365*864e5,mkUsed=id=>(MKU[id]||[]).filter(x=>Date.now()-x<MKY).length;
+function mkUse(id,d){const a=(MKU[id]||[]).filter(x=>Date.now()-x<MKY);if(d>0){if(a.length<2)a.push(Date.now())}else a.pop();
+  if(a.length)MKU[id]=a;else delete MKU[id];store.set('gz-mk',JSON.stringify(MKU))}
+function bilBox(i){if(!i||i.cat==='event')return'';const g=i.tags||{},m=mkOf(i);
+  if(!m&&!g.opening_hours&&!g.fee&&!g.charge&&!g.wheelchair&&i.cat!=='museum')return'';
+  const r=[],src=[];const row=(k,v)=>r.push(`<dt>${esc(t(k))}</dt><dd>${v}</dd>`);
+  const ob=ohBadge(i);
+  row('hours',ob?ob+(g.opening_hours?`<small>${esc(g.opening_hours)}</small>`:''):g.opening_hours?esc(g.opening_hours):`<span class="mute">${esc(t('bilHrsNo'))}</span>`);
+  if(g.opening_hours)src.push('OpenStreetMap');
+  if(m){const k=m[0]==='K'||(LANG!=='tr'&&/^MüzeKart ile girilebilir/.test(m[0]))?'K':m[0];if(k==='K'||k==='U'||LANG==='tr')row('bilCit',esc(k==='K'?t('bilMk'):k==='U'?t('free'):k));
+    if(m[1])row('bilForeign',`€${m[1]} <small>${esc(t('bilFrom'))}</small>`);else if(m[0]==='U')row('bilForeign',esc(t('free')));
+    src.push(t('bilKtb'))}
+  else{const f=g.fee==='no'?t('free'):g.fee==='yes'?t('paid'):g.charge||'';if(f)row('entry',esc(f))}
+  const ac={yes:t('accYes'),limited:t('accLim'),no:t('accNo')}[g.wheelchair];if(ac)row('access',esc(ac));
+  let mk='';if(m&&m[0]==='K'&&LANG==='tr'){const n=mkUsed(i.id);
+    mk=`<div class="mkc"><span>${esc(n>=2?t('mkFull'):t('mkUsed',n))}</span>${n<2?`<button class="sec" data-mk="${esc(i.id)}">${esc(t('mkIn'))}</button>`:''}${n?`<button class="lnk" data-mkundo="${esc(i.id)}">${esc(t('mkUndo'))}</button>`:''}</div>`}
+  return `<section class="bil" id="bil"><h4>${esc(t('bilTitle'))}</h4><dl>${r.join('')}</dl>${mk}<p class="bsrc">${esc(t('bilSrc',src.join(' · ')||'—'))}</p></section>`}
 setInterval(()=>$$('[data-oh]').forEach(el=>{const i=REG.get(el.dataset.oh)||FAVS.find(f=>f.id===el.dataset.oh);if(i)el.outerHTML=ohBadge(i)||''}),60000);
 const score=i=>(i.wd||i.wiki||i.guide?2:0)+(i.thumb?1:0)+(i.tags?.heritage?1:0)+(i.cat==='museum'?.5:0);
 function toast(msg){const e=$('#toast');e.textContent=msg;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),1900)}
@@ -277,7 +299,7 @@ function renderChips(){
 }
 const rowHTML=(i,sub2)=>{const c=CAT[i.cat],d=dFrom(i);const sub=(typeof sub2==='string'&&sub2)||(i.cat==='event'?[fmtDate(i.date),i.venue].filter(Boolean).join(' · '):kindOf(i));
   return `<li data-q="${esc(Array.isArray(i.name)?i.name.join(' '):i.name||'')}"><button class="item" data-id="${esc(i.id)}"><span class="ic" style="background:${c.c}">${i.thumb?`<img loading="lazy" alt="" src="${esc(i.thumb)}">`:svg(c.p)}${isFav(i.id)?'<span class="fav-dot">♥</span>':''}${VIS.has(i.id)?'<span class="ok-dot">✓</span>':''}</span>
-  <span><span class="t">${esc(nameOf(i))}</span><span class="s">${esc(sub)}</span>${ohBadge(i)}</span>${d==null?'<span></span>':`<span class="d">${fmtD(d)}<small>${esc(howLong(d))}</small></span>`}</button></li>`};
+  <span><span class="t">${esc(nameOf(i))}</span><span class="s">${esc(sub)}</span>${ohBadge(i)}${mkBadge(i)}</span>${d==null?'<span></span>':`<span class="d">${fmtD(d)}<small>${esc(howLong(d))}</small></span>`}</button></li>`};
 /* liste içi arama (müzeler, kategoriler, il/ülke rehberleri) */
 let SFQ='';const fold=s=>norm(s).replace(/[çğıöşü]/g,c=>'cgiosu'['çğıöşü'.indexOf(c)]);
 const sfHTML=cap=>`<div class="sfwrap"><input class="sfilter" type="search" enterkeyhint="search" autocomplete="off" data-sf="${cap||0}" value="${esc(SFQ)}" placeholder="${esc(t('sfPh'))}" aria-label="${esc(t('sfPh'))}"></div>`;
@@ -534,9 +556,8 @@ function notesFrom(i){const g=i.tags||{},n=[],add=(k,v)=>v&&n.push([t(k),v]);con
   if(i.cat==='event'){add('date',fmtDate(i.date));add('venue',i.venue)}
   if(i.guide)add('note',L2(i.note));
   add('built',g.start_date||g.construction_date);add('period',g['historic:civilization']||g['historic:period']);add('architect',g.architect);
-  add('heritage',g.heritage?t('heritageV'):'');add('hours',g.opening_hours);
-  add('entry',g.fee==='no'?t('free'):g.fee==='yes'?t('paid'):g.charge||'');
-  add('access',{yes:t('accYes'),limited:t('accLim'),no:t('accNo')}[g.wheelchair]);
+  add('heritage',g.heritage?t('heritageV'):'');
+  if(i.cat==='event'){add('hours',g.opening_hours);add('entry',g.fee==='no'?t('free'):g.fee==='yes'?t('paid'):g.charge||'')}
   add('address',[g['addr:street'],g['addr:housenumber'],g['addr:district']||g['addr:suburb']].filter(Boolean).join(' '));add('phone',g.phone||g['contact:phone']);
   return n}
 const favBtn=i=>`<button class="${isFav(i.id)?'on':'sec'}" data-fav="${esc(i.id)}">${esc(isFav(i.id)?t('inFav'):t('addFav'))}</button>`;
@@ -564,7 +585,7 @@ async function openItem(id){
   i._say=desc?`${nameOf(i)}. ${desc}`:'';i._sayLang=w?.extract?w._lang:(LANG==='tr'?'tr':'en');i._sayTitle=w?.extract&&w.title?w.title:'';
   $('#sheetBody').innerHTML=`${img?`<img class="hero-img" alt="" src="${esc(img)}" onerror="this.remove()">`:''}${head}
   <p>${desc?esc(desc):`<span style="color:var(--mute)">${esc(t('noDesc'))}</span>`}</p>
-  <dl class="notes">${notesFrom(i).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
+  ${bilBox(i)}<dl class="notes">${notesFrom(i).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
   <div class="actions">${i._say?ttsBtn(i):''}${favBtn(i)}${i.cat!=='event'?visBtn(i):''}<a href="https://www.google.com/maps/dir/?api=1&destination=${i.lat},${i.lon}" target="_blank" rel="noopener">${esc(t('route'))}</a>
   <button class="sec" data-share="${esc(i.id)}">${esc(t('share'))}</button>
   ${i.cat!=='event'?`<a class="sec yt" href="${esc(ytURL(i))}" target="_blank" rel="noopener">${esc(t('ytWatch'))}</a>`:''}
@@ -880,6 +901,7 @@ document.addEventListener('click',async e=>{
   const gg=T.closest('[data-goguide]');if(gg){const g=findG(gg.dataset.goguide);if(!g)return;closeSheet();return goTo(g.c[0],g.c[1],gName(g))}
   const fv=T.closest('[data-fav]');if(fv)return toggleFav(fv.dataset.fav);
   const vs=T.closest('[data-vis]');if(vs)return toggleVis(vs.dataset.vis);
+  const mkb=T.closest('[data-mk],[data-mkundo]');if(mkb){const id=mkb.dataset.mk||mkb.dataset.mkundo;mkUse(id,mkb.dataset.mk?1:-1);const b=$('#bil');if(b)b.outerHTML=bilBox(REG.get(id)||FAVS.find(f=>f.id===id));if(mkb.dataset.mk)toast(t('mkSaved'));return}
   const sp=T.closest('[data-speak]');if(sp){const i=REG.get(sp.dataset.speak);return i?._say&&speak(i.id,i._say,i._sayLang)}
   const sh=T.closest('[data-share]');if(sh)return share(REG.get(sh.dataset.share));
   const op=T.closest('[data-open]');if(op)return openItem(op.dataset.open);
