@@ -1,0 +1,12 @@
+{
+ "aspect": "1:1",
+ "refs": [
+  "tools/resim/ref/elif_b.png"
+ ],
+ "items": [
+  {
+   "name": "profil",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference: soft matte shading, clean simple shapes, minimal detail. Night, cool muted blue palette, one soft warm light source. No text, no letters, no watermark. Square icon composition: Elif from the reference (same face, dark ponytail, navy dotted pajamas) peeking from behind a slightly open dark wooden door, only half of her face visible, big worried eyes, a thin line of warm light falling across her face from the door gap. Centered, simple, bold silhouette that reads well at small size."
+  }
+ ]
+}

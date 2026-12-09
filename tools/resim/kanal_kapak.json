@@ -1,0 +1,12 @@
+{
+ "aspect": "16:9",
+ "refs": [
+  "tools/resim/ref/elif_b.png"
+ ],
+ "items": [
+  {
+   "name": "kapak",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference: soft matte shading, clean simple shapes, minimal detail. Night, cool muted blue palette, one soft warm light source. No text, no letters, no watermark. Wide cinematic banner: a long dark apartment hallway at night, at the far end a closed white door with a thin line of pale light under it. The center of the image is calm dark empty space (for a title). Elif is NOT in the image. Atmospheric, eerie, simple."
+  }
+ ]
+}
