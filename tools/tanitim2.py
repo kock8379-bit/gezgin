@@ -24,7 +24,7 @@ CFG = {
     'cap': ['Gezgin Zaman ile<br>geçmişe yolculuk', 'Yıl yıl eski<br>görüntüler', 'Dün ⇆ Bugün', 'Tarih çizelgesi<br>cebinde'], 'end': 'Gezgin Zaman'},
    'en': {'fact': 'Hagia Sophia was the world’s largest cathedral for nearly <b>a thousand years</b>.',
     'cap': ['Travel back in time<br>with Gezgin Time', 'Old images,<br>year by year', 'Then ⇆ Now', 'A timeline<br>in your pocket'], 'end': 'Gezgin Time'}},
- 'gizli': {'bg': '#e3efe9', 'acc': '#2e6b5e', 'hook': '', 'tr': {
+ 'gizli': {'bg': '#e3efe9', 'acc': '#2e6b5e', 'hook': 'wiki:Kayaköy', 'tr': {
     'fact': 'Fethiye’nin hemen yanında, yüzlerce taş evi <b>bomboş</b> duran bir hayalet köy var: <b>Kayaköy</b>.',
     'cap': ['💎 Gizli cennetler<br>tek listede', 'Doğrulanmış bilgi,<br>tek dokunuşta', 'Sen de öner!'], 'end': '💎 Gizli cennetler'},
    'en': {'fact': 'Right next to Fethiye lies a ghost village with hundreds of <b>empty</b> stone houses: <b>Kayaköy</b>.',
