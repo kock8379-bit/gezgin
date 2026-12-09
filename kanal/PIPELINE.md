@@ -14,6 +14,12 @@
 - TESLİMDEN ÖNCE ZORUNLU: `python3 burst_check.py work/<slug>/voice.wav ...` — "CIZIRTI" çıkan videoyu gönderme.
 - Parçaları birleştirirken her parçanın başına/sonuna 8 ms fade koy (tık sesi olmasın). ffmpeg alimiter kullanırsan `level=0` ver (yoksa sesi 0 dB'e şişirip patlatır).
 
+## SEN OLSAN (eski Little Moon Lullabies, UCb5unhic3nIcVCDDGMMaoUQ) — 2026-12-09
+- Kanal çocuk kanalı DEĞİL artık; adı "Sen Olsan" (@senolsan). Aynı isimle Instagram + TikTok. Ninni üretimi iptal.
+- Format: 3D çizgi film tarzı (Gemini resim, ses.yml kontrol=resim, tools/resim/*.json, ref: tools/resim/ref/elif_b.png), ~15 kare, her cümlede kare değişir,
+  anlatıcı Bodi + karakter sesi (Elif = Leda), altında tek hafif fon, efekt sadece gerektiğinde. Sonunda "Sen olsan ne yapardın? A/B" — yorumda kazanan şık sonraki bölüm.
+- Dizi 1: "03.17" (Elif). Bölüm 1 üretildi (hikaye/ep1). Bölüm 2: A = arkasına döner, B = mesaja cevap yazar. Uyku kanalı (Slow Night Sounds) uyku olarak kalıyor.
+
 ## SES EFEKTLERİ
 - Kalem/tüy kalem (quill) sesi AZ olacak (kullanıcı isteği 2026-12-09). sound.py'de varsayılan tarih videosu sadece 1. sahnede 3 kısa, kısık çizik kullanır.
   Sürekli kalem sesi ekleme; yeni efekt eklerken de abartma.
