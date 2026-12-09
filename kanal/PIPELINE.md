@@ -1,5 +1,13 @@
 # Haftalık Video Üretim Hattı (Abdulkadir'in 6 YouTube kanalı)
 
+## !! SES KONTROLÜ (2026-12-09 hatası) !!
+- sound.py read_wav örnekleme hızına BAKMAZ, 44100 Hz varsayar. Sahne sesleri (vo/{slug}_{i}.wav) MUTLAKA `-ar 44100 -ac 1 pcm_s16le` olmalı.
+  Gemini kayıtları 24000 Hz'dir; .flac/.wav'dan kesim yaparken `-ar 44100` ver. (24 kHz kesilen sesler hızlı ve tiz çıktı, kullanıcı fark etti.)
+- TESLİMDEN ÖNCE her videoyu kontrol et: `cd /home/claude/shorts && python3 verify_audio.py slug1,slug2,...`
+  (faster-whisper ile çözümler; metinle eşleşme > 0.75, konuşma videonun sonuna kadar sürmeli, ~2 kelime/sn). BAD çıkan videoyu GÖNDERME.
+- Sesi bozuk ama görüntüsü doğru video: sesi düzelt, `python3 remux_w.py slug,...` ile sadece sesi yeniden birleştir (contentW modülünü düzenle).
+- Uyku/ninni üretimi kullanıcı kararıyla şimdilik DURDURULDU (pazartesi raporuna göre karar verilecek). Sorulmadan üretme.
+
 ## 0. KURULUM (her zamanlanmış çalıştırmada ÖNCE bunu yap — konteyner her seferinde sıfırdır)
 Her şey `kock8379-bit/gezgin` reposunun `seslendirme` dalında. Ana dala ASLA dokunma.
 ```

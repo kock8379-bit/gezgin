@@ -1,5 +1,11 @@
 # Hafta 2026-12-14 → 2026-12-20 — Durum (1. gün: 2026-12-09)
 
+## ✅ TÜM VİDEOLAR TESLİM EDİLDİ (2026-12-09, ana sohbette)
+7 tarih, 6+6 suç Shorts, 2 uzun D.B. Cooper (TR/EN, kapaklarıyla), 7 Pop Physics üretildi, sesleri Whisper ile kontrol edildi ve kullanıcıya
+yükleme listeleriyle gönderildi. Somerton tekrarı yerine Jim Thompson (1967) vakası yazıldı ve seslendirildi. Bu hafta uyku/ninni videosu YOK
+(kullanıcı kararı: pazartesi raporuna göre yeniden değerlendirilecek). Bu hafta için yapılacak başka iş yok.
+İçerik modülleri: kanal/shorts/contentW1214.py, content_cooper.py.
+
 ## ÖNEMLİ: ortam sorunu ve geçici çözüm
 Bu çalıştırmada bulut konteynerinde /home/claude altında yalnızca `gezgin` reposu vardı.
 **Bulunamayanlar:** /home/claude/PIPELINE.md, topics_used.txt, tts_batch.sh, önceki week/ klasörleri, contentW*.py şablonları.

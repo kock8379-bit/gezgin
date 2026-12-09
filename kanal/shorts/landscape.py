@@ -89,8 +89,9 @@ def render(v):
                     "-shortest", "-movflags", "+faststart", final + ".tmp.mp4"], check=True)
     os.replace(final + ".tmp.mp4", final); print("FINAL", final)
 if __name__ == "__main__":
-    from content_jack import JACK
-    v = JACK[int(sys.argv[2])]
+    import importlib
+    MOD = os.environ.get("LMOD", "content_jack:JACK").split(":")
+    v = getattr(importlib.import_module(MOD[0]), MOD[1])[int(sys.argv[2])]
     if sys.argv[1] == "check":
         vd = json.load(open("/home/claude/shorts/vo/durs.json"))[v["slug"]]
         wm = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(wm).text((60, 34), v["channel"], font=font(SANS, 26, "Bold"), fill=ACC + (235,))
