@@ -12,7 +12,9 @@
 "Ayasofya-i Kebir Cami-i Şerifi",
 "Hagia Sophia"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "kapadokya",
@@ -27,7 +29,9 @@
 "Göreme Açık Hava Müzesi",
 "Cappadocia"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "efes",
@@ -42,7 +46,9 @@
 "Efes Antik Kenti",
 "Ephesus"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "topkapi",
@@ -57,7 +63,9 @@
 "Topkapı Sarayı",
 "Topkapı Palace"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "pamukkale",
@@ -72,7 +80,9 @@
 "Pamukkale",
 "Pamukkale"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "gobeklitepe",
@@ -87,7 +97,9 @@
 "Göbeklitepe",
 "Göbekli Tepe"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "sumela",
@@ -102,7 +114,9 @@
 "Sümela Manastırı",
 "Sümela Monastery"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "nemrut",
@@ -117,7 +131,9 @@
 "Nemrut Dağı",
 "Mount Nemrut"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "mardin",
@@ -132,7 +148,9 @@
 "Mardin",
 "Mardin"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "safranbolu",
@@ -147,7 +165,9 @@
 "Safranbolu",
 "Safranbolu"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "ani",
@@ -162,7 +182,9 @@
 "Ani Ören Yeri",
 "Ani"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "aspendos",
@@ -177,7 +199,9 @@
 "Aspendos Antik Tiyatrosu",
 "Aspendos"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "bergama",
@@ -192,7 +216,9 @@
 "Bergama Akropolü",
 "Pergamon"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "ishakpasa",
@@ -207,7 +233,9 @@
 "İshak Paşa Sarayı",
 "İshak Pasha Palace"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "truva",
@@ -222,7 +250,9 @@
 "Troya Antik Kenti",
 "Troy"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "kizkulesi",
@@ -237,7 +267,9 @@
 "Kız Kulesi",
 "Maiden's Tower"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 },
 {
 "f": "blue-mosque",
@@ -252,6 +284,8 @@
 "Sultan Ahmet Camii",
 "Blue Mosque"
 ]
-}
+},
+"hd": "dal",
+"kalite": "temiz"
 }
 ]

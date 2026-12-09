@@ -11,6 +11,8 @@ Akış (yer başına):
 Ortam: GEMINI_API_KEY (zorunlu), GECE_SAYI (varsayılan 5), GECE_YERLER (isteğe bağlı: "Ad1|Ad2" — sıradan önce bunlar)
 """
 import base64, io, json, os, re, subprocess, sys, time, unicodedata, urllib.parse, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kalite  # noqa: E402
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -289,7 +291,7 @@ def yap(o, model):
     if not s: raise RuntimeError('senaryo üretilemedi')
     foto = [meta[i - 1]['dosya'] for i in s['fotolar']]; son_foto = meta[s['son_foto'] - 1]['dosya']
     adlar = {'tr': (s['tr']['kesfet_tr'], o['tr']), 'en': (o['en'], o['en'])}
-    sonuc = {}
+    sonuc, tasi = {}, []
     for l in ('tr', 'en'):
         L = s[l]
         if l == 'tr':
@@ -308,13 +310,20 @@ def yap(o, model):
         if r.returncode: raise RuntimeError('video üretilemedi: ' + r.stderr[-500:])
         vd = os.path.join(OUT, 'video', f'{slug}-{l}'); ad = ayar['dosya']
         hedef = slug if l == 'tr' else slug + '-en'
-        os.replace(os.path.join(vd, ad + '-web.mp4'), os.path.join(ROOT, 'video', hedef + '.mp4'))
-        os.replace(os.path.join(vd, ad + '-poster.jpg'), os.path.join(ROOT, 'video', hedef + '.jpg'))
-        os.replace(os.path.join(vd, ad + '-shorts.mp4'), os.path.join(PAKET, ad + '.mp4'))
+        tasi.append((os.path.join(vd, ad + '-web.mp4'), os.path.join(ROOT, 'video', hedef + '.mp4'), (720, 1280)))
+        tasi.append((os.path.join(vd, ad + '-poster.jpg'), os.path.join(ROOT, 'video', hedef + '.jpg'), None))
+        tasi.append((os.path.join(vd, ad + '-shorts.mp4'), os.path.join(PAKET, ad + '.mp4'), (1080, 1920)))
         sonuc[l] = {'dosya': ad + '.mp4', 'baslik': L['baslik'], 'aciklama': L['aciklama']}
-        log(f'    ✓ {l} videosu hazır')
+        log(f'    ✓ {l} videosu üretildi')
+    # KALİTE KONTROLÜ: iki dildeki dört dosyanın hepsi temiz değilse hiçbiri siteye ya da pakete girmez
+    sorun = []
+    for kay, _, boy in tasi:
+        if boy: sorun += [f'{os.path.basename(kay)}: {x}' for x in kalite.kontrol(kay, boy)]
+    if sorun: raise RuntimeError('kalite kontrolünden geçmedi — ' + '; '.join(sorun)[:400])
+    for kay, hed, _ in tasi: os.replace(kay, hed)
+    log('    ✓ kalite kontrolü temiz, siteye eklendi')
     return {'id': k['qid'], 'f': slug, 'en': slug + '-en', 't': [o['tr'], o['en']], 'at': [round(o['lat'], 5), round(o['lon'], 5), 150, [o['tr'], o['en']]],
-            'tarih': time.strftime('%Y-%m-%d'), 'paket': f"gece-{time.strftime('%Y-%m-%d')}-{os.environ.get('GITHUB_RUN_NUMBER', '')}",
+            'tarih': time.strftime('%Y-%m-%d'), 'paket': f"gece-{time.strftime('%Y-%m-%d')}-{os.environ.get('GITHUB_RUN_NUMBER', '')}", 'kalite': 'temiz',
             'paylas': {'tr': s['tr']['aciklama'], 'en': s['en']['aciklama'], 'konum': [o['tr'], o['en']]}}, sonuc
 
 
@@ -341,7 +350,7 @@ def main():
             rapor.append(f"## ✗ {o['tr']}\n\nHazırlanamadı: {str(e)[:200]}\n")
     json.dump(atla, open(ATLA, 'w', encoding='utf8'), ensure_ascii=False, indent=0)
     open(os.path.join(OUT, 'ozet.md'), 'w', encoding='utf8').write(
-        f"# Gezgin gece paketi — {time.strftime('%d.%m.%Y')}\n\n{basarili} yer hazırlandı (her biri Türkçe + İngilizce). Videolar siteye eklendi; "
+        f"# Gezgin gece paketi — {time.strftime('%d.%m.%Y')}\n\n{basarili} yer hazırlandı (her biri Türkçe + İngilizce). Hepsi otomatik ses ve görüntü kontrolünden geçti ve siteye eklendi; kontrolden geçmeyenler eklenmedi. "
         "aşağıdaki dosyalar TikTok / Instagram / YouTube Shorts için 1080×1920.\n\n" + '\n'.join(rapor) +
         "\n---\nFotoğraflar: Wikimedia Commons (her videonun sonundaki jenerikte fotoğrafçılar yazılı). Bilgiler: Vikipedi.\n")
     log(f'\nBitti: {basarili}/{len(sec)}')

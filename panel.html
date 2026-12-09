@@ -78,7 +78,7 @@ main{max-width:1100px;margin:0 auto;padding:24px max(5vw,16px) 60px}
 </style>
 <div class="listhead"><h2>Tüm videolar</h2><input id="q" type="search" placeholder="Yer ara…" aria-label="Yer ara"></div>
 <div class="list" id="list"></div>
-<p class="note">Paylaşıldı işaretleri sadece bu tarayıcıda saklanır. Gece hazırlanan yeni videolar her sabah bu listeye kendiliğinden eklenir.</p>
+<p class="note">Sıra, her gün 12:10'da sohbete gelen videoyla aynıdır. Paylaşıldı işaretleri sadece bu tarayıcıda saklanır. Gece hazırlanan yeni videolar yalnızca otomatik ses ve görüntü kontrolünden geçerse listeye eklenir.</p>
 </main>
 <div class="toast" id="toast" role="status"></div>
 
@@ -95,30 +95,36 @@ const today=()=>{const d=new Date();return`${d.getFullYear()}-${String(d.getMont
 const k=(it)=>`${it.f}|${lang}`;
 const done=(it,p)=>!!(st[k(it)]||{})[p];
 const vid=it=>lang==='en'?(it.en||it.f+'-en'):it.f;
+const hdUrl=it=>{const n=`gezgin-${lang==='en'?it.f+'-en':it.f}.mp4`;
+  if(it.hd==='dal')return`https://raw.githubusercontent.com/kock8379-bit/gezgin/paylasim-videolari/${n}`;
+  if(it.paket)return`https://github.com/kock8379-bit/gezgin/releases/download/${it.paket}/${n}`;return''};
+let sent=new Set();
+const SEED={ayasofya:{ig:'2026-12-08',tt:'2026-12-08'},ishakpasa:{ig:'2026-12-09',tt:'2026-12-09'}};
+for(const[f,v]of Object.entries(SEED))if(!st[`${f}|tr`])st[`${f}|tr`]={...v};
 const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1600)};
 
 function details(it){
   const P=it.paylas||{},cap=P[lang]||'',loc=(P.konum||it.t||[])[lang==='en'?1:0]||'';
-  const big=it.paket?`<a href="https://github.com/kock8379-bit/gezgin/releases/tag/${esc(it.paket)}" target="_blank" rel="noopener">GitHub paketinde</a>`:'sohbette gönderilen dosyalarda';
+  const hd=hdUrl(it);
   return`<div class="lbl">Açıklama ve etiketler</div><div class="cap">${esc(cap)}</div>
   <div class="acts"><button class="pri" data-copy="${esc(cap)}">Açıklamayı kopyala</button><button data-copy="${esc(loc)}">Konumu kopyala: ${esc(loc)}</button>
-  <a class="btn" href="video/${esc(vid(it))}.mp4" download="gezgin-${esc(vid(it))}.mp4">Videoyu indir</a></div>
+  ${hd?`<a class="btn pri" href="${esc(hd)}" download>⬇ Videoyu indir (1080p)</a>`:''}<a class="btn" href="video/${esc(vid(it))}.mp4" download="gezgin-${esc(vid(it))}.mp4">${hd?'Küçük sürüm (720p)':'Videoyu indir'}</a></div>
   <div class="lbl">Paylaştın mı?</div>
   <div class="acts"><button class="done" data-mark="${esc(it.f)}" data-p="ig" aria-pressed="${done(it,'ig')}">Instagram ${done(it,'ig')?'✓':''}</button><button class="done" data-mark="${esc(it.f)}" data-p="tt" aria-pressed="${done(it,'tt')}">TikTok ${done(it,'tt')?'✓':''}</button></div>
-  <p class="note">Buradaki video site sürümüdür (720p). En net hâli (1080p) ${big}.</p>`}
+  <p class="note">${it.kalite==='temiz'?'✓ Ses ve görüntü otomatik kontrolden geçti. ':''}Instagram ve TikTok için 1080p sürümü indir. iPhone'da indirilen video "Dosyalar"a gider; oradan paylaş → "Videoyu Kaydet" ile galeriye al.</p>`}
 
 function render(){
   document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
   const both=it=>done(it,'ig')&&done(it,'tt');
-  const nx=items.find(it=>!both(it));
+  const nx=items.find(it=>!both(it)&&!sent.has(it.f))||items.find(it=>!both(it));
   const nIg=items.filter(it=>done(it,'ig')).length,nTt=items.filter(it=>done(it,'tt')).length;
   $('#stats').innerHTML=`<div><b>${items.length}</b><span>video (${lang==='en'?'İngilizce':'Türkçe'})</span></div><div><b>${nIg}</b><span>Instagram'da</span></div><div><b>${nTt}</b><span>TikTok'ta</span></div>`;
   $('#next').innerHTML=nx?`<div class="poster"><img alt="" src="video/${esc(vid(nx))}.jpg"></div><div><span class="tag">Sıradaki · bugün paylaş</span><h2>${esc(nx.t[lang==='en'?1:0])}</h2>${details(nx)}</div>`
     :`<div><h2>Hepsi paylaşıldı 🎉</h2><p>Yeni videolar her sabah gece görevinden gelir.</p></div>`;
   const q=($('#q').value||'').toLocaleLowerCase('tr');
   const vis=items.filter(it=>!q||it.t.join(' ').toLocaleLowerCase('tr').includes(q));
-  $('#list').innerHTML=vis.length?vis.map((it,i)=>`<details class="it"><summary><img loading="lazy" alt="" src="video/${esc(vid(it))}.jpg"><div><div class="n">${esc(it.t[lang==='en'?1:0])}</div><div class="s">${it.tarih?esc(it.tarih.split('-').reverse().join('.'))+' · gece':'elle hazırlandı'}</div></div>
-    <div class="chips"><span class="chip ${done(it,'ig')?'on':''}">IG${done(it,'ig')?' ✓':''}</span><span class="chip ${done(it,'tt')?'on':''}">TT${done(it,'tt')?' ✓':''}</span></div></summary><div class="body">${details(it)}</div></details>`).join(''):'<p class="empty">Bu aramayla eşleşen yer yok.</p>';
+  $('#list').innerHTML=vis.length?vis.map((it,i)=>`<details class="it"><summary><img loading="lazy" alt="" src="video/${esc(vid(it))}.jpg"><div><div class="n">${esc(it.t[lang==='en'?1:0])}</div><div class="s">${items.indexOf(it)+1}. sıra · ${it.tarih?esc(it.tarih.split('-').reverse().join('.'))+' · gece':'elle hazırlandı'}${it.kalite==='temiz'?' · ✓ kontrol edildi':''}</div></div>
+    <div class="chips">${sent.has(it.f)?'<span class="chip">📩 gönderildi</span>':''}<span class="chip ${done(it,'ig')?'on':''}">IG${done(it,'ig')?' ✓':''}</span><span class="chip ${done(it,'tt')?'on':''}">TT${done(it,'tt')?' ✓':''}</span></div></summary><div class="body">${details(it)}</div></details>`).join(''):'<p class="empty">Bu aramayla eşleşen yer yok.</p>';
 }
 
 document.addEventListener('click',async e=>{
@@ -135,10 +141,10 @@ document.addEventListener('click',async e=>{
 $('#q').addEventListener('input',render);
 
 const h=Math.floor(Date.now()/36e5);
-Promise.all([fetch(`video/paylasim.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch(`video/liste.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[])])
-.then(([elle,gece])=>{
+Promise.all([fetch(`video/paylasim.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch(`video/liste.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch(`tools/gunluk-gonderilen.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[])])
+.then(([elle,gece,gon])=>{sent=new Set(Array.isArray(gon)?gon:[]);
   const seen=new Set(elle.map(x=>x.f));
-  items=elle.concat(gece.filter(x=>x&&x.f&&!seen.has(x.f)&&x.paylas).sort((a,b)=>String(a.tarih).localeCompare(String(b.tarih))));
+  items=elle.concat(gece.filter(x=>x&&x.f&&!seen.has(x.f)&&x.paylas&&x.kalite!=='sorunlu').sort((a,b)=>String(a.tarih).localeCompare(String(b.tarih))));
   render();
 }).catch(()=>{$('#next').innerHTML='<p>Liste yüklenemedi. Sayfayı yenile.</p>'});
 }
