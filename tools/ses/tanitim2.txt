@@ -14,7 +14,7 @@ Parmağını kaydır; dünü ve bugünü yan yana gör.
 Yapımından bugüne tarih çizelgesi de cebinde.
 
 # zaman-6
-Gezgin Zaman, ücretsiz. gezginharita nokta kom.
+Hepsi Gezgin'de, ücretsiz: gezginharita nokta kom.
 
 # gizli-1
 Bunu biliyor muydunuz? Fethiye'nin hemen yanında, yüzlerce taş evi bomboş duran bir hayalet köy var: Kayaköy.
@@ -29,7 +29,7 @@ Her biri Vikipedi ve Vikiveri ile doğrulandı. Hikâyesi ve konumu tek dokunuş
 Sen de bildiğin bir gizli cenneti öner, haritaya birlikte ekleyelim!
 
 # gizli-5
-Keşfedilmeyi bekleyen yerler, gezginharita nokta kom'da.
+Hepsi Gezgin'de, ücretsiz: gezginharita nokta kom.
 
 # ai-1
 Bunu biliyor muydunuz? Gezgin'de iki bin iki yüzden fazla tarihi yer ve müze var. Hepsinden bir gün planı çıkarmak saatler sürebilir.
@@ -44,7 +44,7 @@ Yalnızca gerçek yerlerden önerir. Kartlara dokun, hemen aç.
 İstersen saat saat gün planını ve rotanı da hazırlar.
 
 # ai-5
-Gezgin AI ile gezini planla. gezginharita nokta kom.
+Hepsi Gezgin'de, ücretsiz: gezginharita nokta kom.
 
 # zaman-1-en
 Did you know? Hagia Sophia was the world's largest cathedral for nearly a thousand years.
@@ -62,7 +62,7 @@ Slide your finger to see then and now side by side.
 And a timeline from its construction to today, right in your pocket.
 
 # zaman-6-en
-Gezgin Time, free at gezginharita dot com.
+All on Gezgin, for free: gezginharita dot com.
 
 # gizli-1-en
 Did you know? Right next to Fethiye there's a ghost village with hundreds of empty stone houses: Kayaköy.
@@ -77,7 +77,7 @@ Each one is checked against Wikipedia and Wikidata. Its story and location, one 
 Know a hidden gem? Suggest it, and let's put it on the map together!
 
 # gizli-5-en
-Places waiting to be discovered, at gezginharita dot com.
+All on Gezgin, for free: gezginharita dot com.
 
 # ai-1-en
 Did you know? Gezgin has more than two thousand two hundred historic places and museums. Planning a day from all of them could take hours.
@@ -92,7 +92,7 @@ It only suggests real places. Tap a card to open it.
 It can even build an hour-by-hour day plan and route.
 
 # ai-5-en
-Plan your trip with Gezgin AI, at gezginharita dot com.
+All on Gezgin, for free: gezginharita dot com.
 
 # rehber-1
 Bunu biliyor muydunuz? Safranbolu'nun tarihi kenti, 1994'ten beri UNESCO Dünya Mirası listesinde.
@@ -107,7 +107,7 @@ Rehberi aç; görülmesi gereken yerler, kısa hikâyeleriyle karşında.
 Beğendiklerini listene ekle, rotanı tek dokunuşla haritada aç.
 
 # rehber-5
-Şehir rehberleri ücretsiz, gezginharita nokta kom'da.
+Hepsi Gezgin'de, ücretsiz: gezginharita nokta kom.
 
 # pasaport-1
 Bunu biliyor muydunuz? Türkiye'de UNESCO Dünya Mirası listesinde yirmiden fazla yer var. Sen kaçını gezdin?
@@ -122,7 +122,7 @@ Yerindeysen damganı al; rozetleri tek tek topla!
 Telefonunla bilgisayarın arasında listeni bir kodla eşitle.
 
 # pasaport-5
-Pasaportunu doldurmaya bugün başla. gezginharita nokta kom.
+Hepsi Gezgin'de, ücretsiz: gezginharita nokta kom.
 
 # topluluk-1
 Bunu biliyor muydunuz? Göbeklitepe, Stonehenge'den yaklaşık altı bin yıl daha eski.
@@ -137,7 +137,7 @@ Yıldız ver, yorum yaz, en güzel fotoğraflarını ekle.
 Yerel bir hikâye mi biliyorsun? Onu da anlat; gezginler senden öğrensin.
 
 # topluluk-5
-Gezgin topluluğuna katıl. gezginharita nokta kom.
+Hepsi Gezgin'de, ücretsiz: gezginharita nokta kom.
 
 # rehber-1-en
 Did you know? The historic town of Safranbolu has been a UNESCO World Heritage Site since 1994.
@@ -152,7 +152,7 @@ Open a guide and see the must-see places with their short stories.
 Add your favourites to your list and open your route on the map in one tap.
 
 # rehber-5-en
-City guides, free at gezginharita dot com.
+All on Gezgin, for free: gezginharita dot com.
 
 # pasaport-1-en
 Did you know? Türkiye has more than twenty UNESCO World Heritage Sites. How many have you visited?
@@ -167,7 +167,7 @@ Get a stamp when you're there, and collect badges one by one!
 Sync your list between your phone and computer with a simple code.
 
 # pasaport-5-en
-Start filling your passport today, at gezginharita dot com.
+All on Gezgin, for free: gezginharita dot com.
 
 # topluluk-1-en
 Did you know? Göbekli Tepe is about six thousand years older than Stonehenge.
@@ -182,4 +182,4 @@ Give it stars, write a review and add your best photos.
 Know a local story? Tell it too, and let travellers learn from you.
 
 # topluluk-5-en
-Join the Gezgin community, at gezginharita dot com.
+All on Gezgin, for free: gezginharita dot com.

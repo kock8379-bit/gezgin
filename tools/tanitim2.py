@@ -21,34 +21,34 @@ PX, PY = (W - PW_) // 2 - BZ, 470  # çerçevenin sol üst köşesi
 CFG = {
  'zaman': {'bg': '#f4e7d3', 'acc': '#7a2e1d', 'hook': '', 'tr': {
     'fact': 'Ayasofya, neredeyse <b>bin yıl</b> boyunca dünyanın en büyük katedraliydi.',
-    'cap': ['Gezgin Zaman ile<br>geçmişe yolculuk', 'Yıl yıl eski<br>görüntüler', 'Dün ⇆ Bugün', 'Tarih çizelgesi<br>cebinde'], 'end': 'Gezgin Zaman'},
+    'cap': ['Gezgin Zaman ile<br>geçmişe yolculuk', 'Yıl yıl eski<br>görüntüler', 'Dün ⇆ Bugün', 'Tarih çizelgesi<br>cebinde'], 'end': 'Gezgin'},
    'en': {'fact': 'Hagia Sophia was the world’s largest cathedral for nearly <b>a thousand years</b>.',
-    'cap': ['Travel back in time<br>with Gezgin Time', 'Old images,<br>year by year', 'Then ⇆ Now', 'A timeline<br>in your pocket'], 'end': 'Gezgin Time'}},
+    'cap': ['Travel back in time<br>with Gezgin Time', 'Old images,<br>year by year', 'Then ⇆ Now', 'A timeline<br>in your pocket'], 'end': 'Gezgin'}},
  'gizli': {'bg': '#e3efe9', 'acc': '#2e6b5e', 'hook': 'wiki:Kayaköy', 'tr': {
     'fact': 'Fethiye’nin hemen yanında, yüzlerce taş evi <b>bomboş</b> duran bir hayalet köy var: <b>Kayaköy</b>.',
-    'cap': ['💎 Gizli cennetler<br>tek listede', 'Doğrulanmış bilgi,<br>tek dokunuşta', 'Sen de öner!'], 'end': '💎 Gizli cennetler'},
+    'cap': ['💎 Gizli cennetler<br>tek listede', 'Doğrulanmış bilgi,<br>tek dokunuşta', 'Sen de öner!'], 'end': 'Gezgin'},
    'en': {'fact': 'Right next to Fethiye lies a ghost village with hundreds of <b>empty</b> stone houses: <b>Kayaköy</b>.',
-    'cap': ['💎 Hidden gems<br>in one list', 'Verified info,<br>one tap away', 'Suggest one too!'], 'end': '💎 Hidden gems'}},
+    'cap': ['💎 Hidden gems<br>in one list', 'Verified info,<br>one tap away', 'Suggest one too!'], 'end': 'Gezgin'}},
  'ai': {'bg': '#ece6f6', 'acc': '#5b3f99', 'hook': 'wiki:Cappadocia', 'tr': {
     'fact': 'Gezgin’de <b>2.200’den fazla</b> tarihi yer ve müze var. Hepsinden plan çıkarmak saatler sürebilir.',
-    'cap': ['Gezgin AI’a sor', 'Yalnızca gerçek<br>yerlerden öneri', 'Saat saat<br>gün planı'], 'end': '✨ Gezgin AI'},
+    'cap': ['Gezgin AI’a sor', 'Yalnızca gerçek<br>yerlerden öneri', 'Saat saat<br>gün planı'], 'end': 'Gezgin'},
    'en': {'fact': 'Gezgin has <b>more than 2,200</b> historic places and museums. Planning from all of them could take hours.',
-    'cap': ['Ask Gezgin AI', 'Only real places,<br>never made up', 'An hour-by-hour<br>day plan'], 'end': '✨ Gezgin AI'}},
+    'cap': ['Ask Gezgin AI', 'Only real places,<br>never made up', 'An hour-by-hour<br>day plan'], 'end': 'Gezgin'}},
  'rehber': {'bg': '#f6e9dc', 'acc': '#9a4a1f', 'hook': 'wiki:Safranbolu', 'tr': {
     'fact': 'Safranbolu’nun tarihi kenti <b>1994’ten beri</b> UNESCO Dünya Mirası listesinde.',
-    'cap': ['81 ilin hepsine<br>şehir rehberi', 'Görülecek yerler,<br>kısa hikâyeleriyle', 'Listene ekle,<br>rotanı aç'], 'end': 'Şehir rehberleri'},
+    'cap': ['81 ilin hepsine<br>şehir rehberi', 'Görülecek yerler,<br>kısa hikâyeleriyle', 'Listene ekle,<br>rotanı aç'], 'end': 'Gezgin'},
    'en': {'fact': 'The historic town of Safranbolu has been a UNESCO World Heritage Site <b>since 1994</b>.',
-    'cap': ['A city guide for all<br>81 provinces', 'Must-see places<br>with short stories', 'Save them, open<br>your route'], 'end': 'City guides'}},
+    'cap': ['A city guide for all<br>81 provinces', 'Must-see places<br>with short stories', 'Save them, open<br>your route'], 'end': 'Gezgin'}},
  'pasaport': {'bg': '#e6ecf5', 'acc': '#1d2a44', 'hook': 'wiki:Ani', 'tr': {
     'fact': 'Türkiye’de UNESCO Dünya Mirası listesinde <b>20’den fazla</b> yer var. Sen kaçını gezdin?',
-    'cap': ['Gezgin Pasaportu', 'Yerinde damga al,<br>rozet topla', 'Cihazların arasında<br>eşitle'], 'end': 'Gezgin Pasaportu'},
+    'cap': ['Gezgin Pasaportu', 'Yerinde damga al,<br>rozet topla', 'Cihazların arasında<br>eşitle'], 'end': 'Gezgin'},
    'en': {'fact': 'Türkiye has <b>more than 20</b> UNESCO World Heritage Sites. How many have you visited?',
-    'cap': ['Gezgin Passport', 'Get stamps on the spot,<br>collect badges', 'Sync across<br>your devices'], 'end': 'Gezgin Passport'}},
+    'cap': ['Gezgin Passport', 'Get stamps on the spot,<br>collect badges', 'Sync across<br>your devices'], 'end': 'Gezgin'}},
  'topluluk': {'bg': '#f7ecd9', 'acc': '#b9542f', 'hook': 'wiki:Göbekli_Tepe', 'tr': {
     'fact': 'Göbeklitepe, Stonehenge’den yaklaşık <b>6 bin yıl</b> daha eski.',
-    'cap': ['Deneyimini paylaş', 'Yıldız, yorum<br>ve fotoğraf', 'Yerel hikâyeni<br>anlat'], 'end': 'Gezgin topluluğu'},
+    'cap': ['Deneyimini paylaş', 'Yıldız, yorum<br>ve fotoğraf', 'Yerel hikâyeni<br>anlat'], 'end': 'Gezgin'},
    'en': {'fact': 'Göbekli Tepe is about <b>6,000 years</b> older than Stonehenge.',
-    'cap': ['Share your experience', 'Stars, reviews<br>and photos', 'Tell your<br>local story'], 'end': 'Gezgin community'}},
+    'cap': ['Share your experience', 'Stars, reviews<br>and photos', 'Tell your<br>local story'], 'end': 'Gezgin'}},
 }
 HOOK_LBL = {'tr': 'BUNU BİLİYOR MUYDUNUZ?', 'en': 'DID YOU KNOW?'}
 
@@ -227,7 +227,7 @@ def end_card(pg, cfg, lang):
     sub = 'Ücretsiz · 14 dil · Türkiye + 150 ülke' if lang == 'tr' else 'Free · 14 languages · Türkiye + 150 countries'
     css = f"""body{{background:linear-gradient(165deg,{acc},#1d2a44)}}.e{{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;color:#fff;text-align:center}}
     .ic{{width:190px;height:190px;border-radius:48px;background:#fbeee0;color:{acc};display:grid;place-items:center;box-shadow:0 20px 60px rgba(0,0,0,.35)}}.ic svg{{width:110px;height:110px}}
-    h1{{margin:0;font:800 96px/1.05 Fraunces,serif;padding:0 60px}}.u{{font:800 64px Figtree,sans-serif;background:#fbeee0;color:{acc};padding:18px 46px;border-radius:60px}}
+    h1{{margin:0;font:800 120px/1.05 Fraunces,serif;padding:0 60px}}.u{{font:800 78px Figtree,sans-serif;background:#fbeee0;color:{acc};padding:22px 54px;border-radius:70px}}
     p{{margin:0;font:700 42px Figtree,sans-serif;opacity:.92}}.s{{font:600 38px Figtree,sans-serif;opacity:.85}}"""
     return html_shot(pg, f'<div class="e"><div class="ic">{PIN}</div><h1>{t}</h1><div class="u">gezginharita.com</div><p>{sub}</p><p class="s">@gezginharitacom</p></div>', css)
 
