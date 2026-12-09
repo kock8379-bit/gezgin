@@ -187,7 +187,7 @@ def capture(name, lang, pw):
             d = json.load(urllib.request.urlopen(rq, timeout=30))
             src = (d.get('originalimage') or d.get('thumbnail') or {}).get('source', '').split('?')[0]
             if src and '/thumb/' not in src and (d.get('originalimage') or {}).get('width', 0) > 1600:
-                fn = src.rsplit('/', 1)[1]; src = src.replace('/commons/', '/commons/thumb/') + f'/1600px-{fn}'
+                fn = src.rsplit('/', 1)[1]; src = src.replace('/commons/', '/commons/thumb/') + f'/1280px-{fn}'
             c.hook = src
         except Exception as ex: print('kanca fotoğrafı alınamadı:', ex)
     elif not c.hook and h: c.hook = SITE + h
