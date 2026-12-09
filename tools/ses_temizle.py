@@ -41,7 +41,9 @@ def temizle(src, dst, sr=24000):
     f = min(len(a), int(0.03 * sr)); a[len(a) - f:] *= np.linspace(1, 0, f)
     pad = np.zeros(int(0.4 * sr), np.float32)
     out = np.concatenate([a, pad]).clip(-32768, 32767).astype(np.int16).tobytes()
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(sr), '-ac', '1', '-i', '-', dst], input=out, check=True)
+    # cızırtı önleme: kırpılmış (clip) tepeleri onar, sonra sesi -2 dB tepe sınırında yumuşakça sınırla
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(sr), '-ac', '1', '-i', '-',
+                    '-af', 'adeclip=threshold=10,alimiter=limit=0.79:attack=3:release=80:level=false', dst], input=out, check=True)
     return kes
 
 if __name__ == '__main__':
