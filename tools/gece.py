@@ -293,7 +293,7 @@ def yap(o, model):
     for l in ('tr', 'en'):
         L = s[l]
         if l == 'tr':
-            bit_soz = f"{L['kesfet_tr']} ve yakınındaki tarihi yerleri Gezgin'de keşfet: gezgin harita nokta kom."
+            bit_soz = f"{L['kesfet_tr']} ve yakınındaki tarihi yerleri Gezgin'de keşfet: gezginharita nokta kom."
             son = f"{L['kesfet_tr']} ve yakınındaki<br>tarihi yerleri keşfet"
         else:
             bit_soz = f"Discover {o['en']} and the historic places around it with Gezgin: gezginharita dot com."

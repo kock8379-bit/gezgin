@@ -17,7 +17,7 @@ Gezgin AI'a sor; sana yalnızca gerçek yerlerden bir gezi planı çıkarsın.
 Gezdiğin yerleri işaretle, pasaportuna rozetler topla.
 
 # tanitim-7
-Türkiye'de ve yüz elliden fazla ülkede, on dört dilde, ücretsiz. Gezgin harita nokta kom.
+Türkiye'de ve yüz elliden fazla ülkede, on dört dilde, ücretsiz. gezginharita nokta kom.
 
 # tanitim-1-en
 Ever wondered what you should really see in the city you're visiting?

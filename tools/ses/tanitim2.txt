@@ -14,7 +14,7 @@ Parmağını kaydır; dünü ve bugünü yan yana gör.
 Yapımından bugüne tarih çizelgesi de cebinde.
 
 # zaman-6
-Gezgin Zaman, ücretsiz. Gezgin harita nokta kom.
+Gezgin Zaman, ücretsiz. gezginharita nokta kom.
 
 # gizli-1
 Bunu biliyor muydunuz? Fethiye'nin hemen yanında, yüzlerce taş evi bomboş duran bir hayalet köy var: Kayaköy.
@@ -29,7 +29,7 @@ Her biri Vikipedi ve Vikiveri ile doğrulandı. Hikâyesi ve konumu tek dokunuş
 Sen de bildiğin bir gizli cenneti öner, haritaya birlikte ekleyelim!
 
 # gizli-5
-Keşfedilmeyi bekleyen yerler, Gezgin harita nokta kom'da.
+Keşfedilmeyi bekleyen yerler, gezginharita nokta kom'da.
 
 # ai-1
 Bunu biliyor muydunuz? Gezgin'de iki bin iki yüzden fazla tarihi yer ve müze var. Hepsinden bir gün planı çıkarmak saatler sürebilir.
@@ -44,7 +44,7 @@ Yalnızca gerçek yerlerden önerir. Kartlara dokun, hemen aç.
 İstersen saat saat gün planını ve rotanı da hazırlar.
 
 # ai-5
-Gezgin AI ile gezini planla. Gezgin harita nokta kom.
+Gezgin AI ile gezini planla. gezginharita nokta kom.
 
 # zaman-1-en
 Did you know? Hagia Sophia was the world's largest cathedral for nearly a thousand years.
@@ -107,7 +107,7 @@ Rehberi aç; görülmesi gereken yerler, kısa hikâyeleriyle karşında.
 Beğendiklerini listene ekle, rotanı tek dokunuşla haritada aç.
 
 # rehber-5
-Şehir rehberleri ücretsiz, Gezgin harita nokta kom'da.
+Şehir rehberleri ücretsiz, gezginharita nokta kom'da.
 
 # pasaport-1
 Bunu biliyor muydunuz? Türkiye'de UNESCO Dünya Mirası listesinde yirmiden fazla yer var. Sen kaçını gezdin?
@@ -122,7 +122,7 @@ Yerindeysen damganı al; rozetleri tek tek topla!
 Telefonunla bilgisayarın arasında listeni bir kodla eşitle.
 
 # pasaport-5
-Pasaportunu doldurmaya bugün başla. Gezgin harita nokta kom.
+Pasaportunu doldurmaya bugün başla. gezginharita nokta kom.
 
 # topluluk-1
 Bunu biliyor muydunuz? Göbeklitepe, Stonehenge'den yaklaşık altı bin yıl daha eski.
@@ -137,7 +137,7 @@ Yıldız ver, yorum yaz, en güzel fotoğraflarını ekle.
 Yerel bir hikâye mi biliyorsun? Onu da anlat; gezginler senden öğrensin.
 
 # topluluk-5
-Gezgin topluluğuna katıl. Gezgin harita nokta kom.
+Gezgin topluluğuna katıl. gezginharita nokta kom.
 
 # rehber-1-en
 Did you know? The historic town of Safranbolu has been a UNESCO World Heritage Site since 1994.
