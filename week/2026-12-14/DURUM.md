@@ -33,6 +33,16 @@ metne hizalar (`pip install --break-system-packages faster-whisper`). Kesim zama
   kontrol edildi; yalnızca isim/sayı yazım farkları (Le Prince→"Löprens", "On sekiz"→"18") ve tarih_12/13'te kısa klipte
   Whisper'ın uydurma çıktısı çıktı — tam kayıttaki hizalamada bu iki satır %73 / %100 eşleşiyor, ses düzeyleri normal.
 
+## EK NOT (2026-12-09, ana sohbetten)
+1. **Somerton Adamı TEKRAR:** Bu vaka 8 Aralık'ta zaten yayınlandı (TR ve EN). suc_tr.txt satır 25–32 (Per 17 Ara) yerine YENİ bir vaka yaz
+   (öneri: 1909 SS Waratah'ın kayboluşu ya da 1872 Mary Celeste), suc_en.txt'te de aynı değişikliği yap. TR için sadece bu 8 satırı ayrı bir bölüm
+   olarak yeniden seslendir (1 istek), EN zaten yarın seslendirilecek.
+2. **Görseller:** Bu haftanın konuları için Wikimedia Commons görselleri ana sohbette indirildi ve `kanal/img/w1214/` altına kondu
+   (credits.json kredi listesi). Konteynerden Commons'a erişim yoksa bunları kullan.
+3. **Araçlar:** Tüm üretim kodları `kanal/` altında (shorts/render.py, landscape.py, sound.py, bounce/, sleep/, kanal3/art.py).
+   Kurulum: `cp -r kanal/shorts /home/claude/shorts; cp -r kanal/bounce /home/claude/bounce; cp -r kanal/sleep /home/claude/sleep; cp -r kanal/kanal3 /home/claude/kanal3;
+   mkdir -p /home/claude/shorts/arch && cp kanal/img/w1214/*.jpg /home/claude/shorts/arch/` (kodlar bu yollara göre yazılmış). Talimatlar: `kanal/PIPELINE.md`.
+
 ## Kalan
 - [ ] Seslendirme: suc_en, uzun_tr, uzun_en (yarın; stil önerisi: suc_en/uzun_en "mysterious documentary narrator", uzun_tr "gizemli belgesel"). uzun_* tek bölümde ~4 dk — tek istek yeter.
 - [ ] Wikimedia Commons görselleri + kredi listesi (bu çalıştırmada konteynerden Commons isteği izin denetiminden geçmedi)

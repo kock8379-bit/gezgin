@@ -1,0 +1,63 @@
+# Haftalık Video Üretim Hattı (Abdulkadir'in 6 YouTube kanalı)
+
+## 0. KURULUM (her zamanlanmış çalıştırmada ÖNCE bunu yap — konteyner her seferinde sıfırdır)
+Her şey `kock8379-bit/gezgin` reposunun `seslendirme` dalında. Ana dala ASLA dokunma.
+```
+cd /home/claude/gezgin && git fetch origin seslendirme && git checkout seslendirme && git pull
+cp -r kanal/shorts /home/claude/shorts; cp -r kanal/bounce /home/claude/bounce; cp -r kanal/sleep /home/claude/sleep; cp -r kanal/kanal3 /home/claude/kanal3
+mkdir -p /home/claude/shorts/arch /home/claude/shorts/vo && cp kanal/img/*/*.jpg /home/claude/shorts/arch/ 2>/dev/null
+```
+Haftalık iş klasörü: `week/<pazartesi-tarihi>/` (DURUM.md, metinler, ses/*.flac, sahne_hizalama/*.json). Konular: `topics_used.txt` (dal kökünde).
+Bitince yaptığın her şeyi (metin, DURUM.md, hizalama, küçük dosyalar) bu dala commit+push et; büyük wav/mp4'leri repoya koyma.
+Seslendirme: `.github/workflows/ses.yml` (secret GEMINI_API_KEY_YT), tetikleme `gh workflow run ses.yml -R kock8379-bit/gezgin --ref seslendirme -f metin=<dosya> -f ses=Bodi -f stil="..."`;
+`kanal/tts_batch.sh` aynı işi yapar (yolları /home/claude'a göre). Commons erişimi yoksa görseller `kanal/img/` altında hazır olabilir; yoksa kullanıcıya söyle.
+
+
+Kullanıcı: Abdulkadir (Türkçe konuşur; tüm mesajlar Türkçe). Saat dilimi Europe/Istanbul.
+Kullanıcı videoları kendisi YouTube'a yükler ve planlar; sen ÜRETİR, TESLİM EDERSİN. YouTube'da hiçbir şeyi değiştirme.
+
+## Kanallar ve haftalık ihtiyaç (Pazartesi–Pazar, her gün)
+| Kanal | Dil | Format | Haftalık | Saat |
+|---|---|---|---|---|
+| Tarihin Dipnotu (@tarihidipnot) | TR | ~60 sn dikey Shorts, az bilinen tarih | 7 | 19:00 |
+| Kapanmayan Dosyalar (@KapanmayanDosyalar1) | TR | gerçek suç Shorts (6 gün) + Pazar 21:00 uzun video (~4–6 dk, 16:9) | 6+1 | 19:00 |
+| Old Case Files Archive (@OldCaseFilesArchive) | EN | yukarıdakilerin İngilizcesi | 6+1 | 19:00 |
+| Slow Night Sounds (@SlowNightSoundsTV) | EN | 3 saatlik uyku sesi, seslendirmesiz | 2 (Çar+Cmt 20:00) | 20:00 |
+| Little Moon Lullabies (@LittleMoonLullabiesKids) | EN | 1 saatlik müzik kutusu ninnisi, made for kids | 2 | 20:00 |
+| Pop Physics (@PopPhysicsTV) | EN | fizik simülasyonu "satisfying" Shorts, seslendirmesiz | 7 | 19:00 |
+
+NOT: Little Moon Lullabies ve Pop Physics telefonla DOĞRULANMAMIŞ: Little Moon 15 dk üstü video yükleyemez (kullanıcı ninnileri kısaltmayı REDDETTİ — 1 saatlik üret, ama bekleyen ninniler olduğunu hatırlat), Pop Physics günde ~4 yükleme sınırlı (kullanıcıya iki güne bölerek yüklemesini söyle).
+
+## Seslendirme (Bodi sesi, Gemini TTS, GitHub üzerinden)
+- Anahtar GitHub Secret olarak `kock8379-bit/gezgin` reposunda (GEMINI_API_KEY). Anahtarı ASLA okumaya/yazdırmaya çalışma.
+- Repo klonu: /home/claude/gezgin, dal `seslendirme` (ana dala ASLA dokunma; o kullanıcının sitesi).
+- Kullanım: `/home/claude/tts_batch.sh <ad> <satir_dosyasi> [stil]` → /home/claude/shorts/vo_bodi/<ad>.wav
+  - Her satır bir sahne. Ad "-en" ile bitiyorsa İngilizce. TEK istek harcar.
+  - Ücretsiz kota: ~3 istek/dk, ~10 istek/gün, 11:00 TR'de sıfırlanır. Haftada ~6 istek kullan. 429 alırsan ertesi güne bırak ve kullanıcıya söyle.
+  - Stil önerileri: tarih → "Merakla, canlı ve sıcak bir anlatıcı gibi, Türkçe oku"; suç TR → "Sakin, alçak sesli, gizemli bir belgesel anlatıcısı gibi, Türkçe oku"; suç EN → "Read in a calm, low, suspenseful documentary narrator voice".
+- Böl: `cd /home/claude/shorts && python3 split_bodi.py vo_bodi/<ad>.wav <satir_dosyasi> x slug1,slug2,...` (satır sayısı slug sayısına tam bölünmeli; her video 8 satır). Sahne wav'ları vo/{slug}_{i}.wav, süreler vo/durs.json. "<<" işaretli satır çok sapmışsa hizalamayı kontrol et.
+  Uzun videoda tek slug: `split_bodi.py vo_bodi/x.wav metin.txt x j-<konu>-tr`.
+
+## Görseller
+- Wikimedia Commons, SADECE kamu malı/CC0/CC BY (kredi ver). /home/claude/shorts/commons.py (arama), fetch_crime.py / fetch_small.py (indirme örnekleri). Sadece standart küçük resim genişlikleri (1280/960/640/500/330/250, orijinalden küçük olan) — aksi 429. Hız sınırı için 2 sn bekle.
+- Cesed/otopsi/kanlı görsel KULLANMA; kurbanları saygıyla anlat. Çocuk kurbanlı vakalardan kaçın.
+- Tarih görselleri /home/claude/shorts/arch/, suç görselleri crimearch/ (arch/ altına c_ önekiyle kopyala).
+
+## Render
+- Dikey Shorts (tarih + suç): /home/claude/shorts/render.py
+  - İçerik modülü yaz (örnek: content2.py = tarih, content3.py = suç). Yeni haftalık modül: `contentW<YYYYMMDD>.py`, içinde `V = [...]` listesi; her video sözlüğünde slug, root, palette, title, description, tags, scenes ve `channel` ("TARİHİN DİPNOTU" / "KAPANMAYAN DOSYALAR" / "OLD CASE FILES ARCHIVE"). Sahne alanları için content2.py ve content3.py'yi örnek al (kicker/head/sub/img/cap/kb/fit/ill).
+  - Kontrol: `python3 render.py checkm <modul> <i>` → work/<slug>/check_*.jpg kontrol et. Tam: `python3 render.py fullm <modul> <i>` → out/<slug>.mp4 (arka planda nohup ile, sırayla).
+  - Ses tasarımı sound.py (slug önekine göre efekt; suç için "c" ile başlayan slug kullan; tarih için yeni önek eklersen sfx_track'e dal ekle, yoksa else dalı çalışır).
+- Uzun suç videosu (16:9): /home/claude/shorts/landscape.py + content_jack.py örneği (JACK listesi). Yeni konu için content_long<tarih>.py yaz, landscape.py'yi o modülü okuyacak şekilde kullan (gerekirse kopyala). Bölüm zamanlarını vo/durs.json'dan hesaplayıp açıklamaya yaz.
+- Pop Physics: /home/claude/bounce/ — sim.py+render.py (Renk Savaşı 4 renk), sim6.py+render6.py (6 renk 2 çıkış), crusher.py, ringrace.py, grow.py, engine.py. Her video için seed ara (search alt komutları), çekişmeli/dramatik olanı seç, render et. Formatları karıştır; yeni varyasyonlar (renk sayısı, boşluk sayısı, halka sayısı, büyüme hızı) ekle ki tekrar etmesin. Her videoya farklı başlık.
+- Uyku: /home/claude/sleep/ — audio.py (rain/brown), musicbox.py (brahms/twinkle), vis.py (rain/brown/sky), build.sh örnek. Her hafta FARKLI bir ses/ninni yap (ör. okyanus dalgaları, şömine, çadırda yağmur, beyaz/pembe gürültü; ninniler: Rock-a-bye Baby, Hush Little Baby, Frère Jacques, Mozart "Ah vous dirai-je" — sadece 1929 öncesi kamu malı ezgiler, notaları doğru yaz). Dosya 500 MB altında olmalı (SendUserFile sınırı): video döngüsünü crf ~37 ile kodla, sesi kopyala.
+- Kapak resmi: uzun videolar ve uyku videoları için 1280x720 jpg.
+
+## Konu kuralları
+- Gerçek, doğrulanabilir olaylar; tarih/sayıları web aramasıyla doğrula. Açıklamaya kaynak + görsel kredisi yaz.
+- Daha önce yapılan konular: /home/claude/topics_used.txt — TEKRAR ETME, yenilerini ekle.
+
+## Teslim
+- Bitmiş dosyaları /home/claude/teslim_<tarih>/ altına anlaşılır adlarla kopyala ve SendUserFile ile gönder (her biri < 500 MB).
+- SendUserMessage ile her video için: hangi kanal, dosya adı, yayın tarihi/saati, başlık, açıklama, etiketler, ayarlar (çocuklar için, kategori, dil, AI use). Ayarlar: tarih/suç → Education, AI use No; Pop Physics → Entertainment, AI use No; uyku/ninni → Music, AI use Yes; ninniler made for kids YES.
+- Paneller (isteğe bağlı, zaman kalırsa): tarih paneli /home/claude/panel (slug 83e416a8-426b-4750-9d2e-5415e3c53653), suç panelleri /home/claude/panel_crime (build.py; TR 5cce2cf2-6a34-4e2b-a258-05bcddfb1ba9, EN 93bd317c-baa4-4333-a194-1c2b5b0d093c). Artifact dosya sınırı 32 MB.
