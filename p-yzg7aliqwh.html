@@ -107,7 +107,7 @@ const hdUrl=it=>{const n=`gezgin-${lang==='en'?it.f+'-en':it.f}.mp4`;
   if(it.hd==='dal')return`https://raw.githubusercontent.com/kock8379-bit/gezgin/paylasim-videolari/${n}`;
   if(it.paket)return`https://github.com/kock8379-bit/gezgin/releases/download/${it.paket}/${n}`;return''};
 let sent=new Set();
-const SEED={ayasofya:{ig:'2026-12-08',tt:'2026-12-08'},ishakpasa:{ig:'2026-12-09',tt:'2026-12-09'},'galata-tower':{ig:'2026-12-10',tt:'2026-12-10'}};
+const SEED={ayasofya:{ig:'2026-12-08',tt:'2026-12-08'},ishakpasa:{ig:'2026-12-09',tt:'2026-12-09'},'galata-tower':{ig:'2026-12-10',tt:'2026-12-10'},kapadokya:{ig:'2026-12-10'}};
 for(const[f,v]of Object.entries(SEED))if(!st[`${f}|tr`])st[`${f}|tr`]={...v};
 const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1600)};
 
