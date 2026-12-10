@@ -59,6 +59,14 @@ main{max-width:1100px;margin:0 auto;padding:24px max(5vw,16px) 60px}
 </style>
 <main>
 <section class="next" id="next" aria-live="polite"><p>Yükleniyor…</p></section>
+<style>
+.zy{margin-top:28px;background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:20px 22px}
+.zy h2{font-size:24px;margin:0 0 4px}.zy .ozet{display:flex;gap:22px;flex-wrap:wrap;margin:14px 0}
+.zy .ozet b{display:block;font:700 30px Fraunces,serif}.zy .ozet span{font-size:13px;color:var(--mute)}
+.zy table{width:100%;border-collapse:collapse;font-size:14px}.zy th,.zy td{padding:7px 6px;text-align:right;border-bottom:1px solid var(--line)}
+.zy th:first-child,.zy td:first-child{text-align:left}.zy th{font-weight:700;color:var(--mute);font-size:12px}
+</style>
+<section class="zy" id="zy"><h2>👥 Ziyaretçiler</h2><p class="note" style="margin:0">Anonim günlük toplamlar · son 14 gün · sayaç 10 Aralık'ta başladı</p><div id="zyic"><p>Yükleniyor…</p></div></section>
 
 <style>
 .listhead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:34px 0 12px}
@@ -140,6 +148,14 @@ document.addEventListener('click',async e=>{
 });
 $('#q').addEventListener('input',render);
 
+fetch('https://gezgin-api.gezginharita.workers.dev/sayac/ozet').then(r=>r.json()).then(d=>{
+  const G={};for(const x of d.liste||[]){(G[x.gun]=G[x.gun]||{})[x.ad]=x.n}
+  const gunler=Object.keys(G).sort().reverse().slice(0,14),t=a=>gunler.reduce((s,g)=>s+(G[g][a]||0),0);
+  const bug=new Date().toISOString().slice(0,10),B=G[bug]||{};
+  const kol=[['tekil','Ziyaretçi'],['acilis','Açılış'],['kaynak-instagram','Instagram'],['kaynak-tiktok','TikTok'],['kaynak-google','Google'],['kaynak-direkt','Direkt'],['klook','Bilet tık'],['otel','Otel tık']];
+  $('#zyic').innerHTML=`<div class="ozet"><div><b>${B.tekil||0}</b><span>bugün ziyaretçi</span></div><div><b>${t('tekil')}</b><span>14 günde ziyaretçi</span></div><div><b>${t('acilis')}</b><span>14 günde açılış</span></div><div><b>${t('klook')+t('otel')+t('otel-ortak')}</b><span>ortaklık tıklaması</span></div></div>`+
+   (gunler.length?`<div style="overflow-x:auto"><table><tr><th>Gün</th>${kol.map(k=>`<th>${k[1]}</th>`).join('')}</tr>${gunler.map(g=>`<tr><td>${g.split('-').reverse().join('.')}</td>${kol.map(k=>`<td>${G[g][k[0]]||0}</td>`).join('')}</tr>`).join('')}</table></div>`:'<p>Henüz kayıt yok.</p>');
+}).catch(()=>{$('#zyic').innerHTML='<p>Sayılar alınamadı.</p>'});
 const h=Math.floor(Date.now()/36e5);
 Promise.all([fetch(`video/paylasim.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch(`video/liste.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch(`tools/gunluk-gonderilen.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[])])
 .then(([elle,gece,gon])=>{sent=new Set(Array.isArray(gon)?gon:[]);

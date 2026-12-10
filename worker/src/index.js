@@ -6,7 +6,7 @@
 //   GET  /isletme        Başvuruları listele (Authorization: Bearer ADMIN_KEY)
 //   POST /puan           Bir yere 1–5 yıldız ver (kişi başına bir oy, değiştirilebilir)
 //   GET  /puan?yer=…     Ortalama ve oy sayısı (virgülle birden çok yer)
-//   POST /tikla          Bağlantı tıklamasını say (ör. {ad:'otel'}); GET /yonetim/tiklama (ADMIN_KEY)
+//   POST /tikla          Bağlantı tıklamasını / anonim açılışı say (ör. {ad:'otel'}); GET /yonetim/tiklama (ADMIN_KEY); GET /sayac/ozet (son 30 gün toplamları)
 //   POST /esitle         Gezi listesini kaydet → 8 haneli eşitleme kodu
 //   GET  /esitle/:kod    Kayıtlı listeyi getir
 //   POST /paylasim       Ziyaretçi paylaşımı: yıldız + yorum + en fazla 3 fotoğraf (Gemini ile otomatik denetlenir)
@@ -263,6 +263,12 @@ async function tikla(req, env, h) {
   await env.DB.prepare('INSERT INTO tiklama (ad,gun,n) VALUES (?,?,1) ON CONFLICT(ad,gun) DO UPDATE SET n=n+1').bind(ad, new Date().toISOString().slice(0, 10)).run();
   return json({ tamam: true }, 200, h);
 }
+// Anonim günlük toplamlar (açılış, tekil ziyaretçi, geliş yeri, ortaklık tıklamaları) — kişi bazlı hiçbir şey dönmez
+async function sayacOzet(req, env, h) {
+  await env.DB.prepare('CREATE TABLE IF NOT EXISTS tiklama (ad TEXT NOT NULL, gun TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (ad, gun))').run();
+  const r = await env.DB.prepare("SELECT ad, gun, n FROM tiklama WHERE gun >= date('now','-30 day') ORDER BY gun DESC").all();
+  return json({ liste: r.results }, 200, { ...h, 'cache-control': 'no-store' });
+}
 async function tiklamaRapor(req, env, h) {
   if (!yonetici(req, env)) return json({ hata: 'yetki yok' }, 401, h);
   await env.DB.prepare('CREATE TABLE IF NOT EXISTS tiklama (ad TEXT NOT NULL, gun TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (ad, gun))').run();
@@ -442,6 +448,7 @@ export default {
       if (p === '/isletme' && req.method === 'GET') return await isletmeListe(req, env, h);
       if (p === '/tikla' && req.method === 'POST') return await tikla(req, env, h);
       if (p === '/yonetim/tiklama' && req.method === 'GET') return await tiklamaRapor(req, env, h);
+      if (p === '/sayac/ozet' && req.method === 'GET') return await sayacOzet(req, env, h);
       if (p === '/puan' && req.method === 'POST') return await puanVer(req, env, h);
       if (p === '/puan' && req.method === 'GET') return await puanAl(req, env, h, url);
       if (p === '/paylasim' && req.method === 'POST') return await paylasimEkle(req, env, h);

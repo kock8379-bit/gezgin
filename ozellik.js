@@ -3,6 +3,12 @@
    Sunucu: Cloudflare Worker (worker/src/index.js). Planlar yalnızca sitedeki gerçek yerlerden yapılır. */
 (function(){
 const API='https://gezgin-api.gezginharita.workers.dev';
+/* Anonim sayaç: yalnızca günlük toplam sayılar. Çerez yok, kimlik yok; cihazda sadece "bugün sayıldı" tarihi tutulur. */
+(()=>{try{const ad=a=>navigator.sendBeacon(API+'/tikla',new Blob([JSON.stringify({ad:a})],{type:'text/plain'}));
+  const gun=new Date().toISOString().slice(0,10);ad('acilis');
+  if(localStorage.getItem('gz-sayac')!==gun){localStorage.setItem('gz-sayac',gun);ad('tekil');
+    const r=(()=>{try{return new URL(document.referrer).hostname}catch{return ''}})();
+    ad('kaynak-'+(!r||r===location.hostname?'direkt':/instagram/.test(r)?'instagram':/tiktok/.test(r)?'tiktok':/google\./.test(r)?'google':/youtube/.test(r)?'youtube':/facebook|fb\./.test(r)?'facebook':'diger'))}}catch{}})();
 /* Konaklama ortaklığı (Travelpayouts).
    ORTAKLIK.sablon boşken düğme Google Haritalar'da yakındaki otelleri açar ve destek notu görünmez.
    Etkinleştirmek için: Travelpayouts'un bağlantı oluşturucusundan alınan örnek bağlantıda hedef adresin yerine {URL} yaz,
