@@ -65,7 +65,8 @@ async function timeline(q){
   const arch=(C.P84||[]).map(s=>tv(s)?.id).filter(Boolean).slice(0,2);arch.forEach(a=>need.add(a));
   const lb=await labels([...need]);
   for(const x of ev)x.label=x.k==='heritage'?`${T('heritage')}${lb[x.id]?.l?` (${lb[x.id].l})`:''}`:x.id?(lb[x.id]?.l||''):T(x.k);  // olay adı yalnızca site dilinde varsa gösterilir
-  const seen=new Set(),out=ev.filter(x=>x.label&&!seen.has(x.y+x.label)&&seen.add(x.y+x.label)).sort((a,b)=>a.y-b.y);
+  const by=new Map();for(const x of ev){if(!x.label)continue;x.label=x.label.charAt(0).toLocaleUpperCase(lg())+x.label.slice(1);const p=by.get(x.y);if(!p||(!p.k&&x.k)||(!p.k===!x.k&&x.label.length>p.label.length))by.set(x.y,x)}  // aynı yıla tek olay
+  const out=[...by.values()].sort((a,b)=>a.y-b.y);
   const p18=tv((C.P18||[])[0]);
   return {ev:out,cat:tv((C.P373||[])[0])||null,arch:arch.map(a=>lb[a]?.l||lb[a]?.e).filter(Boolean),acc:tv((C.P2846||[])[0])?.id||null,
     now:p18?`https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(p18.replace(/ /g,'_'))}?width=960`:''};
@@ -114,7 +115,7 @@ async function oldImages(cat){
   return sel;
 }
 async function dataFor(i){
-  const key='gz-zaman6-'+i.id+'-'+lg();
+  const key='gz-zaman7-'+i.id+'-'+lg();
   try{const c=JSON.parse(store.get(key,'null'));if(c&&Date.now()-c.ts<7*864e5)return c.v}catch{}
   let q=i.wd||i.qid||'';
   if(!q){try{const s=await G.summaryFor(i);q=s?.w?.wikibase_item||''}catch{}}

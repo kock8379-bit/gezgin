@@ -99,7 +99,7 @@ const MKY=365*864e5,mkUsed=id=>(MKU[id]||[]).filter(x=>Date.now()-x<MKY).length;
 function mkUse(id,d){const a=(MKU[id]||[]).filter(x=>Date.now()-x<MKY);if(d>0){if(a.length<2)a.push(Date.now())}else a.pop();
   if(a.length)MKU[id]=a;else delete MKU[id];store.set('gz-mk',JSON.stringify(MKU))}
 function bilBox(i){if(!i||i.cat==='event')return'';const g=i.tags||{},m=mkOf(i);
-  if(!m&&!g.opening_hours&&!g.fee&&!g.charge&&!g.wheelchair&&i.cat!=='museum')return'';
+  if(!m&&!g.opening_hours&&!g.fee&&!g.charge&&!g.wheelchair)return'';  // hiç bilgi yoksa kutu gösterilmez
   const r=[],src=[];const row=(k,v)=>r.push(`<dt>${esc(t(k))}</dt><dd>${v}</dd>`);
   const ob=ohBadge(i);
   row('hours',ob?ob+(g.opening_hours?`<small>${esc(g.opening_hours)}</small>`:''):g.opening_hours?esc(g.opening_hours):`<span class="mute">${esc(t('bilHrsNo'))}</span>`);
