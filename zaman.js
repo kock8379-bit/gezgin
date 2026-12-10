@@ -138,6 +138,16 @@ function html(v,todaySrc){
     ${v.acc&&L().acc[v.acc]?`<p class="acc">${esc(L().acc[v.acc])} <span class="cr">(Vikiveri)</span></p>`:''}
     <p class="cr">${esc(T('src'))}</p>`;
 }
+/* Bugün fotoğrafı yüklenmezse sıradaki kaynağı dene; hiçbiri olmazsa karşılaştırmayı gizle */
+function todayFix(box,list){
+  const imgs=[box.querySelector('.cmp img.new'),box.querySelector('.cd.now img')].filter(Boolean);if(!imgs.length)return;
+  let k=0;
+  const fail=()=>{k++;if(k<list.length){imgs.forEach(im=>{im.src=list[k]});return}
+    const cm=box.querySelector('.cmp');if(cm){const n=cm.nextElementSibling;if(n?.classList.contains('cr'))n.remove();cm.remove()}
+    box.querySelector('.cd.now')?.remove()};
+  let busy=false;
+  imgs.forEach(im=>im.addEventListener('error',()=>{if(busy)return;busy=true;setTimeout(()=>{busy=false;fail()},k===0?1500:400)}));
+}
 async function inject(){
   const sh=$('#sheet'),cur=sh?.dataset.cur||'';if(!cur.startsWith('item:'))return;
   const id=cur.slice(5),i=G.REG.get(id);if(!i||i.cat!=='hist'&&i.cat!=='museum'||$('#sheetBody .gzt'))return;
@@ -147,8 +157,16 @@ async function inject(){
   const v=await dataFor(i).catch(()=>null);
   if(!box.isConnected)return;
   if(!v||(!v.imgs.length&&!v.ev.length&&!v.acc)){box.remove();return}
-  const today=$('#sheetBody .hero-img')?.src||v.now||'';
-  box.innerHTML=html(v,today);box._v=v;
+  const h=$('#sheetBody .hero-img'),alts=[];
+  if(h?.src&&!(h.complete&&!h.naturalWidth))alts.push(h.src);
+  if(v.now){const f=decodeURIComponent((/FilePath\/([^?]+)/.exec(v.now)||[])[1]||'');
+    if(f){try{const d=await getJSON(CAPI+new URLSearchParams({action:'query',titles:'File:'+f,prop:'imageinfo',iiprop:'url',iiurlwidth:'960',format:'json',origin:'*'}));
+      const ii=Object.values(d.query?.pages||{})[0]?.imageinfo?.[0];if(ii?.thumburl)alts.push(ii.thumburl);}catch{}}
+    if(!box.isConnected)return;
+    alts.push(v.now,v.now.replace('width=960','width=640'),v.now.replace(/\?width=\d+$/,''))}
+  const list=[...new Set(alts)];
+  box.innerHTML=html(v,list[0]||'');box._v=v;
+  todayFix(box,list);
 }
 new MutationObserver(()=>{clearTimeout(inject.t);inject.t=setTimeout(inject,60)}).observe($('#sheetBody'),{childList:true});
 document.addEventListener('input',e=>{const r=e.target.closest('.gzt .cmp input');if(r)r.closest('.cmp').style.setProperty('--x',r.value+'%')});
