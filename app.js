@@ -578,8 +578,9 @@ async function openItem(id){
   let desc=i.info||i.tags?.description||(i.guide?'':wdDesc)||'';
   if(w?.extract)desc=w.extract.length>750?w.extract.slice(0,750).replace(/\s\S*$/,'')+'…':w.extract;
   if(!desc&&i.guide)desc=L2(i.note);
-  const img=w?.thumbnail?.source?w.thumbnail.source.replace(/\/\d+px-/,'/640px-'):i.thumb;
-  if(w?.thumbnail?.source&&!i.thumb){i.thumb=w.thumbnail.source;const f=FAVS.find(x=>x.id===i.id);if(f){f.thumb=i.thumb;saveFavs()}}
+  const wt=w?.thumbnail?.source&&!/logo|icon|\.svg/i.test(w.thumbnail.source)?w.thumbnail.source:'';  // vikipedi logosu kapak olmasın
+  const img=wt?wt.replace(/\/\d+px-/,'/640px-'):i.thumb;
+  if(wt&&!i.thumb){i.thumb=w.thumbnail.source;const f=FAVS.find(x=>x.id===i.id);if(f){f.thumb=i.thumb;saveFavs()}}
   const web=i.url||i.tags?.website||i.tags?.['contact:website'],wurl=w?.content_urls?.mobile?.page;
   const near=nearbyOf(i);
   i._say=desc?`${nameOf(i)}. ${desc}`:'';i._sayLang=w?.extract?w._lang:(LANG==='tr'?'tr':'en');i._sayTitle=w?.extract&&w.title?w.title:'';

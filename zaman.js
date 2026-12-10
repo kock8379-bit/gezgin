@@ -52,7 +52,7 @@ function yearOf(v){ // Vikiveri zamanı → {y, txt}
 async function labels(ids){
   if(!ids.length)return {};
   try{const d=await getJSON(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids.slice(0,40).join('|')}&props=labels&languages=${lg()}|en&format=json&origin=*`);
-    const o={};for(const[k,e] of Object.entries(d.entities||{}))o[k]=e.labels?.[lg()]?.value||e.labels?.en?.value||'';return o}catch{return {}}
+    const o={};for(const[k,e] of Object.entries(d.entities||{}))o[k]={l:e.labels?.[lg()]?.value||'',e:e.labels?.en?.value||''};return o}catch{return {}}
 }
 async function timeline(q){
   const d=await getJSON(`https://www.wikidata.org/wiki/Special:EntityData/${q}.json`);const e=d.entities?.[q]||Object.values(d.entities||{})[0];if(!e)return {ev:[],cat:null};
@@ -64,10 +64,10 @@ async function timeline(q){
   for(const s of C.P1435||[]){const id=tv(s)?.id,y=yearOf(qual(s,'P580'));if(id&&y){ev.push({...y,id,k:'heritage'});need.add(id)}}
   const arch=(C.P84||[]).map(s=>tv(s)?.id).filter(Boolean).slice(0,2);arch.forEach(a=>need.add(a));
   const lb=await labels([...need]);
-  for(const x of ev)x.label=x.k==='heritage'?`${T('heritage')}${lb[x.id]?` (${lb[x.id]})`:''}`:x.id?lb[x.id]:T(x.k);
+  for(const x of ev)x.label=x.k==='heritage'?`${T('heritage')}${lb[x.id]?.l?` (${lb[x.id].l})`:''}`:x.id?(lb[x.id]?.l||''):T(x.k);  // olay adı yalnızca site dilinde varsa gösterilir
   const seen=new Set(),out=ev.filter(x=>x.label&&!seen.has(x.y+x.label)&&seen.add(x.y+x.label)).sort((a,b)=>a.y-b.y);
   const p18=tv((C.P18||[])[0]);
-  return {ev:out,cat:tv((C.P373||[])[0])||null,arch:arch.map(a=>lb[a]).filter(Boolean),acc:tv((C.P2846||[])[0])?.id||null,
+  return {ev:out,cat:tv((C.P373||[])[0])||null,arch:arch.map(a=>lb[a]?.l||lb[a]?.e).filter(Boolean),acc:tv((C.P2846||[])[0])?.id||null,
     now:p18?`https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(p18.replace(/ /g,'_'))}?width=960`:''};
 }
 /* ---- Commons: eski görseller ---- */
@@ -114,7 +114,7 @@ async function oldImages(cat){
   return sel;
 }
 async function dataFor(i){
-  const key='gz-zaman5-'+i.id+'-'+lg();
+  const key='gz-zaman6-'+i.id+'-'+lg();
   try{const c=JSON.parse(store.get(key,'null'));if(c&&Date.now()-c.ts<7*864e5)return c.v}catch{}
   let q=i.wd||i.qid||'';
   if(!q){try{const s=await G.summaryFor(i);q=s?.w?.wikibase_item||''}catch{}}
@@ -172,7 +172,7 @@ async function inject(){
   if(!box.isConnected)return;
   if(!v||(!v.imgs.length&&!v.ev.length&&!v.acc)){box.remove();return}
   const h=$('#sheetBody .hero-img'),alts=[];
-  if(h?.src&&!(h.complete&&!h.naturalWidth))alts.push(h.src);
+  if(h?.src&&!(h.complete&&!h.naturalWidth)&&!/logo|icon|\.svg/i.test(h.src))alts.push(h.src);  // logo/çizim 'bugün' fotoğrafı olamaz
   if(v.now){const f=decodeURIComponent((/FilePath\/([^?]+)/.exec(v.now)||[])[1]||'');
     if(f){try{const d=await getJSON(CAPI+new URLSearchParams({action:'query',titles:'File:'+f,prop:'imageinfo',iiprop:'url',iiurlwidth:'960',format:'json',origin:'*'}));
       const ii=Object.values(d.query?.pages||{})[0]?.imageinfo?.[0];if(ii?.thumburl)alts.push(ii.thumburl);}catch{}}
