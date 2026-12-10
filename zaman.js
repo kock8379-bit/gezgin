@@ -148,6 +148,20 @@ function todayFix(box,list){
   let busy=false;
   imgs.forEach(im=>im.addEventListener('error',()=>{if(busy)return;busy=true;setTimeout(()=>{busy=false;fail()},k===0?1500:400)}));
 }
+/* Eski fotoğraf yüklenmezse bir kez yeniden dene; yine olmazsa o kartı kaldır, karşılaştırmada sıradakine geç */
+const retryURL=u=>u+(u.includes('?')?'&':'?')+'gzr=1';
+function oldFix(box){
+  const drop=c=>{const was=c.classList.contains('on');c.remove();
+    if(was){const n=box.querySelector('.cd[data-k]');if(n)n.click();else{const cm=box.querySelector('.cmp');if(cm){cm.nextElementSibling?.classList.contains('cr')&&cm.nextElementSibling.remove();cm.remove()}}}};
+  box.querySelectorAll('.cd[data-k] img').forEach(im=>im.addEventListener('error',()=>{
+    if(!im.dataset.r){im.dataset.r=1;setTimeout(()=>{im.src=retryURL(im.src)},1200);return}
+    const c=im.closest('.cd');if(c)drop(c)}));
+  const old=box.querySelector('.cmp .old');
+  if(old)old.addEventListener('error',()=>{
+    const cur=box.querySelector('.cd.on');
+    if(!old.dataset.r){old.dataset.r=1;setTimeout(()=>{old.src=retryURL(old.src)},1200);return}
+    old.dataset.r='';if(cur)drop(cur)});
+}
 async function inject(){
   const sh=$('#sheet'),cur=sh?.dataset.cur||'';if(!cur.startsWith('item:'))return;
   const id=cur.slice(5),i=G.REG.get(id);if(!i||i.cat!=='hist'&&i.cat!=='museum'||$('#sheetBody .gzt'))return;
@@ -166,13 +180,13 @@ async function inject(){
     alts.push(v.now,v.now.replace('width=960','width=640'),v.now.replace(/\?width=\d+$/,''))}
   const list=[...new Set(alts)];
   box.innerHTML=html(v,list[0]||'');box._v=v;
-  todayFix(box,list);
+  todayFix(box,list);oldFix(box);
 }
 new MutationObserver(()=>{clearTimeout(inject.t);inject.t=setTimeout(inject,60)}).observe($('#sheetBody'),{childList:true});
 document.addEventListener('input',e=>{const r=e.target.closest('.gzt .cmp input');if(r)r.closest('.cmp').style.setProperty('--x',r.value+'%')});
 document.addEventListener('click',e=>{const c=e.target.closest('.gzt .cd[data-k]');if(!c)return;const box=c.closest('.gzt'),x=box._v?.imgs[+c.dataset.k];if(!x)return;
   box.querySelectorAll('.cd').forEach(b=>b.classList.toggle('on',b===c));
-  const cm=box.querySelector('.cmp');if(cm){cm.querySelector('.old').src=x.src;cm.querySelector('.lb').textContent=x.dt}
+  const cm=box.querySelector('.cmp');if(cm){const o=cm.querySelector('.old');o.dataset.r='';o.src=x.src;cm.querySelector('.lb').textContent=x.dt}
   const cp=box.querySelector('.cap');if(cp)cp.innerHTML=`${esc(x.cap)} · ${esc(x.by||'')} · ${esc(x.lic||'')} · <a href="${esc(x.page)}" target="_blank" rel="noopener">Commons</a>`});
 }
 if(window.GZ)start();else window.addEventListener('gz-ready',start,{once:true});
