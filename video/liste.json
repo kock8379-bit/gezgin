@@ -253,5 +253,121 @@
 },
 "hd": "dal",
 "kalite": "temiz"
+},
+{
+"id": "Q91274",
+"f": "galata-tower",
+"en": "galata-tower-en",
+"t": [
+"Galata Kulesi",
+"Galata Tower"
+],
+"at": [
+41.02563,
+28.97415,
+150,
+[
+"Galata Kulesi",
+"Galata Tower"
+]
+],
+"tarih": "2026-12-10",
+"paket": "gece-2026-12-10-7",
+"kalite": "temiz",
+"paylas": {
+"tr": "Cenevizlilerden Osmanlı'ya asırlardır dimdik ayakta duran Galata Kulesi'nin zengin tarihine tanıklık edin! #galatakulesi #istanbul #beyoğlu #tarih #seyahat #gezgin",
+"en": "Witness the fascinating history of Galata Tower, standing tall from the Genoese to the Ottomans! #galatatower #istanbul #beyoglu #history #travel #gezgin",
+"konum": [
+"Galata Kulesi",
+"Galata Tower"
+]
+}
+},
+{
+"id": "Q184534",
+"f": "selimiye-mosque",
+"en": "selimiye-mosque-en",
+"t": [
+"Selimiye Camii",
+"Selimiye Mosque"
+],
+"at": [
+41.67806,
+26.55944,
+150,
+[
+"Selimiye Camii",
+"Selimiye Mosque"
+]
+],
+"tarih": "2026-12-10",
+"paket": "gece-2026-12-10-7",
+"kalite": "temiz",
+"paylas": {
+"tr": "Mimar Sinan'ın 'ustalık eserim' dediği Edirne Selimiye Camii'nin büyüleyici mimarisini keşfedin. Eşsiz kubbesi ve zarafetiyle Osmanlı sanatının zirvesine yolculuk yapın. #gezgin #selimiyecamii #edirne #mimarsinan #unesco #tarih",
+"en": "Discover the Selimiye Mosque in Edirne, celebrated by Mimar Sinan as his crowning masterpiece. Experience the pinnacle of Ottoman architecture and its breathtaking grand dome. #gezgin #selimiyemosque #edirne #sinan #unesco #turkey",
+"konum": [
+"Selimiye Camii",
+"Selimiye Mosque"
+]
+}
+},
+{
+"id": "Q181007",
+"f": "hattusa",
+"en": "hattusa-en",
+"t": [
+"Hattuşa",
+"Hattusa"
+],
+"at": [
+40.01972,
+34.61528,
+150,
+[
+"Hattuşa",
+"Hattusa"
+]
+],
+"tarih": "2026-12-10",
+"paket": "gece-2026-12-10-7",
+"kalite": "temiz",
+"paylas": {
+"tr": "Hitit İmparatorluğu'nun binlerce yıllık başkenti Hattuşa'nın büyüleyici kalıntılarını keşfedin. #gezgin #hattuşa #hititler #çorum #tarih #unesco",
+"en": "Discover the fascinating ruins of Hattusa, the ancient capital of the Hittite Empire. #gezgin #hattusa #hittites #turkey #history #unesco",
+"konum": [
+"Hattuşa",
+"Hattusa"
+]
+}
+},
+{
+"id": "Q9202",
+"f": "statue-of-liberty",
+"en": "statue-of-liberty-en",
+"t": [
+"Özgürlük Heykeli",
+"Statue of Liberty"
+],
+"at": [
+40.68921,
+-74.04443,
+150,
+[
+"Özgürlük Heykeli",
+"Statue of Liberty"
+]
+],
+"tarih": "2026-12-10",
+"paket": "gece-2026-12-10-7",
+"kalite": "temiz",
+"paylas": {
+"tr": "New York Limanı'ndan dünyaya yükselen evrensel özgürlük sembolü! Özgürlük Heykeli'nin büyüleyici tarihini keşfedin. #gezgin #ozgurlukheykeli #newyork #statueofliberty #tarih #seyahat",
+"en": "Discover the fascinating history behind the Statue of Liberty, the iconic beacon standing tall in New York Harbor. #gezgin #statueofliberty #newyork #travel #history #monument",
+"konum": [
+"Özgürlük Heykeli",
+"Statue of Liberty"
+]
+}
 }
 ]
