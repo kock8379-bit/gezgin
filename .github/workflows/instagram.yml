@@ -1,0 +1,94 @@
+name: Instagram
+
+# Yalnızca elle çalışır. "kontrol" hiçbir şey paylaşmaz; "paylas" verilen videoyu Reels olarak yükler.
+on:
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: "kontrol (paylaşmaz) ya da paylas"
+        required: true
+        default: kontrol
+        type: choice
+        options: [kontrol, paylas]
+      video_url:
+        description: "Herkese açık mp4 adresi (sadece paylas için)"
+        required: false
+        default: ""
+      aciklama:
+        description: "Açıklama ve etiketler (sadece paylas için)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  instagram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_ID: "17841479766132499"
+      MOD: ${{ inputs.mod }}
+      VIDEO_URL: ${{ inputs.video_url }}
+      ACIKLAMA: ${{ inputs.aciklama }}
+    steps:
+      - name: Instagram
+        shell: python
+        run: |
+          import json, os, sys, time, urllib.parse, urllib.request
+          tok = os.environ.get("IG_TOKEN", "").strip()
+          if not tok:
+              sys.exit("IG_TOKEN bulunamadi")
+          ig = os.environ["IG_ID"]
+
+          def call(host, path, params=None, post=False):
+              p = dict(params or {}); p["access_token"] = tok
+              data = urllib.parse.urlencode(p).encode()
+              url = f"https://{host}/v21.0/{path}"
+              req = urllib.request.Request(url, data=data) if post else urllib.request.Request(url + "?" + data.decode())
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  body = e.read().decode(errors="replace").replace(tok, "***")
+                  return {"_hata": e.code, "_govde": body[:400]}
+
+          host = None
+          for h in ("graph.facebook.com", "graph.instagram.com"):
+              r = call(h, ig, {"fields": "username,followers_count,media_count"})
+              if "_hata" not in r:
+                  host = h
+                  print(f"TAMAM ({h}): @{r.get('username')} · takipci {r.get('followers_count')} · gonderi {r.get('media_count')}")
+                  break
+              print(f"{h} olmadi: {r['_hata']} {r['_govde']}")
+          if not host:
+              sys.exit("Anahtar calismadi")
+
+          if os.environ["MOD"] != "paylas":
+              print("Kontrol modu: hicbir sey paylasilmadi.")
+              sys.exit(0)
+
+          url, cap = os.environ["VIDEO_URL"].strip(), os.environ["ACIKLAMA"]
+          if not url.startswith("https://"):
+              sys.exit("video_url gerekli (https)")
+          c = call(host, f"{ig}/media", {"media_type": "REELS", "video_url": url, "caption": cap, "share_to_feed": "true"}, post=True)
+          if "id" not in c:
+              sys.exit(f"Kapsayici olusmadi: {c}")
+          cid = c["id"]
+          for _ in range(60):
+              s = call(host, cid, {"fields": "status_code,status"})
+              st = s.get("status_code")
+              print("durum:", st)
+              if st == "FINISHED":
+                  break
+              if st in ("ERROR", "EXPIRED"):
+                  sys.exit(f"Video islenemedi: {s}")
+              time.sleep(10)
+          else:
+              sys.exit("Video isleme zaman asimi")
+          p = call(host, f"{ig}/media_publish", {"creation_id": cid}, post=True)
+          if "id" not in p:
+              sys.exit(f"Yayinlanamadi: {p}")
+          m = call(host, p["id"], {"fields": "permalink"})
+          print("YAYINLANDI:", m.get("permalink", p["id"]))
