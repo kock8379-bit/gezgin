@@ -114,7 +114,7 @@ async function oldImages(cat){
   return sel;
 }
 async function dataFor(i){
-  const key='gz-zaman4-'+i.id+'-'+lg();
+  const key='gz-zaman5-'+i.id+'-'+lg();
   try{const c=JSON.parse(store.get(key,'null'));if(c&&Date.now()-c.ts<7*864e5)return c.v}catch{}
   let q=i.wd||i.qid||'';
   if(!q){try{const s=await G.summaryFor(i);q=s?.w?.wikibase_item||''}catch{}}
