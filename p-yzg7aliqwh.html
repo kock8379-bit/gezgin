@@ -157,8 +157,9 @@ fetch('https://gezgin-api.gezginharita.workers.dev/sayac/ozet').then(r=>r.json()
    (gunler.length?`<div style="overflow-x:auto"><table><tr><th>Gün</th>${kol.map(k=>`<th>${k[1]}</th>`).join('')}</tr>${gunler.map(g=>`<tr><td>${g.split('-').reverse().join('.')}</td>${kol.map(k=>`<td>${G[g][k[0]]||0}</td>`).join('')}</tr>`).join('')}</table></div>`:'<p>Henüz kayıt yok.</p>');
 }).catch(()=>{$('#zyic').innerHTML='<p>Sayılar alınamadı.</p>'});
 const h=Math.floor(Date.now()/36e5);
-Promise.all([fetch(`video/paylasim.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch(`video/liste.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch(`tools/gunluk-gonderilen.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[])])
-.then(([elle,gece,gon])=>{sent=new Set(Array.isArray(gon)?gon:[]);
+Promise.all([fetch(`video/paylasim.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch(`video/liste.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch(`tools/gunluk-gonderilen.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch(`tools/ig-paylasilan.json?h=${h}`).then(r=>r.ok?r.json():[]).catch(()=>[])])
+.then(([elle,gece,gon,igp])=>{sent=new Set(Array.isArray(gon)?gon:[]);
+  for(const x of (Array.isArray(igp)?igp:[])){const s=st[`${x.f}|tr`]||(st[`${x.f}|tr`]={});if(!s.ig)s.ig=x.tarih}
   const seen=new Set(elle.map(x=>x.f));
   items=elle.concat(gece.filter(x=>x&&x.f&&!seen.has(x.f)&&x.paylas&&x.kalite!=='sorunlu').sort((a,b)=>String(a.tarih).localeCompare(String(b.tarih))));
   render();
