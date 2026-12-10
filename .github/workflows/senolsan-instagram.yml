@@ -1,0 +1,44 @@
+name: Sen Olsan Instagram
+
+# Sen Olsan (@senolsan.ne.yapardin) Instagram hesabı. Zamanlama YOK; sadece elle çalışır.
+# "kontrol" hiçbir şey paylaşmaz. "paylas" verilen videoyu Reels olarak yükler.
+# Gezgin'in instagram.yml görevine dokunmaz.
+on:
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: "kontrol (paylaşmaz) ya da paylas"
+        required: true
+        default: kontrol
+        type: choice
+        options: [kontrol, paylas]
+      video_url:
+        description: "Herkese açık mp4 adresi (sadece paylas için)"
+        required: false
+        default: ""
+      aciklama:
+        description: "Açıklama ve etiketler (sadece paylas için)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: senolsan-instagram
+  cancel-in-progress: false
+
+jobs:
+  instagram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instagram (Sen Olsan)
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN_SENOLSAN || secrets.IG_TOKEN }}
+          IG_ID: "17841479889367109"
+          MOD: ${{ inputs.mod }}
+          VIDEO_URL: ${{ inputs.video_url }}
+          ACIKLAMA: ${{ inputs.aciklama }}
+        run: python3 tools/ig_paylas.py
