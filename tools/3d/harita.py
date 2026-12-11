@@ -223,13 +223,13 @@ pp.inputs['Base Color'].default_value = (*PIN, 1); pp.inputs['Roughness'].defaul
 pp.inputs['Emission Color'].default_value = (*PIN, 1); pp.inputs['Emission Strength'].default_value = 0.9
 wm_ = bpy.data.materials.new('pw'); wm_.use_nodes = True
 wm_.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value = (0.98, 0.93, 0.87, 1)
-PS = 3.0  # iğne boyu (birim)
-bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=16, radius=PS * 0.42, location=(0, 0, 0))
+PS = float(os.environ.get('PS', '1.8'))  # iğne boyu (birim)
+bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=16, radius=PS * 0.36, location=(0, 0, 0))
 head = bpy.context.object; head.data.materials.append(pm); bpy.ops.object.shade_smooth()
-bpy.ops.mesh.primitive_cone_add(vertices=32, radius1=PS * 0.30, radius2=0.0, depth=PS * 0.75, location=(0, 0, -PS * 0.42), rotation=(math.pi, 0, 0))
+bpy.ops.mesh.primitive_cone_add(vertices=32, radius1=PS * 0.26, radius2=0.0, depth=PS * 0.95, location=(0, 0, -PS * 0.50), rotation=(math.pi, 0, 0))
 tip = bpy.context.object; tip.data.materials.append(pm); bpy.ops.object.shade_smooth(); tip.parent = head
-tip.location = (0, 0, -PS * 0.42)
-pin_z = gz + PS * 0.80
+tip.location = (0, 0, -PS * 0.50)
+pin_z = gz + PS * 0.97
 def ease(t): t = min(1, max(0, t)); return t * t * (3 - 2 * t)
 def bounce(t):
     t = min(1, max(0, t))
