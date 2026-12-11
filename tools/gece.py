@@ -272,6 +272,20 @@ def site_mb():
                if '.git' not in dp and 'node_modules' not in dp and 'cikti' not in dp and 'android' not in dp and 'mobile' not in dp) / 1e6
 
 
+def kuyruk_hazirla(qid, kdir):
+    """Yerin 'Aynı noktadan çek' noktası varsa videonun sonuna reklam kuyruğu için eski fotoğrafı indirir."""
+    try:
+        L = json.load(open(os.path.join(ROOT, 'zp-noktalar.json'), encoding='utf8')).get(qid)
+        if not L: return None
+        x = L[0]; f = os.path.join(kdir, 'zp-eski.jpg'); os.makedirs(kdir, exist_ok=True)
+        for u in (x.get('src'), x.get('src2')):
+            try: open(f, 'wb').write(http(u)); Image.open(f).verify(); break
+            except Exception as e: log('    kuyruk fotoğrafı indirilemedi:', e); f = None
+        return {'foto': f, 'yil': x.get('yil'), 'kredi': (x.get('kay') or '').split(' · Nokta')[0]}
+    except Exception as e:
+        log('    kuyruk atlandı:', e); return None
+
+
 def yap(o, model):
     k = kimlik(o)
     if not k: raise RuntimeError('Vikidata kaydı bulunamadı')
@@ -291,6 +305,7 @@ def yap(o, model):
     if not s: raise RuntimeError('senaryo üretilemedi')
     foto = [meta[i - 1]['dosya'] for i in s['fotolar']]; son_foto = meta[s['son_foto'] - 1]['dosya']
     adlar = {'tr': (s['tr']['kesfet_tr'], o['tr']), 'en': (o['en'], o['en'])}
+    kuy = kuyruk_hazirla(k['qid'], kdir)
     sonuc, tasi = {}, []
     for l in ('tr', 'en'):
         L = s[l]
@@ -304,6 +319,8 @@ def yap(o, model):
         ayar = {'slug': slug, 'lang': l, 'ses': ses, 'kaynak': kdir, 'baslik': L['baslik'].upper(), 'alt': L['alt'].upper(), 'son': son,
                 'son_foto': son_foto, 'cumleler': [c['yazi'] for c in L['cumleler']] + [bit_soz], 'fotolar': foto,
                 'dosya': f'gezgin-{slug}' + ('' if l == 'tr' else '-en')}
+        if kuy and os.path.exists(os.path.join(ROOT, 'tools', 'ses', f'kuyruk-{l}.wav')):
+            ayar['kuyruk'] = {**kuy, 'ses': os.path.join(ROOT, 'tools', 'ses', f'kuyruk-{l}.wav')}
         af = os.path.join(OUT, f'{slug}-{l}.json'); json.dump(ayar, open(af, 'w', encoding='utf8'), ensure_ascii=False)
         r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'shorts.py'), af], env={**os.environ, 'SHORTS_OUT': os.path.join(OUT, 'video')},
                            capture_output=True, text=True, timeout=3600)

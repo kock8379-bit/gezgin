@@ -58,6 +58,13 @@ def mid(i):  # i. ve i+1. cümle arasındaki sessizliğin ortası
     return (grp[i][1] + grp[i + 1][0]) / 2
 bounds = [0.0] + [mid(i) for i in range(N - 1)]
 end_start = bounds[N - 1]; total = max(dur + 0.8, end_start + 6.5); cred_dur = 3.2
+# Reklam kuyruğu (isteğe bağlı): {ses: wav, foto: eski fotoğraf (isteğe bağlı), yil}
+K = A.get('kuyruk') if A.get('kuyruk') and os.path.exists(A['kuyruk'].get('ses', '')) else None
+if K:
+    k_dur = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', K['ses']]).decode())
+    k_start, k_end = total, total + 0.35 + k_dur + 0.7
+else:
+    k_end = total
 caps = []
 for i in range(N - 1):
     a, b = grp[i]; a = max(0, a - 0.15); b = b + 0.15
@@ -78,6 +85,10 @@ for f in dict.fromkeys(A['fotolar'] + [A.get('son_foto', A['fotolar'][0])]):
     lic = m['lisans'].replace('Public domain', TXT['pd']).replace('FAL', 'Free Art License')
     if (who, lic) in seen: continue
     seen.append((who, lic)); rows.append(f'<li><b>{who}</b> · {lic}</li>')
+if A.get('kuyruk') and A['kuyruk'].get('foto') and A['kuyruk'].get('kredi'):
+    kr = A['kuyruk']['kredi']
+    if lang == 'en': kr = kr.replace('kamu malı', 'public domain').replace('Fotokrom', 'Photochrom')
+    rows.append(f'<li><b>{kr}</b></li>')
 HEAD = '''<html><head><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800&family=Figtree:wght@600;700;800&display=swap" rel="stylesheet">
 <style>html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:Figtree,sans-serif;color:#fff}
 .brand{position:absolute;top:96px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:14px;font:800 44px Fraunces,serif;text-shadow:0 2px 12px rgba(0,0,0,.6)}
@@ -92,7 +103,11 @@ HEAD = '''<html><head><link href="https://fonts.googleapis.com/css2?family=Fraun
 .end .u{margin-top:30px;font:800 64px Figtree,sans-serif;background:#fbeee0;color:#7a2e1d;padding:18px 44px;border-radius:999px}
 .cr{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 110px}
 .cr h2{font:800 66px Fraunces,serif;margin:0 0 36px}.cr ul{list-style:none;margin:0;padding:0;font:600 40px/1.55 Figtree,sans-serif}
-.cr p{font:600 34px/1.45 Figtree,sans-serif;opacity:.85;margin-top:40px}</style></head><body>'''
+.cr p{font:600 34px/1.45 Figtree,sans-serif;opacity:.85;margin-top:40px}
+.ky{position:absolute;left:0;right:0;top:1130px;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 80px;gap:30px}
+.ky .t{font:800 76px/1.2 Fraunces,serif;text-shadow:0 4px 24px rgba(0,0,0,.7)}
+.ky .s{font:700 46px/1.3 Figtree,sans-serif;opacity:.95;text-shadow:0 3px 14px rgba(0,0,0,.7)}
+.ky .u{margin-top:16px;font:800 60px Figtree,sans-serif;background:#fbeee0;color:#7a2e1d;padding:16px 42px;border-radius:999px}</style></head><body>'''
 tsize = 150 if len(A['baslik']) <= 9 else (128 if len(A['baslik']) <= 13 else 104)
 HEAD = HEAD.replace('TSIZE', str(tsize))
 from playwright.sync_api import sync_playwright
@@ -108,6 +123,10 @@ with sync_playwright() as p:
     for k, (_, _, txt) in enumerate(caps):
         shot(f'<div class="title">{A["baslik"]}<small>{A["alt"]}</small></div>' if txt == '#TITLE' else f'<div class="cap"><p><span>{txt}</span></p></div>', f'c{k:02d}')
     shot(f'<div class="end">{icon.replace("<svg ", "<svg width=210 height=210 ")}<div class="b">Gezgin</div><div class="l">{A["son"]}</div><div class="u">gezginharita.com</div></div>', 'end')
+    if K:
+        KT = {'tr': ('📷 Aynı noktadan çek', 'Eski fotoğrafın çekildiği yere git,<br>bugünü aynı açıdan yakala'),
+              'en': ('📷 Shoot the same spot', 'Go where the old photo was taken,<br>capture today from the same angle')}[lang]
+        shot(f'<div class="ky"><div class="t">{KT[0]}</div><div class="s">{KT[1]}</div><div class="u">gezginharita.com</div></div>', 'kuyruk')
     shot(f'<div class="cr"><h2>{TXT["photos"]}</h2><ul>{"".join(rows)}</ul><p>{TXT["note"]}</p></div>', 'credits')
     b.close()
 
@@ -153,7 +172,26 @@ def card(t, a, over, fi):
     fr = ENDBG.copy(); fr.alpha_composite(fade(over, min(1, (t - a) / fi))); return fr.convert('RGB')
 plan = [(a, z, (lambda k: lambda t: frame(k, t))(k)) for k, (a, z, _) in enumerate(scenes)]
 plan.append((end_start, total, lambda t: card(t, end_start, END, .6)))
-plan.append((total, total + cred_dur, lambda t: card(t, total, CRED, .4)))
+if K:
+    KY = Image.open(f'{OUT}/cap/kuyruk.png').convert('RGBA')
+    FOTO = None
+    if K.get('foto') and os.path.exists(K['foto']):
+        im = Image.open(K['foto']).convert('RGB'); s_ = min(760 / im.width, 680 / im.height); im = im.resize((int(im.width * s_), int(im.height * s_)), Image.LANCZOS)
+        fw, fh = im.width + 36, im.height + 36 + (70 if K.get('yil') else 0)
+        pol = Image.new('RGBA', (fw, fh), (251, 238, 224, 255)); pol.paste(im, (18, 18))
+        if K.get('yil'):
+            from PIL import ImageDraw, ImageFont
+            try: fnt = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 44)
+            except Exception: fnt = ImageFont.load_default()
+            d = ImageDraw.Draw(pol); tw = d.textlength(str(K['yil']), font=fnt); d.text(((fw - tw) / 2, fh - 66), str(K['yil']), fill=(122, 46, 29), font=fnt)
+        FOTO = pol.rotate(-3, resample=Image.BICUBIC, expand=True)
+    def kuyruk(t):
+        fr = ENDBG.copy(); u = min(1, (t - k_start) / .35)
+        if FOTO:
+            y = int(1080 - FOTO.height + 40 * (1 - ease(u))); fr.alpha_composite(fade(FOTO, u), ((W - FOTO.width) // 2, max(120, y)))
+        fr.alpha_composite(fade(KY, u)); return fr.convert('RGB')
+    plan.append((k_start, k_end, kuyruk))
+plan.append((k_end, k_end + cred_dur, lambda t: card(t, k_end, CRED, .4)))
 if len(sys.argv) > 2 and sys.argv[2] == 'kareler':
     for t in [float(x) for x in sys.argv[3:]]:
         for a, z, fn in plan:
@@ -169,6 +207,11 @@ for k, (a, z, fn) in enumerate(plan):
 open(f'{OUT}/list.txt', 'w').write(''.join(f"file '{f}'\n" for f in files))
 subprocess.check_call(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', f'{OUT}/list.txt', '-c', 'copy', f'{OUT}/video.mp4'])
 name = A.get('dosya', f'gezgin-{slug}-{lang}')
+if K:
+    subprocess.check_call(['ffmpeg', '-y', '-loglevel', 'error', '-i', A['ses'], '-i', K['ses'], '-filter_complex',
+                           f'[0:a]aformat=sample_rates=48000:channel_layouts=mono,apad=whole_dur={k_start + 0.35:.3f}[a];'
+                           '[1:a]aformat=sample_rates=48000:channel_layouts=mono[b];[a][b]concat=n=2:v=0:a=1[o]', '-map', '[o]', OUT + '/ses_k.wav'])
+    A['ses'] = OUT + '/ses_k.wav'
 def enc(dst, extra):
     subprocess.check_call(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{OUT}/video.mp4', '-i', A['ses'], '-map', '0:v', '-map', '1:a'] + extra +
                           ['-pix_fmt', 'yuv420p', '-af', 'apad', '-shortest', '-movflags', '+faststart', dst + '.part.mp4']); os.replace(dst + '.part.mp4', dst)
@@ -176,4 +219,4 @@ enc(f'{OUT}/{name}-shorts.mp4', ['-c:v', 'libx264', '-preset', 'medium', '-crf',
 enc(f'{OUT}/{name}-web.mp4', ['-vf', 'scale=720:1280:flags=lanczos', '-c:v', 'libx264', '-preset', 'medium', '-crf', '27', '-maxrate', '1300k', '-bufsize', '2600k', '-c:a', 'aac', '-b:a', '96k'])
 tp = [c for c in caps if c[2] == '#TITLE'][0]
 subprocess.check_call(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str((tp[0] + tp[1]) / 2), '-i', f'{OUT}/{name}-web.mp4', '-frames:v', '1', '-vf', 'scale=540:960', '-q:v', '4', f'{OUT}/{name}-poster.jpg'])
-print('BİTTİ', OUT, round(total + cred_dur, 2), 'sn')
+print('BİTTİ', OUT, round(k_end + cred_dur, 2), 'sn')
