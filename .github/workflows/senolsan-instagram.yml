@@ -7,11 +7,11 @@ on:
   workflow_dispatch:
     inputs:
       mod:
-        description: "kontrol (paylaşmaz) ya da paylas"
+        description: "kontrol (paylaşmaz), paylas ya da yorumlar (sadece okur)"
         required: true
         default: kontrol
         type: choice
-        options: [kontrol, paylas]
+        options: [kontrol, paylas, yorumlar]
       video_url:
         description: "Herkese açık mp4 adresi (sadece paylas için)"
         required: false
@@ -41,4 +41,5 @@ jobs:
           MOD: ${{ inputs.mod }}
           VIDEO_URL: ${{ inputs.video_url }}
           ACIKLAMA: ${{ inputs.aciklama }}
-        run: python3 tools/ig_paylas.py
+        run: |
+          if [ "$MOD" = "yorumlar" ]; then python3 tools/ig_yorumlar.py; else python3 tools/ig_paylas.py; fi
