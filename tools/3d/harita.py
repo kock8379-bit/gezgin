@@ -11,7 +11,7 @@ FR = [int(x) for x in sys.argv[2].split(',')] if ',' in sys.argv[2] else list(ra
 SAMP = int(sys.argv[4]) if len(sys.argv) > 4 else 16
 LAT, LON = float(os.environ['LAT']), float(os.environ['LON'])
 W, H = int(os.environ.get('W', 1080)), int(os.environ.get('H', 1920))
-N, Z, T = 105, 12, 6           # 3.5 sn, zoom 12, 6x6 karo
+N, Z, T = int(os.environ.get('NK', 165)), 12, 6   # 5.5 sn, zoom 12, 6x6 karo
 FR = [f for f in FR if f <= N]
 EXAG = float(os.environ.get('EXAG', '1.8'))
 
