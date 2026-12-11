@@ -51,8 +51,8 @@ sc = bpy.context.scene
 sc.render.engine = 'CYCLES'; sc.cycles.device = 'CPU'; sc.cycles.samples = SAMP; sc.cycles.use_denoising = True
 sc.cycles.max_bounces = 3
 sc.render.resolution_x, sc.render.resolution_y = W, H; sc.render.fps = 30
-sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Punchy'
-sc.view_settings.exposure = float(os.environ.get('EXP', '-0.6'))
+sc.view_settings.view_transform = os.environ.get('VT', 'Standard')
+sc.view_settings.exposure = float(os.environ.get('EXP', '-2.4'))
 sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 92
 
 # ---------- arazi ağı ----------
@@ -100,7 +100,7 @@ LU = {'forest': (0.12, 0.34, 0.10), 'wood': (0.12, 0.34, 0.10), 'scrub': (0.30, 
       'water': (0.14, 0.44, 0.64), 'reservoir': (0.14, 0.44, 0.64), 'basin': (0.14, 0.44, 0.64), 'wetland': (0.30, 0.50, 0.42),
       'beach': (0.90, 0.82, 0.60), 'sand': (0.90, 0.82, 0.60), 'bare_rock': (0.70, 0.64, 0.58), 'quarry': (0.74, 0.70, 0.64),
       'cemetery': (0.42, 0.52, 0.30), 'golf_course': (0.40, 0.64, 0.24), 'garden': (0.34, 0.56, 0.22)}
-ARCH = (0.90, 0.76, 0.52)
+ARCH = (0.80, 0.58, 0.34)
 def area_key(t):
     for k in ('landuse', 'natural', 'leisure'):
         if t.get(k) in LU: return t[k]

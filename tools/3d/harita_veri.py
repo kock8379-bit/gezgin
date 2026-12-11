@@ -36,7 +36,7 @@ def bb(km):
     return f'{LAT - dl},{LON - dn},{LAT + dl},{LON + dn}'
 
 
-B8, B3 = bb(9), bb(2.5)
+B8, B3 = bb(9), bb(4)
 q = f'''[out:json][timeout:120];
 (
  way["landuse"]({B8}); relation["landuse"]({B8});
