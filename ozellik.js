@@ -29,6 +29,16 @@ const klookSorgu=i=>{if(!i||i.cat==='event'||!i.guide)return '';const Z=window.G
   return KLOOK_TR[g.id]||''};
 // Klook'ta Türkçe sürüm yok (/tr/ ana sayfaya atıyor); arama sayfası en-US ile açılır, Klook dili ve para birimini sonra kendisi önerir.
 const klookURL=q=>KLOOK_SABLON.replace('{URL}',encodeURIComponent(`https://www.klook.com/en-US/search/result/?query=${encodeURIComponent(q)}`));
+/* Diğer Travelpayouts ortaklıkları: yalnızca tıklanınca çalışan yönlendirme linkleri (sayfaya takip kodu eklenmez). */
+const TP=(c,p,u)=>`https://tp.media/r?campaign_id=${c}&marker=819740&p=${p}&trs=614594&u=${encodeURIComponent(u)}`;
+const tiqetsURL=q=>TP(89,2074,`https://www.tiqets.com/en/search?q=${encodeURIComponent(q)}`);
+const ARAC_URL=TP(222,5996,'https://getrentacar.com/'),TRANSFER_URL=TP(147,4439,'https://gettransfer.com/'),ESIM_URL=TP(224,5998,'https://yesim.tech/');
+const TRANSFER_TR=new Set(['istanbul','antalya','bodrum']);
+const ekOrtak=i=>{const Z=window.GZ,g=i?.guide&&Z?.findG?.(i.guide),out=[];if(!g||i.cat==='event')return out;
+  const w=Z.isW?.(g),tarihi=i.cat==='hist'||i.cat==='museum',en=Array.isArray(i.name)?(i.name[1]||i.name[0]):'';
+  if(tarihi&&en&&(w||KLOOK_TR[g.id]))out.push(['tiqets',tiqetsURL(en)]);
+  if(w)out.push(['esim',ESIM_URL]);else if(TRANSFER_TR.has(g.id))out.push(['transfer',TRANSFER_URL]);else out.push(['arac',ARAC_URL]);
+  return out};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 
 const TX={
@@ -57,7 +67,7 @@ tr:{
  sync:'Cihazlar arası eşitle',syncLead:'Listeni ve gittiğin yerleri bir kodla telefonun ve bilgisayarın arasında eşitle. Giriş gerekmez.',
  syncMake:'Eşitleme kodu oluştur',syncCode:'Eşitleme kodun',syncAuto:'Bu cihazdaki değişiklikler bu koda otomatik kaydedilir. Diğer cihazda bu kodu gir.',
  syncEnter:'Başka cihazdaki kodu gir',syncGet:'Bağlan',syncOk:'Liste eşitlendi',syncBad:'Kod bulunamadı',syncOff:'Bu cihazı ayır',syncErr:'Sunucuya ulaşılamadı',
- rate:'Puanla',hotels:'Yakındaki oteller',tickets:'🎟 Bilet ve turlar',hotelNote:'Bilet ya da rezervasyonunu buradan alırsan, sana hiçbir ek ücret olmadan Gezgin’in ücretsiz kalmasına destek olursun 💛',rateNone:'Henüz puan yok, ilk puanı sen ver.',rateN:(a,n)=>`${a} · ${n} oy`,rateMine:y=>`Senin puanın: ${y}`,rateV:(a,n)=>`✓ ziyaretçiler: ${a} · ${n} oy`,rateVT:'Damga basıp puan verenlerin ortalaması',rateThanks:'Teşekkürler!',star:n=>`${n} yıldız`
+ rate:'Puanla',hotels:'Yakındaki oteller',tickets:'🎟 Bilet ve turlar',tiqets:'🎫 Giriş bileti',esim:'📶 Yurt dışı internet (eSIM)',transfer:'✈️ Havalimanı transferi',arac:'🚗 Araç kirala',hotelNote:'Bilet ya da rezervasyonunu buradan alırsan, sana hiçbir ek ücret olmadan Gezgin’in ücretsiz kalmasına destek olursun 💛',rateNone:'Henüz puan yok, ilk puanı sen ver.',rateN:(a,n)=>`${a} · ${n} oy`,rateMine:y=>`Senin puanın: ${y}`,rateV:(a,n)=>`✓ ziyaretçiler: ${a} · ${n} oy`,rateVT:'Damga basıp puan verenlerin ortalaması',rateThanks:'Teşekkürler!',star:n=>`${n} yıldız`
 },
 en:{
  nav:'Plan',title:'Plan your trip',sub:'Where, for how long, and what do you love? We build a timed day plan from real places on Gezgin.',
@@ -84,7 +94,7 @@ en:{
  sync:'Sync between devices',syncLead:'Sync your list and visited places between your phone and computer with a code. No sign-in needed.',
  syncMake:'Create a sync code',syncCode:'Your sync code',syncAuto:'Changes on this device are saved to this code automatically. Enter it on your other device.',
  syncEnter:'Enter a code from another device',syncGet:'Connect',syncOk:'List synced',syncBad:'Code not found',syncOff:'Unlink this device',syncErr:'Couldn’t reach the server',
- rate:'Rate',hotels:'Hotels nearby',tickets:'🎟 Tickets & tours',hotelNote:'Book through these links and you help keep Gezgin free, at no extra cost to you 💛',rateNone:'No ratings yet, be the first.',rateN:(a,n)=>`${a} · ${n} ratings`,rateMine:y=>`Your rating: ${y}`,rateV:(a,n)=>`✓ visitors: ${a} · ${n} votes`,rateVT:'Average of people who stamped their passport here',rateThanks:'Thanks!',star:n=>`${n} stars`
+ rate:'Rate',hotels:'Hotels nearby',tickets:'🎟 Tickets & tours',tiqets:'🎫 Entry tickets',esim:'📶 Travel data (eSIM)',transfer:'✈️ Airport transfer',arac:'🚗 Rent a car',hotelNote:'Book through these links and you help keep Gezgin free, at no extra cost to you 💛',rateNone:'No ratings yet, be the first.',rateN:(a,n)=>`${a} · ${n} ratings`,rateMine:y=>`Your rating: ${y}`,rateV:(a,n)=>`✓ visitors: ${a} · ${n} votes`,rateVT:'Average of people who stamped their passport here',rateThanks:'Thanks!',star:n=>`${n} stars`
 }};
 
 function start(){
@@ -458,6 +468,8 @@ async function addRating(){
     const kq=klookSorgu(i);
     if(kq){const k=document.createElement('a');k.className='sec gz-klook';k.target='_blank';k.rel='noopener sponsored';
       k.href=klookURL(kq);k.textContent=T('tickets');act.appendChild(k);k.addEventListener('click',()=>tikla('klook'));ortak=true}
+    for(const[ad,url] of ekOrtak(i)){const e=document.createElement('a');e.className='sec gz-'+ad;e.target='_blank';e.rel='noopener sponsored';
+      e.href=url;e.textContent=T(ad);act.appendChild(e);e.addEventListener('click',()=>tikla(ad));ortak=true}
     const a=document.createElement('a');a.className='sec gz-hotel';a.target='_blank';a.rel='noopener'+(ORTAK_ACIK()?' sponsored':'');
     a.href=KONAKLAMA_URL(i);a.textContent=T('hotels');act.appendChild(a);
     a.addEventListener('click',()=>tikla(ORTAK_ACIK()?'otel-ortak':'otel'));if(ORTAK_ACIK())ortak=true;

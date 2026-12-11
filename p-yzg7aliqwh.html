@@ -152,8 +152,8 @@ fetch('https://gezgin-api.gezginharita.workers.dev/sayac/ozet').then(r=>r.json()
   const G={};for(const x of d.liste||[]){(G[x.gun]=G[x.gun]||{})[x.ad]=x.n}
   const gunler=Object.keys(G).sort().reverse().slice(0,14),t=a=>gunler.reduce((s,g)=>s+(G[g][a]||0),0);
   const bug=new Date().toISOString().slice(0,10),B=G[bug]||{};
-  const kol=[['tekil','Ziyaretçi'],['acilis','Açılış'],['kaynak-instagram','Instagram'],['kaynak-tiktok','TikTok'],['kaynak-google','Google'],['kaynak-direkt','Direkt'],['klook','Bilet tık'],['otel','Otel tık']];
-  $('#zyic').innerHTML=`<div class="ozet"><div><b>${B.tekil||0}</b><span>bugün ziyaretçi</span></div><div><b>${t('tekil')}</b><span>14 günde ziyaretçi</span></div><div><b>${t('acilis')}</b><span>14 günde açılış</span></div><div><b>${t('klook')+t('otel')+t('otel-ortak')}</b><span>ortaklık tıklaması</span></div></div>`+
+  const kol=[['tekil','Ziyaretçi'],['acilis','Açılış'],['kaynak-instagram','Instagram'],['kaynak-tiktok','TikTok'],['kaynak-google','Google'],['kaynak-direkt','Direkt'],['klook','Klook'],['tiqets','Tiqets'],['arac','Araç'],['transfer','Transfer'],['esim','eSIM'],['otel','Otel tık']];
+  $('#zyic').innerHTML=`<div class="ozet"><div><b>${B.tekil||0}</b><span>bugün ziyaretçi</span></div><div><b>${t('tekil')}</b><span>14 günde ziyaretçi</span></div><div><b>${t('acilis')}</b><span>14 günde açılış</span></div><div><b>${t('klook')+t('tiqets')+t('arac')+t('transfer')+t('esim')+t('otel')+t('otel-ortak')}</b><span>ortaklık tıklaması</span></div></div>`+
    (gunler.length?`<div style="overflow-x:auto"><table><tr><th>Gün</th>${kol.map(k=>`<th>${k[1]}</th>`).join('')}</tr>${gunler.map(g=>`<tr><td>${g.split('-').reverse().join('.')}</td>${kol.map(k=>`<td>${G[g][k[0]]||0}</td>`).join('')}</tr>`).join('')}</table></div>`:'<p>Henüz kayıt yok.</p>');
 }).catch(()=>{$('#zyic').innerHTML='<p>Sayılar alınamadı.</p>'});
 const h=Math.floor(Date.now()/36e5);
