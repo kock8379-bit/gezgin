@@ -1,0 +1,22 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b.png",
+  "tools/resim/ref/oda_ep2_k01.png",
+  "tools/resim/ref/oda_k05.png"
+ ],
+ "items": [
+  {
+   "name": "k02",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. Same bedroom as the reference images: dusty blue walls, light-grey wooden plank floor, single bed with a light-wood slatted headboard against the LEFT wall, grey-blue duvet, white pillows, small wooden nightstand with a white ceramic lamp in the back-left corner next to the headboard. THE DOOR (must match the THIRD reference image exactly): one white two-panel door on the right part of the back wall. Its HINGES ARE ON THE RIGHT side of the door frame and the door handle is on the LEFT edge of the door leaf. When open, the leaf swings into the room and toward the RIGHT, so the open leaf stands on the right side of the dark opening, as in the SECOND reference image. The door must be physically correct, the leaf attached to the right jamb, never overlapping the frame. No person, no figure, no silhouette, no eyes, no body parts. The dark doorway and hallway are completely empty. Night, moonlight. Camera at eye level standing near the right end of the bed, looking at the back wall: the half-open door fills the upper middle of the frame, black empty hallway. The floor is NOT visible; the edge of the bed and duvet in the lower foreground, the lamp on the nightstand at the left edge."
+  },
+  {
+   "name": "k03",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. Same bedroom as the reference images: dusty blue walls, light-grey wooden plank floor, single bed with a light-wood slatted headboard against the LEFT wall, grey-blue duvet, white pillows, small wooden nightstand with a white ceramic lamp in the back-left corner next to the headboard. THE DOOR (must match the THIRD reference image exactly): one white two-panel door on the right part of the back wall. Its HINGES ARE ON THE RIGHT side of the door frame and the door handle is on the LEFT edge of the door leaf. When open, the leaf swings into the room and toward the RIGHT, so the open leaf stands on the right side of the dark opening, as in the SECOND reference image. The door must be physically correct, the leaf attached to the right jamb, never overlapping the frame. No person, no figure, no silhouette, no eyes, no body parts. The dark doorway and hallway are completely empty. Night, pale moonlight across the floor. High wide angle from the front-right corner of the room looking toward the back wall: the half-open door on the right of the back wall, the whole bed, the nightstand. A clear trail of wet glistening bare footprints starts at the door threshold and walks across the wooden floor toward the bed, the prints get closer to the camera and pass right beside the bed's right side. No other objects on the floor."
+  },
+  {
+   "name": "k05",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. Elif from the FIRST reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail, navy-blue pajamas with tiny white dots. Same bedroom as the reference images: dusty blue walls, light-grey wooden plank floor, single bed with a light-wood slatted headboard against the LEFT wall, grey-blue duvet, white pillows, small wooden nightstand with a white ceramic lamp in the back-left corner next to the headboard. The door is closed, handle on its left edge. Before dawn, cold pale grey-blue light. Elif sits on the front edge of the bed wrapped tightly in the grey-blue duvet up to her chin, TERRIFIED: eyes wide open, eyebrows raised and pulled together, mouth slightly open, trembling, she stares down at the floor right next to her feet where wet bare footprints end. Strong fear on her face, not calm."
+  }
+ ]
+}
