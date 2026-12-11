@@ -1,0 +1,4 @@
+# reklam-zp-n1
+Harita seni, eski fotoğrafın çekildiği noktaya götürür.
+# reklam-zp-n2
+Harita, eski fotoğrafın çekildiği yere seni adım adım götürür.
