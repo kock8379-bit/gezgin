@@ -101,6 +101,20 @@ elif MOD == "otomatik":
     if any(k.get("tarih") == bugun and k.get("oto") for k in kayit):
         print("Bugun zaten otomatik paylasildi."); sys.exit(0)
     yapildi = {k["f"] for k in kayit}
+    # Pazar günleri reklam videosu (sırayla, en uzun süredir paylaşılmayan)
+    if datetime.now(timezone(timedelta(hours=3))).weekday() == 6 and os.path.exists("video/reklamlar.json"):
+        rek = [r for r in json.load(open("video/reklamlar.json")) if r.get("kalite") == "temiz"]
+        if rek:
+            son = {}
+            for k in kayit:
+                son[k["f"]] = max(son.get(k["f"], ""), k.get("tarih", ""))
+            it = min(rek, key=lambda r: son.get(r["f"], ""))
+            print("Pazar reklami:", it["f"])
+            link = yayinla(host, video_url(it), it["paylas"]["tr"])
+            kayit.append({"f": it["f"], "ad": it["t"][0], "tarih": bugun, "link": link, "oto": True, "reklam": True})
+            json.dump(kayit, open(KAYIT, "w"), ensure_ascii=False, indent=1)
+            open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write("degisti=1\n")
+            sys.exit(0)
     aday = [it for it in sira() if it["f"] not in yapildi and it.get("kalite") == "temiz" and (it.get("paylas") or {}).get("tr")]
     if not aday:
         print("Paylasilacak yeni video yok."); sys.exit(0)
