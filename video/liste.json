@@ -369,5 +369,121 @@
 "Statue of Liberty"
 ]
 }
+},
+{
+"id": "Q618495",
+"f": "aphrodisias",
+"en": "aphrodisias-en",
+"t": [
+"Afrodisias",
+"Aphrodisias"
+],
+"at": [
+37.70833,
+28.72361,
+150,
+[
+"Afrodisias",
+"Aphrodisias"
+]
+],
+"tarih": "2026-12-11",
+"paket": "gece-2026-12-11-8",
+"kalite": "temiz",
+"paylas": {
+"tr": "Mermer heykeltıraşlığının antik çağdaki başkenti Afrodisias'ın büyüleyici tarihini keşfedin. #gezgin #afrodisias #aydın #antikkent #arkeoloji #tarih",
+"en": "Discover the captivating history of Aphrodisias, antiquity's renowned center of marble sculpture. #gezgin #aphrodisias #aydin #ancientcity #archaeology #history",
+"konum": [
+"Afrodisias",
+"Aphrodisias"
+]
+}
+},
+{
+"id": "Q719815",
+"f": "perge",
+"en": "perge-en",
+"t": [
+"Perge Antik Kenti",
+"Perge"
+],
+"at": [
+36.96035,
+30.85369,
+150,
+[
+"Perge Antik Kenti",
+"Perge"
+]
+],
+"tarih": "2026-12-11",
+"paket": "gece-2026-12-11-8",
+"kalite": "temiz",
+"paylas": {
+"tr": "Pamfilya'nın kalbinde yükselen Perge, kuleleri ve sütunlu caddeleriyle tarihe ışık tutuyor. Bu eşsiz antik kenti keşfetmeye hazır mısınız? #gezgin #perge #antalyatarihi #antikkent #arkeoloji #pamfilya",
+"en": "Rising in the heart of Pamphylia, the ancient city of Perga illuminates history with its towers and colonnaded streets. Step into the past and explore its wonders! #gezgin #perga #perge #antalya #ancientcity #archaeology",
+"konum": [
+"Perge Antik Kenti",
+"Perge"
+]
+}
+},
+{
+"id": "Q676203",
+"f": "machu-picchu",
+"en": "machu-picchu-en",
+"t": [
+"Machu Picchu",
+"Machu Picchu"
+],
+"at": [
+-13.16333,
+-72.54556,
+150,
+[
+"Machu Picchu",
+"Machu Picchu"
+]
+],
+"tarih": "2026-12-11",
+"paket": "gece-2026-12-11-8",
+"kalite": "temiz",
+"paylas": {
+"tr": "And Dağları'nın sisleri ardında gizlenen İnkaların kayıp şehri Machu Picchu'nun büyüleyici taş işçiliğini ve tarihini keşfedin. #gezgin #machupicchu #peru #inca #arkeoloji #unesco #seyahat",
+"en": "Discover Machu Picchu, the iconic lost city of the Incas perched high in the Andes Mountains of Peru. #gezgin #machupicchu #peru #inca #archaeology #unesco #travel",
+"konum": [
+"Machu Picchu",
+"Machu Picchu"
+]
+}
+},
+{
+"id": "Q10285",
+"f": "colosseum",
+"en": "colosseum-en",
+"t": [
+"Kolezyum",
+"Colosseum"
+],
+"at": [
+41.89028,
+12.49222,
+150,
+[
+"Kolezyum",
+"Colosseum"
+]
+],
+"tarih": "2026-12-11",
+"paket": "gece-2026-12-11-8",
+"kalite": "temiz",
+"paylas": {
+"tr": "Antik Roma'nın kalbinde yükselen Kolezyum, binlerce yıllık tarihiyle hâlâ büyülüyor. Bu eşsiz arenanın efsanevi geçmişini keşfedin! #gezgin #kolezyum #roma #italya #tarih #seyahat",
+"en": "Standing at the heart of ancient Rome, the Colosseum continues to inspire wonder after two millennia. Uncover the legacy of this iconic arena! #gezgin #colosseum #rome #italy #history #travel",
+"konum": [
+"Kolezyum",
+"Colosseum"
+]
+}
 }
 ]
