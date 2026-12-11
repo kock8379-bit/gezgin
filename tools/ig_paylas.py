@@ -38,7 +38,7 @@ def hedef_bul():
 
 
 def yayinla(host, url, cap):
-    c = call(host, f"{IG}/media", {"media_type": "REELS", "video_url": url, "caption": cap, "share_to_feed": "true"}, post=True)
+    c = call(host, f"{IG}/media", {"media_type": "REELS", "video_url": url, "caption": cap, "share_to_feed": "true", "thumb_offset": "1500"}, post=True)  # kapak: 1,5. saniye (ilk kare siyah)
     if "id" not in c:
         sys.exit(f"Kapsayici olusmadi: {c}")
     for _ in range(60):
