@@ -80,6 +80,8 @@ NOT: Little Moon Lullabies ve Pop Physics telefonla DOĞRULANMAMIŞ: Little Moon
 - Kapak resmi: uzun videolar ve uyku videoları için 1280x720 jpg.
 
 ## Konu kuralları
+- Kapanmayan Dosyalar / Old Case Files (11 Aralık verisinden, kullanıcı onayladı): ünlü + ÇÖZÜLMEMİŞ + tek garip ayrıntılı olaylar en iyi gidiyor (Dyatlov 739 izlenme; çözülmüş davalar daha düşük). Konu seçerken bunları öne al (ör. Elisa Lam, Mary Celeste, Zodiac şifreleri). Kırmızı + soru işaretli kapak tarzı korunacak.
+- Her suç Short'unun SON cümlesi izleyiciye kısa bir soru olsun ("Sence ... ? Yorumlara yaz.") — 11 Aralık'a kadar hiçbir videoda yorum yoktu. Açıklamanın ilk satırına da aynı soruyu yaz. İngilizce kanalda: "What do you think happened? Comment below."
 - Gerçek, doğrulanabilir olaylar; tarih/sayıları web aramasıyla doğrula. Açıklamaya kaynak + görsel kredisi yaz.
 - Daha önce yapılan konular: /home/claude/topics_used.txt — TEKRAR ETME, yenilerini ekle.
 
