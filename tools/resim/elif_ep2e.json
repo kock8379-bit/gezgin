@@ -1,0 +1,17 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/oda_ep2_kapi.png",
+  "tools/resim/ref/oda_k05.png"
+ ],
+ "items": [
+  {
+   "name": "k03",
+   "prompt": "Stylized 3D animated short film still, soft matte shading, clean simple shapes, minimal detail. Night, cool muted blue palette, soft moonlight. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. No person, no figure, no silhouette, no eyes, no body parts anywhere. The FIRST reference image is the master shot of this exact bedroom: keep the same white door with the same frame, the same hinge side (hinges on the LEFT edge of the door opening, the door leaf swung open into the room toward the left, inside the room, behind the door frame), the same door handle, the same black empty hallway, the same wooden plank floor color, the same bed with slatted headboard, the same nightstand and lamp, and the same style of wet glistening bare footprints. The door must be physically correct: the door leaf is attached to the left side of the frame and does not overlap the frame. Recreate the first reference image almost exactly, same camera, same room, but change ONLY the footprint trail: the wet bare footprints start at the door threshold, walk a few steps into the room and then turn LEFT toward the bed, and the very last footprints stop right next to the middle of the bed's right-front side, touching the bed edge where the duvet hangs. No footprints anywhere else, the trail does not continue toward the camera."
+  },
+  {
+   "name": "k02",
+   "prompt": "Stylized 3D animated short film still, soft matte shading, clean simple shapes, minimal detail. Night, cool muted blue palette, soft moonlight. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. No person, no figure, no silhouette, no eyes, no body parts anywhere. The FIRST reference image is the master shot of this exact bedroom: keep the same white door with the same frame, the same hinge side (hinges on the LEFT edge of the door opening, the door leaf swung open into the room toward the left, inside the room, behind the door frame), the same door handle, the same black empty hallway, the same wooden plank floor color, the same bed with slatted headboard, the same nightstand and lamp, and the same style of wet glistening bare footprints. The door must be physically correct: the door leaf is attached to the left side of the frame and does not overlap the frame. Same bedroom, camera standing next to the bed at eye level, closer to the door: the open white door and the doorway fill the upper middle of the frame, the black hallway beyond is completely empty. Frame from the top of the door down to just above the floor so the floor is NOT visible. The corner of the slatted headboard and the nightstand lamp may be visible at the left edge. Quiet, empty, tense."
+  }
+ ]
+}
