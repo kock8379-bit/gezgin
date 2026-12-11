@@ -2,7 +2,7 @@
 Kullanım: LAT=.. LON=.. python harita.py <cikti> <ilk_kare> <son_kare> [ornek]
 Yükseklik: AWS Terrain Tiles (Mapzen terrarium; SRTM, EU-DEM © Copernicus vb.)
 """
-import bpy, bmesh, math, os, sys, io, urllib.request
+import bpy, bmesh, math, os, sys, io, json, urllib.request
 import numpy as np
 from mathutils import Vector
 
@@ -22,20 +22,22 @@ def tile_xy(lat, lon, z):
     y = (1 - math.log(math.tan(math.radians(lat)) + 1 / math.cos(math.radians(lat))) / math.pi) / 2 * n
     return x, y
 
-fx, fy = tile_xy(LAT, LON, Z)
-x0, y0 = int(fx) - T // 2, int(fy) - T // 2
-from PIL import Image
-big = np.zeros((T * 256, T * 256), np.float32)
-for j in range(T):
-    for i in range(T):
-        u = f'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{Z}/{x0 + i}/{y0 + j}.png'
-        for k in range(3):
-            try:
-                im = np.asarray(Image.open(io.BytesIO(urllib.request.urlopen(u, timeout=30).read())).convert('RGB')).astype(np.float32)
-                break
-            except Exception:
-                if k == 2: raise
-        big[j * 256:(j + 1) * 256, i * 256:(i + 1) * 256] = im[..., 0] * 256 + im[..., 1] + im[..., 2] / 256 - 32768
+VERI = os.environ.get('VERI', '')
+if VERI and os.path.exists(f'{VERI}/hm.npy'):
+    meta = json.load(open(f'{VERI}/meta.json')); fx, fy, x0, y0 = meta['fx'], meta['fy'], meta['x0'], meta['y0']
+    big = np.load(f'{VERI}/hm.npy')
+    OSM = json.load(open(f'{VERI}/osm.json')) if os.path.exists(f'{VERI}/osm.json') else []
+else:
+    OSM = []
+    fx, fy = tile_xy(LAT, LON, Z)
+    x0, y0 = int(fx) - T // 2, int(fy) - T // 2
+    from PIL import Image
+    big = np.zeros((T * 256, T * 256), np.float32)
+    for j in range(T):
+        for i in range(T):
+            u = f'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{Z}/{x0 + i}/{y0 + j}.png'
+            im = np.asarray(Image.open(io.BytesIO(urllib.request.urlopen(u, timeout=30).read())).convert('RGB')).astype(np.float32)
+            big[j * 256:(j + 1) * 256, i * 256:(i + 1) * 256] = im[..., 0] * 256 + im[..., 1] + im[..., 2] / 256 - 32768
 # metre/piksel
 mpp = 156543.03 * math.cos(math.radians(LAT)) / 2 ** Z
 S = 2  # örnekleme adımı
@@ -65,9 +67,66 @@ for j in range(G):
 for j in range(G - 1):
     for i in range(G - 1):
         bm.faces.new((vs[j][i], vs[j + 1][i], vs[j + 1][i + 1], vs[j][i + 1]))
+uvl = bm.loops.layers.uv.new('UV')
+for fc in bm.faces:
+    for lp in fc.loops:
+        co_ = lp.vert.co
+        lp[uvl].uv = ((co_.x / (cell * SC) + cx) / (G - 1), 1 - (cy - co_.y / (cell * SC)) / (G - 1))
 bm.to_mesh(me); bm.free()
 for p in me.polygons: p.use_smooth = True
 ter = bpy.data.objects.new('t', me); sc.collection.objects.link(ter)
+
+# ---------- doku: yükseklik renkleri + OSM arazi kullanımı + yollar ----------
+from PIL import Image, ImageDraw, ImageFilter
+TEX = 4096; SPAN = (G - 1) * S           # dokunun kapsadığı hm pikseli
+HCOL = [(-10, (0.20, 0.50, 0.66)), (0, (0.42, 0.62, 0.26)), (120, (0.50, 0.64, 0.24)), (350, (0.66, 0.62, 0.32)),
+        (700, (0.70, 0.52, 0.32)), (1200, (0.60, 0.44, 0.32)), (2200, (0.90, 0.86, 0.80))]
+def hcol(h):
+    xs = np.array([a for a, _ in HCOL], np.float32); out_ = np.zeros(h.shape + (3,), np.float32)
+    for c in range(3):
+        out_[..., c] = np.interp(h, xs, [b[c] for _, b in HCOL])
+    return out_
+base = hcol(big[:SPAN, :SPAN])
+img = Image.fromarray((np.clip(base, 0, 1) ** (1 / 2.2) * 255).astype(np.uint8)).resize((TEX, TEX), Image.BICUBIC)
+dr = ImageDraw.Draw(img, 'RGBA')
+def to_tex(lat, lon):
+    gx, gy = tile_xy(lat, lon, Z)
+    return ((gx - x0) * 256) / SPAN * TEX, ((gy - y0) * 256) / SPAN * TEX
+def srgb(c, a=255): return tuple(int(255 * (v ** (1 / 2.2))) for v in c) + (a,)
+LU = {'forest': (0.12, 0.34, 0.10), 'wood': (0.12, 0.34, 0.10), 'scrub': (0.30, 0.44, 0.16), 'heath': (0.40, 0.46, 0.20),
+      'grassland': (0.46, 0.62, 0.20), 'meadow': (0.46, 0.62, 0.20), 'grass': (0.46, 0.62, 0.20), 'park': (0.30, 0.55, 0.20),
+      'farmland': (0.62, 0.66, 0.26), 'orchard': (0.34, 0.52, 0.16), 'vineyard': (0.44, 0.50, 0.18), 'farmyard': (0.62, 0.54, 0.36),
+      'residential': (0.80, 0.64, 0.52), 'commercial': (0.78, 0.62, 0.56), 'retail': (0.78, 0.62, 0.56), 'industrial': (0.66, 0.62, 0.60),
+      'water': (0.14, 0.44, 0.64), 'reservoir': (0.14, 0.44, 0.64), 'basin': (0.14, 0.44, 0.64), 'wetland': (0.30, 0.50, 0.42),
+      'beach': (0.90, 0.82, 0.60), 'sand': (0.90, 0.82, 0.60), 'bare_rock': (0.70, 0.64, 0.58), 'quarry': (0.74, 0.70, 0.64),
+      'cemetery': (0.42, 0.52, 0.30), 'golf_course': (0.40, 0.64, 0.24), 'garden': (0.34, 0.56, 0.22)}
+ARCH = (0.90, 0.76, 0.52)
+def area_key(t):
+    for k in ('landuse', 'natural', 'leisure'):
+        if t.get(k) in LU: return t[k]
+    return None
+order = ['farmland', 'meadow', 'grassland', 'grass', 'orchard', 'vineyard', 'heath', 'scrub', 'forest', 'wood', 'park', 'garden', 'golf_course',
+         'cemetery', 'farmyard', 'residential', 'commercial', 'retail', 'industrial', 'quarry', 'beach', 'sand', 'bare_rock', 'wetland', 'water', 'reservoir', 'basin']
+areas = sorted([o for o in OSM if area_key(o['t']) and len(o['g']) > 2], key=lambda o: order.index(area_key(o['t'])))
+for o in areas:
+    dr.polygon([to_tex(a, b) for a, b in o['g']], fill=srgb(LU[area_key(o['t'])], 235))
+for o in OSM:   # tarihi alanlar (ören yeri) vurgusu
+    t = o['t']
+    if (t.get('historic') in ('archaeological_site', 'ruins') or t.get('tourism') == 'attraction') and 'building' not in t and len(o['g']) > 2:
+        dr.polygon([to_tex(a, b) for a, b in o['g']], fill=srgb(ARCH, 200))
+for o in OSM:
+    t = o['t']
+    if t.get('waterway'):
+        dr.line([to_tex(a, b) for a, b in o['g']], fill=srgb((0.18, 0.48, 0.68)), width=6 if t['waterway'] == 'river' else 3, joint='curve')
+RW = {'motorway': 10, 'trunk': 9, 'primary': 8, 'secondary': 7, 'tertiary': 6, 'residential': 4, 'unclassified': 4, 'pedestrian': 4, 'service': 3, 'track': 2}
+for o in sorted([o for o in OSM if o['t'].get('highway') in RW], key=lambda o: RW[o['t']['highway']]):
+    w_ = RW[o['t']['highway']]
+    pts = [to_tex(a, b) for a, b in o['g']]
+    if w_ >= 6: dr.line(pts, fill=(150, 110, 80, 255), width=w_ + 3, joint='curve')
+    dr.line(pts, fill=(255, 246, 228, 255) if w_ >= 4 else (232, 214, 180, 255), width=w_, joint='curve')
+img = img.filter(ImageFilter.SMOOTH)
+img.save('/tmp/harita_doku.png')
+
 
 # malzeme: yüksekliğe göre harita renkleri + kontur çizgileri
 m = bpy.data.materials.new('ter'); m.use_nodes = True; nt = m.node_tree; n = nt.nodes; l = nt.links
@@ -90,9 +149,12 @@ fr = n.new('ShaderNodeMath'); fr.operation = 'FRACT'; l.new(cm.outputs[0], fr.in
 d1 = n.new('ShaderNodeMath'); d1.operation = 'LESS_THAN'; d1.inputs[1].default_value = 0.06; l.new(fr.outputs[0], d1.inputs[0])
 pos0 = n.new('ShaderNodeMath'); pos0.operation = 'GREATER_THAN'; pos0.inputs[1].default_value = 0.2; l.new(sep.outputs['Z'], pos0.inputs[0])
 both = n.new('ShaderNodeMath'); both.operation = 'MULTIPLY'; l.new(d1.outputs[0], both.inputs[0]); l.new(pos0.outputs[0], both.inputs[1])
-fac = n.new('ShaderNodeMath'); fac.operation = 'MULTIPLY'; fac.inputs[1].default_value = 0.28; l.new(both.outputs[0], fac.inputs[0])
+fac = n.new('ShaderNodeMath'); fac.operation = 'MULTIPLY'; fac.inputs[1].default_value = 0.18; l.new(both.outputs[0], fac.inputs[0])
 mx = n.new('ShaderNodeMix'); mx.data_type = 'RGBA'; mx.blend_type = 'MULTIPLY'
-l.new(fac.outputs[0], mx.inputs[0]); l.new(rp.outputs[0], mx.inputs[6]); mx.inputs[7].default_value = (0.35, 0.18, 0.10, 1)
+l.new(fac.outputs[0], mx.inputs[0]); mx.inputs[7].default_value = (0.35, 0.18, 0.10, 1)
+ti = n.new('ShaderNodeTexImage'); ti.image = bpy.data.images.load('/tmp/harita_doku.png'); ti.interpolation = 'Cubic'
+uvn = n.new('ShaderNodeUVMap'); uvn.uv_map = 'UV'; l.new(uvn.outputs[0], ti.inputs[0])
+l.new(ti.outputs[0], mx.inputs[6])
 l.new(mx.outputs[2], p.inputs['Base Color'])
 me.materials.append(m)
 
@@ -111,6 +173,44 @@ bg = wn.new('ShaderNodeBackground'); bg.inputs[1].default_value = 0.20; o = wn.n
 w.node_tree.links.new(sky.outputs[0], bg.inputs[0]); w.node_tree.links.new(bg.outputs[0], o.inputs[0])
 sun = bpy.data.lights.new('s', 'SUN'); sun.energy = 4.0; sun.color = (1.0, 0.86, 0.70); sun.angle = math.radians(2)
 so = bpy.data.objects.new('s', sun); sc.collection.objects.link(so); so.rotation_euler = (math.radians(58), 0, math.radians(215))
+
+# ---------- binalar (OSM) ----------
+def to_xy(lat, lon):
+    gx, gy = tile_xy(lat, lon, Z)
+    pxx, pyy = (gx - x0) * 256, (gy - y0) * 256
+    return (pxx / S - cx) * cell * SC, (cy - pyy / S) * cell * SC
+def zat(x, y):
+    i = int(round(x / (cell * SC) + cx)); j = int(round(cy - y / (cell * SC)))
+    i = min(max(i, 0), G - 1); j = min(max(j, 0), G - 1); return float(hz[j, i]) * SC * EXAG
+bm2 = bmesh.new(); nb = 0
+for o in OSM:
+    t = o['t']
+    if 'building' not in t or len(o['g']) < 4: continue
+    pts = [to_xy(a, b) for a, b in o['g'][:-1]]
+    if len(pts) < 3: continue
+    try:
+        hgt = float(str(t.get('height', '')).replace('m', '').strip())
+    except ValueError:
+        lv = t.get('building:levels'); hgt = float(lv) * 3.2 if lv and str(lv).replace('.', '').isdigit() else (9.0 if t.get('historic') else 6.0)
+    h_ = hgt * SC * 2.0
+    zb = min(zat(x, y) for x, y in pts) - 0.02
+    try:
+        vb = [bm2.verts.new((x, y, zb)) for x, y in pts]; f = bm2.faces.new(vb)
+    except ValueError:
+        continue
+    if f.normal.z < 0: f.normal_flip()
+    r = bmesh.ops.extrude_face_region(bm2, geom=[f]); top = [e for e in r['geom'] if isinstance(e, bmesh.types.BMVert)]
+    bmesh.ops.translate(bm2, verts=top, vec=(0, 0, h_ + (zat(*pts[0]) - zb))); nb += 1
+bm2.normal_update()
+if nb:
+    me2 = bpy.data.meshes.new('b'); bm2.to_mesh(me2); bld = bpy.data.objects.new('b', me2); sc.collection.objects.link(bld)
+    bmt = bpy.data.materials.new('bld'); bmt.use_nodes = True; bn = bmt.node_tree.nodes; bl = bmt.node_tree.links
+    bp = bn['Principled BSDF']; bp.inputs['Roughness'].default_value = 0.7
+    gg = bn.new('ShaderNodeNewGeometry'); sx = bn.new('ShaderNodeSeparateXYZ'); bl.new(gg.outputs['Normal'], sx.inputs[0])
+    gt = bn.new('ShaderNodeMath'); gt.operation = 'GREATER_THAN'; gt.inputs[1].default_value = 0.6; bl.new(sx.outputs['Z'], gt.inputs[0])
+    mm = bn.new('ShaderNodeMix'); mm.data_type = 'RGBA'; mm.inputs[6].default_value = (0.92, 0.86, 0.76, 1); mm.inputs[7].default_value = (0.70, 0.28, 0.16, 1)
+    bl.new(gt.outputs[0], mm.inputs[0]); bl.new(mm.outputs[2], bp.inputs['Base Color']); me2.materials.append(bmt)
+bm2.free(); print('bina', nb, flush=True)
 
 # hedefteki yükseklik
 gz = float(hz[int(round(cy)), int(round(cx))]) * SC * EXAG
