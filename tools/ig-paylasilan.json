@@ -1,6 +1,37 @@
 [
- {"f": "ayasofya", "ad": "Ayasofya", "tarih": "2026-12-08", "link": "", "oto": false},
- {"f": "ishakpasa", "ad": "İshak Paşa Sarayı", "tarih": "2026-12-09", "link": "", "oto": false},
- {"f": "galata-tower", "ad": "Galata Kulesi", "tarih": "2026-12-10", "link": "", "oto": false},
- {"f": "kapadokya", "ad": "Kapadokya", "tarih": "2026-12-10", "link": "https://www.instagram.com/reel/DgyBEWMg7bY/", "oto": false}
+ {
+  "f": "ayasofya",
+  "ad": "Ayasofya",
+  "tarih": "2026-12-08",
+  "link": "",
+  "oto": false
+ },
+ {
+  "f": "ishakpasa",
+  "ad": "İshak Paşa Sarayı",
+  "tarih": "2026-12-09",
+  "link": "",
+  "oto": false
+ },
+ {
+  "f": "galata-tower",
+  "ad": "Galata Kulesi",
+  "tarih": "2026-12-10",
+  "link": "",
+  "oto": false
+ },
+ {
+  "f": "kapadokya",
+  "ad": "Kapadokya",
+  "tarih": "2026-12-10",
+  "link": "https://www.instagram.com/reel/DgyBEWMg7bY/",
+  "oto": false
+ },
+ {
+  "f": "efes",
+  "ad": "Efes",
+  "tarih": "2026-12-11",
+  "link": "https://www.instagram.com/reel/Dg0SLEbAZBG/",
+  "oto": true
+ }
 ]
