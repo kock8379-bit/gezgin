@@ -3,11 +3,11 @@
    Yalnızca tarihli (1960 öncesi) görseller alınır; tarihi bilinmeyen görsel "eski" diye sunulmaz. */
 (function(){
 const TX={
-tr:{h:'⏳ Gezgin Zaman',sub:'Bu yerin geçmişteki görünümleri ve tarihi',today:'Bugün',cmp:'Dün – bugün karşılaştır',cmpNote:'Fotoğraflar farklı açılardan çekilmiş olabilir.',
+tr:{h:'⏳ Gezgin Zaman',sub:'Bu yerin geçmişteki görünümleri ve tarihi',today:'Bugün',cmp:'Dün – bugün karşılaştır',cmpNote:'Aynı yapının dışı; açılar biraz farklı olabilir.',cmpOk:'Eski fotoğraf bugünkü bakış açısına göre seçildi.',inNote:'Bu görsel yapının içinden; bugünle karşılaştırma yalnızca dış görünüşlerde yapılır.',
  tl:'Tarih çizelgesi',built:'Yapımı',opened:'Açılışı',ended:'Sona erdi',heritage:'Koruma altına alındı',architect:'Mimar',none:'Bu yer için tarihli eski görsel bulamadık.',
  src:'Kaynak: Wikimedia Commons ve Vikiveri',close:'Kapat',acc:{Q24192182:'♿ Tekerlekli sandalyeyle erişilebilir',Q24192184:'♿ Tekerlekli sandalyeyle erişilemez',Q24192183:'♿ Kısmen erişilebilir'},
  c:y=>`${y}`,bc:y=>`MÖ ${y}`,cent:c=>`${c}. yüzyıl`},
-en:{h:'⏳ Gezgin Time',sub:'How this place looked in the past, and its history',today:'Today',cmp:'Compare then and now',cmpNote:'Photos may be taken from different angles.',
+en:{h:'⏳ Gezgin Time',sub:'How this place looked in the past, and its history',today:'Today',cmp:'Compare then and now',cmpNote:'Both show the outside; angles may differ a little.',cmpOk:'This old photo was picked to match today’s view.',inNote:'This image shows the interior; then-and-now comparison is only shown for exterior views.',
  tl:'Timeline',built:'Built',opened:'Opened',ended:'Ended',heritage:'Protected as heritage',architect:'Architect',none:'We couldn’t find dated historic images of this place.',
  src:'Source: Wikimedia Commons and Wikidata',close:'Close',acc:{Q24192182:'♿ Wheelchair accessible',Q24192184:'♿ Not wheelchair accessible',Q24192183:'♿ Partially wheelchair accessible'},
  c:y=>`${y}`,bc:y=>`${y} BC`,cent:c=>`${c}th century`}};
@@ -116,25 +116,34 @@ async function oldImages(cat){
   return sel;
 }
 async function dataFor(i){
-  const key='gz-zaman8-'+i.id+'-'+lg();
+  const key='gz-zaman9-'+i.id+'-'+lg();
   try{const c=JSON.parse(store.get(key,'null'));if(c&&Date.now()-c.ts<7*864e5)return c.v}catch{}
   let q=i.wd||i.qid||'';
   if(!q){try{const s=await G.summaryFor(i);q=s?.w?.wikibase_item||''}catch{}}
   if(!q)return null;
   const tl=await timeline(q).catch(()=>({ev:[]}));
   const imgs=tl.cat?await oldImages(tl.cat).catch(()=>[]):[];
+  try{const N=await getJSON('zp-noktalar.json'),e=(N[q]||[])[0];
+    if(e?.src){const k=imgs.findIndex(x=>x.f===e.f);if(k>=0)imgs.splice(k,1);
+      const yy=parseInt(String(e.yil).replace(/\D/g,''))||1900,kay=String(e.kay||'').split(' · Nokta')[0];
+      imgs.unshift({y:yy,dt:e.yil,src:e.src||e.src2,cam:[e.lat,e.lon],f:e.f,page:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(e.f.replace(/ /g,'_')),cap:e.f.replace(/\.[a-z]+$/i,''),by:'',lic:kay,esle:true})}}catch{}
   const v={q,...tl,imgs};store.set(key,JSON.stringify({ts:Date.now(),v}));return v;
 }
 
+/* İç mekân, detay ya da çizim-plan görseli bugünkü (dış) fotoğrafla karşılaştırılmaz */
+const IC=/interior|inside|int[ée]rieur|innen|inneres|interno|\biç\b|içi\b|içinden|içeri|nave|mihrab|minbar|altar|apse|mosaic|mozaik|fresco|fresk|ceiling|tavan|gallery|galeri|column|sütun|detail|detay|tomb|türbe içi|sarcophag|lahit|throne|taht/i;
+const disi=x=>x&&(x.esle||x.cam||(x.y>=1850&&!IC.test(`${x.f||''} ${x.cap||''}`)));  // 1850 öncesi gravürler çoğu zaman iç mekân ya da hayal ürünü
+const cmpK=v=>{const k=v.imgs.findIndex(disi);return k};
 function html(v,todaySrc){
-  const cards=v.imgs.map((x,k)=>`<button type="button" class="cd${k===0?' on':''}" data-k="${k}"><img loading="lazy" alt="${esc(x.cap)}" src="${esc(x.src)}"><b>${esc(x.dt)}</b><span>${esc(x.cap)}</span></button>`).join('')
+  const ck=cmpK(v),sk=ck>=0?ck:0;
+  const cards=v.imgs.map((x,k)=>`<button type="button" class="cd${k===sk?' on':''}" data-k="${k}"><img loading="lazy" alt="${esc(x.cap)}" src="${esc(x.src)}"><b>${esc(x.dt)}</b><span>${esc(x.cap)}</span></button>`).join('')
     +(todaySrc?`<div class="cd now"><img alt="" src="${esc(todaySrc)}"><b>${esc(T('today'))}</b></div>`:'');
-  const o=v.imgs[0];
+  const o=v.imgs[sk],c=ck>=0?v.imgs[ck]:null;
   return `<h4>${esc(T('h'))}</h4><p class="sb2">${esc(T('sub'))}</p>
     ${v.imgs.length?`<div class="rail">${cards}</div>`:`<p class="sb2">${esc(T('none'))}</p>`}
-    ${o&&todaySrc?`<div class="cmp" style="--x:50%"><img class="new" alt="" src="${esc(todaySrc)}"><img class="old" alt="" src="${esc(o.src)}"><div class="bar"></div>
-      <span class="lb" style="left:8px">${esc(o.dt)}</span><span class="lb" style="right:8px">${esc(T('today'))}</span>
-      <input type="range" min="0" max="100" value="50" aria-label="${esc(T('cmp'))}"></div><p class="cr">${esc(T('cmpNote'))}</p>`:''}
+    ${c&&todaySrc?`<div class="cmp" style="--x:50%"><img class="new" alt="" src="${esc(todaySrc)}"><img class="old" alt="" src="${esc(c.src)}"><div class="bar"></div>
+      <span class="lb" style="left:8px">${esc(c.dt)}</span><span class="lb" style="right:8px">${esc(T('today'))}</span>
+      <input type="range" min="0" max="100" value="50" aria-label="${esc(T('cmp'))}"></div><p class="cr cmpn">${esc(T(c.esle?'cmpOk':'cmpNote'))}</p>`:''}
     ${o?`<p class="cr cap">${esc(o.cap)} · ${esc(o.by||'')} · ${esc(o.lic||'')} · <a href="${esc(o.page)}" target="_blank" rel="noopener">Commons</a></p>`:''}
     ${v.ev.length||v.arch?.length?`<h4 style="margin-top:14px;font-size:16px">${esc(T('tl'))}</h4><ol>${v.ev.map(x=>`<li><b>${esc(x.txt)}</b> ${esc(x.label)}</li>`).join('')}${v.arch?.length?`<li><b>${esc(T('architect'))}</b> ${esc(v.arch.join(', '))}</li>`:''}</ol>`:''}
     ${v.acc&&L().acc[v.acc]?`<p class="acc">${esc(L().acc[v.acc])} <span class="cr">(Vikiveri)</span></p>`:''}
@@ -188,7 +197,9 @@ new MutationObserver(()=>{clearTimeout(inject.t);inject.t=setTimeout(inject,60)}
 document.addEventListener('input',e=>{const r=e.target.closest('.gzt .cmp input');if(r)r.closest('.cmp').style.setProperty('--x',r.value+'%')});
 document.addEventListener('click',e=>{const c=e.target.closest('.gzt .cd[data-k]');if(!c)return;const box=c.closest('.gzt'),x=box._v?.imgs[+c.dataset.k];if(!x)return;
   box.querySelectorAll('.cd').forEach(b=>b.classList.toggle('on',b===c));
-  const cm=box.querySelector('.cmp');if(cm){const o=cm.querySelector('.old');o.dataset.r='';o.src=x.src;cm.querySelector('.lb').textContent=x.dt}
+  const cm=box.querySelector('.cmp'),cn=box.querySelector('.cmpn');
+  if(cm){const ok=disi(x);cm.hidden=!ok;if(ok){const o=cm.querySelector('.old');o.dataset.r='';o.src=x.src;cm.querySelector('.lb').textContent=x.dt}
+    if(cn)cn.textContent=T(!ok?'inNote':x.esle?'cmpOk':'cmpNote')}
   const cp=box.querySelector('.cap');if(cp)cp.innerHTML=`${esc(x.cap)} · ${esc(x.by||'')} · ${esc(x.lic||'')} · <a href="${esc(x.page)}" target="_blank" rel="noopener">Commons</a>`});
 }
 if(window.GZ)start();else window.addEventListener('gz-ready',start,{once:true});
