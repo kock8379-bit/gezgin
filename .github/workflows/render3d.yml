@@ -12,6 +12,14 @@ on:
         description: "Cycles örnek sayısı"
         required: false
         default: "16"
+      lat:
+        description: "Enlem (harita girişi için)"
+        required: false
+        default: ""
+      lon:
+        description: "Boylam (harita girişi için)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -35,6 +43,9 @@ jobs:
           W: "1080"
           H: "1920"
           AZ: "160"
+          LAT: ${{ inputs.lat }}
+          LON: ${{ inputs.lon }}
+          EXAG: "1.5"
           SAHNE: ${{ inputs.sahne }}
           ORNEK: ${{ inputs.ornek }}
           P: ${{ matrix.parca }}
@@ -42,6 +53,7 @@ jobs:
           mkdir -p kare
           python "$SAHNE" kare "$P" "$((P + 29))" "$ORNEK" 2>&1 | grep -E "^kare|Error|Traceback" || true
           ls kare | wc -l
+          [ "$(ls kare | wc -l)" -gt 0 ] || touch kare/.bos
       - uses: actions/upload-artifact@v4
         with:
           name: kare-${{ matrix.parca }}
