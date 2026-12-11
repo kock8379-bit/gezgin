@@ -80,6 +80,13 @@ NOT: Little Moon Lullabies ve Pop Physics telefonla DOĞRULANMAMIŞ: Little Moon
 - Kapak resmi: uzun videolar ve uyku videoları için 1280x720 jpg.
 
 ## Konu kuralları
+- Tarihin Dipnotu (11 Aralık, kullanıcı onayladı) — HAFTALIK KARIŞIM: 3× "Tarihin en..." (en kısa/en garip/en pahalı...; başlıkta "en" + sayı), 2× bilmece, 1× Osmanlı/Türkiye bağlantılı az bilinen olay, Pazar 21:00 1× uzun derleme (16:9, 8–10 dk). 2 hafta sonra (25 Aralık civarı) hangi tip tuttu, verilerle karşılaştır ve kullanıcıya rapor et.
+  - Görsel: gerçek arşiv/kamu malı görsel varsa ÖNCE o. Bulunamayan sahnede "?" kartı KULLANMA; Gemini ile (ses.yml kontrol=resim, tools/resim/<json>) sahneye özel çizim üret, stil hep aynı: "antique engraving / old oil painting, muted sepia and gold, no text". Çizimin köşesine küçük "temsili çizim" yaz; yüklemede YZ beyanı = Evet. Kota yetmezse görselleri iki güne böl.
+  - İlk kare: videonun en çarpıcı görseli + tek şok cümlesi (ör. "1633'te bir adam roketle uçtu."); normal anlatım ondan sonra.
+  - Bilmece kalıbı: başta soru + 2–3 şık ekranda, "3…2…1" geri sayım, sonra cevap ve hikâye; sonda "Doğru bildin mi? Yorumlara yaz."
+  - Yer/tarih: olayın yerini gösteren 2 sn'lik animasyonlu harita işareti + yıl (kodla çiz, harita kamu malı/kendi çizimin olsun).
+  - Her Short sonda izleyiciye kısa soru sorsun (yorum için).
+  - Pazar uzun video: haftanın Short'larını + yeni sahneleri birleştir, landscape.py ile 16:9, bölüm başlıkları + açıklamada zaman damgaları, kapak 1280x720.
 - Pop Physics (11 Aralık verisi: her video ~1.000–1.500 izlenme, yorum 0): soruyu videonun İÇİNE koy. İlk 2 sn ekranda kısa yazı: "Pick a color 👇 comment it!" (yarışlı formatlarda) ya da "Guess before it ends 👇"; son 2 sn: "Did your color win? 👇" / "Did you guess right? 👇". Açıklamadaki soru yetmiyor. Büyüme+melodi (Bigger Ball) ve gerilimli "dayanabilecek mi" (Crusher) formatları en iyi gidenler; bunların yeni varyasyonlarını öne al.
 - Kapanmayan Dosyalar / Old Case Files (11 Aralık verisinden, kullanıcı onayladı): ünlü + ÇÖZÜLMEMİŞ + tek garip ayrıntılı olaylar en iyi gidiyor (Dyatlov 739 izlenme; çözülmüş davalar daha düşük). Konu seçerken bunları öne al (ör. Elisa Lam, Mary Celeste, Zodiac şifreleri). Kırmızı + soru işaretli kapak tarzı korunacak.
 - Her suç Short'unun SON cümlesi izleyiciye kısa bir soru olsun ("Sence ... ? Yorumlara yaz.") — 11 Aralık'a kadar hiçbir videoda yorum yoktu. Açıklamanın ilk satırına da aynı soruyu yaz. İngilizce kanalda: "What do you think happened? Comment below."
