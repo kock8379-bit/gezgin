@@ -1,0 +1,10 @@
+# reklam-ea-1
+İstanbul'un eski adını biliyor musun?
+# reklam-ea-2
+Gezgin'de haritayı aç, eski adlar düğmesine dokun.
+# reklam-ea-3
+Şehirler, tarihteki adlarıyla karşına çıkar. Konstantinopolis. Ankyra. Smyrna.
+# reklam-ea-3b
+Şehirler bir anda eski adlarıyla görünür: Konstantinopolis, Ankyra, Smyrna.
+# reklam-ea-4
+Bir ada dokun, hangi dönemde kullanıldığını öğren.
