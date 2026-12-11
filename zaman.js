@@ -132,7 +132,8 @@ async function dataFor(i){
 
 /* İç mekân, detay ya da çizim-plan görseli bugünkü (dış) fotoğrafla karşılaştırılmaz */
 const IC=/interior|inside|int[ée]rieur|innen|inneres|interno|\biç\b|içi\b|içinden|içeri|nave|mihrab|minbar|altar|apse|mosaic|mozaik|fresco|fresk|ceiling|tavan|gallery|galeri|column|sütun|detail|detay|tomb|türbe içi|sarcophag|lahit|throne|taht/i;
-const disi=x=>x&&(x.esle||x.cam||(x.y>=1850&&!IC.test(`${x.f||''} ${x.cap||''}`)));  // 1850 öncesi gravürler çoğu zaman iç mekân ya da hayal ürünü
+const EX=/fa[çc]ade|exterior|ext[ée]rieur|au[sß]enansicht|perspective|panorama|general view|vue g[ée]n[ée]rale|görünüm|dıştan/i;
+const disi=x=>{if(!x)return false;if(x.esle||x.cam)return true;const t=`${x.f||''} ${x.cap||''}`;return !IC.test(t)&&(x.y>=1850||EX.test(t))};  // 1850 öncesi gravürler çoğu zaman iç mekân ya da hayal ürünü
 const cmpK=v=>{const k=v.imgs.findIndex(disi);return k};
 function html(v,todaySrc){
   const ck=cmpK(v),sk=ck>=0?ck:0;
