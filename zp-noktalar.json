@@ -1,0 +1,22 @@
+{
+ "_not": "Zaman Penceresi çekim noktaları. Anahtar: Vikiveri QID. f: Commons dosya adı; lat/lon: fotoğrafçının durduğu yer; bl: bakılacak yapı. Nokta, aynı açıdan çekilmiş konum etiketli güncel bir fotoğrafla karşılaştırılarak işaretlenir.",
+ "Q12506": [
+  {
+   "f": "Hagia Sophia, Constantinople, Turkey, ca. 1897.jpg",
+   "yil": "~1897",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Hagia_Sophia%2C_Constantinople%2C_Turkey%2C_ca._1897.jpg/1280px-Hagia_Sophia%2C_Constantinople%2C_Turkey%2C_ca._1897.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Hagia_Sophia%2C_Constantinople%2C_Turkey%2C_ca._1897.jpg/960px-Hagia_Sophia%2C_Constantinople%2C_Turkey%2C_ca._1897.jpg",
+   "lat": 41.007586,
+   "lon": 28.9787,
+   "bl": [
+    41.0086,
+    28.9802
+   ],
+   "not": [
+    "Sultanahmet Meydanı'nda, parkın Ayasofya tarafındaki ucuna git; binaya kuzeydoğuya doğru bak.",
+    "In Sultanahmet Square, go to the end of the park facing Hagia Sophia and look northeast at the building."
+   ],
+   "kay": "Eski: fotokrom, ~1897, kamu malı · Nokta: Zehra Kekeç'in konum etiketli fotoğrafıyla eşleştirildi (Commons)"
+  }
+ ]
+}

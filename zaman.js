@@ -92,7 +92,7 @@ async function oldImages(cat){
     const part=cats.slice(i,i+10);
     try{const d=await getJSON(CAPI+new URLSearchParams({action:'query',generator:'search',gsrnamespace:'6',gsrlimit:'50',gsrsearch:`filetype:bitmap incategory:"${part.map(x=>x.c.replace(/"/g,'')).join('|')}"`,
       prop:'imageinfo|categories',clcategories:part.map(x=>'Category:'+x.c).join('|'),cllimit:'max',iiprop:'url|extmetadata',iiurlwidth:'640',
-      iiextmetadatafilter:'DateTimeOriginal|ObjectName|ImageDescription|Artist|LicenseShortName',iiextmetadatalanguage:lg(),format:'json',origin:'*'}));
+      iiextmetadatafilter:'DateTimeOriginal|ObjectName|ImageDescription|Artist|LicenseShortName|GPSLatitude|GPSLongitude',iiextmetadatalanguage:lg(),format:'json',origin:'*'}));
       for(const p of Object.values(d.query?.pages||{}))if(!files.has(p.title))files.set(p.title,p)}catch{}
   }
   const out=[];
@@ -105,7 +105,8 @@ async function oldImages(cat){
     if(ym){y=+ym[1];lab=/ca\.|circa|c\.|~|yaklaşık/i.test(dt)?`~${y}`:String(y)}else if(cc){y=cc.y;lab=cc.lab}else continue;
     if(y>1959)continue;
     const cap=plain(m.ObjectName?.value)||plain(m.ImageDescription?.value)||p.title.replace(/^File:|\.[a-z]+$/gi,'');
-    out.push({y,dt:lab,src:ii.thumburl,page:ii.descriptionurl,cap:cap.slice(0,140),by:plain(m.Artist?.value).slice(0,60),lic:plain(m.LicenseShortName?.value)});
+    const la=parseFloat(plain(m.GPSLatitude?.value)),lo=parseFloat(plain(m.GPSLongitude?.value));
+    out.push({y,dt:lab,src:ii.thumburl,cam:isFinite(la)&&isFinite(lo)?[la,lo]:null,f:p.title.replace(/^File:/,''),page:ii.descriptionurl,cap:cap.slice(0,140),by:plain(m.Artist?.value).slice(0,60),lic:plain(m.LicenseShortName?.value)});
   }
   out.sort((a,b)=>a.y-b.y);
   // dönemlere yay: her on yıldan en fazla 1, toplam 10
@@ -115,7 +116,7 @@ async function oldImages(cat){
   return sel;
 }
 async function dataFor(i){
-  const key='gz-zaman7-'+i.id+'-'+lg();
+  const key='gz-zaman8-'+i.id+'-'+lg();
   try{const c=JSON.parse(store.get(key,'null'));if(c&&Date.now()-c.ts<7*864e5)return c.v}catch{}
   let q=i.wd||i.qid||'';
   if(!q){try{const s=await G.summaryFor(i);q=s?.w?.wikibase_item||''}catch{}}
@@ -180,7 +181,7 @@ async function inject(){
     if(!box.isConnected)return;
     alts.push(v.now,v.now.replace('width=960','width=640'),v.now.replace(/\?width=\d+$/,''))}
   const list=[...new Set(alts)];
-  box.innerHTML=html(v,list[0]||'');box._v=v;
+  box.innerHTML=html(v,list[0]||'');box._v=v;box._i=i;box.dispatchEvent(new Event('gzt-hazir',{bubbles:true}));
   todayFix(box,list);oldFix(box);
 }
 new MutationObserver(()=>{clearTimeout(inject.t);inject.t=setTimeout(inject,60)}).observe($('#sheetBody'),{childList:true});
