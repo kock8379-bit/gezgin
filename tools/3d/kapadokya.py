@@ -22,7 +22,8 @@ sc.render.fps = FPS
 sc.render.film_transparent = False
 sc.render.use_persistent_data = True
 sc.view_settings.view_transform = 'AgX'
-sc.view_settings.look = 'AgX - Medium High Contrast'
+sc.view_settings.look = 'AgX - Punchy'
+sc.view_settings.exposure = float(__import__('os').environ.get('EXP', '0.7'))
 sc.render.image_settings.file_format = 'JPEG'
 sc.render.image_settings.quality = 92
 
@@ -34,16 +35,16 @@ try:
     sky.sky_type = 'NISHITA'
 except Exception:
     pass
-SUN_EL, SUN_AZ = math.radians(4.0), math.radians(float(__import__('os').environ.get('AZ','200')))
-for a, v in (('sun_elevation', SUN_EL), ('sun_rotation', SUN_AZ), ('altitude', 400), ('air_density', 1.6), ('dust_density', 3.0)):
+SUN_EL, SUN_AZ = math.radians(3.4), math.radians(float(__import__('os').environ.get('AZ','200')))
+for a, v in (('sun_elevation', SUN_EL), ('sun_rotation', SUN_AZ), ('altitude', 400), ('air_density', 2.4), ('dust_density', 4.5), ('ozone_density', 2.5)):
     if hasattr(sky, a):
         setattr(sky, a, v)
 bg = nt.nodes.new('ShaderNodeBackground'); bg.inputs[1].default_value = 0.32
 o = nt.nodes.new('ShaderNodeOutputWorld')
 nt.links.new(sky.outputs[0], bg.inputs[0]); nt.links.new(bg.outputs[0], o.inputs[0])
 
-sun = bpy.data.lights.new('sun', 'SUN'); sun.energy = 7.5; sun.angle = math.radians(1.5)
-sun.color = (1.0, 0.62, 0.36)
+sun = bpy.data.lights.new('sun', 'SUN'); sun.energy = 8.5; sun.angle = math.radians(1.5)
+sun.color = (1.0, 0.52, 0.26)
 so = bpy.data.objects.new('sun', sun); sc.collection.objects.link(so)
 so.rotation_euler = (math.pi / 2 - SUN_EL, 0, SUN_AZ)
 
@@ -72,10 +73,10 @@ def tuff(name, base, dark, scale=6.0):
     return m
 
 
-M_TUFF = tuff('tuff', (0.78, 0.58, 0.40), (0.60, 0.42, 0.28))
-M_PINK = tuff('pink', (0.82, 0.55, 0.44), (0.64, 0.40, 0.33))
+M_TUFF = tuff('tuff', (0.86, 0.55, 0.34), (0.66, 0.38, 0.24))
+M_PINK = tuff('pink', (0.90, 0.50, 0.42), (0.70, 0.34, 0.30))
 M_CAP = tuff('cap', (0.30, 0.25, 0.22), (0.14, 0.11, 0.10), 14)
-M_GROUND = tuff('ground', (0.66, 0.50, 0.33), (0.48, 0.36, 0.22), 2)
+M_GROUND = tuff('ground', (0.80, 0.56, 0.36), (0.62, 0.42, 0.27), 2)
 
 
 def solid(name, col, rough=0.6, emit=0.0):
@@ -185,7 +186,7 @@ def balloon(x, y, z, s, cols):
             v.co.x *= k; v.co.y *= k; v.co.z *= 1.25
     bpy.ops.object.shade_smooth()
     m = bpy.data.materials.new('bal'); m.use_nodes = True; nn = m.node_tree.nodes; ll = m.node_tree.links
-    p = nn['Principled BSDF']; p.inputs['Roughness'].default_value = 0.55
+    p = nn['Principled BSDF']; p.inputs['Roughness'].default_value = 0.4
     p.inputs['Subsurface Weight'].default_value = 0.0
     tc = nn.new('ShaderNodeTexCoord'); g = nn.new('ShaderNodeTexGradient'); g.gradient_type = 'RADIAL'
     ll.new(tc.outputs['Object'], g.inputs[0])
@@ -205,9 +206,9 @@ def balloon(x, y, z, s, cols):
     return b
 
 
-BCOLS = [((0.85, 0.12, 0.10), (0.95, 0.75, 0.15)), ((0.10, 0.35, 0.75), (0.95, 0.95, 0.9)),
-         ((0.95, 0.45, 0.10), (0.75, 0.10, 0.35)), ((0.15, 0.55, 0.35), (0.95, 0.85, 0.2)),
-         ((0.55, 0.15, 0.6), (0.95, 0.6, 0.2))]
+BCOLS = [((0.80, 0.02, 0.02), (0.95, 0.70, 0.0)), ((0.0, 0.12, 0.65), (0.95, 0.85, 0.0)),
+         ((0.95, 0.25, 0.0), (0.55, 0.0, 0.30)), ((0.0, 0.45, 0.15), (0.95, 0.75, 0.0)),
+         ((0.35, 0.0, 0.55), (0.95, 0.40, 0.0))]
 balloons = []
 for k, (x, y, z, s) in enumerate([(-14, 60, 30, 2.6), (10, 85, 38, 3.0), (-28, 110, 46, 3.4), (24, 125, 34, 3.2),
                                    (-6, 140, 55, 3.6), (36, 98, 52, 2.8), (-40, 150, 40, 3.0), (3, 42, 22, 2.0)]):
