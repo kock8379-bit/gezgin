@@ -36,29 +36,27 @@ def bb(km):
     return f'{LAT - dl},{LON - dn},{LAT + dl},{LON + dn}'
 
 
-B8, B3 = bb(9), bb(4)
-q = f'''[out:json][timeout:120];
-(
- way["landuse"]({B8}); relation["landuse"]({B8});
- way["natural"~"^(wood|water|wetland|scrub|grassland|heath|bare_rock|beach|sand)$"]({B8});
- relation["natural"~"^(wood|water|wetland)$"]({B8});
- way["leisure"~"^(park|garden|golf_course)$"]({B8});
- way["historic"]({B3}); way["tourism"="attraction"]({B3});
- way["highway"~"^(motorway|trunk|primary|secondary|tertiary|residential|unclassified|pedestrian|service|track)$"]({B8});
- way["waterway"~"^(river|canal|stream)$"]({B8});
- way["building"]({B3});
-);
-out geom;'''
-data = None
-for ep in ('https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter'):
-    for k in range(2):
+B8, B3 = bb(8), bb(3)
+PARCA = [
+ f'way["landuse"]({B8}); relation["landuse"]({B8}); way["natural"~"^(wood|water|wetland|scrub|grassland|heath|bare_rock|beach|sand)$"]({B8}); relation["natural"~"^(wood|water|wetland)$"]({B8}); way["leisure"~"^(park|garden|golf_course)$"]({B8});',
+ f'way["highway"~"^(motorway|trunk|primary|secondary|tertiary|residential|unclassified|pedestrian|service|track)$"]({B8}); way["waterway"~"^(river|canal|stream)$"]({B8});',
+ f'way["building"]({B3}); way["historic"]({B3}); way["tourism"="attraction"]({B3});',
+]
+EPS = ('https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter')
+els = []
+for parca in PARCA:
+    q = f'[out:json][timeout:90];({parca});out geom;'
+    got = None
+    for deneme in range(6):
+        ep = EPS[deneme % len(EPS)]
         try:
             req = urllib.request.Request(ep, data=urllib.parse.urlencode({'data': q}).encode(), headers={'User-Agent': 'gezginharita.com 3D harita'})
-            data = json.load(urllib.request.urlopen(req, timeout=180)); break
+            got = json.load(urllib.request.urlopen(req, timeout=120)); break
         except Exception as e:
-            print('overpass', ep, e); time.sleep(5)
-    if data: break
-els = (data or {}).get('elements', [])
+            print('overpass', ep, e); time.sleep(10 + 10 * deneme)
+    if got is None:
+        sys.exit('OSM verisi alınamadı')
+    els += got.get('elements', [])
 # sadece gerekli alanları sakla
 keep = []
 for e in els:
@@ -71,3 +69,4 @@ for e in els:
                 keep.append({'t': tg, 'g': [[p['lat'], p['lon']] for p in m['geometry']]})
 json.dump(keep, open(f'{out}/osm.json', 'w'))
 print('osm öğe:', len(keep), 'bina:', sum(1 for k in keep if 'building' in k['t']))
+if not keep: sys.exit('OSM boş')
