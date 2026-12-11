@@ -7,8 +7,18 @@ const API='https://gezgin-api.gezginharita.workers.dev';
 (()=>{try{const ad=a=>navigator.sendBeacon(API+'/tikla',new Blob([JSON.stringify({ad:a})],{type:'text/plain'}));
   const gun=new Date().toISOString().slice(0,10);ad('acilis');
   if(localStorage.getItem('gz-sayac')!==gun){localStorage.setItem('gz-sayac',gun);ad('tekil');
+    /* Geliş yeri: önce paylaştığımız bağlantıdaki ?k= etiketi, sonra uygulama içi tarayıcı (yalnızca cihazda bakılır, gönderilmez), sonra yönlendiren site.
+       Sunucuya yalnızca "kaynak-instagram" gibi tek bir sayaç adı gider. */
+    const K={ig:'instagram',instagram:'instagram',tt:'tiktok',tiktok:'tiktok',yt:'youtube',youtube:'youtube',fb:'facebook',facebook:'facebook',wa:'whatsapp',x:'x'};
+    const u=new URL(location.href),q=(u.searchParams.get('k')||'').toLowerCase(),ua=navigator.userAgent;
     const r=(()=>{try{return new URL(document.referrer).hostname}catch{return ''}})();
-    ad('kaynak-'+(!r||r===location.hostname?'direkt':/instagram/.test(r)?'instagram':/tiktok/.test(r)?'tiktok':/google\./.test(r)?'google':/youtube/.test(r)?'youtube':/facebook|fb\./.test(r)?'facebook':'diger'))}}catch{}})();
+    const kay=K[q]||(/Instagram/.test(ua)?'instagram':/musical_ly|Bytedance|TikTok/i.test(ua)?'tiktok':/FBAN|FBAV|FB_IAB/.test(ua)?'facebook':
+      !r||r===location.hostname?'direkt':/instagram/.test(r)?'instagram':/tiktok/.test(r)?'tiktok':/google\./.test(r)?'google':/youtube|youtu\.be/.test(r)?'youtube':
+      /facebook|fb\./.test(r)?'facebook':/whatsapp/.test(r)?'whatsapp':/^t\.co$|twitter|x\.com/.test(r)?'x':/bing\.|yandex|duckduckgo|yahoo\./.test(r)?'arama':'diger');
+    ad('kaynak-'+kay)}
+  /* ?k= etiketini adres çubuğundan temizle (paylaşılan linkler sade kalsın) */
+  {const u=new URL(location.href);if(u.searchParams.has('k')){u.searchParams.delete('k');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}
+  }catch{}})();
 /* Konaklama ortaklığı (Travelpayouts).
    ORTAKLIK.sablon boşken düğme Google Haritalar'da yakındaki otelleri açar ve destek notu görünmez.
    Etkinleştirmek için: Travelpayouts'un bağlantı oluşturucusundan alınan örnek bağlantıda hedef adresin yerine {URL} yaz,
@@ -33,11 +43,14 @@ const klookURL=q=>KLOOK_SABLON.replace('{URL}',encodeURIComponent(`https://www.k
 const TP=(c,p,u)=>`https://tp.media/r?campaign_id=${c}&marker=819740&p=${p}&trs=614594&u=${encodeURIComponent(u)}`;
 const tiqetsURL=q=>TP(89,2074,`https://www.tiqets.com/en/search?q=${encodeURIComponent(q)}`);
 const ARAC_URL=TP(222,5996,'https://getrentacar.com/'),TRANSFER_URL=TP(147,4439,'https://gettransfer.com/'),ESIM_URL=TP(224,5998,'https://yesim.tech/');
+/* Yesim'in ülke sayfaları (yesim.tech site haritasından, 2026-12-11). Listede olmayan ülkede genel sayfa açılır. */
+const ESIM_UL={"FR":"france","IT":"italy","ES":"spain","US":"united-states","GB":"united-kingdom","GR":"greece","JP":"japan","EG":"egypt","DE":"germany","MX":"mexico","PT":"portugal","TH":"thailand","AT":"austria","CZ":"czech-republic","HR":"croatia","IN":"india","PE":"peru","MA":"morocco","BR":"brazil","AE":"united-arab-emirates","JO":"jordan","VN":"vietnam","KH":"cambodia","ID":"indonesia","AR":"argentina","RU":"russia","HU":"hungary","PL":"poland","IL":"israel","BE":"belgium","IE":"ireland","CH":"switzerland","LK":"sri-lanka","NP":"nepal","KR":"south-korea","MY":"malaysia","SG":"singapore","ZA":"south-africa","TN":"tunisia","UZ":"uzbekistan","AZ":"azerbaijan","GE":"georgia","AM":"armenia","IQ":"iraq","PK":"pakistan","VA":"italy","PS":"palestine","UA":"ukraine","SE":"sweden","FI":"finland","BG":"bulgaria","SA":"saudi-arabia","AF":"afghanistan","AU":"australia","NO":"norway","RS":"serbia","RO":"romania","DZ":"algeria","SK":"slovakia","CY":"cyprus","EE":"estonia","CL":"chile","LT":"lithuania","GT":"guatemala","MT":"malta","AL":"albania","LV":"latvia","CA":"canada","BY":"belarus","CO":"colombia","OM":"oman","KZ":"kazakhstan","BD":"bangladesh","LA":"laos","TZ":"tanzania","MK":"macedonia","BO":"bolivia","ET":"ethiopia","SD":"sudan","GH":"ghana","BH":"bahrain","CU":"cuba","SI":"slovenia","MN":"mongolia","PH":"philippines","LU":"luxembourg","NG":"nigeria","TW":"taiwan","KE":"kenya","KG":"kyrgyzstan","IS":"iceland","NZ":"new-zealand","QA":"qatar","ME":"montenegro","TJ":"tajikistan","VE":"venezuela","BN":"brunei","MG":"madagascar","MD":"moldova","PY":"paraguay","UY":"uruguay","SV":"el-salvador","BJ":"benin","BT":"bhutan","LI":"liechtenstein","PA":"panama","DO":"dominican-republic","NI":"nicaragua","CR":"costa-rica","SN":"senegal","EC":"ecuador","NE":"niger","SR":"suriname","MC":"monaco","CM":"cameroon","UG":"uganda","BZ":"belize","HN":"honduras","CV":"cape-verde","ZW":"zimbabwe","RW":"rwanda","BW":"botswana","AO":"angola","JM":"jamaica","TD":"chad","MZ":"mozambique","PG":"papua-new-guinea","KW":"kuwait","MV":"maldives","ZM":"zambia","AG":"antigua-and-barbuda","FJ":"fiji","CI":"ivory-coast","MU":"mauritius","CD":"democratic-republic-of-the-congo","AD":"andorra","BB":"barbados","CN":"china"};
+const esimURL=g=>{const s=ESIM_UL[g?.iso];return s?TP(224,5998,`https://yesim.tech/country/${s}/`):ESIM_URL};
 const TRANSFER_TR=new Set(['istanbul','antalya','bodrum']);
 const ekOrtak=i=>{const Z=window.GZ,g=i?.guide&&Z?.findG?.(i.guide),out=[];if(!g||i.cat==='event')return out;
   const w=Z.isW?.(g),tarihi=i.cat==='hist'||i.cat==='museum',en=Array.isArray(i.name)?(i.name[1]||i.name[0]):'';
   if(tarihi&&en&&(w||KLOOK_TR[g.id]))out.push(['tiqets',tiqetsURL(en)]);
-  if(w)out.push(['esim',ESIM_URL]);else if(TRANSFER_TR.has(g.id))out.push(['transfer',TRANSFER_URL]);else out.push(['arac',ARAC_URL]);
+  if(w)out.push(['esim',esimURL(g)]);else if(TRANSFER_TR.has(g.id))out.push(['transfer',TRANSFER_URL]);else out.push(['arac',ARAC_URL]);
   return out};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 
