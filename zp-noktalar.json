@@ -16,7 +16,128 @@
     "Sultanahmet Meydanı'nda, parkın Ayasofya tarafındaki ucuna git; binaya kuzeydoğuya doğru bak.",
     "In Sultanahmet Square, go to the end of the park facing Hagia Sophia and look northeast at the building."
    ],
-   "kay": "Eski: fotokrom, ~1897, kamu malı · Nokta: Zehra Kekeç'in konum etiketli fotoğrafıyla eşleştirildi (Commons)"
+   "kay": "Eski: fotokrom, ~1897, kamu malı · Nokta: Zehra Kekeç'in konum etiketli fotoğrafıyla eşleştirildi (Commons)",
+   "dogruluk": "eşleşme: Commons'ta aynı açıdan, konum etiketli güncel fotoğraf"
+  }
+ ],
+ "Q91274": [
+  {
+   "f": "Galata Tower.jpg",
+   "yil": "~1880",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Galata_Tower.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Galata_Tower.jpg/500px-Galata_Tower.jpg",
+   "lat": 41.026356,
+   "lon": 28.973619,
+   "bl": [
+    41.025632,
+    28.974153
+   ],
+   "not": [
+    "Büyük Hendek Caddesi'nde, kuleye yaklaşık 90 m kala yolun ortasında dur; kule tam karşında olsun.",
+    "On Büyük Hendek Street, stand in the middle of the road about 90 m before the tower, with the tower straight ahead."
+   ],
+   "kay": "Pascal Sébah, ~1880 · Cornell University Library · CC BY 2.0",
+   "dogruluk": "eşleşme: Commons'ta aynı açıdan, konum etiketli 2022 fotoğrafı"
+  }
+ ],
+ "Q170495": [
+  {
+   "f": "Imperial gate, Topkapi Palace, Constantinople, Turkey LOC 4211234276.jpg",
+   "yil": "1890’lar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Imperial_gate%2C_Topkapi_Palace%2C_Constantinople%2C_Turkey_LOC_4211234276.jpg/1280px-Imperial_gate%2C_Topkapi_Palace%2C_Constantinople%2C_Turkey_LOC_4211234276.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Imperial_gate%2C_Topkapi_Palace%2C_Constantinople%2C_Turkey_LOC_4211234276.jpg/960px-Imperial_gate%2C_Topkapi_Palace%2C_Constantinople%2C_Turkey_LOC_4211234276.jpg",
+   "lat": 41.008463,
+   "lon": 28.98107,
+   "bl": [
+    41.008606,
+    28.98147
+   ],
+   "not": [
+    "Bâb-ı Hümâyun'un (saraya giriş kapısı) tam karşısına, kapıdan yaklaşık 35 m geriye geç.",
+    "Stand straight in front of the Imperial Gate (Bâb-ı Hümâyun), about 35 m back from it."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı",
+   "dogruluk": "eşleşme: Commons'ta aynı açıdan, konum etiketli 2025 fotoğrafı"
+  }
+ ],
+ "Q80541": [
+  {
+   "f": "Mosque of Sultan Ahmet I, Istanbul, Turkey LOC 4210471537.jpg",
+   "yil": "1890’lar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Mosque_of_Sultan_Ahmet_I%2C_Istanbul%2C_Turkey_LOC_4210471537.jpg/1280px-Mosque_of_Sultan_Ahmet_I%2C_Istanbul%2C_Turkey_LOC_4210471537.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Mosque_of_Sultan_Ahmet_I%2C_Istanbul%2C_Turkey_LOC_4210471537.jpg/960px-Mosque_of_Sultan_Ahmet_I%2C_Istanbul%2C_Turkey_LOC_4210471537.jpg",
+   "lat": 41.00572,
+   "lon": 28.97465,
+   "bl": [
+    41.005385,
+    28.976825
+   ],
+   "not": [
+    "Sultanahmet Meydanı'nda (Hipodrom) Dikilitaş'ın batı tarafına geç; Dikilitaş solunda, cami karşında kalsın.",
+    "In Sultanahmet Square (the Hippodrome), go to the west side of the Obelisk; keep the obelisk on your left and the mosque ahead."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı",
+   "dogruluk": "yaklaşık: Dikilitaş ile caminin fotoğraftaki konumundan"
+  }
+ ],
+ "Q1247287": [
+  {
+   "f": "The burnt column, Constantinople, Turkey LOC 4211214788.jpg",
+   "yil": "1890’lar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/The_burnt_column%2C_Constantinople%2C_Turkey_LOC_4211214788.jpg/1280px-The_burnt_column%2C_Constantinople%2C_Turkey_LOC_4211214788.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/The_burnt_column%2C_Constantinople%2C_Turkey_LOC_4211214788.jpg/960px-The_burnt_column%2C_Constantinople%2C_Turkey_LOC_4211214788.jpg",
+   "lat": 41.00853,
+   "lon": 28.97168,
+   "bl": [
+    41.008611,
+    28.971111
+   ],
+   "not": [
+    "Yeniçeriler Caddesi'nde, sütunun Sultanahmet tarafında yaklaşık 45 m doğusunda dur; sütun sağında, cadde solunda uzasın.",
+    "On Yeniçeriler Street, stand about 45 m east of the column (Sultanahmet side); keep the column on your right and the street running off to the left."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı",
+   "dogruluk": "yaklaşık: sütun, cami ve caddenin fotoğraftaki konumundan"
+  }
+ ],
+ "Q322920": [
+  {
+   "f": "(Alman (German) Fountain,Constantinople, Turkey) LOC 4210465575.jpg",
+   "yil": "~1900",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/%28Alman_%28German%29_Fountain%2CConstantinople%2C_Turkey%29_LOC_4210465575.jpg/1280px-%28Alman_%28German%29_Fountain%2CConstantinople%2C_Turkey%29_LOC_4210465575.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/%28Alman_%28German%29_Fountain%2CConstantinople%2C_Turkey%29_LOC_4210465575.jpg/960px-%28Alman_%28German%29_Fountain%2CConstantinople%2C_Turkey%29_LOC_4210465575.jpg",
+   "lat": 41.00728,
+   "lon": 28.9768,
+   "bl": [
+    41.007111,
+    28.976694
+   ],
+   "not": [
+    "Alman Çeşmesi'nin Ayasofya tarafında, birkaç adım kuzeyinde dur; çeşme sağında, meydan solunda uzasın.",
+    "Stand a few steps north of the German Fountain (Hagia Sophia side); keep the fountain on your right and the square stretching off to the left."
+   ],
+   "kay": "Fotokrom, ~1900 · Library of Congress · kamu malı",
+   "dogruluk": "yaklaşık: çeşme ve meydanın fotoğraftaki konumundan"
+  }
+ ],
+ "Q3076126": [
+  {
+   "f": "The fountain of Sultan Ahmed, Constantinople, Turkey LOC 4211230490.jpg",
+   "yil": "1890’lar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/The_fountain_of_Sultan_Ahmed%2C_Constantinople%2C_Turkey_LOC_4211230490.jpg/1280px-The_fountain_of_Sultan_Ahmed%2C_Constantinople%2C_Turkey_LOC_4211230490.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/The_fountain_of_Sultan_Ahmed%2C_Constantinople%2C_Turkey_LOC_4211230490.jpg/960px-The_fountain_of_Sultan_Ahmed%2C_Constantinople%2C_Turkey_LOC_4211230490.jpg",
+   "lat": 41.00842,
+   "lon": 28.981,
+   "bl": [
+    41.008253,
+    28.981211
+   ],
+   "not": [
+    "Soğukçeşme Sokağı girişinin önünde, çeşmenin kuzeybatısında dur; saray duvarı solunda kalsın.",
+    "Stand at the entrance of Soğukçeşme Street, northwest of the fountain; keep the palace wall on your left."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı",
+   "dogruluk": "yaklaşık: saray duvarının fotoğraftaki konumundan"
   }
  ]
 }
