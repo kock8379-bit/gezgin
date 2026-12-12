@@ -1,0 +1,24 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b.png"
+ ],
+ "items": [
+  {
+   "name": "maskot_tarih_a",
+   "prompt": "Stylized 3D animated character design in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail). Use the reference ONLY for rendering style; do NOT include the girl. Vertical 9:16 frame, character centered, full body, plain softly lit background. No text, no letters, no logo, no watermark. Mascot for a history channel: a small friendly old owl with round brass spectacles, a tiny scholar's cap and a feather quill, holding an old rolled scroll, warm golden-sepia background with faint old map lines; curious, wise and a little funny."
+  },
+  {
+   "name": "maskot_tarih_b",
+   "prompt": "Stylized 3D animated character design in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail). Use the reference ONLY for rendering style; do NOT include the girl. Vertical 9:16 frame, character centered, full body, plain softly lit background. No text, no letters, no logo, no watermark. Mascot for a history channel: a small friendly old owl with round spectacles wearing a little brown explorer coat, standing on a stack of old leather books, holding a magnifying glass, warm golden light; curious and charming."
+  },
+  {
+   "name": "maskot_suc_a",
+   "prompt": "Stylized 3D animated character design in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail). Use the reference ONLY for rendering style; do NOT include the girl. Vertical 9:16 frame, character centered, full body, plain softly lit background. No text, no letters, no logo, no watermark. Mascot for a mysterious unsolved-cases channel: a detective character seen as a dark silhouette in a long trench coat and fedora hat, only two softly glowing eyes and the hat brim lit by a single warm desk lamp, fog, cold blue-teal palette; mysterious but not scary."
+  },
+  {
+   "name": "maskot_suc_b",
+   "prompt": "Stylized 3D animated character design in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail). Use the reference ONLY for rendering style; do NOT include the girl. Vertical 9:16 frame, character centered, full body, plain softly lit background. No text, no letters, no logo, no watermark. Mascot for a mysterious unsolved-cases channel: a small serious black cat detective in a tiny trench coat and fedora, holding a magnifying glass over an old case file folder, cold blue-teal noir lighting with one warm lamp; mysterious and cute."
+  }
+ ]
+}
