@@ -71,7 +71,7 @@ $('y').innerHTML=Array.from({length:BUY-1950+1},(_,i)=>BUY-i).map(y=>`<option>${
 $('y').value='1995';
 try{const k=JSON.parse(sessionStorage.getItem('gz-dg')||'null');if(k){$('g').value=k[0];$('a').value=k[1];$('y').value=k[2]}}catch(e){}
 // Üzücü, siyasi ve tartışmalı haberleri ayıkla
-const KOTU=/ölü|öldü|ölüm|öldürül|hayatını kaybet|yaşamını (yitir|kaybet)|can verdi|saldır|bomba|terör|darbe|muhtıra|katliam|suikast|savaş|işgal|idam|infaz|çatışma|deprem|kaza|düştü|çarptı|batt|yaralan|rehine|isyan|ayaklanma|intihar|soykırım|kırım|kıyım|pkk|seçim|parti|başbakan|cumhurbaşkan|hükû?met|hükümet|devlet başkan|anayasa|mahkeme|tutukla|gözaltı|kaçırıl|sel |selde|felaket|yangın|ambargo|ordu|asker|general|diktatör|hitler|nazi|ilhak|bağımsızlı|kürt|ermeni|kıbrıs|filistin|israil|irak|suriye|afganistan|skandal|tecavüz|taciz|istismar|uyuşturucu|lewinsky|nükleer|füze|silah|mülteci|grev|protesto|gösteri|sıkıyönetim|sürgün|cezaevi|hapis|mahkûm|istifa|görevden|başkanı oldu|başkanlığına|seçildi|yemin|kral|kraliçe|tahta|hanedan|papa |cami|kilise|mezhep|din|devrim|ihtilal|tahtt|kenan evren|darbeci/i;
+const KOTU=/ölü|öldü|ölüm|öldürül|hayatını kaybet|yaşamını (yitir|kaybet)|can verdi|saldır|bomba|terör|darbe|muhtıra|katliam|suikast|savaş|işgal|idam|infaz|çatışma|deprem|kaza|düştü|çarptı|batt|yaralan|rehine|isyan|ayaklanma|intihar|soykırım|kırım|kıyım|pkk|seçim|parti|başbakan|cumhurbaşkan|hükû?met|hükümet|devlet başkan|anayasa|mahkeme|tutukla|gözaltı|kaçırıl|sel |selde|felaket|yangın|ambargo|ordu|asker|general|diktatör|hitler|nazi|ilhak|bağımsızlı|kürt|ermeni|kıbrıs|filistin|israil|irak|suriye|afganistan|skandal|tecavüz|taciz|istismar|uyuşturucu|lewinsky|nükleer|füze|silah|mülteci|grev|protesto|gösteri|sıkıyönetim|sürgün|cezaevi|hapis|mahkûm|istifa|görevden|başkanı oldu|başkanlığına|seçildi|yemin|kral|kraliçe|tahta|hanedan|papa |cami|kilise|mezhep|din|devrim|ihtilal|tahtt|kenan evren|darbeci|birlikleri|göreve başla|başkanı|şeriat|rejim|devlet yönetim|kararları|kararlaştır|vali|meclis|yasa|kanun/i;
 const IYI=/uzay|nasa|fırlatıl|keşf|icat|ilk |ilk kez|açıldı|hizmete|kuruldu|yayınlandı|yayımlandı|şampiyon|kazandı|olimpiyat|rekor|albüm|film|oscar|nobel|internet|bilgisayar|telefon|köprü|uydu|ay'|müze|unesco|festival|kupa|konser|tanıtıldı|piyasaya|rover|mars|jüpiter|teleskop|aşı|tedavi|patent/i;
 const temiz=t=>t.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/g,'').replace(/\{\{[^{}]*\}\}/g,'').replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g,'$1').replace(/'''?/g,'').replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();
 const iyi=t=>!KOTU.test(t)&&t.length>15;
@@ -127,9 +127,10 @@ $('bak').onclick=async()=>{
   let gunHtml=tek.map(t=>`<li>${es(t)}</li>`).join('')+enTek.slice(0,4).map(t=>`<li>${es(t)} <small>· İngilizce Vikipedi</small></li>`).join('');
   let ustKart=[...tek,...enTek].slice(0,3);
   if(!gunHtml){
-    const yakin=[...yil.filter(e=>iyi(e.t)).map(e=>({d:trGun(e.g),t:e.t,en:0})),...yilE.filter(e=>iyiEn(e.t)).map(e=>({d:enGun(e.g),t:e.t,en:1}))]
-      .filter(e=>e.d&&e.d[0]>=0).map(e=>({...e,fark:Math.round((new Date(y,e.d[0],e.d[1])-d)/864e5)})).filter(e=>Math.abs(e.fark)<=21&&e.fark!==0)
-      .sort((p,q)=>Math.abs(p.fark)-Math.abs(q.fark)).slice(0,4);
+    const yk=(L,en)=>L.map(e=>({d:en?enGun(e.g):trGun(e.g),t:e.t,en})).filter(e=>e.d&&e.d[0]>=0).map(e=>({...e,fark:Math.round((new Date(y,e.d[0],e.d[1])-d)/864e5)}))
+      .filter(e=>Math.abs(e.fark)<=21&&e.fark!==0).sort((p,q)=>Math.abs(p.fark)-Math.abs(q.fark));
+    let yakin=yk(yil.filter(e=>iyi(e.t)),0).slice(0,4);
+    if(yakin.length<3){const gun=new Set(yakin.map(e=>e.fark));yakin=yakin.concat(yk(yilE.filter(e=>iyiEn(e.t)),1).filter(e=>!gun.has(e.fark)).slice(0,3-yakin.length)).sort((p,q)=>Math.abs(p.fark)-Math.abs(q.fark))}
     gunHtml=yakin.length?`<li class="bos">Tam o gün için kayıtlı bir olay bulamadık; doğumuna en yakın günlerde olanlar:</li>`+yakin.map(e=>`<li><b>${Math.abs(e.fark)} gün ${e.fark<0?'önce':'sonra'}</b>${es(e.t)}${e.en?' <small>· İngilizce Vikipedi</small>':''}</li>`).join('')
       :`<li class="bos">Vikipedi'de bu tarih için kayıtlı (ve gösterebileceğimiz) bir olay yok. Ama o yıl dünyada neler olduğuna bak 👇</li>`;
     ustKart=yakin.slice(0,3).map(e=>`${Math.abs(e.fark)} gün ${e.fark<0?'önce':'sonra'}: ${e.t}`);
