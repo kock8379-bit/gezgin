@@ -1,0 +1,30 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b.png",
+  "tools/resim/ref/oda_ep2_k01.png",
+  "tools/resim/ref/oda_k05.png"
+ ],
+ "items": [
+  {
+   "name": "b3_02",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. Elif from the FIRST reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail, navy-blue pajamas with tiny white dots. Extreme close-up of Elif's trembling finger about to touch the green answer button on her smartphone screen; the incoming call screen shows a round caller photo that is clearly Elif's own face. Dark blurred bedroom behind. No readable text."
+  },
+  {
+   "name": "b3_03",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. Elif from the FIRST reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail, navy-blue pajamas with tiny white dots. Same bedroom as the reference images: dusty blue walls, light-grey wooden plank floor, single bed with a light-wood slatted headboard against the LEFT wall, grey-blue duvet, white pillows, small wooden nightstand with a white ceramic lamp in the back-left corner next to the headboard. The white door on the right part of the back wall is CLOSED, its handle on its left edge (hinges on the right). Night, lamp off, cold moonlight from the window behind the camera, phone screen glow on her face. Elif sits on the front edge of the bed holding the phone to her ear with both hands, terrified, eyes wide, holding her breath."
+  },
+  {
+   "name": "b3_04",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. Elif from the FIRST reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail, navy-blue pajamas with tiny white dots. Night, lamp off, cold moonlight from the window behind the camera, phone screen glow on her face. Tight close-up of Elif's face and the phone pressed to her ear, eyes wide open with fear, a drop of sweat, listening in absolute silence; dark background."
+  },
+  {
+   "name": "b3_06",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. Elif from the FIRST reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail, navy-blue pajamas with tiny white dots. Same bedroom as the reference images: dusty blue walls, light-grey wooden plank floor, single bed with a light-wood slatted headboard against the LEFT wall, grey-blue duvet, white pillows, small wooden nightstand with a white ceramic lamp in the back-left corner next to the headboard. The white door on the right part of the back wall is CLOSED, its handle on its left edge (hinges on the right). Night, lamp off, cold moonlight from the window behind the camera, phone screen glow on her face. Elif is frozen on the bed with the phone still at her ear, slowly turning only her eyes toward the closed white door; a thin line of warm light shines from the gap under the door. Terrifying stillness."
+  },
+  {
+   "name": "b3_07",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. Very low close-up at floor level of the gap under a closed white bedroom door at night: warm light from the hallway shines through the gap, and in that light the shadows of two bare feet stand still right behind the door. Wooden plank floor. No person visible, only the shadows. No text."
+  }
+ ]
+}
