@@ -131,9 +131,13 @@ def secilecekler():
         if o['tr'] in yapilmis_ad or o['en'] in yapilmis_ad or atla.get(o.get('qid') or o['tr'], 0) >= 2: return False
         return all(dist(o['lat'], o['lon'], a, b) > 200 for a, b in noktalar)
     ozel = [s.strip() for s in os.environ.get('GECE_YERLER', '').split('|') if s.strip()]
-    tr, dn = [o for o in turkiye_yerleri() if uygun(o)], [o for o in dunya_yerleri() if uygun(o)]
+    yeni = [s.strip() for s in os.environ.get('GECE_YENIDEN', '').split('|') if s.strip()]
+    tum = turkiye_yerleri() + dunya_yerleri()
+    tr, dn = [o for o in tum if o['kaynak'] == 'tr' and uygun(o)], [o for o in tum if o['kaynak'] != 'tr' and uygun(o)]
     hepsi = tr + dn
-    sec = [o for n in ozel for o in hepsi[:] if o['tr'] == n or o['en'] == n][:SAYI]
+    # yeniden: daha önce yapılmış bir yerin videosunu yeni biçimle baştan üret (aynı dosya adının üzerine yazar)
+    sec = [dict(o, yeniden=True) for n in yeni for o in tum if o['tr'] == n or o['en'] == n][:1 * len(yeni)]
+    sec += [o for n in ozel for o in hepsi[:] if o['tr'] == n or o['en'] == n][:max(0, SAYI - len(sec))]
     # her gece: 3 Türkiye + 2 dünya (Türkiye listesi bitince hepsi dünyadan)
     while len(sec) < SAYI and (tr or dn):
         src = tr if (tr and (sum(1 for s in sec if s['kaynak'] == 'tr') < 3 or not dn)) else dn
@@ -203,7 +207,8 @@ Yer: {tr} / {en} ({yer}, {country}).
 KURALLAR:
 - YALNIZCA aşağıdaki Vikipedi metinlerinde açıkça geçen bilgileri kullan. Metinde olmayan hiçbir tarih, sayı, isim, efsane ya da iddia ekleme. Emin olmadığın şeyi yazma.
 - Tam 9 cümle yaz. Her cümle tek bir bilgi versin, en fazla 18 kelime olsun. Belgesel anlatıcısı gibi sıcak ve merak uyandırıcı; abartısız.
-- 1. cümle yerin nerede olduğunu söyleyip yerin adıyla bitsin (örnek biçim: "..., bir manastır var: Sümela."). Son (9.) cümle kısa ve akılda kalıcı bir kapanış olsun.
+- 1. cümle bir KANCA olsun: Vikipedi metnindeki en şaşırtıcı, en az bilinen ya da en çarpıcı bilgiyle izleyiciyi ilk 2 saniyede yakalasın (en fazla 14 kelime; yerin adını söyleme; soru da olabilir). Örnek biçim: "Bir padişahın evi, 400 yıl boyunca koca bir imparatorluğun kalbiydi." / "Bu manastır, uçurumun tam ortasına oyulmuş." Yalnız metinde geçen bilgiye dayansın; abartma, uydurma.
+- 2. cümle yerin nerede olduğunu söyleyip yerin adıyla bitsin (örnek biçim: "..., bir manastır var: Sümela."). Son (9.) cümle kısa, akılda kalıcı ve merak bırakan bir kapanış olsun.
 - Türkçe ve İngilizce metin aynı bilgileri versin.
 - Her cümlenin iki biçimi olsun: "yazi" (altyazı; sayılar rakamla, ör. 1985'te, 12.000) ve "soz" (seslendirme; Türkçede sayılar ve yıllar yazıyla, ör. "bin dokuz yüz seksen beşte"; İngilizcede rakam kalabilir).
 - Fotoğraflar: her cümleye o cümleyi en iyi gösteren bir fotoğrafın numarasını seç. Yalnızca bu yeri gerçekten gösteren fotoğrafları kullan; harita, çizim, plan, tablo/gravür/heykel reprodüksiyonu (yerin kendisinde değilse), başka yer, yakın plan insan portresi, belge, çıplaklık ya da müstehcen içerik ve alakasız fotoğrafları KESİNLİKLE kullanma. Aynı fotoğraf en fazla 2 kez kullanılabilir. "son_foto" kapanış ekranının arka planı içindir (yerin genel görünümü).
@@ -290,7 +295,10 @@ def yap(o, model):
     k = kimlik(o)
     if not k: raise RuntimeError('Vikidata kaydı bulunamadı')
     slug = slugify(o['en'])
-    while os.path.exists(os.path.join(ROOT, 'video', slug + '.mp4')): slug += '-2'
+    eski = [v for v in (json.load(open(LISTE, encoding='utf8')) if os.path.exists(LISTE) else []) if o.get('yeniden') and o['tr'] in v.get('t', [])]
+    if eski: slug = eski[0]['f']
+    else:
+        while os.path.exists(os.path.join(ROOT, 'video', slug + '.mp4')): slug += '-2'
     trtxt, entxt = wiki_text('tr', k['trw']), wiki_text('en', k['enw'])
     if len(trtxt) + len(entxt) < 1500: raise RuntimeError('Vikipedi metni çok kısa')
     meta = fotolar(slug, k['kat'], o['en'])
@@ -310,15 +318,16 @@ def yap(o, model):
     for l in ('tr', 'en'):
         L = s[l]
         if l == 'tr':
-            bit_soz = f"{L['kesfet_tr']} ve yakınındaki tarihi yerleri Gezgin'de keşfet: gezginharita nokta kom."
+            bit_soz = f"Kaydet, birlikte gideceğin kişiye gönder. {L['kesfet_tr']} ve yakınındaki tarihi yerleri Gezgin'de keşfet: gezginharita nokta kom."
             son = f"{L['kesfet_tr']} ve yakınındaki<br>tarihi yerleri keşfet"
         else:
-            bit_soz = f"Discover {o['en']} and the historic places around it with Gezgin: gezginharita dot com."
+            bit_soz = f"Save this and send it to someone you'd go with. Discover {o['en']} and the historic places around it with Gezgin: gezginharita dot com."
             son = f"Discover {o['en']} and<br>the historic places around it"
         ses = tts(f'{slug}-{l}', '\n\n'.join([c['soz'] for c in L['cumleler']] + [bit_soz]))
         ayar = {'slug': slug, 'lang': l, 'ses': ses, 'kaynak': kdir, 'baslik': L['baslik'].upper(), 'alt': L['alt'].upper(), 'son': son,
                 'son_foto': son_foto, 'cumleler': [c['yazi'] for c in L['cumleler']] + [bit_soz], 'fotolar': foto,
-                'dosya': f'gezgin-{slug}' + ('' if l == 'tr' else '-en')}
+                'dosya': f'gezgin-{slug}' + ('' if l == 'tr' else '-en'), 'baslik_cumle': 1,
+                'giris': {'lat': o['lat'], 'lon': o['lon'], 'ad': o['tr'] if l == 'tr' else o['en'], 'klasor': os.path.join(OUT, 'harita', slug)}}
         if kuy and os.path.exists(os.path.join(ROOT, 'tools', 'ses', f'kuyruk-{l}.wav')):
             ayar['kuyruk'] = {**kuy, 'ses': os.path.join(ROOT, 'tools', 'ses', f'kuyruk-{l}.wav')}
         af = os.path.join(OUT, f'{slug}-{l}.json'); json.dump(ayar, open(af, 'w', encoding='utf8'), ensure_ascii=False)
@@ -357,6 +366,7 @@ def main():
         log(f"\n▶ {o['tr']} ({o['yer']})")
         try:
             kayit, sonuc = yap(o, model)
+            if o.get('yeniden'): liste = [v for v in liste if v.get('f') != kayit['f']]
             liste.append(kayit); json.dump(liste, open(LISTE, 'w', encoding='utf8'), ensure_ascii=False, indent=0)
             basarili += 1
             rapor.append(f"## {o['tr']} / {o['en']}\n\n**Türkçe** — `{sonuc['tr']['dosya']}`\n\n{sonuc['tr']['aciklama']}\n\n**English** — `{sonuc['en']['dosya']}`\n\n{sonuc['en']['aciklama']}\n")

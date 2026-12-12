@@ -68,7 +68,7 @@ else:
 caps = []
 for i in range(N - 1):
     a, b = grp[i]; a = max(0, a - 0.15); b = b + 0.15
-    if i == 0:
+    if i == A.get('baslik_cumle', 0):
         caps.append([a, max(a + 1.2, b - 1.45), cum[i]]); caps.append([max(a + 1.2, b - 1.45) + 0.05, b + 0.45, '#TITLE'])
     else: caps.append([a, b, cum[i]])
 scenes = []
@@ -158,12 +158,50 @@ ease = lambda u: 0.5 - 0.5 * math.cos(math.pi * max(0, min(1, u)))
 def fade(o, al):
     if al >= 1: return o
     o = o.copy(); o.putalpha(o.getchannel('A').point(lambda v: int(v * al))); return o
+# 2.5B derinlik (MiDaS small, ONNX): fotoğrafta öndeki nesneler arkadakilerden farklı hızda kayar
+try:
+    import numpy as np, cv2
+    _M = os.path.expanduser('~/.cache/midas-small.onnx')
+    if not os.path.exists(_M):
+        os.makedirs(os.path.dirname(_M), exist_ok=True); import urllib.request
+        urllib.request.urlretrieve('https://github.com/isl-org/MiDaS/releases/download/v2_1/model-small.onnx', _M + '.part'); os.replace(_M + '.part', _M)
+    NET = cv2.dnn.readNet(_M); YY, XX = np.mgrid[0:H, 0:W].astype(np.float32)
+except Exception as e:
+    print('derinlik kapalı:', e); NET = None
+_p = {}
+def par(n, k):
+    if n not in _p:
+        m = motion(n, k); im = np.asarray(src(n)); ih, iw = im.shape[:2]; zmax = max(m[2], m[5])
+        s0 = max(W / iw, H / ih) * zmax; S = cv2.resize(im, (int(iw * s0 + 1), int(ih * s0 + 1)), interpolation=cv2.INTER_AREA)
+        x = cv2.resize(im, (256, 256))[:, :, :3].astype(np.float32) / 255.; x = (x - [0.485, 0.456, 0.406]) / [0.229, 0.224, 0.225]
+        NET.setInput(x.transpose(2, 0, 1)[None].astype(np.float32)); d = NET.forward()[0]
+        d = (d - d.min()) / (d.max() - d.min() + 1e-6); d = cv2.GaussianBlur(cv2.resize(d.astype(np.float32), (S.shape[1], S.shape[0])), (0, 0), 9)
+        _p[n] = (S, d, zmax)
+    return _p[n]
+GIRIS = None
+if A.get('giris') and NET is not None:
+    try:
+        from harita3d import Giris
+        g_ = A['giris']; GIRIS = Giris(g_['lat'], g_['lon'], g_['ad'], g_['klasor'])
+    except Exception as e: print('3B harita girişi yapılamadı:', e)
 def frame(k, t):
-    a, z, n = scenes[k]; m = motion(n, k); im = src(n); iw, ih = im.size; u = ease((t - a) / (z - a))
+    a, z, n = scenes[k]; m = motion(n, k); u = ease((t - a) / (z - a))
     cx, cy, zm = [m[i] + (m[i + 3] - m[i]) * u for i in range(3)]
-    s = max(W / iw, H / ih) * zm; vw, vh = W / s, H / s
-    x0 = min(max(cx * iw - vw / 2, 0), iw - vw); y0 = min(max(cy * ih - vh / 2, 0), ih - vh)
-    fr = im.transform((W, H), Image.AFFINE, (1 / s, 0, x0, 0, 1 / s, y0), resample=Image.BICUBIC).convert('RGBA')
+    if k == 0 and GIRIS is not None:
+        fr = Image.fromarray(GIRIS.kare((t - a) / (z - a))).convert('RGBA')
+    elif NET is not None:
+        S, D_, zmax = par(n, k); sh, sw = S.shape[:2]; zr = zm / zmax
+        vw, vh = W / zr, H / zr; cxp = min(max(cx * sw, vw / 2), sw - vw / 2); cyp = min(max(cy * sh, vh / 2), sh - vh / 2)
+        bx = cxp + (XX - W / 2) / zr; by = cyp + (YY - H / 2) / zr
+        dd = cv2.remap(D_, bx, by, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        yon = 1 if k % 2 == 0 else -1; kk = 1 + 0.07 * u * dd; px = 0.028 * (u - .5) * yon * W * dd
+        mx = (cxp + (XX - W / 2) / (zr * kk) - px).astype(np.float32); my = (cyp + (YY - H / 2) / (zr * kk)).astype(np.float32)
+        fr = Image.fromarray(cv2.remap(S, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)).convert('RGBA')
+    else:
+        im = src(n); iw, ih = im.size
+        s = max(W / iw, H / ih) * zm; vw, vh = W / s, H / s
+        x0 = min(max(cx * iw - vw / 2, 0), iw - vw); y0 = min(max(cy * ih - vh / 2, 0), ih - vh)
+        fr = im.transform((W, H), Image.AFFINE, (1 / s, 0, x0, 0, 1 / s, y0), resample=Image.BICUBIC).convert('RGBA')
     fr.alpha_composite(SHADE); fr.alpha_composite(BRAND)
     for c, (ca, cz, _) in zip(CAP, caps):
         if ca <= t <= cz: fr.alpha_composite(fade(c, min(1, (t - ca) / .25, (cz - t) / .25)))

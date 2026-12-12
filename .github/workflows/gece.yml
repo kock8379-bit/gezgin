@@ -14,6 +14,10 @@ on:
         description: 'İsteğe bağlı: önce bunlar (Ad1|Ad2, rehberdeki ya da dünya listesindeki adıyla)'
         required: false
         default: ''
+      yeniden:
+        description: 'İsteğe bağlı: videosu yeni biçimle baştan yapılacak yerler (Ad1|Ad2)'
+        required: false
+        default: ''
 permissions:
   contents: write
 concurrency:
@@ -32,13 +36,14 @@ jobs:
       - name: Araçlar
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          pip install -q pillow playwright numpy
+          pip install -q pillow playwright numpy opencv-python-headless cairocffi
           python -m playwright install --with-deps chromium > /dev/null
       - name: Videoları hazırla
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GECE_SAYI: ${{ inputs.sayi || '5' }}
           GECE_YERLER: ${{ inputs.yerler || '' }}
+          GECE_YENIDEN: ${{ inputs.yeniden || '' }}
           SES: Bodi
         run: python tools/gece.py
       - name: Siteye ekle
