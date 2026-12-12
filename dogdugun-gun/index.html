@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#4a2a6e">
 <title>Doğduğun gün ne oldu? Doğum tarihini yaz, dünyada o gün olanları gör | Gezgin</title>
-<meta name="description" content="Doğum tarihini seç: doğduğun gün ve yıl dünyada ve Türkiye'de neler oldu, aynı gün doğan ünlüler kimler, Ayasofya o gün kaç yaşındaydı? Paylaşılabilir kartını oluştur.">
+<meta name="description" content="Doğum tarihini seç: doğduğun gece gökyüzü ve Ay nasıldı, o gün dünyada neler oldu, NASA o gün hangi fotoğrafı seçti, aynı gün kimler doğdu? Kartını oluştur ve paylaş.">
 <link rel="canonical" href="https://gezginharita.com/dogdugun-gun/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Gezgin">
 <meta property="og:title" content="Doğduğun gün dünyada ne oldu?">
@@ -20,6 +20,7 @@ nav{background:#7a2e1d}nav .wrap{display:flex;gap:18px;align-items:center;min-he
 .hero{background:linear-gradient(150deg,#5b3a8a,#2a1745);color:#fff;padding:28px 0 26px}
 h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.15}.hero h1{font-size:clamp(30px,7vw,44px);margin:0 0 8px}.hero p{margin:0 0 18px;opacity:.9}
 .sec{display:grid;grid-template-columns:1fr 1.4fr 1.2fr;gap:8px}
+label.sh{display:block;margin-top:10px;font-size:14px;opacity:.95}label.sh small{opacity:.75}label.sh select{margin-top:4px}
 select{width:100%;min-height:52px;border-radius:14px;border:0;padding:0 12px;font-size:18px;background:#fff;color:#2a1a12;font-weight:600}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;border-radius:26px;border:0;background:#f2b84b;color:#2a1745;font-weight:800;font-size:17px;cursor:pointer;margin-top:12px;width:100%}
 .btn.s{background:var(--card);color:var(--ink);border:1.5px solid var(--line);width:auto}
@@ -29,6 +30,9 @@ h2{font-size:24px;margin:30px 0 10px}
 .yas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}.yas div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .yas strong{display:block;font:800 28px Georgia,serif;color:var(--br)}.yas span{color:var(--mute);font-size:15px}
 .bos{color:var(--mute);font-size:15px}.not{color:var(--mute);font-size:13px;margin-top:26px}
+.gok{background:radial-gradient(#1b2350,#0b0f26);border-radius:20px;padding:10px}.gok canvas{width:100%;height:auto;display:block}
+.gokt{font-size:16px}.ayk{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}.ayk canvas{width:60px;height:60px;flex:none}.ayk b{display:block;font:800 19px Georgia,serif}.ayk span{color:var(--mute);font-size:14px}
+#nasa figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}#nasa img{width:100%;display:block}#nasa figcaption{padding:10px 14px;font-size:14px;color:var(--mute)}#nasa a{color:var(--br)}
 #sonuc[hidden]{display:none}.yuk{color:var(--mute);padding:20px 0}
 .pay{position:sticky;bottom:0;padding:12px 0 calc(12px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 30%);display:flex;gap:8px}
 .pay .btn{margin:0}
@@ -45,12 +49,19 @@ footer{padding:24px 0;font-size:14px;color:var(--mute)}footer a{color:inherit}
  <select id="a" aria-label="Ay"></select>
  <select id="y" aria-label="Yıl"></select>
 </div>
+<label class="sh">Doğduğun şehir <small>(gökyüzü haritası için, isteğe bağlı)</small><select id="s" aria-label="Doğduğun şehir"></select></label>
 <button class="btn" id="bak">Göster</button>
 </div></header>
 <main class="wrap">
 <div id="sonuc" hidden>
  <div class="yuk" id="yuk">Tarih sayfaları açılıyor…</div>
  <section id="s-gun"><h2 id="h-gun"></h2><ul class="ol" id="l-gun"></ul></section>
+ <section id="s-gok"><h2>🌌 Doğduğun gece gökyüzü</h2>
+  <div class="gok"><canvas id="gokc" width="720" height="720" aria-label="Doğduğun gecenin gökyüzü haritası"></canvas></div>
+  <p id="gok-t" class="gokt"></p>
+  <div class="ayk"><canvas id="ayc" width="120" height="120" aria-hidden="true"></canvas><div><b id="ay-b"></b><span id="ay-s"></span></div></div>
+ </section>
+ <section id="s-nasa" hidden><h2>🔭 NASA'nın o günkü fotoğrafı</h2><div id="nasa"></div></section>
  <section id="s-tr"><h2>O yıl Türkiye'de</h2><ul class="ol" id="l-tr"></ul></section>
  <section id="s-yil"><h2 id="h-yil"></h2><ul class="ol" id="l-yil"></ul></section>
  <section><h2>Sen doğduğunda…</h2><div class="yas" id="l-yas"></div></section>
@@ -61,7 +72,9 @@ footer{padding:24px 0;font-size:14px;color:var(--mute)}footer a{color:inherit}
 </div>
 </main>
 <footer class="wrap"><a href="/">Gezgin</a> · tarihi yerler haritası · <a href="/gizlilik.html">Gizlilik</a> · Bu sayfa çerez ya da izleme kullanmaz.</footer>
+<script src="astronomy.min.js"></script>
 <script>
+const ILLER=[["Adana",36.99,35.432],["Adıyaman",37.936,38.651],["Afyonkarahisar",38.807,30.58],["Ağrı",39.522,44.13],["Aksaray",38.286,34.087],["Amasya",40.652,35.836],["Ankara",39.933,32.86],["Antalya",36.885,30.705],["Ardahan",41.072,42.806],["Artvin",41.05,41.672],["Aydın",37.636,27.74],["Balıkesir",39.67,27.279],["Bartın",41.747,32.386],["Batman",37.861,41.347],["Bayburt",40.367,40.218],["Bilecik",40.101,30.046],["Bingöl",39.097,40.422],["Bitlis",38.575,42.297],["Bolu",40.583,31.301],["Burdur",37.521,30.102],["Bursa",40.183,29.066],["Çanakkale",40.146,26.406],["Çankırı",40.609,33.639],["Çorum",40.208,34.725],["Denizli",37.924,29.125],["Diyarbakır",37.855,40.274],["Düzce",40.904,31.152],["Edirne",41.677,26.556],["Elazığ",38.705,39.249],["Erzincan",39.699,39.695],["Erzurum",39.906,41.277],["Eskişehir",39.625,30.569],["Gaziantep",37.066,37.383],["Giresun",40.924,38.413],["Gümüşhane",40.228,39.621],["Hakkari",37.576,43.739],["Hatay",36.189,36.109],["Iğdır",39.924,44.038],["Isparta",38.014,31.049],["İstanbul",41.011,28.976],["İzmir",37.941,27.342],["Kahramanmaraş",37.584,36.93],["Karabük",41.244,32.692],["Karaman",37.274,33.223],["Kars",40.585,43.217],["Kastamonu",41.398,33.779],["Kayseri",38.758,35.612],["Kırıkkale",39.883,33.639],["Kırklareli",41.681,27.405],["Kırşehir",39.218,34.039],["Kilis",36.748,37.013],["Kocaeli",40.763,29.926],["Konya",37.872,32.495],["Kütahya",39.346,29.859],["Malatya",38.398,38.364],["Manisa",38.571,27.633],["Mardin",37.313,40.736],["Mersin",36.502,34.025],["Muğla",37.035,27.429],["Muş",38.911,42.012],["Nevşehir",38.643,34.829],["Niğde",37.937,34.673],["Ordu",41.026,37.809],["Osmaniye",37.171,36.207],["Rize",40.989,40.674],["Sakarya",40.765,30.422],["Samsun",41.285,36.338],["Siirt",37.939,41.977],["Sinop",42.025,35.152],["Sivas",39.672,37.237],["Şanlıurfa",37.149,38.786],["Şırnak",37.327,42.189],["Tekirdağ",40.978,27.513],["Tokat",40.315,36.554],["Trabzon",41.004,39.72],["Tunceli",38.929,39.474],["Uşak",38.636,29.275],["Van",38.503,43.38],["Yalova",40.636,29.221],["Yozgat",39.721,34.9],["Zonguldak",41.428,31.727]];
 const AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
 const $=id=>document.getElementById(id),es=x=>String(x??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const BUY=new Date().getFullYear();
@@ -69,7 +82,8 @@ $('g').innerHTML=Array.from({length:31},(_,i)=>`<option>${i+1}</option>`).join('
 $('a').innerHTML=AY.map((m,i)=>`<option value="${i+1}">${m}</option>`).join('');
 $('y').innerHTML=Array.from({length:BUY-1950+1},(_,i)=>BUY-i).map(y=>`<option>${y}</option>`).join('');
 $('y').value='1995';
-try{const k=JSON.parse(sessionStorage.getItem('gz-dg')||'null');if(k){$('g').value=k[0];$('a').value=k[1];$('y').value=k[2]}}catch(e){}
+$('s').innerHTML=ILLER.map((c,i)=>`<option value="${i}"${c[0]==='İstanbul'?' selected':''}>${c[0]}</option>`).join('');
+try{const k=JSON.parse(sessionStorage.getItem('gz-dg')||'null');if(k){$('g').value=k[0];$('a').value=k[1];$('y').value=k[2];if(k[3]!=null)$('s').value=k[3]}}catch(e){}
 // Üzücü, siyasi ve tartışmalı haberleri ayıkla
 const KOTU=/ölü|öldü|ölüm|öldürül|hayatını kaybet|yaşamını (yitir|kaybet)|can verdi|saldır|bomba|terör|darbe|muhtıra|katliam|suikast|savaş|işgal|idam|infaz|çatışma|deprem|kaza|düştü|çarptı|batt|yaralan|rehine|isyan|ayaklanma|intihar|soykırım|kırım|kıyım|pkk|seçim|parti|başbakan|cumhurbaşkan|hükû?met|hükümet|devlet başkan|anayasa|mahkeme|tutukla|gözaltı|kaçırıl|sel |selde|felaket|yangın|ambargo|ordu|asker|general|diktatör|hitler|nazi|ilhak|bağımsızlı|kürt|ermeni|kıbrıs|filistin|israil|irak|suriye|afganistan|skandal|tecavüz|taciz|istismar|uyuşturucu|lewinsky|nükleer|füze|silah|mülteci|grev|protesto|gösteri|sıkıyönetim|sürgün|cezaevi|hapis|mahkûm|istifa|görevden|başkanı oldu|başkanlığına|seçildi|yemin|kral|kraliçe|tahta|hanedan|papa |cami|kilise|mezhep|din|devrim|ihtilal|tahtt|kenan evren|darbeci|birlikleri|göreve başla|başkanı|şeriat|rejim|devlet yönetim|kararları|kararlaştır|vali|meclis|yasa|kanun/i;
 const IYI=/uzay|nasa|fırlatıl|keşf|icat|ilk |ilk kez|açıldı|hizmete|kuruldu|yayınlandı|yayımlandı|şampiyon|kazandı|olimpiyat|rekor|albüm|film|oscar|nobel|internet|bilgisayar|telefon|köprü|uydu|ay'|müze|unesco|festival|kupa|konser|tanıtıldı|piyasaya|rover|mars|jüpiter|teleskop|aşı|tedavi|patent/i;
@@ -107,11 +121,55 @@ function yasKart(y,gun,ay){
     return yl>=1?{ad,ust:`${yl} yıl sonra`,alt:`${ad} açılacaktı (${yy})`}:{ad,ust:`${gn} gün sonra`,alt:`${ad} açılacaktı`}})}
 function de(n){const s=String(n),son=+s.slice(-1),on=+s.slice(-2,-1)||0;
   const k=son?['','de','de','te','te','te','da','de','de','da'][son]:(on?['','da','de','da','ta','de','ta','te','de','da'][on]:(s.endsWith('000')?'de':'de'));return n+"'"+k}
+
+/* ---- Gökyüzü: Astronomy Engine (MIT) + parlak yıldızlar (d3-celestial, BSD) ---- */
+let GOK=null;const gokVeri=fetch('gok.json').then(r=>r.json()).then(j=>GOK=j).catch(()=>null);
+const GEZ=[['Mercury','Merkür','#d9c7a8'],['Venus','Venüs','#fff3c4'],['Mars','Mars','#ff8a5c'],['Jupiter','Jüpiter','#ffd9a0'],['Saturn','Satürn','#f0d48a']];
+function gokHesap(y,a,g,sehir){
+  const yaz=y>=2016||(a>=4&&a<=10),off=yaz?3:2;               // Türkiye saati (yaklaşık)
+  const t=Astronomy.MakeTime(new Date(Date.UTC(y,a-1,g,22-off,0)));const ob=new Astronomy.Observer(sehir[1],sehir[2],0);
+  const hor=(raH,dec)=>Astronomy.Horizon(t,ob,raH,dec,'normal');
+  const yild=(GOK?GOK.s:[]).map(([ra,de,m])=>{const h=hor(ra/15,de);return[h.altitude,h.azimuth,m]}).filter(h=>h[0]>-1);
+  const cizgi=(GOK?GOK.c:[]).map(([id,ad,L])=>[ad,L.map(l=>l.map(([ra,de])=>{const h=hor(ra/15,de);return[h.altitude,h.azimuth]}))]);
+  const gez=GEZ.map(([b,ad,renk])=>{const e=Astronomy.Equator(b,t,ob,true,true),h=hor(e.ra,e.dec);return{ad,renk,alt:h.altitude,az:h.azimuth,mag:Astronomy.Illumination(b,t).mag}});
+  const me=Astronomy.Equator('Moon',t,ob,true,true),mh=hor(me.ra,me.dec);
+  const faz=Astronomy.MoonPhase(t),il=Astronomy.Illumination('Moon',t).phase_fraction;
+  return{yild,cizgi,gez,ay:{alt:mh.altitude,az:mh.azimuth,faz,il},sehir:sehir[0]}}
+function pr(alt,az,R){const r=R*Math.tan((90-alt)*Math.PI/360),q=az*Math.PI/180;return[-r*Math.sin(q),-r*Math.cos(q)]}
+function ayCiz(c,x,y,r,faz){const f=faz*Math.PI/180,L='#f4ecd2',K='#2a2f45';c.save();
+  c.beginPath();c.arc(x,y,r,0,7);c.fillStyle=K;c.fill();
+  c.beginPath();faz<180?c.arc(x,y,r,-Math.PI/2,Math.PI/2):c.arc(x,y,r,Math.PI/2,Math.PI*1.5);c.fillStyle=L;c.fill();
+  c.beginPath();c.ellipse(x,y,Math.max(.01,r*Math.abs(Math.cos(f))),r,0,0,Math.PI*2);c.fillStyle=(faz>90&&faz<270)?L:K;c.fill();c.restore()}
+function gokCiz(c,cx,cy,R,G,yazi){
+  c.save();c.beginPath();c.arc(cx,cy,R,0,7);const gr=c.createRadialGradient(cx,cy,R*.1,cx,cy,R);gr.addColorStop(0,'#1d2a5c');gr.addColorStop(1,'#0a0e24');c.fillStyle=gr;c.fill();c.clip();
+  c.strokeStyle='rgba(140,170,255,.35)';c.lineWidth=R/360;
+  for(const[ad,L]of G.cizgi){for(const l of L){c.beginPath();let on=false;for(const[al,az]of l){if(al<-5){on=false;continue}const[x,y]=pr(al,az,R);on?c.lineTo(cx+x,cy+y):c.moveTo(cx+x,cy+y);on=true}c.stroke()}}
+  for(const[al,az,m]of G.yild){if(al<0)continue;const[x,y]=pr(al,az,R),r=Math.max(.6,(5.2-m)*R/330);c.beginPath();c.arc(cx+x,cy+y,r,0,7);c.fillStyle=`rgba(255,255,255,${Math.min(1,.35+(5-m)/4)})`;c.fill()}
+  if(yazi){c.font=`600 ${R/22}px system-ui,sans-serif`;c.fillStyle='rgba(170,195,255,.75)';c.textAlign='center';
+    for(const[ad,L]of G.cizgi){if(!ad)continue;const p=L.flat().filter(q=>q[0]>8);if(p.length<3)continue;let sx=0,sy=0;for(const[al,az]of p){const[x,y]=pr(al,az,R);sx+=x;sy+=y}c.fillText(ad,cx+sx/p.length,cy+sy/p.length+R/14)}}
+  for(const g of G.gez){if(g.alt<0)continue;const[x,y]=pr(g.alt,g.az,R),r=Math.max(2.5,(1.5-g.mag)*R/160);c.beginPath();c.arc(cx+x,cy+y,r,0,7);c.fillStyle=g.renk;c.shadowColor=g.renk;c.shadowBlur=R/25;c.fill();c.shadowBlur=0;
+    c.font=`700 ${R/17}px system-ui,sans-serif`;c.fillStyle='#ffe7a8';c.textAlign='left';c.fillText(g.ad,cx+x+r+R/60,cy+y+R/60)}
+  if(G.ay.alt>0){const[x,y]=pr(G.ay.alt,G.ay.az,R);ayCiz(c,cx+x,cy+y,R/18,G.ay.faz);c.font=`700 ${R/17}px system-ui,sans-serif`;c.fillStyle='#fff';c.textAlign='left';c.fillText('Ay',cx+x+R/15,cy+y+R/60)}
+  c.restore();c.save();c.beginPath();c.arc(cx,cy,R,0,7);c.strokeStyle='rgba(242,184,75,.8)';c.lineWidth=R/120;c.stroke();
+  c.font=`800 ${R/16}px system-ui,sans-serif`;c.fillStyle='#f2b84b';c.textAlign='center';c.textBaseline='middle';
+  [['K',0],['D',90],['G',180],['B',270]].forEach(([h,az])=>{const q=az*Math.PI/180;c.fillText(h,cx-(R+R/11)*Math.sin(q),cy-(R+R/11)*Math.cos(q))});c.restore()}
+function ayEvre(faz){return faz<10||faz>350?'Yeni Ay':faz<80?'Hilal (büyüyen)':faz<100?'İlk dördün':faz<170?'Şişkin Ay (büyüyen)':faz<190?'Dolunay':faz<260?'Şişkin Ay (küçülen)':faz<280?'Son dördün':'Hilal (küçülen)'}
+function gokOzet(G){const gor=G.gez.filter(g=>g.alt>5).sort((p,q)=>p.mag-q.mag).map(g=>g.ad);
+  let tepe='',ta=0;for(const[ad,L]of G.cizgi){if(!ad)continue;const p=L.flat();const m=p.reduce((s,q)=>s+q[0],0)/p.length;if(m>ta){ta=m;tepe=ad}}
+  return{gor,tepe,ay:`${ayEvre(G.ay.faz)} · %${Math.round(G.ay.il*100)} aydınlık`}}
+async function nasaGoster(y,a,g){const sec=$('s-nasa'),k=$('nasa');sec.hidden=true;
+  const dd=new Date(y,a-1,g),ilk=new Date(1995,5,16);let yy=y,not='';
+  if(dd<ilk){yy=2000;not=`NASA'nın günlük fotoğrafları 1995'te başladı; bu, doğum gününün (${g} ${AY[a-1]}) 2000 yılındaki fotoğrafı.`}
+  const tar=`${yy}-${String(a).padStart(2,'0')}-${String(g).padStart(2,'0')}`;
+  try{const j=await js('https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY&thumbs=true&date='+tar);
+    const link=`https://apod.nasa.gov/apod/ap${tar.slice(2).replace(/-/g,'')}.html`;
+    const serbest=!j.copyright,resim=j.media_type==='image'?j.url:(j.thumbnail_url||'');
+    k.innerHTML=`<figure>${serbest&&resim?`<img src="${es(resim)}" alt="${es(j.title)}" loading="lazy">`:''}<figcaption><b>${es(j.title)}</b> · ${es(tar.split('-').reverse().join('.'))}<br>${not?es(not)+'<br>':''}${serbest?'Görsel: NASA':'Bu görselin telif hakkı başkasına ait olduğu için burada gösterilmiyor.'} · <a href="${link}" target="_blank" rel="noopener">NASA'da aç</a></figcaption></figure>`;sec.hidden=false}catch(e){}}
 let SON=null;
 $('bak').onclick=async()=>{
   const g=+$('g').value,a=+$('a').value,y=+$('y').value,ayAd=AY[a-1];
   var d=new Date(y,a-1,g);if(d.getMonth()!==a-1){alert('Bu tarih takvimde yok.');return}
-  try{sessionStorage.setItem('gz-dg',JSON.stringify([g,a,y]))}catch(e){}
+  try{sessionStorage.setItem('gz-dg',JSON.stringify([g,a,y,$('s').value]))}catch(e){}
   $('sonuc').hidden=false;$('yuk').hidden=false;['l-gun','l-tr','l-yil','l-unlu','l-eski'].forEach(i=>$(i).innerHTML='');
   $('h-gun').textContent=`${g} ${ayAd} ${de(y)} dünyada`;$('h-yil').textContent=`${y} yılında dünyada`;$('h-eski').textContent=`Tarihte ${g} ${ayAd}`;
   $('sonuc').scrollIntoView({behavior:'smooth'});
@@ -119,6 +177,11 @@ $('bak').onclick=async()=>{
   const [gunF,yil,gunEn,yilE]=await Promise.all([js(`https://tr.wikipedia.org/api/rest_v1/feed/onthisday/all/${mm}/${dd}`).catch(()=>({})),yilOlaylari(y).catch(()=>[]),
     js(`https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/${mm}/${dd}`).catch(()=>({})),yilEn(y).catch(()=>[])]);
   $('yuk').hidden=true;
+  await gokVeri;let G=null;try{G=gokHesap(y,a,g,ILLER[+$('s').value]||ILLER[0])}catch(e){console.log(e)}
+  if(G){const c=$('gokc').getContext('2d');c.clearRect(0,0,720,720);gokCiz(c,360,360,312,G,true);const O=gokOzet(G);
+    $('gok-t').textContent=`${G.sehir} · ${g} ${ayAd} ${y}, saat 22:00. `+(O.gor.length?`${O.gor.join(', ')} görünüyordu. `:'O gece çıplak gözle gezegen görünmüyordu. ')+(O.tepe?`Tepede ${O.tepe} takımyıldızı vardı.`:'');
+    const ac=$('ayc').getContext('2d');ac.clearRect(0,0,120,120);ayCiz(ac,60,60,54,G.ay.faz);$('ay-b').textContent=ayEvre(G.ay.faz);$('ay-s').textContent=`Doğduğun gece Ay %${Math.round(G.ay.il*100)} oranında aydınlıktı.`;$('s-gok').hidden=false}else $('s-gok').hidden=true;
+  nasaGoster(y,a,g);
   const olay=(gunF.events||[]).map(e=>({y:e.year,t:temiz(e.text||'')})).filter(e=>iyi(e.t));
   const iyiEn=t=>!KOTU_EN.test(t)&&t.length>15;
   // 1) o gün: Türkçe kaynaklar, yoksa İngilizce Vikipedi, o da yoksa en yakın günler
@@ -153,24 +216,25 @@ $('bak').onclick=async()=>{
   // 6) tarihte bu gün (diğer yıllar)
   const es5=olay.filter(e=>e.y!==y).map(e=>({...e,p:puan(e.t)})).sort((p,q)=>q.p-p.p).slice(0,5).sort((p,q)=>p.y-q.y);
   $('s-eski').hidden=!es5.length;$('l-eski').innerHTML=es5.map(e=>`<li><b>${e.y}</b>${es(e.t)}</li>`).join('');
-  SON={g,ayAd,y,ust:[...ustKart,...dn.map(e=>e.g+': '+e.t)].slice(0,3),tr:tr[0],yas,un:u6[0]};
+  SON={G,g,ayAd,y,ust:[...ustKart,...dn.map(e=>e.g+': '+e.t)].slice(0,3),tr:tr[0],yas,un:u6[0]};
 };
 // Paylaşım kartı (1080x1920, hikâye boyutu)
 function sar(c,t,x,y,w,lh,max){const k=t.split(' ');let s='',n=0;for(const p of k){const d=s?s+' '+p:p;if(c.measureText(d).width>w&&s){c.fillText(s,x,y);y+=lh;s=p;if(++n>=max-1){s=(s+' '+k.slice(k.indexOf(p)+1).join(' '));while(c.measureText(s+'…').width>w&&s.length)s=s.slice(0,-1);c.fillText(s+(s.length<t.length?'…':''),x,y);return y+lh}}else s=d}if(s){c.fillText(s,x,y);y+=lh}return y}
 $('kart').onclick=async()=>{
   if(!SON)return;const W=1080,H=1920,cv=document.createElement('canvas');cv.width=W;cv.height=H;const c=cv.getContext('2d');
-  const gr=c.createLinearGradient(0,0,W,H);gr.addColorStop(0,'#5b3a8a');gr.addColorStop(1,'#1e1033');c.fillStyle=gr;c.fillRect(0,0,W,H);
-  c.fillStyle='rgba(255,255,255,.06)';for(let i=0;i<40;i++){c.beginPath();c.arc((i*277)%W,(i*911)%H,2+(i%4),0,7);c.fill()}
-  c.fillStyle='#f2b84b';c.font='700 40px system-ui,sans-serif';c.fillText('🎂 BEN DOĞDUĞUMDA',90,200);
-  c.fillStyle='#fff';c.font='800 110px Georgia,serif';c.fillText(`${SON.g} ${SON.ayAd}`,90,330);c.font='800 150px Georgia,serif';c.fillText(String(SON.y),90,480);
-  let y=620;c.font='600 50px system-ui,sans-serif';
-  const mad=[...SON.ust];if(SON.tr&&mad.length<3)mad.push(SON.tr.g+': '+SON.tr.t);
-  for(const t of mad.slice(0,3)){c.fillStyle='#f2b84b';c.fillText('●',90,y);c.fillStyle='#fff';y=sar(c,t,145,y,845,64,3)+44;if(y>1180)break}
-  const k=SON.yas[0];c.fillStyle='rgba(255,255,255,.12)';c.beginPath();c.roundRect(90,y+10,900,190,30);c.fill();
-  c.fillStyle='#f2b84b';c.font='800 80px Georgia,serif';c.fillText(k.ust,130,y+112);c.fillStyle='#fff';c.font='600 42px system-ui,sans-serif';c.fillText(k.alt,130,y+168);
-  y+=260;if(SON.un){c.fillStyle='rgba(255,255,255,.85)';c.font='500 40px system-ui,sans-serif';if(y<1560)y=sar(c,'Benimle aynı gün doğan: '+SON.un.t,90,y+30,900,54,y<1450?2:1)}
-  c.fillStyle='#fff';c.font='800 54px Georgia,serif';c.fillText('Sen doğduğunda ne oldu?',90,H-230);
-  c.fillStyle='#f2b84b';c.font='700 44px system-ui,sans-serif';c.fillText('gezginharita.com/dogdugun-gun',90,H-150);
+  const gr=c.createLinearGradient(0,0,0,H);gr.addColorStop(0,'#2a1745');gr.addColorStop(.55,'#141a3e');gr.addColorStop(1,'#0b0e22');c.fillStyle=gr;c.fillRect(0,0,W,H);
+  c.fillStyle='#f2b84b';c.font='700 40px system-ui,sans-serif';c.textAlign='left';c.fillText('🎂 BEN DOĞDUĞUMDA',80,150);
+  c.fillStyle='#fff';c.font='800 96px Georgia,serif';c.fillText(`${SON.g} ${SON.ayAd} ${SON.y}`,80,265);
+  let y;
+  if(SON.G){gokCiz(c,540,720,370,SON.G,true);const O=gokOzet(SON.G);
+    c.textAlign='center';c.fillStyle='#fff';c.font='600 40px system-ui,sans-serif';
+    const satir=`🌙 ${ayEvre(SON.G.ay.faz)}`+(O.gor.length?` · ${O.gor.slice(0,3).join(', ')} görünüyordu`:'');
+    y=sar(c,satir,540,1175,900,52,2);c.fillStyle='rgba(255,255,255,.6)';c.font='500 30px system-ui,sans-serif';c.fillText(`${SON.G.sehir} gökyüzü, saat 22:00`,540,y);y+=70}
+  else y=380;
+  c.textAlign='left';c.font='600 42px system-ui,sans-serif';
+  for(const t of SON.ust.slice(0,SON.G?2:3)){c.fillStyle='#f2b84b';c.fillText('●',80,y);c.fillStyle='#fff';y=sar(c,t,130,y,870,56,2)+30;if(y>H-300)break}
+  c.textAlign='left';c.fillStyle='#fff';c.font='800 52px Georgia,serif';c.fillText('Sen doğduğunda gökyüzü nasıldı?',80,H-200);
+  c.fillStyle='#f2b84b';c.font='700 42px system-ui,sans-serif';c.fillText('gezginharita.com/dogdugun-gun',80,H-125);
   const b=await new Promise(r=>cv.toBlob(r,'image/png'));const f=new File([b],`dogdugun-gun-${SON.y}.png`,{type:'image/png'});
   try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'Ben doğduğumda…',text:'Sen doğduğunda ne oldu? gezginharita.com/dogdugun-gun'});return}}catch(e){if(e.name==='AbortError')return}
   const u=URL.createObjectURL(b),l=document.createElement('a');l.href=u;l.download=f.name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)};
