@@ -52,6 +52,8 @@ body.sk :is(#vitrin,#planla,#listem){padding-top:12px}
 .sk-r{flex:0 0 min(62vw,280px);min-height:150px;border-radius:16px;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;gap:3px;color:#fff;text-decoration:none;position:relative;overflow:hidden;background:linear-gradient(150deg,#2f6b5e,#173c35)}
 .sk-r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .sk-r::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.75),rgba(0,0,0,.05) 70%)}
+.sk-a{flex:0 0 min(64vw,280px);border-radius:16px;padding:14px 16px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;display:flex;flex-direction:column;gap:4px}
+.sk-a b{font:800 20px/1.15 Fraunces,serif}.sk-a b:before{content:'🏷️ ';font-size:16px}.sk-a small{font-size:13.5px;line-height:1.4;color:var(--mute);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .sk-r>span{position:relative;z-index:1}.sk-r .k{font:800 11px Figtree,system-ui,sans-serif;letter-spacing:2px;opacity:.85}
 .sk-r b{position:relative;z-index:1;font:800 19px/1.15 Fraunces,serif}.sk-r small{position:relative;z-index:1;font-size:12.5px;opacity:.9}
 .sk-kartlar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -79,8 +81,8 @@ const svg=(d,c)=>`<svg class="${c||''}" viewBox="0 0 24 24" aria-hidden="true">$
 /* ana sayfa kartları */
 const ana=document.createElement('section');ana.id='anasayfa';
 ana.innerHTML=`<div class="wrap"><div class="sk-kartlar">${KART.map(t=>`<button type="button" class="sk-k" data-sk="${t.id}" style="background:${t.bg}">${svg(IC[t.id],'bg')}<span class="i">${svg(IC[t.id])}</span><b>${t.ad}</b><small>${t.alt}</small>${t.id==='listem'?'<i class="n" data-z></i>':''}</button>`).join('')}</div>
- <div class="sk-kis"><a href="/rota/">🚶 ${TR?'Yürüyüş rotaları':'Walking routes'}</a><button type="button" data-ea>📜 ${TR?'Eski adlar haritası':'Old names map'}</button></div>
- ${[['inci',TR?'Türkiye’nin incileri':'Gems of Türkiye','rehber','#vitrin'],['rota',TR?'Yürüyüş rotaları':'Walking routes','url','/rota/'],['kat',TR?'Ne görmek istersin?':'What do you want to see?','rehber','#kategoriler'],['dunya',TR?'Dünyanın harikaları':'Wonders of the world','rehber','#dunya']]
+ <div class="sk-kis"><a href="/rota/">🚶 ${TR?'Yürüyüş rotaları':'Walking routes'}</a><button type="button" data-ea>📜 ${TR?'Eski adlar haritası':'Old names map'}</button>${TR?'<a href="/ad/">🏷️ Adı nereden geliyor?</a>':''}</div>
+ ${[['inci',TR?'Türkiye’nin incileri':'Gems of Türkiye','rehber','#vitrin'],['rota',TR?'Yürüyüş rotaları':'Walking routes','url','/rota/'],...(TR?[['ad','Memleketinin adı nereden geliyor?','url','/ad/']]:[]),['kat',TR?'Ne görmek istersin?':'What do you want to see?','rehber','#kategoriler'],['dunya',TR?'Dünyanın harikaları':'Wonders of the world','rehber','#dunya']]
    .map(([k,b,h,y])=>`<section class="sk-s" data-s="${k}" hidden><div class="sk-sh"><h3>${b}</h3><button type="button" data-tum="${y}">${TR?'Tümü':'See all'} →</button></div><div class="sk-tr"></div></section>`).join('')}</div>`;
 const hero=document.querySelector('header.hero');(hero||document.querySelector('nav.top')).after(ana);
 /* ana sayfa şeritleri: mevcut bölümlerden kopya (tıklamalar app.js'te belge düzeyinde) */
@@ -92,6 +94,9 @@ fetch('/rota/rotalar.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(L=
   const es=x=>String(x??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const renk=['#2f6b5e,#173c35','#7a2e1d,#3e160d','#4a3a78,#241c45','#b23a4e,#5e1424','#8a6a1f,#463510'];
   s_.querySelector('.sk-tr').innerHTML=L.slice().reverse().slice(0,10).map((r,i)=>`<a class="sk-r" href="${es(r.url)}" style="background:linear-gradient(150deg,${renk[i%renk.length]})">${r.foto?`<img src="${es(r.foto)}" alt="" loading="lazy">`:''}<span class="k">🚶 ${es(r.sehir).toLocaleUpperCase('tr')}</span><b>${es(r.ad)}</b><small>${es(r.alt)}</small></a>`).join('');s_.hidden=false}).catch(()=>{});
+if(TR)fetch('/ad/liste.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(L=>{const s_=ana.querySelector('[data-s="ad"]');if(!s_||!Array.isArray(L)||!L.length)return;
+  const es=x=>String(x??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  s_.querySelector('.sk-tr').innerHTML=L.slice(0,12).map(r=>`<a class="sk-a" href="/ad/${es(r.id)}/"><b>${es(r.ad)}</b><small>${es(r.kisa)}</small></a>`).join('');s_.hidden=false}).catch(()=>{});
 ana.addEventListener('click',e=>{const b=e.target.closest('[data-tum]');if(!b)return;const y=b.dataset.tum;
   if(y.startsWith('/'))location.href=y;else{const el=document.querySelector(y);if(el){git(tabOf(el),{});sIV.call(el,{block:'start'})}}});
 /* bölüm sayfalarında geri çubuğu */

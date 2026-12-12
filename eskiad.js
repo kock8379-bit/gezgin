@@ -137,7 +137,8 @@ const D=[
 [-17.829,31.052,'Harare','Harare',[['Salisbury','k']],2],
 [-4.441,15.266,'Kinşasa','Kinshasa',[['Léopoldville','k']],2]];
 const KEY='gz-eskiad';
-let Z,map,T,grp=null,btn,on=false,not=null;
+let Z,map,T,grp=null,btn,on=false,not=null,ADL={};
+try{fetch('/ad/liste.json').then(r=>r.ok?r.json():[]).then(L=>{(L||[]).forEach(x=>ADL[x.ad]=x.id)}).catch(()=>{})}catch(e){}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function css(){const s=document.createElement('style');s.textContent=`
 .eaBtn{position:absolute;z-index:500;top:12px;right:12px;min-height:38px;padding:0 14px;border-radius:19px;border:0;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25);background:var(--card);color:var(--ink)}
@@ -155,7 +156,7 @@ function build(){
     const today=Z.lang()==='tr'?tr:en,top=ns[ix??ns.length-1][0];
     const m=L.marker([la,lo],{icon:L.divIcon({className:'',html:`<div class="ea k${k}"><b>${esc(top)}</b><s>${esc(T.today)}: ${esc(today)}</s></div>`,iconSize:[0,0]}),zIndexOffset:-500,keyboard:true,title:`${top} → ${today}`});
     m._k=k;
-    m.bindPopup(`<div class="eaPop"><h4>${esc(today)}</h4><small>${esc(T.was)}</small><ul style="margin:4px 0 0;padding-left:18px">${ns.map(([n,e])=>`<li><i>${esc(n)}</i> <small>· ${esc(T.e[e]||'')}</small></li>`).join('')}</ul></div>`);
+    m.bindPopup(()=>`<div class="eaPop"><h4>${esc(today)}</h4><small>${esc(T.was)}</small><ul style="margin:4px 0 0;padding-left:18px">${ns.map(([n,e])=>`<li><i>${esc(n)}</i> <small>· ${esc(T.e[e]||'')}</small></li>`).join('')}</ul>${ADL[tr]&&Z.lang()==='tr'?`<a href="/ad/${ADL[tr]}/" style="display:inline-block;margin-top:6px;font-weight:700">🏷️ Adı nereden geliyor? →</a>`:''}</div>`);
     grp.addLayer(m)}
   return grp}
 function seviye(){if(!grp)return;const z=map.getZoom(),b=map.getBounds();let gor=0;grp.eachLayer(m=>{const g=(m._k===1?z>=5:z>=7);const el=m.getElement?.();if(el)el.style.display=g?'':'none';if(g&&b.contains(m.getLatLng()))gor++});
