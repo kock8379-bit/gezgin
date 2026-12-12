@@ -109,3 +109,8 @@ NOT: Little Moon Lullabies ve Pop Physics telefonla DOĞRULANMAMIŞ: Little Moon
 - Render: kanal/anim/render_anim.py (plan json örneği: kanal/anim/ornek_plan_zanzibar.json). Kanal etiketi sol üstte, altyazı altta, ilk sahnede büyük "hook" yazısı, yer/yıl çipi (chip), sahne geçişi 0.3 sn. Emoji KULLANMA (font göstermiyor).
 - Ses: anlatım + hafif arka plan pad'i + sahneye uygun efekt (top, saat tıkırtısı, rüzgâr, dalga…), loudnorm I=-15, burst_check temiz olmalı. Anlatım metninin sonuna atılacak kısa cümle ("Görüşmek üzere.") ekle ve sessiz noktada kes.
 - Yüklemede: "Yapay zekâ ile değiştirilmiş / sentetik içerik" = EVET.
+- EKLER (12 Aralık, kullanıcı onayladı) — her animasyonlu Short'ta ZORUNLU:
+  1. Kelime kelime altyazı: plan sahnesine "speech":[konuşma_başı, konuşma_sonu] (Whisper kelime zamanlarından) ver; render_anim.py metni 3-4 kelimelik parçalar hâlinde gösterir, o anki kelime kanal renginde yanar.
+  2. Döngü sonu: metnin son cümlesi ilk sahneye bağlansın (ör. "...ve işte bu yüzden tarihin en kısa savaşı"), son kare ilk kareye benzer olsun; video baştan başlayınca kesintisiz aksın. Soru cümlesi bundan hemen önce.
+  3. Ertesi gün tanıtımı: plan'a "teaser": "<yarınki videonun merak cümlesi>" (EN kanalda "lang":"en"); son 2.6 sn üstte "YARIN/TOMORROW" kutusu çıkar. Haftanın son videosunda Pazar uzun videoyu tanıt. Bunun için videonun sonuna ~1.5 sn sessiz pay bırak (apad).
+  4. Maskot: plan'a "maskot": "<png yolu>"; ilk 1.2 sn ve son 2.9 sn sağ üstte yuvarlak rozet olarak görünür. Tarihin Dipnotu = kanal/anim/maskot/maskot_tarih_a.png (gözlüklü baykuş), Kapanmayan Dosyalar / Old Case Files = kanal/anim/maskot/maskot_suc_b.png (dedektif kedi) — kullanıcı farklısını seçerse burayı güncelle.
