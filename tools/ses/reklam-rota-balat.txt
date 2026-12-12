@@ -1,14 +1,12 @@
 # reklam-rb-1
-Balat'ta, Bizans'tan kalma ve çoğu kişinin bilmediği bir rota var.
+İstanbul'da, renkli evlerin arkasında çoğu kişinin bilmediği bir rota var.
 # reklam-rb-2
-Sabah onda Fethiye Camii'nden başla. İçindeki altın mozaikler yedi yüz yıllık.
+Haliç kıyısında, tamamen demirden yapılmış Bulgar Kilisesi'nden başla.
 # reklam-rb-3
-Yokuşu çık, Kırmızı Mektep'i Haliç manzarasıyla gör.
+Yokuşu çık. Kırmızı Mektep, tepede bir kale gibi seni bekliyor.
 # reklam-rb-4
-Merdivenli Yokuş'tan, renkli evlerin arasından Balat'a in.
+Merdivenli Yokuş'un başından Haliç'e bak.
 # reklam-rb-5
-Kariye'de dur. Bizans'ın en güzel mozaikleri burada.
+Sonra Kiremit Caddesi'nin renkli evleri arasından Balat'a in.
 # reklam-rb-6
-Finali Tekfur Sarayı'nda yap. Surların dibinde, kalabalıktan uzak.
-# reklam-rb-7
 Hafta sonu birlikte yürüyeceğin kişiye gönder. Rotanın tamamı, gezginharita nokta kom'da.
