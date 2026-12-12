@@ -252,7 +252,7 @@ if K:
     A['ses'] = OUT + '/ses_k.wav'
 def enc(dst, extra):
     subprocess.check_call(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{OUT}/video.mp4', '-i', A['ses'], '-map', '0:v', '-map', '1:a'] + extra +
-                          ['-pix_fmt', 'yuv420p', '-af', 'apad', '-shortest', '-movflags', '+faststart', dst + '.part.mp4']); os.replace(dst + '.part.mp4', dst)
+                          ['-pix_fmt', 'yuv420p', '-af', 'loudnorm=I=-17:TP=-1.5:LRA=11,aresample=48000,apad', '-shortest', '-movflags', '+faststart', dst + '.part.mp4']); os.replace(dst + '.part.mp4', dst)
 enc(f'{OUT}/{name}-shorts.mp4', ['-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-maxrate', '6M', '-bufsize', '12M', '-c:a', 'aac', '-b:a', '160k'])
 enc(f'{OUT}/{name}-web.mp4', ['-vf', 'scale=720:1280:flags=lanczos', '-c:v', 'libx264', '-preset', 'medium', '-crf', '27', '-maxrate', '1300k', '-bufsize', '2600k', '-c:a', 'aac', '-b:a', '96k'])
 tp = [c for c in caps if c[2] == '#TITLE'][0]
