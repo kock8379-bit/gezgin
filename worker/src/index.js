@@ -436,6 +436,40 @@ async function esitleAl(req, env, h, kod) {
   return json({ veri: JSON.parse(r.veri), zaman: r.zaman }, 200, { ...h, 'cache-control': 'no-store' });
 }
 
+// NASA Günün Astronomi Fotoğrafı (APOD): anahtarsız, apod.nasa.gov sayfasından okunur; 30 gün önbellek
+async function apodAl(req, env, h, ctx, tar) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(tar);
+  if (!m || tar < '1995-06-16') return json({ hata: 'tarih geçersiz' }, 400, h);
+  const cache = caches.default, anahtar = new Request('https://gezgin-apod/' + tar);
+  let r = await cache.match(anahtar);
+  if (!r) {
+    const url = `https://apod.nasa.gov/apod/ap${m[1].slice(2)}${m[2]}${m[3]}.html`;
+    const res = await fetch(url, { headers: { 'user-agent': 'gezginharita.com' } });
+    if (!res.ok) return json({ hata: 'bulunamadı' }, 404, h);
+    const t = await res.text();
+    // 2026'dan beri apod.nasa.gov sayfaları science.nasa.gov'a yönleniyor; iki biçimi de oku
+    const yeni = /science\.nasa\.gov/.test(res.url);
+    let bas = '', resim = '', telif = false, kredi = '', tur = 'diger';
+    if (yeni) {
+      bas = ((/<meta property="og:title" content="([^"]+)"/.exec(t) || [])[1] || '').replace(/^APOD:\s*\d{4} \w+ \d+\s*[-–]\s*/, '').replace(/\s*-\s*NASA Science\s*$/, '').replace(/&#8211;/g, '–').replace(/&amp;/g, '&');
+      const im = /https:\/\/assets\.science\.nasa\.gov\/(?:dynamicimage\/assets|content\/dam)\/science\/cds\/apod\/[^"?]+\.(?:jpe?g|png|gif)/i.exec(t);
+      if (im) { resim = im[0].replace('/content/dam/', '/dynamicimage/assets/') + '?w=1024'; tur = 'resim' } else if (/<iframe/i.test(t)) tur = 'video';
+      const kr = /<th[^>]*>\s*Credit\s*<\/th>\s*<td[^>]*>([\s\S]*?)<\/td>/i.exec(t);
+      kredi = kr ? kr[1].replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim().slice(0, 160) : '';
+      telif = /copyright/i.test(kredi);
+    } else {
+      const img = (/<a href="(image\/[^"]+)"/i.exec(t) || /<img[^>]+src="(image\/[^"]+)"/i.exec(t) || [])[1];
+      bas = ((/<b>\s*([^<]{3,160}?)\s*<\/b>/i.exec(t.split(/<center>/i)[2] || t) || [])[1] || '').trim();
+      telif = /copyright/i.test(t.split(/Explanation/i)[0] || '');
+      if (img) { resim = 'https://apod.nasa.gov/apod/' + img; tur = 'resim' } else if (/<iframe/i.test(t)) tur = 'video';
+    }
+    const o = { tarih: tar, baslik: bas, sayfa: res.url, tur, resim, telif, kredi };
+    r = new Response(JSON.stringify(o), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=2592000' } });
+    ctx.waitUntil(cache.put(anahtar, r.clone()));
+  }
+  return new Response(r.body, { status: 200, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=86400', ...h } });
+}
+
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url), h = cors(req, env), p = url.pathname.replace(/\/+$/, '') || '/';
@@ -465,6 +499,7 @@ export default {
       { const m = /^\/yonetim\/paylasim\/(\d+)$/.exec(p); if (m && req.method === 'POST') return await yonetimKarar(req, env, h, m[1]) }
       if (p === '/esitle' && req.method === 'POST') return await esitleKaydet(req, env, h);
       if (p.startsWith('/esitle/') && req.method === 'GET') return await esitleAl(req, env, h, p.slice(8));
+      if (p.startsWith('/apod/') && req.method === 'GET') return await apodAl(req, env, h, ctx, p.slice(6));
       return json({ hata: 'bulunamadı' }, 404, h);
     } catch (e) {
       return json({ hata: 'sunucu hatası' }, 500, h);

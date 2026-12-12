@@ -85,7 +85,7 @@ $('y').value='1995';
 $('s').innerHTML=ILLER.map((c,i)=>`<option value="${i}"${c[0]==='İstanbul'?' selected':''}>${c[0]}</option>`).join('');
 try{const k=JSON.parse(sessionStorage.getItem('gz-dg')||'null');if(k){$('g').value=k[0];$('a').value=k[1];$('y').value=k[2];if(k[3]!=null)$('s').value=k[3]}}catch(e){}
 // Üzücü, siyasi ve tartışmalı haberleri ayıkla
-const KOTU=/ölü|öldü|ölüm|öldürül|hayatını kaybet|yaşamını (yitir|kaybet)|can verdi|saldır|bomba|terör|darbe|muhtıra|katliam|suikast|savaş|işgal|idam|infaz|çatışma|deprem|kaza|düştü|çarptı|batt|yaralan|rehine|isyan|ayaklanma|intihar|soykırım|kırım|kıyım|pkk|seçim|parti|başbakan|cumhurbaşkan|hükû?met|hükümet|devlet başkan|anayasa|mahkeme|tutukla|gözaltı|kaçırıl|sel |selde|felaket|yangın|ambargo|ordu|asker|general|diktatör|hitler|nazi|ilhak|bağımsızlı|kürt|ermeni|kıbrıs|filistin|israil|irak|suriye|afganistan|skandal|tecavüz|taciz|istismar|uyuşturucu|lewinsky|nükleer|füze|silah|mülteci|grev|protesto|gösteri|sıkıyönetim|sürgün|cezaevi|hapis|mahkûm|istifa|görevden|başkanı oldu|başkanlığına|seçildi|yemin|kral|kraliçe|tahta|hanedan|papa |cami|kilise|mezhep|din|devrim|ihtilal|tahtt|kenan evren|darbeci|birlikleri|göreve başla|başkanı|şeriat|rejim|devlet yönetim|kararları|kararlaştır|vali|meclis|yasa|kanun/i;
+const KOTU=/ölü|öldü|ölüm|öldürül|hayatını kaybet|yaşamını (yitir|kaybet)|can verdi|saldır|bomba|terör|darbe|muhtıra|katliam|suikast|savaş|işgal|idam|infaz|çatışma|deprem|kaza|düştü|çarptı|batt|yaralan|rehine|isyan|ayaklanma|intihar|soykırım|kırım|kıyım|pkk|seçim|parti|başbakan|cumhurbaşkan|hükû?met|hükümet|devlet başkan|anayasa|mahkeme|tutukla|gözaltı|kaçırıl|sel |selde|felaket|yangın|ambargo|ordu|asker|general|diktatör|hitler|nazi|ilhak|bağımsızlı|kürt|ermeni|kıbrıs|filistin|israil|irak|suriye|afganistan|skandal|tecavüz|taciz|istismar|uyuşturucu|lewinsky|nükleer|füze|silah|mülteci|grev|protesto|gösteri|sıkıyönetim|sürgün|cezaevi|hapis|mahkûm|istifa|görevden|başkanı oldu|başkanlığına|seçildi|yemin|kral|kraliçe|tahta|hanedan|papa |cami|kilise|mezhep|din|devrim|ihtilal|tahtt|kenan evren|darbeci|birlikleri|göreve başla|başkanı|şeriat|rejim|devlet yönetim|kararları|kararlaştır|vali|meclis|yasa|kanun|polis|kovalamaca|cinayet|suç|olağanüstü h|tunceli|dersim/i;
 const IYI=/uzay|nasa|fırlatıl|keşf|icat|ilk |ilk kez|açıldı|hizmete|kuruldu|yayınlandı|yayımlandı|şampiyon|kazandı|olimpiyat|rekor|albüm|film|oscar|nobel|internet|bilgisayar|telefon|köprü|uydu|ay'|müze|unesco|festival|kupa|konser|tanıtıldı|piyasaya|rover|mars|jüpiter|teleskop|aşı|tedavi|patent/i;
 const temiz=t=>t.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/g,'').replace(/\{\{[^{}]*\}\}/g,'').replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g,'$1').replace(/'''?/g,'').replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();
 const iyi=t=>!KOTU.test(t)&&t.length>15;
@@ -148,8 +148,8 @@ function gokCiz(c,cx,cy,R,G,yazi){
   if(yazi){c.font=`600 ${R/22}px system-ui,sans-serif`;c.fillStyle='rgba(170,195,255,.75)';c.textAlign='center';
     for(const[ad,L]of G.cizgi){if(!ad)continue;const p=L.flat().filter(q=>q[0]>8);if(p.length<3)continue;let sx=0,sy=0;for(const[al,az]of p){const[x,y]=pr(al,az,R);sx+=x;sy+=y}c.fillText(ad,cx+sx/p.length,cy+sy/p.length+R/14)}}
   for(const g of G.gez){if(g.alt<0)continue;const[x,y]=pr(g.alt,g.az,R),r=Math.max(2.5,(1.5-g.mag)*R/160);c.beginPath();c.arc(cx+x,cy+y,r,0,7);c.fillStyle=g.renk;c.shadowColor=g.renk;c.shadowBlur=R/25;c.fill();c.shadowBlur=0;
-    c.font=`700 ${R/17}px system-ui,sans-serif`;c.fillStyle='#ffe7a8';c.textAlign='left';c.fillText(g.ad,cx+x+r+R/60,cy+y+R/60)}
-  if(G.ay.alt>0){const[x,y]=pr(G.ay.alt,G.ay.az,R);ayCiz(c,cx+x,cy+y,R/18,G.ay.faz);c.font=`700 ${R/17}px system-ui,sans-serif`;c.fillStyle='#fff';c.textAlign='left';c.fillText('Ay',cx+x+R/15,cy+y+R/60)}
+    c.font=`700 ${R/17}px system-ui,sans-serif`;c.fillStyle='#ffe7a8';const sol=x>R*.45;c.textAlign=sol?'right':'left';c.fillText(g.ad,cx+x+(sol?-1:1)*(r+R/60),cy+y+R/60)}
+  if(G.ay.alt>0){const[x,y]=pr(G.ay.alt,G.ay.az,R);ayCiz(c,cx+x,cy+y,R/18,G.ay.faz);c.font=`700 ${R/17}px system-ui,sans-serif`;c.fillStyle='#fff';const sl=x>R*.45;c.textAlign=sl?'right':'left';c.fillText('Ay',cx+x+(sl?-1:1)*R/15,cy+y+R/60)}
   c.restore();c.save();c.beginPath();c.arc(cx,cy,R,0,7);c.strokeStyle='rgba(242,184,75,.8)';c.lineWidth=R/120;c.stroke();
   c.font=`800 ${R/16}px system-ui,sans-serif`;c.fillStyle='#f2b84b';c.textAlign='center';c.textBaseline='middle';
   [['K',0],['D',90],['G',180],['B',270]].forEach(([h,az])=>{const q=az*Math.PI/180;c.fillText(h,cx-(R+R/11)*Math.sin(q),cy-(R+R/11)*Math.cos(q))});c.restore()}
@@ -161,10 +161,9 @@ async function nasaGoster(y,a,g){const sec=$('s-nasa'),k=$('nasa');sec.hidden=tr
   const dd=new Date(y,a-1,g),ilk=new Date(1995,5,16);let yy=y,not='';
   if(dd<ilk){yy=2000;not=`NASA'nın günlük fotoğrafları 1995'te başladı; bu, doğum gününün (${g} ${AY[a-1]}) 2000 yılındaki fotoğrafı.`}
   const tar=`${yy}-${String(a).padStart(2,'0')}-${String(g).padStart(2,'0')}`;
-  try{const j=await js('https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY&thumbs=true&date='+tar);
-    const link=`https://apod.nasa.gov/apod/ap${tar.slice(2).replace(/-/g,'')}.html`;
-    const serbest=!j.copyright,resim=j.media_type==='image'?j.url:(j.thumbnail_url||'');
-    k.innerHTML=`<figure>${serbest&&resim?`<img src="${es(resim)}" alt="${es(j.title)}" loading="lazy">`:''}<figcaption><b>${es(j.title)}</b> · ${es(tar.split('-').reverse().join('.'))}<br>${not?es(not)+'<br>':''}${serbest?'Görsel: NASA':'Bu görselin telif hakkı başkasına ait olduğu için burada gösterilmiyor.'} · <a href="${link}" target="_blank" rel="noopener">NASA'da aç</a></figcaption></figure>`;sec.hidden=false}catch(e){}}
+  try{const j=await js('https://gezgin-api.gezginharita.workers.dev/apod/'+tar);
+    const serbest=!j.telif,resim=j.tur==='resim'?j.resim:'';
+    k.innerHTML=`<figure>${serbest&&resim?`<img src="${es(resim)}" alt="${es(j.baslik)}" loading="lazy">`:''}<figcaption><b>${es(j.baslik||'NASA APOD')}</b> · ${es(tar.split('-').reverse().join('.'))}<br>${not?es(not)+'<br>':''}${serbest&&resim?'Görsel: NASA':(j.tur==='video'?'Bu günün seçimi bir video.':'Bu görselin telif hakkı başkasına ait olduğu için burada gösterilmiyor.')} · <a href="${es(j.sayfa)}" target="_blank" rel="noopener">NASA'da aç</a></figcaption></figure>`;sec.hidden=false}catch(e){}}
 let SON=null;
 $('bak').onclick=async()=>{
   const g=+$('g').value,a=+$('a').value,y=+$('y').value,ayAd=AY[a-1];
