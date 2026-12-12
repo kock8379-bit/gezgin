@@ -1,0 +1,30 @@
+{
+ "fotolar": [
+  {
+   "ad": "sultanahmet-1",
+   "wiki": "en:Obelisk of Theodosius"
+  },
+  {
+   "ad": "sultanahmet-2",
+   "wiki": "en:Sultan Ahmed Mosque"
+  },
+  {
+   "ad": "sultanahmet-3",
+   "wiki": "en:Hagia Sophia"
+  },
+  {
+   "ad": "sultanahmet-4",
+   "wiki": "en:Basilica Cistern"
+  },
+  {
+   "ad": "sultanahmet-5",
+   "wiki": "en:Topkapı Palace"
+  }
+ ],
+ "binalar": [
+  {
+   "ad": "sultanahmet",
+   "bbox": "41.0014,28.9702,41.0139,28.9859"
+  }
+ ]
+}
