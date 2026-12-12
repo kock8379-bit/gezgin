@@ -101,20 +101,26 @@ elif MOD == "otomatik":
     if any(k.get("tarih") == bugun and k.get("oto") for k in kayit):
         print("Bugun zaten otomatik paylasildi."); sys.exit(0)
     yapildi = {k["f"] for k in kayit}
-    # Pazar günleri reklam videosu (sırayla, en uzun süredir paylaşılmayan)
-    if datetime.now(timezone(timedelta(hours=3))).weekday() == 6 and os.path.exists("video/reklamlar.json"):
-        rek = [r for r in json.load(open("video/reklamlar.json")) if r.get("kalite") == "temiz"]
+    # Haftalık plan (İstanbul saati): Pzt–Per tanıtım videosu, Cuma rota, Cumartesi Gezgin Zaman,
+    # Pazar diğer özellikler. O türde son 28 günde paylaşılmamış video yoksa o gün tanıtım paylaşılır.
+    PLAN = {4: "rota", 5: "zaman", 6: "ozellik"}
+    tur = PLAN.get(datetime.now(timezone(timedelta(hours=3))).weekday())
+    if tur and os.path.exists("video/reklamlar.json"):
+        son = {}
+        for k in kayit:
+            son[k["f"]] = max(son.get(k["f"], ""), k.get("tarih", ""))
+        sinir = (datetime.now(timezone(timedelta(hours=3))) - timedelta(days=28)).strftime("%Y-%m-%d")
+        rek = [r for r in json.load(open("video/reklamlar.json"))
+               if r.get("kalite") == "temiz" and r.get("tur", "ozellik") == tur and son.get(r["f"], "") < sinir]
         if rek:
-            son = {}
-            for k in kayit:
-                son[k["f"]] = max(son.get(k["f"], ""), k.get("tarih", ""))
             it = min(rek, key=lambda r: son.get(r["f"], ""))
-            print("Pazar reklami:", it["f"])
+            print(f"Haftalik plan ({tur}):", it["f"])
             link = yayinla(host, video_url(it), it["paylas"]["tr"])
-            kayit.append({"f": it["f"], "ad": it["t"][0], "tarih": bugun, "link": link, "oto": True, "reklam": True})
+            kayit.append({"f": it["f"], "ad": it["t"][0], "tarih": bugun, "link": link, "oto": True, "reklam": True, "tur": tur})
             json.dump(kayit, open(KAYIT, "w"), ensure_ascii=False, indent=1)
             open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write("degisti=1\n")
             sys.exit(0)
+        print(f"{tur} turunde uygun video yok; tanitim paylasiliyor.")
     aday = [it for it in sira() if it["f"] not in yapildi and it.get("kalite") == "temiz" and (it.get("paylas") or {}).get("tr")]
     if not aday:
         print("Paylasilacak yeni video yok."); sys.exit(0)

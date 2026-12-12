@@ -9,7 +9,8 @@
    "tr": "Eski fotoğraf tam nerede çekilmiş? Gezgin seni o noktaya götürür, kamerayı açar, eskiyle bugünü üst üste koyar. Hizala ve çek! 📷 Ücretsiz: gezginharita.com #gezgin #istanbul #tarih #eskiistanbul #ayasofya #seyahat"
   },
   "hd": "dal",
-  "kalite": "temiz"
+  "kalite": "temiz",
+  "tur": "zaman"
  },
  {
   "f": "reklam-ayasofya",
@@ -21,7 +22,8 @@
    "tr": "Ayasofya'nın önündesin. Aynı yer 140 yıl önce nasıldı? Gezgin'i aç, kaydır, geçmişle bugünü karşılaştır. Ücretsiz: gezginharita.com #gezgin #ayasofya #istanbul #tarih #eskiistanbul #seyahat"
   },
   "hd": "dal",
-  "kalite": "temiz"
+  "kalite": "temiz",
+  "tur": "zaman"
  },
  {
   "f": "reklam-eski-adlar",
@@ -31,6 +33,20 @@
   ],
   "paylas": {
    "tr": "İstanbul'un eski adını biliyor musun? Gezgin'de haritayı aç, 📜 Eski adlar'a dokun: Konstantinopolis, Ankyra, Smyrna… Şehirler tarihteki adlarıyla karşında. Ücretsiz: gezginharita.com #gezgin #tarih #istanbul #konstantinopolis #eskiadlar #harita"
+  },
+  "hd": "dal",
+  "kalite": "temiz",
+  "tur": "ozellik"
+ },
+ {
+  "f": "reklam-rota-balat",
+  "t": [
+   "Rota: Herkesin kaçırdığı Balat",
+   "Route: Balat"
+  ],
+  "tur": "rota",
+  "paylas": {
+   "tr": "Balat'a gelenlerin çoğu aynı sokakta fotoğraf çekip dönüyor. Asıl güzellik birkaç sokak ötede 👀 Viyana'dan gemiyle gelen demir kilise, tepedeki Kırmızı Mektep, Haliç manzaralı yokuş… 1,1 km, ücretsiz. Kaydet, hafta sonu birlikte yürüyeceğin kişiye gönder! Harita ve yol tarifi: gezginharita.com/rota/balat (link bio'da) #balat #fener #istanbul #yürüyüşrotası #gezilecekyerler #haftasonu #gezgin"
   },
   "hd": "dal",
   "kalite": "temiz"
