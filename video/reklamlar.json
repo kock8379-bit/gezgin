@@ -50,5 +50,31 @@
   },
   "hd": "dal",
   "kalite": "temiz"
+ },
+ {
+  "f": "reklam-ozellik-ai",
+  "t": [
+   "Özellik: Gezgin AI",
+   "Feature: Gezgin AI"
+  ],
+  "tur": "ozellik",
+  "hd": "dal",
+  "kalite": "temiz",
+  "paylas": {
+   "tr": "Bir gün planı çıkarmak saatler sürmesin 🙌 Gezgin AI'ya nereye, ne kadar süre ve neleri sevdiğini yaz; yalnızca gerçek tarihi yerlerden saat saat plan ve rota hazırlasın. Ücretsiz: gezginharita.com (link bio'da) #gezgin #gezilecekyerler #seyahatplanı #yapayzeka #tarih #türkiye"
+  }
+ },
+ {
+  "f": "reklam-zaman-ozellik",
+  "t": [
+   "Özellik: Gezgin Zaman",
+   "Feature: Gezgin Time"
+  ],
+  "tur": "zaman",
+  "hd": "dal",
+  "kalite": "temiz",
+  "paylas": {
+   "tr": "Ayasofya yüzyıllar önce nasıl görünüyordu? Gezgin Zaman'da eski gravürler ve fotoğraflar yıllara göre sıralı; parmağını kaydır, dünü ve bugünü yan yana gör ⏳ Ücretsiz: gezginharita.com (link bio'da) #gezgin #ayasofya #eskiistanbul #tarih #istanbul #dünvebugün"
+  }
  }
 ]
