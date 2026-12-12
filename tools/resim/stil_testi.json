@@ -1,0 +1,40 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b.png"
+ ],
+ "items": [
+  {
+   "name": "tarih_zanzibar",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: 1896 Zanzibar: three small British steam gunships in a turquoise harbor firing at a white palace with a tall clock tower, smoke puffs, palm trees; tense but not violent, no people hurt visible."
+  },
+  {
+   "name": "tarih_lagari",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: 1633 Istanbul: an Ottoman man in a turban and kaftan rides a big seven-branched firework rocket high above the Bosphorus at sunset, mosques and minarets below, a crowd waving from the shore."
+  },
+  {
+   "name": "tarih_emu",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: 1932 Western Australia: two puzzled soldiers in old khaki uniforms with a vintage machine gun on a truck, while dozens of emus run happily across a golden wheat field; comedic mood."
+  },
+  {
+   "name": "tarih_dans",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: 1518 Strasbourg: a medieval town square where many townspeople in colorful medieval clothes dance wildly and cannot stop, exhausted faces, a worried musician playing, half-timbered houses."
+  },
+  {
+   "name": "suc_dyatlov",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: February 1959 Ural Mountains: a lonely tent on a snowy slope at night, slashed open from the inside, a line of footprints in the snow leading down into the dark forest, cold moonlight."
+  },
+  {
+   "name": "suc_maryceleste",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: 1872 Atlantic Ocean: an old two-masted sailing ship drifting alone in fog, sails half set, deck completely empty, a lantern still glowing, eerie calm sea."
+  },
+  {
+   "name": "suc_cooper",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: 1971 night: the rear stairs of an old passenger jet lowered in the rain high above dark forests, a man in a suit and dark sunglasses seen from behind holding a parachute bag, wind and rain."
+  },
+  {
+   "name": "suc_somerton",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: 1948 Somerton beach Australia at dawn: an empty seawall and sand, a single lit cigarette and a small torn paper scrap on the stone, footprints leading away, mysterious mood; no people."
+  }
+ ]
+}
