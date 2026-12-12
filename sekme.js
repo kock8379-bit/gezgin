@@ -15,6 +15,14 @@ const TABS=[
  {id:'rehber',sel:'#vitrin,#dunya,#kategoriler,#rehberler',ad:ad('navGuides','Rehberler','Guides'),alt:TR?'81 il ve dünya ülkeleri, kısa hikâyeleriyle':'81 Turkish provinces and countries worldwide',bg:'linear-gradient(150deg,#c46a43,#7a2e1d)'},
  {id:'planla',sel:'#planla',ad:TR?'Planla':'Plan',alt:TR?'Gezgin AI, hızlı plan ve gizli cennetler':'Gezgin AI, quick plans and hidden gems',bg:'linear-gradient(150deg,#4a3a78,#241c45)'},
  {id:'listem',sel:'#listem,body>footer',ad:ad('navList','Listem','My list'),alt:TR?'Kaydettiğin yerler ve gezgin pasaportun':'Your saved places and travel passport',bg:'linear-gradient(150deg,#b23a4e,#5e1424)'}];
+const OZ=[
+ {id:'zaman',e:'⏳',ad:['Gezgin Zaman','Gezgin Time'],alt:['Yerlerin 100 yıl önceki fotoğrafları, dün–bugün ve aynı noktadan çek','Old photos of places, then vs now'],bg:'linear-gradient(150deg,#8a5a2b,#4a2e14)'},
+ {id:'eski',e:'📜',ad:['Eski adlar','Old names'],alt:['Şehirlerin tarihteki adları haritada','Historic city names on the map'],bg:'linear-gradient(150deg,#6b4f2a,#3a2a14)'},
+ {id:'ad',e:'🏷️',ad:['Adın hikâyesi',''],alt:['Memleketinin adı nereden geliyor?',''],bg:'linear-gradient(150deg,#2f5d7a,#173447)',tr:1},
+ {id:'rota',e:'🚶',ad:['Yürüyüş rotaları','Walking routes'],alt:['Haritası ve yol tarifi hazır tarihi yürüyüşler','Ready-made historic walks with maps'],bg:'linear-gradient(150deg,#2f6b5e,#173c35)'},
+ {id:'gizli',e:'💎',ad:['Gizli cennetler','Hidden gems'],alt:['Kalabalıktan uzak, az bilinen yerler','Lesser-known places away from crowds'],bg:'linear-gradient(150deg,#1f6f8b,#0e3a4a)'},
+ {id:'ai',e:'✨',ad:['Gezgin AI','Gezgin AI'],alt:['Sana özel gezi planını hazırlasın','Plans your trip for you'],bg:'linear-gradient(150deg,#4a3a78,#241c45)'},
+ {id:'pas',e:'🛂',ad:['Gezgin pasaportu','Travel passport'],alt:['Gezdiğin yerleri topla, damga kazan','Collect the places you visit'],bg:'linear-gradient(150deg,#a8432f,#5a1f14)'}];
 const KART=TABS.slice(1),HEPSI=TABS.map(t=>t.sel).join(',');
 const st=document.createElement('style');st.textContent=`
 body.sk :is(${HEPSI}){display:none}
@@ -70,6 +78,13 @@ body.sk :is(#vitrin,#planla,#listem){padding-top:12px}
 .sk-k .n[data-z]{display:none}
 .sk-dg{display:flex;align-items:center;gap:14px;margin-top:12px;padding:16px;border-radius:20px;background:linear-gradient(120deg,#5b3a8a,#2a1745);color:#fff;text-decoration:none;box-shadow:0 10px 26px rgba(40,15,5,.22)}
 .sk-dg>span:first-child{font-size:38px;line-height:1}.sk-dg b{display:block;font:800 21px/1.15 Fraunces,serif}.sk-dg small{display:block;font-size:13px;opacity:.85;margin-top:3px}.sk-dg i{margin-left:auto;font-style:normal;font-size:24px;color:#f2b84b}
+.sk-oh{margin:24px 0 10px;font:800 23px/1.15 Fraunces,serif}
+.sk-oz{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:900px){.sk-oz{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.sk-o{position:relative;border:0;border-radius:18px;padding:14px;min-height:128px;display:flex;flex-direction:column;justify-content:flex-end;gap:3px;text-align:left;color:#fff;cursor:pointer;font:inherit;box-shadow:0 8px 20px rgba(40,15,5,.18);overflow:hidden;transition:transform .2s}
+.sk-o:active{transform:scale(.97)}.sk-o:hover{transform:translateY(-2px)}
+.sk-o .e{position:absolute;top:10px;right:12px;font-size:34px;line-height:1;filter:drop-shadow(0 2px 4px rgba(0,0,0,.3))}
+.sk-o b{font:800 18px/1.15 Fraunces,serif;padding-right:30px}.sk-o small{font-size:12.5px;line-height:1.35;opacity:.88}
 .sk-kis{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .sk-kis a,.sk-kis button{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 15px;border-radius:21px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 14px/1 Figtree,"Figtree Fallback",system-ui,sans-serif;text-decoration:none;cursor:pointer}
 .sk-geri{display:none;position:sticky;top:calc(58px + env(safe-area-inset-top));z-index:1050;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -83,7 +98,7 @@ const svg=(d,c)=>`<svg class="${c||''}" viewBox="0 0 24 24" aria-hidden="true">$
 /* ana sayfa kartları */
 const ana=document.createElement('section');ana.id='anasayfa';
 ana.innerHTML=`<div class="wrap"><div class="sk-kartlar">${KART.map(t=>`<button type="button" class="sk-k" data-sk="${t.id}" style="background:${t.bg}">${svg(IC[t.id],'bg')}<span class="i">${svg(IC[t.id])}</span><b>${t.ad}</b><small>${t.alt}</small>${t.id==='listem'?'<i class="n" data-z></i>':''}</button>`).join('')}</div>
- ${TR?`<a class="sk-dg" href="/dogdugun-gun/"><span>🎂</span><span><b>Doğduğun gün ne oldu?</b><small>O gece gökyüzü, Ay ve dünyada olanlar · kartını paylaş</small></span><i>→</i></a>`:''}<div class="sk-kis"><a href="/rota/">🚶 ${TR?'Yürüyüş rotaları':'Walking routes'}</a><button type="button" data-ea>📜 ${TR?'Eski adlar haritası':'Old names map'}</button>${TR?'<a href="/ad/">🏷️ Adı nereden geliyor?</a>':''}</div>
+ ${TR?`<a class="sk-dg" href="/dogdugun-gun/"><span>🎂</span><span><b>Doğduğun gün ne oldu?</b><small>O gece gökyüzü, Ay ve dünyada olanlar · kartını paylaş</small></span><i>→</i></a>`:''}<h3 class="sk-oh">${TR?'Özellikler':'Features'}</h3><div class="sk-oz">${OZ.filter(o=>TR||!o.tr).map(o=>`<button type="button" class="sk-o" data-oz="${o.id}" style="background:${o.bg}"><span class="e">${o.e}</span><b>${TR?o.ad[0]:o.ad[1]}</b><small>${TR?o.alt[0]:o.alt[1]}</small></button>`).join('')}</div>
  ${[['inci',TR?'Türkiye’nin incileri':'Gems of Türkiye','rehber','#vitrin'],['rota',TR?'Yürüyüş rotaları':'Walking routes','url','/rota/'],...(TR?[['ad','Memleketinin adı nereden geliyor?','url','/ad/']]:[]),['kat',TR?'Ne görmek istersin?':'What do you want to see?','rehber','#kategoriler'],['dunya',TR?'Dünyanın harikaları':'Wonders of the world','rehber','#dunya']]
    .map(([k,b,h,y])=>`<section class="sk-s" data-s="${k}" hidden><div class="sk-sh"><h3>${b}</h3><button type="button" data-tum="${y}">${TR?'Tümü':'See all'} →</button></div><div class="sk-tr"></div></section>`).join('')}</div>`;
 const hero=document.querySelector('header.hero');(hero||document.querySelector('nav.top')).after(ana);
@@ -116,7 +131,17 @@ function git(id,o){o=o||{};if(!TABS.some(t=>t.id===id))id='ana';
   if(o.ust)window.scrollTo(0,0)}
 window.addEventListener('popstate',e=>git(e.state&&e.state.sk||'ana',{pop:1,ust:1}));
 geri.querySelector('button').onclick=()=>git('ana',{ust:1});
-ana.addEventListener('click',e=>{const k=e.target.closest('[data-sk]');if(k){git(k.dataset.sk,{ust:1});return}
+function ozAc(id){
+  if(id==='ad'){location.href='/ad/';return}
+  if(id==='rota'){location.href='/rota/';return}
+  if(id==='eski'){git('harita',{ust:1});setTimeout(()=>{const b=document.querySelector('.eaBtn');if(b&&b.getAttribute('aria-pressed')!=='true')b.click()},80);return}
+  if(id==='ai'){const f=document.querySelector('.gzai-fab');if(f)f.click();return}
+  if(id==='gizli'){git('planla',{ust:1});const t0=Date.now(),iv=setInterval(()=>{const b=document.querySelector('[data-pltab="gizli"]');if(b){clearInterval(iv);b.click();sIV.call(document.getElementById('planla'),{block:'start'})}else if(Date.now()-t0>5000)clearInterval(iv)},150);return}
+  if(id==='pas'){git('listem',{ust:1});const t0=Date.now(),iv=setInterval(()=>{const p=document.getElementById('gzPass');if(p){clearInterval(iv);sIV.call(p,{block:'start'})}else if(Date.now()-t0>5000)clearInterval(iv)},150);return}
+  if(id==='zaman'){const Z=window.GZ;if(!Z)return;const g=Z.GUIDES().find(x=>x.id==='istanbul');const it=g&&Z.GP(g).find(i=>i.name[0]==='Ayasofya');if(!it)return;Z.openItem(it.id);
+    const t0=Date.now(),iv=setInterval(()=>{const z=document.querySelector('#sheet .gzt');if(z){clearInterval(iv);const git_=()=>z.scrollIntoView({behavior:'smooth',block:'start'});git_();setTimeout(git_,900);setTimeout(git_,2000)}else if(Date.now()-t0>8000)clearInterval(iv)},250)}}
+ana.addEventListener('click',e=>{const o=e.target.closest('[data-oz]');if(o){ozAc(o.dataset.oz);return}
+  const k=e.target.closest('[data-sk]');if(k){git(k.dataset.sk,{ust:1});return}
   if(e.target.closest('[data-ea]')){git('harita',{ust:1});setTimeout(()=>{const b=document.querySelector('.eaBtn');if(b&&b.getAttribute('aria-pressed')!=='true')b.click()},80)}});
 /* başka kodların kaydırmaları doğru bölümü açsın */
 const sIV=Element.prototype.scrollIntoView;
