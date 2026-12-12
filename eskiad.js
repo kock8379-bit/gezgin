@@ -2,9 +2,9 @@
    Açılıp kapanır; seçim yalnızca bu cihazda hatırlanır. Veri elle derlendi (yaygın kabul gören adlar). */
 (function(){
 const TX={
-tr:{btn:'📜 Eski adlar',on:'Eski adlar açık',today:'Bugün',was:'Eski adları',tip:'Haritada şehirlerin tarihteki adları gösteriliyor. Bir ada dokun.',
+tr:{btn:'📜 Eski adlar',on:'Eski adlar açık',today:'Bugün',was:'Eski adları',tip:'Haritada şehirlerin tarihteki adları gösteriliyor. Bir ada dokun.',bos:'Bu bölgede kayıtlı eski ad yok; şimdilik bilinen tarihi şehirler var.',
   e:{a:'Antik çağ',r:'Roma dönemi',b:'Bizans dönemi',o:'Osmanlı dönemi',m:'Orta Çağ',y:'Yakın dönem',k:'Sömürge dönemi',s:'Sovyet dönemi'}},
-en:{btn:'📜 Old names',on:'Old names on',today:'Today',was:'Former names',tip:'Showing the historical names of cities. Tap a name.',
+en:{btn:'📜 Old names',on:'Old names on',today:'Today',was:'Former names',tip:'Showing the historical names of cities. Tap a name.',bos:'No recorded former names in this area yet; we cover major historic cities.',
   e:{a:'Antiquity',r:'Roman era',b:'Byzantine era',o:'Ottoman era',m:'Middle Ages',y:'Modern era',k:'Colonial era',s:'Soviet era'}}};
 /* [enlem, boylam, bugünkü ad TR, EN, [[eski ad, dönem], ...], önem 1-2, (haritada yazılacak adın sırası; yoksa sonuncusu)] */
 const D=[
@@ -48,6 +48,29 @@ const D=[
 [38.675,39.223,'Elazığ','Elazığ',[['Mamuretülaziz','o']],2],
 [38.502,43.373,'Van','Van',[['Tuşpa','a']],2],
 [38.625,34.714,'Nevşehir','Nevşehir',[['Muşkara','o']],2],
+[38.614,27.429,'Manisa','Manisa',[['Magnesia','a']],2],
+[37.845,27.839,'Aydın','Aydın',[['Tralleis','a'],['Güzelhisar','o']],2,0],
+[37.215,28.364,'Muğla','Muğla',[['Mobolla','a']],2],
+[38.682,29.408,'Uşak','Uşak',[['Temenothyrai','a']],2],
+[37.764,30.556,'Isparta','Isparta',[['Baris','a']],2],
+[37.966,34.679,'Niğde','Niğde',[['Nakida','a']],2],
+[37.181,33.215,'Karaman','Karaman',[['Laranda','a']],2],
+[38.369,34.029,'Aksaray','Aksaray',[['Archelais','r']],2],
+[40.601,33.613,'Çankırı','Çankırı',[['Gangra','a']],2],
+[40.735,31.606,'Bolu','Bolu',[['Bithynion','a'],['Klaudiopolis','r']],2,1],
+[41.735,27.225,'Kırklareli','Kırklareli',[['Kırkkilise','o']],2],
+[40.978,27.511,'Tekirdağ','Tekirdağ',[['Rhaidestos','b'],['Tekfurdağı','o']],2,1],
+[40.146,26.405,'Çanakkale','Çanakkale',[['Kale-i Sultaniye','o']],2],
+[40.142,29.979,'Bilecik','Bilecik',[['Belokoma','b']],2],
+[39.719,43.051,'Ağrı','Ağrı',[['Karaköse','y']],2],
+[37.574,43.741,'Hakkari','Hakkari',[['Çölemerik','o']],2],
+[37.887,41.132,'Batman','Batman',[['İluh','y']],2],
+[37.764,38.276,'Adıyaman','Adıyaman',[['Hısn-ı Mansur','o']],2],
+[36.812,34.641,'Mersin','Mersin',[['Zephyrion','a']],2],
+[41.025,40.517,'Rize','Rize',[['Rhizaion','a']],2],
+[40.460,39.481,'Gümüşhane','Gümüşhane',[['Argyroupolis','b']],2],
+[37.950,27.368,'Selçuk','Selçuk',[['Ayasuluğ','o']],2],
+[38.048,44.015,'Başkale','Başkale',[['Adamma','a'],['Elbak','o']],2,0],
 [48.857,2.352,'Paris','Paris',[['Lutetia','r']],1],
 [51.507,-0.128,'Londra','London',[['Londinium','r']],1],
 [48.208,16.373,'Viyana','Vienna',[['Vindobona','r']],1],
@@ -114,7 +137,7 @@ const D=[
 [-17.829,31.052,'Harare','Harare',[['Salisbury','k']],2],
 [-4.441,15.266,'Kinşasa','Kinshasa',[['Léopoldville','k']],2]];
 const KEY='gz-eskiad';
-let Z,map,T,grp=null,btn,on=false;
+let Z,map,T,grp=null,btn,on=false,not=null;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function css(){const s=document.createElement('style');s.textContent=`
 .eaBtn{position:absolute;z-index:500;top:12px;right:12px;min-height:38px;padding:0 14px;border-radius:19px;border:0;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25);background:var(--card);color:var(--ink)}
@@ -123,6 +146,7 @@ function css(){const s=document.createElement('style');s.textContent=`
 .ea b{display:block;font:italic 700 15px/1.1 Georgia,'Times New Roman',serif;color:#6b2a14;text-shadow:0 0 3px #fff8ee,0 0 3px #fff8ee,0 0 6px #fff8ee}
 .ea s{display:block;text-decoration:none;font:600 10px/1.2 system-ui,sans-serif;color:#5b4a3f;text-shadow:0 0 3px #fff,0 0 3px #fff}
 .ea.k2 b{font-size:13px}
+.eaNot{position:absolute;z-index:500;left:50%;bottom:34px;transform:translateX(-50%);max-width:calc(100% - 24px);padding:7px 12px;border-radius:14px;background:rgba(40,20,10,.82);color:#fbeee0;font:600 13px/1.3 system-ui,sans-serif;text-align:center;pointer-events:none}.eaNot[hidden]{display:none}
 .eaPop{font:14px/1.45 system-ui,sans-serif;min-width:170px}.eaPop h4{margin:0 0 4px;font:700 16px system-ui,sans-serif}
 .eaPop li{margin:2px 0}.eaPop i{font-family:Georgia,serif;font-weight:700;color:#6b2a14}.eaPop small{color:#7a6a5f}`;document.head.appendChild(s)}
 function build(){
@@ -134,14 +158,16 @@ function build(){
     m.bindPopup(`<div class="eaPop"><h4>${esc(today)}</h4><small>${esc(T.was)}</small><ul style="margin:4px 0 0;padding-left:18px">${ns.map(([n,e])=>`<li><i>${esc(n)}</i> <small>· ${esc(T.e[e]||'')}</small></li>`).join('')}</ul></div>`);
     grp.addLayer(m)}
   return grp}
-function seviye(){if(!grp)return;const z=map.getZoom();grp.eachLayer(m=>{const el=m.getElement?.();if(el)el.style.display=(m._k===1?z>=5:z>=7)?'':'none'})}
+function seviye(){if(!grp)return;const z=map.getZoom(),b=map.getBounds();let gor=0;grp.eachLayer(m=>{const g=(m._k===1?z>=5:z>=7);const el=m.getElement?.();if(el)el.style.display=g?'':'none';if(g&&b.contains(m.getLatLng()))gor++});
+  if(!not){not=document.createElement('div');not.className='eaNot';document.querySelector('.mapwrap')?.appendChild(not)}
+  not.textContent=T.bos;not.hidden=!(on&&z>=7&&!gor)}
 function set(v,kaydet){on=v;btn.setAttribute('aria-pressed',v);btn.textContent=T.btn;
-  if(v){(grp||build()).addTo(map);seviye();if(kaydet)Z.toast?.(T.tip)}else if(grp)grp.remove();
+  if(v){(grp||build()).addTo(map);seviye();if(kaydet)Z.toast?.(T.tip)}else{if(grp)grp.remove();if(not)not.hidden=true}
   if(kaydet)try{localStorage.setItem(KEY,v?'1':'0')}catch(e){}}
 function start(){Z=window.GZ;map=Z?.map;if(!map||!window.L)return;T=TX[Z.lang()==='tr'?'tr':'en'];css();
   const w=document.querySelector('.mapwrap');if(!w)return;
   btn=document.createElement('button');btn.type='button';btn.className='eaBtn';btn.setAttribute('aria-pressed','false');btn.textContent=T.btn;
-  btn.onclick=()=>set(!on,true);w.appendChild(btn);map.on('zoomend',seviye);
+  btn.onclick=()=>set(!on,true);w.appendChild(btn);map.on('moveend',seviye);
   let k='0';try{k=localStorage.getItem(KEY)||'0'}catch(e){}if(k==='1')set(true,false)}
 if(window.GZ)start();else window.addEventListener('gz-ready',start,{once:true});
 })();
