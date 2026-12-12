@@ -77,6 +77,20 @@ const temiz=t=>t.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/g,'').replace(/\{\{[^
 const iyi=t=>!KOTU.test(t)&&t.length>15;
 const puan=t=>(IYI.test(t)?3:0)+(/türk|istanbul|ankara|izmir/i.test(t)?1:0)-(t.length>220?1:0);
 const TRK=/türk|istanbul|ankara|izmir|bursa|antalya|anadolu|galatasaray|fenerbahçe|beşiktaş|trabzonspor|boğaziçi|kapadokya/i;
+const KOTU_EN=/kill|dies|died|death|dead|attack|bomb|war\b|wars\b|coup|massacre|assassin|invasion|invade|execut|earthquake|crash|election|president|prime minister|party|terror|riot|hostage|shoot|military|army|troops|protest|independence|religio|church|mosque|kurd|armenian|israel|palestin|iraq|syria|afghan|scandal|rape|abuse|nuclear|missile|weapon|refugee|strike|sentenc|prison|resign|elected|king|queen|pope|disaster|flood|fire|hijack|genocide|rebel|guerrilla|militant|sanction|annex|treaty|minister|parliament|government|cabinet|senate|congress|court|trial|arrest|police|murder|crime|plane|accident|storm|hurricane|cyclone|famine|epidemic|outbreak|virus/i;
+const AYEN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const temizEn=t=>temiz(t).replace(/\s*\(\s*\)/g,'');
+async function yilEn(y){
+  const j=await js('https://en.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&prop=wikitext&redirects=1&origin=*&page='+y);
+  const w=j.parse.wikitext,a=w.search(/==\s*Events\s*==/),b=w.search(/==\s*(Births|Deaths)\s*==/);
+  const blok=a<0?'':w.slice(a,b>a?b:undefined),out=[];let cur=null;
+  blok.split('\n').forEach(l=>{
+    let m=l.match(/^\*\s*\[\[(\w+ \d{1,2})(?:\|[^\]]*)?\]\]\s*(?:[-–—:]\s*(.+))?$/);
+    if(m){cur=m[1];if(m[2]){const t=temizEn(m[2]);if(t)out.push({g:cur,t})}return}
+    m=l.match(/^\*\*\s*(.+)/);if(m&&cur){const t=temizEn(m[1]);if(t)out.push({g:cur,t})}else if(!l.startsWith('*'))cur=cur});
+  return out}
+const enGun=s=>{const m=s.match(/^(\w+) (\d+)$/);return m?[AYEN.indexOf(m[1]),+m[2]]:null};
+const trGun=s=>{const m=s.match(/^(\d+) (\S+)$/);return m?[AY.indexOf(m[2]),+m[1]]:null};
 async function js(u){const r=await fetch(u);if(!r.ok)throw new Error(r.status);return r.json()}
 async function yilOlaylari(y){
   const j=await js('https://tr.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&prop=wikitext&redirects=1&origin=*&page='+y);
@@ -96,25 +110,38 @@ function de(n){const s=String(n),son=+s.slice(-1),on=+s.slice(-2,-1)||0;
 let SON=null;
 $('bak').onclick=async()=>{
   const g=+$('g').value,a=+$('a').value,y=+$('y').value,ayAd=AY[a-1];
-  const d=new Date(y,a-1,g);if(d.getMonth()!==a-1){alert('Bu tarih takvimde yok.');return}
+  var d=new Date(y,a-1,g);if(d.getMonth()!==a-1){alert('Bu tarih takvimde yok.');return}
   try{sessionStorage.setItem('gz-dg',JSON.stringify([g,a,y]))}catch(e){}
   $('sonuc').hidden=false;$('yuk').hidden=false;['l-gun','l-tr','l-yil','l-unlu','l-eski'].forEach(i=>$(i).innerHTML='');
   $('h-gun').textContent=`${g} ${ayAd} ${de(y)} dünyada`;$('h-yil').textContent=`${y} yılında dünyada`;$('h-eski').textContent=`Tarihte ${g} ${ayAd}`;
   $('sonuc').scrollIntoView({behavior:'smooth'});
   const mm=String(a).padStart(2,'0'),dd=String(g).padStart(2,'0');
-  const [gunF,yil]=await Promise.all([js(`https://tr.wikipedia.org/api/rest_v1/feed/onthisday/all/${mm}/${dd}`).catch(()=>({})),yilOlaylari(y).catch(()=>[])]);
+  const [gunF,yil,gunEn,yilE]=await Promise.all([js(`https://tr.wikipedia.org/api/rest_v1/feed/onthisday/all/${mm}/${dd}`).catch(()=>({})),yilOlaylari(y).catch(()=>[]),
+    js(`https://en.wikipedia.org/api/rest_v1/feed/onthisday/events/${mm}/${dd}`).catch(()=>({})),yilEn(y).catch(()=>[])]);
   $('yuk').hidden=true;
   const olay=(gunF.events||[]).map(e=>({y:e.year,t:temiz(e.text||'')})).filter(e=>iyi(e.t));
-  // 1) o gün
-  const ayni=[...olay.filter(e=>e.y===y).map(e=>e.t),...yil.filter(e=>e.g===`${g} ${ayAd}`).map(e=>e.t)].filter(iyi);
-  const tek=[...new Set(ayni)];
-  $('l-gun').innerHTML=tek.length?tek.map(t=>`<li>${es(t)}</li>`).join(''):`<li class="bos">Vikipedi'de bu tarih için kayıtlı (ve gösterebileceğimiz) bir olay yok. Ama o yıl dünyada neler olduğuna bak 👇</li>`;
+  const iyiEn=t=>!KOTU_EN.test(t)&&t.length>15;
+  // 1) o gün: Türkçe kaynaklar, yoksa İngilizce Vikipedi, o da yoksa en yakın günler
+  const tek=[...new Set([...olay.filter(e=>e.y===y).map(e=>e.t),...yil.filter(e=>e.g===`${g} ${ayAd}`).map(e=>e.t)].filter(iyi))];
+  const enTek=[...new Set([...(gunEn.events||[]).filter(e=>e.year===y).map(e=>temizEn(e.text||'')),...yilE.filter(e=>e.g===`${AYEN[a-1]} ${g}`).map(e=>e.t)])].filter(iyiEn);
+  let gunHtml=tek.map(t=>`<li>${es(t)}</li>`).join('')+enTek.slice(0,4).map(t=>`<li>${es(t)} <small>· İngilizce Vikipedi</small></li>`).join('');
+  let ustKart=[...tek,...enTek].slice(0,3);
+  if(!gunHtml){
+    const yakin=[...yil.filter(e=>iyi(e.t)).map(e=>({d:trGun(e.g),t:e.t,en:0})),...yilE.filter(e=>iyiEn(e.t)).map(e=>({d:enGun(e.g),t:e.t,en:1}))]
+      .filter(e=>e.d&&e.d[0]>=0).map(e=>({...e,fark:Math.round((new Date(y,e.d[0],e.d[1])-d)/864e5)})).filter(e=>Math.abs(e.fark)<=21&&e.fark!==0)
+      .sort((p,q)=>Math.abs(p.fark)-Math.abs(q.fark)).slice(0,4);
+    gunHtml=yakin.length?`<li class="bos">Tam o gün için kayıtlı bir olay bulamadık; doğumuna en yakın günlerde olanlar:</li>`+yakin.map(e=>`<li><b>${Math.abs(e.fark)} gün ${e.fark<0?'önce':'sonra'}</b>${es(e.t)}${e.en?' <small>· İngilizce Vikipedi</small>':''}</li>`).join('')
+      :`<li class="bos">Vikipedi'de bu tarih için kayıtlı (ve gösterebileceğimiz) bir olay yok. Ama o yıl dünyada neler olduğuna bak 👇</li>`;
+    ustKart=yakin.slice(0,3).map(e=>`${Math.abs(e.fark)} gün ${e.fark<0?'önce':'sonra'}: ${e.t}`);
+  }
+  $('l-gun').innerHTML=gunHtml;
   // 2) o yıl Türkiye
   const yIyi=yil.filter(e=>iyi(e.t)),tr=yIyi.filter(e=>TRK.test(e.t)).slice(0,5);
   $('s-tr').hidden=!tr.length;$('l-tr').innerHTML=tr.map(e=>`<li><b>${es(e.g)}</b>${es(e.t)}</li>`).join('');
   // 3) o yıl dünya: en çarpıcı 6
-  const dn=yIyi.filter(e=>!tr.includes(e)).map(e=>({...e,p:puan(e.t)})).sort((p,q)=>q.p-p.p).slice(0,6);
-  $('s-yil').hidden=!dn.length;$('l-yil').innerHTML=dn.map(e=>`<li><b>${es(e.g)}</b>${es(e.t)}</li>`).join('');
+  let dn=yIyi.filter(e=>!tr.includes(e)).map(e=>({...e,p:puan(e.t)})).sort((p,q)=>q.p-p.p).slice(0,6);
+  if(dn.length<6){const ek=yilE.filter(e=>iyiEn(e.t)).map(e=>({g:(d_=>d_?`${d_[1]} ${AY[d_[0]]}`:e.g)(enGun(e.g)),t:e.t,en:1,p:/first|launch|discover|invent|open|record|won|album|film|award|olympic|space|nasa|internet|computer/i.test(e.t)?3:0})).sort((p,q)=>q.p-p.p);dn=dn.concat(ek.slice(0,6-dn.length))}
+  $('s-yil').hidden=!dn.length;$('l-yil').innerHTML=dn.map(e=>`<li><b>${es(e.g)}</b>${es(e.t)}${e.en?' <small>· İngilizce Vikipedi</small>':''}</li>`).join('');
   // 4) yaşlar
   const yas=yasKart(y,g,a);$('l-yas').innerHTML=yas.map(k=>`<div><strong>${es(k.ust)}</strong><span>${es(k.alt)}</span></div>`).join('');
   // 5) aynı gün doğan ünlüler (1900 sonrası, siyasetçi/asker değil)
@@ -125,7 +152,7 @@ $('bak').onclick=async()=>{
   // 6) tarihte bu gün (diğer yıllar)
   const es5=olay.filter(e=>e.y!==y).map(e=>({...e,p:puan(e.t)})).sort((p,q)=>q.p-p.p).slice(0,5).sort((p,q)=>p.y-q.y);
   $('s-eski').hidden=!es5.length;$('l-eski').innerHTML=es5.map(e=>`<li><b>${e.y}</b>${es(e.t)}</li>`).join('');
-  SON={g,ayAd,y,ust:[...tek.slice(0,3),...dn.map(e=>e.g+': '+e.t)].slice(0,3),tr:tr[0],yas,un:u6[0]};
+  SON={g,ayAd,y,ust:[...ustKart,...dn.map(e=>e.g+': '+e.t)].slice(0,3),tr:tr[0],yas,un:u6[0]};
 };
 // Paylaşım kartı (1080x1920, hikâye boyutu)
 function sar(c,t,x,y,w,lh,max){const k=t.split(' ');let s='',n=0;for(const p of k){const d=s?s+' '+p:p;if(c.measureText(d).width>w&&s){c.fillText(s,x,y);y+=lh;s=p;if(++n>=max-1){s=(s+' '+k.slice(k.indexOf(p)+1).join(' '));while(c.measureText(s+'…').width>w&&s.length)s=s.slice(0,-1);c.fillText(s+(s.length<t.length?'…':''),x,y);return y+lh}}else s=d}if(s){c.fillText(s,x,y);y+=lh}return y}
