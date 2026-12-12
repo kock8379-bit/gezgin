@@ -58,3 +58,8 @@ for b in I.get('binalar', []):
             print('bina hata', ep, e); time.sleep(10 + 10 * i); d = None
     if d:
         json.dump(d, open(f"{O}/bina-{b['ad']}.json", 'w')); print('bina', b['ad'], len(d.get('elements', [])))
+# Aynı çalışmada seslendirilen reklam seslerini de indirilebilir yap (metin girdisindeki "# reklam-…" bölümleri)
+import glob, shutil
+os.makedirs('cikti/cekim-ses', exist_ok=True)
+for f in glob.glob('ses/reklam-*.wav'): shutil.copy(f, 'cikti/cekim-ses/')
+print('ses', len(os.listdir('cikti/cekim-ses')))
