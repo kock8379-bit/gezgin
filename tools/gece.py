@@ -332,7 +332,7 @@ def yap(o, model):
     if not s: raise RuntimeError('senaryo üretilemedi')
     foto = [meta[i - 1]['dosya'] for i in s['fotolar']]; son_foto = meta[s['son_foto'] - 1]['dosya']
     adlar = {'tr': (s['tr']['kesfet_tr'], o['tr']), 'en': (o['en'], o['en'])}
-    kuy = kuyruk_hazirla(k['qid'], kdir)
+    kuy = None  # 'Aynı noktadan çek' kuyruğu kullanıcı isteğiyle kaldırıldı (kuyruk_hazirla duruyor)
     sonuc, tasi = {}, []
     for l in ('tr', 'en'):
         L = s[l]

@@ -26,11 +26,13 @@ class Giris:
                     open(f, 'wb').write(_al(f'https://tile.openstreetmap.org/{z}/{tx0 + i}/{ty0 + j}.png', t=60)); time.sleep(.2)
                 HM[j * 256:(j + 1) * 256, i * 256:(i + 1) * 256] = cv2.imread(f)
         g = cv2.cvtColor(HM, cv2.COLOR_BGR2GRAY).astype(np.float32)
-        HM = np.clip(HM * .45 + np.dstack([g * .80, g * .88, g * .97]) * .55, 0, 255).astype(np.uint8)
-        HM = cv2.convertScaleAbs(HM, alpha=1.1, beta=-25)
+        HM = np.clip(HM * .78 + np.dstack([g * .80, g * .88, g * .97]) * .22, 0, 255).astype(np.uint8)
+        HM = cv2.convertScaleAbs(HM, alpha=1.08, beta=-18)
         bf = f'{klasor}/bina.json'
         if not os.path.exists(bf):
-            d = .0045; q = f'[out:json][timeout:60];(way["building"]({lat - d},{lon - d * 1.3},{lat + d},{lon + d * 1.3}););out geom;'
+            d = .0045; bb = f'{lat - d},{lon - d * 1.3},{lat + d},{lon + d * 1.3}'
+            q = (f'[out:json][timeout:60];(way["building"]({bb});node["natural"="tree"]({bb});way["leisure"~"^(park|garden)$"]({bb});'
+                 f'way["landuse"~"^(forest|grass|meadow|recreation_ground|village_green|orchard)$"]({bb});way["natural"~"^(wood|scrub)$"]({bb}););out geom;')
             ok = False
             for ep in ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter']:
                 try: open(bf, 'wb').write(_al(ep, urllib.parse.urlencode({'data': q}).encode(), 90)); ok = True; break

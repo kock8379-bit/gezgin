@@ -50,7 +50,9 @@ for f in I.get('fotolar', []):
     open(f"{O}/{f['ad']}.jpg", 'wb').write(b); json.dump(bilgi, open(f"{O}/{f['ad']}.json", 'w'), ensure_ascii=False, indent=1)
     print('  tamam', bilgi['yazar'], bilgi['lisans'])
 for b in I.get('binalar', []):
-    q = f'[out:json][timeout:90];(way["building"]({b["bbox"]});relation["building"]({b["bbox"]}););out geom;'
+    bb = b["bbox"]
+    yesil = (f'node["natural"="tree"]({bb});way["leisure"~"^(park|garden)$"]({bb});way["landuse"~"^(forest|grass|meadow|recreation_ground|village_green|orchard)$"]({bb});way["natural"~"^(wood|scrub)$"]({bb});') if b.get('agac', True) else ''
+    q = f'[out:json][timeout:90];(way["building"]({bb});relation["building"]({bb});{yesil});out geom;'
     for i, ep in enumerate(['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter'] * 2):
         try:
             d = json.load(urllib.request.urlopen(urllib.request.Request(ep, data=urllib.parse.urlencode({'data': q}).encode(), headers=UA), timeout=120)); break
