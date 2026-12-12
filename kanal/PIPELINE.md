@@ -97,3 +97,15 @@ NOT: Little Moon Lullabies ve Pop Physics telefonla DOĞRULANMAMIŞ: Little Moon
 - Bitmiş dosyaları /home/claude/teslim_<tarih>/ altına anlaşılır adlarla kopyala ve SendUserFile ile gönder (her biri < 500 MB).
 - SendUserMessage ile her video için: hangi kanal, dosya adı, yayın tarihi/saati, başlık, açıklama, etiketler, ayarlar (çocuklar için, kategori, dil, AI use). Ayarlar: tarih/suç → Education, AI use No; Pop Physics → Entertainment, AI use No; uyku/ninni → Music, AI use Yes; ninniler made for kids YES.
 - Paneller (isteğe bağlı, zaman kalırsa): tarih paneli /home/claude/panel (slug 83e416a8-426b-4750-9d2e-5415e3c53653), suç panelleri /home/claude/panel_crime (build.py; TR 5cce2cf2-6a34-4e2b-a258-05bcddfb1ba9, EN 93bd317c-baa4-4333-a194-1c2b5b0d093c). Artifact dosya sınırı 32 MB.
+
+## ANİMASYONLU SİSTEM (12 Aralık 2026, kullanıcı onayladı) — Tarihin Dipnotu, Kapanmayan Dosyalar, Old Case Files Archive
+21 Aralık haftasından itibaren bu üç kanalda Commons fotoğraf/gravür sistemi YERİNE Sen Olsan tarzı 3D animasyon kareleri kullanılır (Pop Physics değişmez).
+- Kareler: her sahneye 1 kare, Gemini ile `ses.yml` kontrol=resim (tools/resim/<json>, aspect 9:16; uzun videolar 16:9). refs: ["tools/resim/ref/elif_b.png"] SADECE stil için; prompt başı ve kanal görünümü için kanal/anim/ornek_resim_zanzibar.json ve tools/resim/stil_testi.json'daki metni AYNEN kullan:
+  - Tarihin Dipnotu: "warm historical storybook palette, golden hour light, sepia, amber and deep teal accents".
+  - Kapanmayan Dosyalar / Old Case Files: "dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people" — kurbanları ve gerçek kişileri gerçekçi yüzle gösterme; mekân, nesne, siluet kullan.
+  - Old Case Files, Kapanmayan Dosyalar'ın karelerini AYNEN kullanır (ek kare yok).
+  - Her prompt: "No text, no letters, no numbers" (saat/kadran gerekiyorsa "dial without numbers").
+  - Haftada ~150 kare: Çarşamba ve Perşembe'ye böl; kota biterse kalan kareleri DURUM.md'ye yaz, ertesi gün tamamla. Kalitesiz kare (fazla parmak, bozuk yapı, yazı çıkmış) tekrar üretilir.
+- Render: kanal/anim/render_anim.py (plan json örneği: kanal/anim/ornek_plan_zanzibar.json). Kanal etiketi sol üstte, altyazı altta, ilk sahnede büyük "hook" yazısı, yer/yıl çipi (chip), sahne geçişi 0.3 sn. Emoji KULLANMA (font göstermiyor).
+- Ses: anlatım + hafif arka plan pad'i + sahneye uygun efekt (top, saat tıkırtısı, rüzgâr, dalga…), loudnorm I=-15, burst_check temiz olmalı. Anlatım metninin sonuna atılacak kısa cümle ("Görüşmek üzere.") ekle ve sessiz noktada kes.
+- Yüklemede: "Yapay zekâ ile değiştirilmiş / sentetik içerik" = EVET.
