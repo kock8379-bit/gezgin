@@ -211,9 +211,20 @@ Yer: {tr} / {en} ({yer}, {country}).
 
 KURALLAR:
 - YALNIZCA aşağıdaki Vikipedi metinlerinde açıkça geçen bilgileri kullan. Metinde olmayan hiçbir tarih, sayı, isim, efsane ya da iddia ekleme. Emin olmadığın şeyi yazma.
-- Tam 9 cümle yaz. Her cümle tek bir bilgi versin, en fazla 14 kelime olsun (video 60 saniyeyi geçmesin). Belgesel anlatıcısı gibi sıcak ve merak uyandırıcı; abartısız.
-- 1. cümle bir KANCA olsun: Vikipedi metnindeki en şaşırtıcı, en az bilinen ya da en çarpıcı bilgiyle izleyiciyi ilk 2 saniyede yakalasın (en fazla 14 kelime; yerin adını söyleme; soru da olabilir). Örnek biçim: "Bir padişahın evi, 400 yıl boyunca koca bir imparatorluğun kalbiydi." / "Bu manastır, uçurumun tam ortasına oyulmuş." Yalnız metinde geçen bilgiye dayansın; abartma, uydurma.
-- 2. cümle yerin nerede olduğunu söyleyip yerin adıyla bitsin (örnek biçim: "..., bir manastır var: Sümela."). Son (9.) cümle kısa, akılda kalıcı ve merak bırakan bir kapanış olsun.
+- Tam 9 cümle yaz, her cümle en fazla 14 kelime (video 60 saniyeyi geçmesin).
+- ANLATIM: Ansiklopedi gibi bilgi sıralama; izleyiciyi içine çeken bir HİKÂYE anlat. Kurallar:
+  • İzleyiciye "sen" diye seslen, onu sahnenin içine koy ("Şu kapıdan geçtiğini düşün…", "Başını kaldır…").
+  • Metindeki bilgilerden bir insan, bir olay ya da bir sır seç ve videoyu onun etrafında kur (kim yaptırdı, burada ne yaşandı, neden önemliydi).
+  • Merak boşlukları bırak: bir cümle soruyu açsın, sonraki cevaplasın ("Ama asıl sır içerideydi." → "Harem: 400'den fazla oda…").
+  • Mimari ayrıntı listesi YAPMA ("kapı birinci avluya açılır", "iki kuleli kapı geçiş sağlar" gibi kuru cümleler yok). Her cümle duygu ya da şaşkınlık uyandıran bir bilgi taşısın.
+  • Rakamları çarpıcı karşılaştırmalarla ver ("bir şehir kadar insan", "400 yıl boyunca" gibi), ama yalnız metindeki rakamlarla.
+  • Kısa, ritmik cümleler; arada çok kısa vurucu cümleler olabilir ("Ve bir gün her şey değişti.").
+- 1. cümle bir KANCA: metindeki en şaşırtıcı bilgiyle izleyiciyi ilk 2 saniyede yakala (yerin adını söyleme; soru da olabilir).
+- 2. cümle yerin nerede olduğunu söyleyip yerin adıyla bitsin (örnek biçim: "…, bir manastır var: Sümela.").
+- 9. cümle merak bırakan, izleyiciyi oraya gitmeye çağıran bir kapanış olsun ("Oraya gittiğinde o avluda bir dakika dur ve dinle." gibi).
+- KÖTÜ örnek (yazma): "Sarayın anıtsal girişi olan Saltanat Kapısı doğrudan birinci avluya açılır."
+  İYİ örnek: "Bu duvarların ardında, 400 yıl boyunca bir imparatorluğun kaderi yazıldı." (yalnız metindeki bilgiyle)
+- YALNIZCA Vikipedi metinlerinde açıkça geçen bilgileri kullan; hikâyeleştirirken bilgi uydurma, olmayan duygu ya da olay ekleme. Emin değilsen o cümleyi başka bir gerçek bilgiyle kur.
 - Türkçe ve İngilizce metin aynı bilgileri versin.
 - Her cümlenin iki biçimi olsun: "yazi" (altyazı; sayılar rakamla, ör. 1985'te, 12.000) ve "soz" (seslendirme; Türkçede sayılar ve yıllar yazıyla, ör. "bin dokuz yüz seksen beşte"; İngilizcede rakam kalabilir).
 - Fotoğraflar: her cümleye o cümleyi en iyi gösteren bir fotoğrafın numarasını seç. Yalnızca bu yeri gerçekten gösteren fotoğrafları kullan; harita, çizim, plan, tablo/gravür/heykel reprodüksiyonu (yerin kendisinde değilse), başka yer, yakın plan insan portresi, belge, çıplaklık ya da müstehcen içerik ve alakasız fotoğrafları KESİNLİKLE kullanma. Aynı fotoğraf en fazla 2 kez kullanılabilir. "son_foto" kapanış ekranının arka planı içindir (yerin genel görünümü).
@@ -245,7 +256,7 @@ def senaryo(model, o, trtxt, entxt, meta, kdir):
         b = io.BytesIO(); im.save(b, 'JPEG', quality=72)
         parts += [{'text': f'Fotoğraf {k + 1}:'}, {'inline_data': {'mime_type': 'image/jpeg', 'data': base64.b64encode(b.getvalue()).decode()}}]
     d = gem(f'models/{model}:generateContent', {'contents': [{'role': 'user', 'parts': parts}],
-                                                  'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0.4}})
+                                                  'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0.7}})
     txt = ''.join(p.get('text', '') for p in d['candidates'][0]['content']['parts'])
     return json.loads(txt)
 
