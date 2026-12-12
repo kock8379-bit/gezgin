@@ -2,7 +2,7 @@
 Güvenlik: en son gönderinin açıklamasında HEDEF metni (varsayılan 'Bölüm 2') yoksa hiçbir şey yazmaz."""
 import json, os, sys, urllib.parse, urllib.request, urllib.error
 TOK = os.environ.get("IG_TOKEN", "").strip(); IG = os.environ["IG_ID"]
-METIN = os.environ.get("ACIKLAMA", "").strip(); HEDEF = os.environ.get("HEDEF", "Bölüm 2")
+METIN = os.environ.get("ACIKLAMA", "").strip(); HEDEF = os.environ.get("HEDEF", "").strip() or "Bölüm"
 def call(method, path, **p):
     p["access_token"] = TOK
     q = urllib.parse.urlencode(p)
