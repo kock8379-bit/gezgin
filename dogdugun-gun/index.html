@@ -85,15 +85,21 @@ async function yilOlaylari(y){
   blok.split('\n').forEach(l=>{const m=l.match(/^\*\s*(?:\[\[)?(\d{1,2} [A-ZÇĞİÖŞÜa-zçğıöşü]+)(?:\]\])?\s*[-–—:]\s*(.+)/);if(m){const t=temiz(m[2]);if(t)out.push({g:m[1],t})}});
   return out}
 function yasKart(y,gun,ay){
-  const L=[['Ayasofya',537,'yaşındaydı'],['Galata Kulesi',1348,'yaşındaydı'],['Topkapı Sarayı',1478,'yaşındaydı'],['Eyfel Kulesi',1889,'yaşındaydı'],['Boğaziçi Köprüsü',1973,'yaşındaydı']];
-  return L.map(([ad,yil,s])=>{const f=y-yil;return f>0?{ad,ust:`${f.toLocaleString('tr-TR')}`,alt:`${ad} ${s}`}:{ad,ust:`${-f} yıl sonra`,alt:`${ad} açılacaktı (${yil})`}})}
+  const dg=new Date(y,ay-1,gun);
+  const L=[['Ayasofya',[537,11,27]],['Galata Kulesi',[1348,0,1]],['Topkapı Sarayı',[1478,0,1]],['Eyfel Kulesi',[1889,2,31]],['Boğaziçi Köprüsü',[1973,9,30]]];
+  return L.map(([ad,[yy,mm,gg]])=>{const ac=new Date(2000,mm,gg);ac.setFullYear(yy);
+    if(dg>=ac){let f=y-yy;if(ay-1<mm||(ay-1===mm&&gun<gg))f--;return f>0?{ad,ust:f.toLocaleString('tr-TR'),alt:`${ad} yaşındaydı`}:{ad,ust:'Yeni',alt:`${ad} henüz yeni açılmıştı`}}
+    const gn=Math.round((ac-dg)/864e5),yl=yy-y-((ay-1>mm||(ay-1===mm&&gun>gg))?1:0);
+    return yl>=1?{ad,ust:`${yl} yıl sonra`,alt:`${ad} açılacaktı (${yy})`}:{ad,ust:`${gn} gün sonra`,alt:`${ad} açılacaktı`}})}
+function de(n){const s=String(n),son=+s.slice(-1),on=+s.slice(-2,-1)||0;
+  const k=son?['','de','de','te','te','te','da','de','de','da'][son]:(on?['','da','de','da','ta','de','ta','te','de','da'][on]:(s.endsWith('000')?'de':'de'));return n+"'"+k}
 let SON=null;
 $('bak').onclick=async()=>{
   const g=+$('g').value,a=+$('a').value,y=+$('y').value,ayAd=AY[a-1];
   const d=new Date(y,a-1,g);if(d.getMonth()!==a-1){alert('Bu tarih takvimde yok.');return}
   try{sessionStorage.setItem('gz-dg',JSON.stringify([g,a,y]))}catch(e){}
   $('sonuc').hidden=false;$('yuk').hidden=false;['l-gun','l-tr','l-yil','l-unlu','l-eski'].forEach(i=>$(i).innerHTML='');
-  $('h-gun').textContent=`${g} ${ayAd} ${y}'de dünyada`;$('h-yil').textContent=`${y} yılında dünyada`;$('h-eski').textContent=`Tarihte ${g} ${ayAd}`;
+  $('h-gun').textContent=`${g} ${ayAd} ${de(y)} dünyada`;$('h-yil').textContent=`${y} yılında dünyada`;$('h-eski').textContent=`Tarihte ${g} ${ayAd}`;
   $('sonuc').scrollIntoView({behavior:'smooth'});
   const mm=String(a).padStart(2,'0'),dd=String(g).padStart(2,'0');
   const [gunF,yil]=await Promise.all([js(`https://tr.wikipedia.org/api/rest_v1/feed/onthisday/all/${mm}/${dd}`).catch(()=>({})),yilOlaylari(y).catch(()=>[])]);
