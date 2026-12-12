@@ -136,7 +136,12 @@ def secilecekler():
     tr, dn = [o for o in tum if o['kaynak'] == 'tr' and uygun(o)], [o for o in tum if o['kaynak'] != 'tr' and uygun(o)]
     hepsi = tr + dn
     # yeniden: daha önce yapılmış bir yerin videosunu yeni biçimle baştan üret (aynı dosya adının üzerine yazar)
-    sec = [dict(o, yeniden=True) for n in yeni for o in tum if o['tr'] == n or o['en'] == n][:1 * len(yeni)]
+    sec = []
+    for n in yeni:
+        if ';' in n:   # listede olmayan yer: "TR adı;EN adı;enlem;boylam;il"
+            a = [x.strip() for x in n.split(';')]
+            sec.append({'tr': a[0], 'en': a[1], 'lat': float(a[2]), 'lon': float(a[3]), 'yer': a[4], 'ulke': 'Türkiye', 'country': 'Türkiye', 'kaynak': 'tr', 'yeniden': True})
+        else: sec += [dict(o, yeniden=True) for o in tum if o['tr'] == n or o['en'] == n][:1]
     sec += [o for n in ozel for o in hepsi[:] if o['tr'] == n or o['en'] == n][:max(0, SAYI - len(sec))]
     # her gece: 3 Türkiye + 2 dünya (Türkiye listesi bitince hepsi dünyadan)
     while len(sec) < SAYI and (tr or dn):
@@ -206,7 +211,7 @@ Yer: {tr} / {en} ({yer}, {country}).
 
 KURALLAR:
 - YALNIZCA aşağıdaki Vikipedi metinlerinde açıkça geçen bilgileri kullan. Metinde olmayan hiçbir tarih, sayı, isim, efsane ya da iddia ekleme. Emin olmadığın şeyi yazma.
-- Tam 9 cümle yaz. Her cümle tek bir bilgi versin, en fazla 18 kelime olsun. Belgesel anlatıcısı gibi sıcak ve merak uyandırıcı; abartısız.
+- Tam 9 cümle yaz. Her cümle tek bir bilgi versin, en fazla 14 kelime olsun (video 60 saniyeyi geçmesin). Belgesel anlatıcısı gibi sıcak ve merak uyandırıcı; abartısız.
 - 1. cümle bir KANCA olsun: Vikipedi metnindeki en şaşırtıcı, en az bilinen ya da en çarpıcı bilgiyle izleyiciyi ilk 2 saniyede yakalasın (en fazla 14 kelime; yerin adını söyleme; soru da olabilir). Örnek biçim: "Bir padişahın evi, 400 yıl boyunca koca bir imparatorluğun kalbiydi." / "Bu manastır, uçurumun tam ortasına oyulmuş." Yalnız metinde geçen bilgiye dayansın; abartma, uydurma.
 - 2. cümle yerin nerede olduğunu söyleyip yerin adıyla bitsin (örnek biçim: "..., bir manastır var: Sümela."). Son (9.) cümle kısa, akılda kalıcı ve merak bırakan bir kapanış olsun.
 - Türkçe ve İngilizce metin aynı bilgileri versin.
@@ -295,7 +300,9 @@ def yap(o, model):
     k = kimlik(o)
     if not k: raise RuntimeError('Vikidata kaydı bulunamadı')
     slug = slugify(o['en'])
-    eski = [v for v in (json.load(open(LISTE, encoding='utf8')) if os.path.exists(LISTE) else []) if o.get('yeniden') and o['tr'] in v.get('t', [])]
+    pj = os.path.join(ROOT, 'video', 'paylasim.json')
+    eski = [v for v in (json.load(open(LISTE, encoding='utf8')) if os.path.exists(LISTE) else []) + (json.load(open(pj, encoding='utf8')) if os.path.exists(pj) else [])
+            if o.get('yeniden') and o['tr'] in v.get('t', [])]
     if eski: slug = eski[0]['f']
     else:
         while os.path.exists(os.path.join(ROOT, 'video', slug + '.mp4')): slug += '-2'
