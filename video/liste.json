@@ -485,5 +485,92 @@
 "Colosseum"
 ]
 }
+},
+{
+"id": "Q464936",
+"f": "xanthos",
+"en": "xanthos-en",
+"t": [
+"Xanthos",
+"Xanthos"
+],
+"at": [
+36.35713,
+29.31925,
+150,
+[
+"Xanthos",
+"Xanthos"
+]
+],
+"tarih": "2026-12-12",
+"paket": "gece-2026-12-12-9",
+"kalite": "temiz",
+"paylas": {
+"tr": "Likya’nın küllerinden defalarca yeniden doğan efsanevi başkenti Ksanthos’un görkemli kalıntılarını keşfedin. #gezgin #ksanthos #antalya #likya #arkeoloji #unesco",
+"en": "Explore the dramatic history and remarkable tombs of Xanthos, the legendary ancient capital of Lycia. #gezgin #xanthos #turkey #antalya #archaeology #unesco",
+"konum": [
+"Xanthos",
+"Xanthos"
+]
+}
+},
+{
+"id": "Q652024",
+"f": "myra",
+"en": "myra-en",
+"t": [
+"Myra Antik Kenti",
+"Myra"
+],
+"at": [
+36.25917,
+29.98528,
+150,
+[
+"Myra Antik Kenti",
+"Myra"
+]
+],
+"tarih": "2026-12-12",
+"paket": "gece-2026-12-12-9",
+"kalite": "temiz",
+"paylas": {
+"tr": "Kayalara oyulmuş görkemli mezarları ve Aziz Nikolaos'ın izleriyle Myra Antik Kenti sizi bekliyor. Likya'nın bu büyüleyici merkezini keşfedin! #gezgin #myra #antalya #demre #likya #antikkent",
+"en": "Step into the heart of Lycia with the monumental rock tombs and rich heritage of ancient Myra. Discover the home of Saint Nicholas! #gezgin #myra #antalya #turkey #lycia #ancientcity",
+"konum": [
+"Myra Antik Kenti",
+"Myra"
+]
+}
+},
+{
+"id": "Q39671",
+"f": "stonehenge",
+"en": "stonehenge-en",
+"t": [
+"Stonehenge",
+"Stonehenge"
+],
+"at": [
+51.17889,
+-1.82611,
+150,
+[
+"Stonehenge",
+"Stonehenge"
+]
+],
+"tarih": "2026-12-12",
+"paket": "gece-2026-12-12-9",
+"kalite": "temiz",
+"paylas": {
+"tr": "Salisbury Ovası'nda binlerce yıldır yükselen Stonehenge'in kadim taşları zamana meydan okuyor. Bu tarih öncesi mühendislik harikasını keşfedin! #stonehenge #ingiltere #tarih #arkeoloji #antikdunya #gezgin",
+"en": "Standing proudly on Salisbury Plain for millennia, the prehistoric stones of Stonehenge continue to defy time. Explore this ancient marvel! #stonehenge #england #history #archaeology #ancientmonuments #gezgin",
+"konum": [
+"Stonehenge",
+"Stonehenge"
+]
+}
 }
 ]
