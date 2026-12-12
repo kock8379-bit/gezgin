@@ -225,6 +225,7 @@ KURALLAR:
 - KÖTÜ örnek (yazma): "Sarayın anıtsal girişi olan Saltanat Kapısı doğrudan birinci avluya açılır."
   İYİ örnek: "Bu duvarların ardında, 400 yıl boyunca bir imparatorluğun kaderi yazıldı." (yalnız metindeki bilgiyle)
 - YALNIZCA Vikipedi metinlerinde açıkça geçen bilgileri kullan; hikâyeleştirirken bilgi uydurma, olmayan duygu ya da olay ekleme. Emin değilsen o cümleyi başka bir gerçek bilgiyle kur.
+- SİYASET YOK: Cumhuriyet dönemi ve günümüz siyasetçilerinin, liderlerin, partilerin adını anma ("X'in emriyle", "X'in talimatıyla" gibi); olayı nötr anlat ("1924'te müzeye dönüştürüldü"). Din, etnik köken, savaş suçu, sınır anlaşmazlığı gibi tartışmalı konulara ve taraf tutan yorumlara girme. Tarihî hükümdarlar (ör. Fatih Sultan Mehmed, Justinianus) yapıyı yaptıran kişi olarak anılabilir.
 - Türkçe ve İngilizce metin aynı bilgileri versin.
 - Her cümlenin iki biçimi olsun: "yazi" (altyazı; sayılar rakamla, ör. 1985'te, 12.000) ve "soz" (seslendirme; Türkçede sayılar ve yıllar yazıyla, ör. "bin dokuz yüz seksen beşte"; İngilizcede rakam kalabilir).
 - Fotoğraflar: her cümleye o cümleyi en iyi gösteren bir fotoğrafın numarasını seç. Yalnızca bu yeri gerçekten gösteren fotoğrafları kullan; harita, çizim, plan, tablo/gravür/heykel reprodüksiyonu (yerin kendisinde değilse), başka yer, yakın plan insan portresi, belge, çıplaklık ya da müstehcen içerik ve alakasız fotoğrafları KESİNLİKLE kullanma. Aynı fotoğraf en fazla 2 kez kullanılabilir. "son_foto" kapanış ekranının arka planı içindir (yerin genel görünümü).
