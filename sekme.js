@@ -68,6 +68,8 @@ body.sk :is(#vitrin,#planla,#listem){padding-top:12px}
 .sk-k small{font-size:13px;line-height:1.3;opacity:.88}
 .sk-k .n{position:absolute;top:14px;right:14px;min-width:24px;height:24px;padding:0 7px;border-radius:12px;background:#fff;color:#7a2e1d;font-style:normal;font-weight:800;font-size:13px;line-height:24px;text-align:center}
 .sk-k .n[data-z]{display:none}
+.sk-dg{display:flex;align-items:center;gap:14px;margin-top:12px;padding:16px;border-radius:20px;background:linear-gradient(120deg,#5b3a8a,#2a1745);color:#fff;text-decoration:none;box-shadow:0 10px 26px rgba(40,15,5,.22)}
+.sk-dg>span:first-child{font-size:38px;line-height:1}.sk-dg b{display:block;font:800 21px/1.15 Fraunces,serif}.sk-dg small{display:block;font-size:13px;opacity:.85;margin-top:3px}.sk-dg i{margin-left:auto;font-style:normal;font-size:24px;color:#f2b84b}
 .sk-kis{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .sk-kis a,.sk-kis button{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 15px;border-radius:21px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 14px/1 Figtree,"Figtree Fallback",system-ui,sans-serif;text-decoration:none;cursor:pointer}
 .sk-geri{display:none;position:sticky;top:calc(58px + env(safe-area-inset-top));z-index:1050;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -81,7 +83,7 @@ const svg=(d,c)=>`<svg class="${c||''}" viewBox="0 0 24 24" aria-hidden="true">$
 /* ana sayfa kartları */
 const ana=document.createElement('section');ana.id='anasayfa';
 ana.innerHTML=`<div class="wrap"><div class="sk-kartlar">${KART.map(t=>`<button type="button" class="sk-k" data-sk="${t.id}" style="background:${t.bg}">${svg(IC[t.id],'bg')}<span class="i">${svg(IC[t.id])}</span><b>${t.ad}</b><small>${t.alt}</small>${t.id==='listem'?'<i class="n" data-z></i>':''}</button>`).join('')}</div>
- <div class="sk-kis"><a href="/rota/">🚶 ${TR?'Yürüyüş rotaları':'Walking routes'}</a><button type="button" data-ea>📜 ${TR?'Eski adlar haritası':'Old names map'}</button>${TR?'<a href="/ad/">🏷️ Adı nereden geliyor?</a>':''}</div>
+ ${TR?`<a class="sk-dg" href="/dogdugun-gun/"><span>🎂</span><span><b>Doğduğun gün ne oldu?</b><small>Doğum tarihini seç, o gün dünyada olanları gör, kartını paylaş</small></span><i>→</i></a>`:''}<div class="sk-kis"><a href="/rota/">🚶 ${TR?'Yürüyüş rotaları':'Walking routes'}</a><button type="button" data-ea>📜 ${TR?'Eski adlar haritası':'Old names map'}</button>${TR?'<a href="/ad/">🏷️ Adı nereden geliyor?</a>':''}</div>
  ${[['inci',TR?'Türkiye’nin incileri':'Gems of Türkiye','rehber','#vitrin'],['rota',TR?'Yürüyüş rotaları':'Walking routes','url','/rota/'],...(TR?[['ad','Memleketinin adı nereden geliyor?','url','/ad/']]:[]),['kat',TR?'Ne görmek istersin?':'What do you want to see?','rehber','#kategoriler'],['dunya',TR?'Dünyanın harikaları':'Wonders of the world','rehber','#dunya']]
    .map(([k,b,h,y])=>`<section class="sk-s" data-s="${k}" hidden><div class="sk-sh"><h3>${b}</h3><button type="button" data-tum="${y}">${TR?'Tümü':'See all'} →</button></div><div class="sk-tr"></div></section>`).join('')}</div>`;
 const hero=document.querySelector('header.hero');(hero||document.querySelector('nav.top')).after(ana);

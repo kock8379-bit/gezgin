@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#4a2a6e">
+<title>Doğduğun gün ne oldu? Doğum tarihini yaz, dünyada o gün olanları gör | Gezgin</title>
+<meta name="description" content="Doğum tarihini seç: doğduğun gün ve yıl dünyada ve Türkiye'de neler oldu, aynı gün doğan ünlüler kimler, Ayasofya o gün kaç yaşındaydı? Paylaşılabilir kartını oluştur.">
+<link rel="canonical" href="https://gezginharita.com/dogdugun-gun/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Gezgin">
+<meta property="og:title" content="Doğduğun gün dünyada ne oldu?">
+<meta property="og:description" content="Doğum tarihini yaz; o gün olanları, aynı gün doğan ünlüleri gör ve kartını paylaş.">
+<meta property="og:url" content="https://gezginharita.com/dogdugun-gun/"><meta property="og:image" content="https://gezginharita.com/icon-512.png"><meta property="og:locale" content="tr_TR">
+<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-192.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6efe4,#17120e);--card:light-dark(#fffaf2,#241b15);--ink:light-dark(#2a1a12,#f3e9dc);--mute:light-dark(#6b5b4e,#b3a291);--line:light-dark(#e3d6c4,#3a2d24);--br:light-dark(#7a2e1d,#e08a62);--mor:#4a2a6e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(4vw,16px)}
+nav{background:#7a2e1d}nav .wrap{display:flex;gap:18px;align-items:center;min-height:56px}nav a{color:#fbeee0;text-decoration:none;font-weight:700}nav a.l{font:800 22px Georgia,serif;margin-right:auto}
+.hero{background:linear-gradient(150deg,#5b3a8a,#2a1745);color:#fff;padding:28px 0 26px}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.15}.hero h1{font-size:clamp(30px,7vw,44px);margin:0 0 8px}.hero p{margin:0 0 18px;opacity:.9}
+.sec{display:grid;grid-template-columns:1fr 1.4fr 1.2fr;gap:8px}
+select{width:100%;min-height:52px;border-radius:14px;border:0;padding:0 12px;font-size:18px;background:#fff;color:#2a1a12;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;border-radius:26px;border:0;background:#f2b84b;color:#2a1745;font-weight:800;font-size:17px;cursor:pointer;margin-top:12px;width:100%}
+.btn.s{background:var(--card);color:var(--ink);border:1.5px solid var(--line);width:auto}
+h2{font-size:24px;margin:30px 0 10px}
+.ol{list-style:none;padding:0;margin:0;display:grid;gap:10px}.ol li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.ol b{color:var(--br);font-variant-numeric:tabular-nums;margin-right:6px}.ol small{color:var(--mute)}
+.yas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}.yas div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.yas strong{display:block;font:800 28px Georgia,serif;color:var(--br)}.yas span{color:var(--mute);font-size:15px}
+.bos{color:var(--mute);font-size:15px}.not{color:var(--mute);font-size:13px;margin-top:26px}
+#sonuc[hidden]{display:none}.yuk{color:var(--mute);padding:20px 0}
+.pay{position:sticky;bottom:0;padding:12px 0 calc(12px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 30%);display:flex;gap:8px}
+.pay .btn{margin:0}
+footer{padding:24px 0;font-size:14px;color:var(--mute)}footer a{color:inherit}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="l" href="/">Gezgin</a><a href="/ad/">Adların hikâyesi</a></div></nav>
+<header class="hero"><div class="wrap">
+<h1>🎂 Doğduğun gün ne oldu?</h1>
+<p>Doğum tarihini seç; o gün ve o yıl dünyada neler olduğunu, seninle aynı gün doğan ünlüleri gör.</p>
+<div class="sec">
+ <select id="g" aria-label="Gün"></select>
+ <select id="a" aria-label="Ay"></select>
+ <select id="y" aria-label="Yıl"></select>
+</div>
+<button class="btn" id="bak">Göster</button>
+</div></header>
+<main class="wrap">
+<div id="sonuc" hidden>
+ <div class="yuk" id="yuk">Tarih sayfaları açılıyor…</div>
+ <section id="s-gun"><h2 id="h-gun"></h2><ul class="ol" id="l-gun"></ul></section>
+ <section id="s-tr"><h2>O yıl Türkiye'de</h2><ul class="ol" id="l-tr"></ul></section>
+ <section id="s-yil"><h2 id="h-yil"></h2><ul class="ol" id="l-yil"></ul></section>
+ <section><h2>Sen doğduğunda…</h2><div class="yas" id="l-yas"></div></section>
+ <section id="s-unlu"><h2>Seninle aynı gün doğanlar</h2><ul class="ol" id="l-unlu"></ul></section>
+ <section id="s-eski"><h2 id="h-eski">Tarihte bu gün</h2><ul class="ol" id="l-eski"></ul></section>
+ <p class="not">Bilgiler Türkçe Vikipedi'den alınır; savaş, kaza, saldırı ve siyaset haberleri gösterilmez. Doğum tarihin hiçbir yere kaydedilmez.</p>
+ <div class="pay"><button class="btn" id="kart">📸 Kartımı oluştur ve paylaş</button></div>
+</div>
+</main>
+<footer class="wrap"><a href="/">Gezgin</a> · tarihi yerler haritası · <a href="/gizlilik.html">Gizlilik</a> · Bu sayfa çerez ya da izleme kullanmaz.</footer>
+<script>
+const AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+const $=id=>document.getElementById(id),es=x=>String(x??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const BUY=new Date().getFullYear();
+$('g').innerHTML=Array.from({length:31},(_,i)=>`<option>${i+1}</option>`).join('');
+$('a').innerHTML=AY.map((m,i)=>`<option value="${i+1}">${m}</option>`).join('');
+$('y').innerHTML=Array.from({length:BUY-1950+1},(_,i)=>BUY-i).map(y=>`<option>${y}</option>`).join('');
+$('y').value='1995';
+try{const k=JSON.parse(sessionStorage.getItem('gz-dg')||'null');if(k){$('g').value=k[0];$('a').value=k[1];$('y').value=k[2]}}catch(e){}
+// Üzücü, siyasi ve tartışmalı haberleri ayıkla
+const KOTU=/ölü|öldü|ölüm|öldürül|hayatını kaybet|yaşamını (yitir|kaybet)|can verdi|saldır|bomba|terör|darbe|muhtıra|katliam|suikast|savaş|işgal|idam|infaz|çatışma|deprem|kaza|düştü|çarptı|batt|yaralan|rehine|isyan|ayaklanma|intihar|soykırım|kırım|kıyım|pkk|seçim|parti|başbakan|cumhurbaşkan|hükû?met|hükümet|devlet başkan|anayasa|mahkeme|tutukla|gözaltı|kaçırıl|sel |selde|felaket|yangın|ambargo|ordu|asker|general|diktatör|hitler|nazi|ilhak|bağımsızlı|kürt|ermeni|kıbrıs|filistin|israil|irak|suriye|afganistan|skandal|tecavüz|taciz|istismar|uyuşturucu|lewinsky|nükleer|füze|silah|mülteci|grev|protesto|gösteri|sıkıyönetim|sürgün|cezaevi|hapis|mahkûm|istifa|görevden|başkanı oldu|başkanlığına|seçildi|yemin|kral|kraliçe|tahta|hanedan|papa |cami|kilise|mezhep|din|devrim|ihtilal|tahtt|kenan evren|darbeci/i;
+const IYI=/uzay|nasa|fırlatıl|keşf|icat|ilk |ilk kez|açıldı|hizmete|kuruldu|yayınlandı|yayımlandı|şampiyon|kazandı|olimpiyat|rekor|albüm|film|oscar|nobel|internet|bilgisayar|telefon|köprü|uydu|ay'|müze|unesco|festival|kupa|konser|tanıtıldı|piyasaya|rover|mars|jüpiter|teleskop|aşı|tedavi|patent/i;
+const temiz=t=>t.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/g,'').replace(/\{\{[^{}]*\}\}/g,'').replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g,'$1').replace(/'''?/g,'').replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();
+const iyi=t=>!KOTU.test(t)&&t.length>15;
+const puan=t=>(IYI.test(t)?3:0)+(/türk|istanbul|ankara|izmir/i.test(t)?1:0)-(t.length>220?1:0);
+const TRK=/türk|istanbul|ankara|izmir|bursa|antalya|anadolu|galatasaray|fenerbahçe|beşiktaş|trabzonspor|boğaziçi|kapadokya/i;
+async function js(u){const r=await fetch(u);if(!r.ok)throw new Error(r.status);return r.json()}
+async function yilOlaylari(y){
+  const j=await js('https://tr.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&prop=wikitext&redirects=1&origin=*&page='+y);
+  const w=j.parse.wikitext,a=w.search(/==\s*Olaylar\s*==/),b=w.search(/==\s*(Doğumlar|Ölümler)\s*==/);
+  const blok=a<0?'':w.slice(a,b>a?b:undefined),out=[];
+  blok.split('\n').forEach(l=>{const m=l.match(/^\*\s*(?:\[\[)?(\d{1,2} [A-ZÇĞİÖŞÜa-zçğıöşü]+)(?:\]\])?\s*[-–—:]\s*(.+)/);if(m){const t=temiz(m[2]);if(t)out.push({g:m[1],t})}});
+  return out}
+function yasKart(y,gun,ay){
+  const L=[['Ayasofya',537,'yaşındaydı'],['Galata Kulesi',1348,'yaşındaydı'],['Topkapı Sarayı',1478,'yaşındaydı'],['Eyfel Kulesi',1889,'yaşındaydı'],['Boğaziçi Köprüsü',1973,'yaşındaydı']];
+  return L.map(([ad,yil,s])=>{const f=y-yil;return f>0?{ad,ust:`${f.toLocaleString('tr-TR')}`,alt:`${ad} ${s}`}:{ad,ust:`${-f} yıl sonra`,alt:`${ad} açılacaktı (${yil})`}})}
+let SON=null;
+$('bak').onclick=async()=>{
+  const g=+$('g').value,a=+$('a').value,y=+$('y').value,ayAd=AY[a-1];
+  const d=new Date(y,a-1,g);if(d.getMonth()!==a-1){alert('Bu tarih takvimde yok.');return}
+  try{sessionStorage.setItem('gz-dg',JSON.stringify([g,a,y]))}catch(e){}
+  $('sonuc').hidden=false;$('yuk').hidden=false;['l-gun','l-tr','l-yil','l-unlu','l-eski'].forEach(i=>$(i).innerHTML='');
+  $('h-gun').textContent=`${g} ${ayAd} ${y}'de dünyada`;$('h-yil').textContent=`${y} yılında dünyada`;$('h-eski').textContent=`Tarihte ${g} ${ayAd}`;
+  $('sonuc').scrollIntoView({behavior:'smooth'});
+  const mm=String(a).padStart(2,'0'),dd=String(g).padStart(2,'0');
+  const [gunF,yil]=await Promise.all([js(`https://tr.wikipedia.org/api/rest_v1/feed/onthisday/all/${mm}/${dd}`).catch(()=>({})),yilOlaylari(y).catch(()=>[])]);
+  $('yuk').hidden=true;
+  const olay=(gunF.events||[]).map(e=>({y:e.year,t:temiz(e.text||'')})).filter(e=>iyi(e.t));
+  // 1) o gün
+  const ayni=[...olay.filter(e=>e.y===y).map(e=>e.t),...yil.filter(e=>e.g===`${g} ${ayAd}`).map(e=>e.t)].filter(iyi);
+  const tek=[...new Set(ayni)];
+  $('l-gun').innerHTML=tek.length?tek.map(t=>`<li>${es(t)}</li>`).join(''):`<li class="bos">Vikipedi'de bu tarih için kayıtlı (ve gösterebileceğimiz) bir olay yok. Ama o yıl dünyada neler olduğuna bak 👇</li>`;
+  // 2) o yıl Türkiye
+  const yIyi=yil.filter(e=>iyi(e.t)),tr=yIyi.filter(e=>TRK.test(e.t)).slice(0,5);
+  $('s-tr').hidden=!tr.length;$('l-tr').innerHTML=tr.map(e=>`<li><b>${es(e.g)}</b>${es(e.t)}</li>`).join('');
+  // 3) o yıl dünya: en çarpıcı 6
+  const dn=yIyi.filter(e=>!tr.includes(e)).map(e=>({...e,p:puan(e.t)})).sort((p,q)=>q.p-p.p).slice(0,6);
+  $('s-yil').hidden=!dn.length;$('l-yil').innerHTML=dn.map(e=>`<li><b>${es(e.g)}</b>${es(e.t)}</li>`).join('');
+  // 4) yaşlar
+  const yas=yasKart(y,g,a);$('l-yas').innerHTML=yas.map(k=>`<div><strong>${es(k.ust)}</strong><span>${es(k.alt)}</span></div>`).join('');
+  // 5) aynı gün doğan ünlüler (1900 sonrası, siyasetçi/asker değil)
+  const POL=/politikacı|siyasetçi|asker|general|devlet başkanı|başbakan|diktatör|kral|kraliçe|prens|imparator|din adamı|papa|aziz|teolog|milletvekili|diplomat|bakan/i;
+  const un=(gunF.births||[]).filter(b=>b.year>=1900&&b.year<=BUY-15).map(b=>({y:b.year,t:temiz(b.text||'').replace(/\s*\(ö\.[^)]*\)/,'')})).filter(b=>!POL.test(b.t)&&!KOTU.test(b.t));
+  un.sort((p,q)=>(/türk/i.test(q.t)?1:0)-(/türk/i.test(p.t)?1:0)||Math.abs(p.y-y)-Math.abs(q.y-y));
+  const u6=un.slice(0,6);$('s-unlu').hidden=!u6.length;$('l-unlu').innerHTML=u6.map(b=>`<li><b>${b.y}</b>${es(b.t)}</li>`).join('');
+  // 6) tarihte bu gün (diğer yıllar)
+  const es5=olay.filter(e=>e.y!==y).map(e=>({...e,p:puan(e.t)})).sort((p,q)=>q.p-p.p).slice(0,5).sort((p,q)=>p.y-q.y);
+  $('s-eski').hidden=!es5.length;$('l-eski').innerHTML=es5.map(e=>`<li><b>${e.y}</b>${es(e.t)}</li>`).join('');
+  SON={g,ayAd,y,ust:[...tek.slice(0,3),...dn.map(e=>e.g+': '+e.t)].slice(0,3),tr:tr[0],yas,un:u6[0]};
+};
+// Paylaşım kartı (1080x1920, hikâye boyutu)
+function sar(c,t,x,y,w,lh,max){const k=t.split(' ');let s='',n=0;for(const p of k){const d=s?s+' '+p:p;if(c.measureText(d).width>w&&s){c.fillText(s,x,y);y+=lh;s=p;if(++n>=max-1){s=(s+' '+k.slice(k.indexOf(p)+1).join(' '));while(c.measureText(s+'…').width>w&&s.length)s=s.slice(0,-1);c.fillText(s+(s.length<t.length?'…':''),x,y);return y+lh}}else s=d}if(s){c.fillText(s,x,y);y+=lh}return y}
+$('kart').onclick=async()=>{
+  if(!SON)return;const W=1080,H=1920,cv=document.createElement('canvas');cv.width=W;cv.height=H;const c=cv.getContext('2d');
+  const gr=c.createLinearGradient(0,0,W,H);gr.addColorStop(0,'#5b3a8a');gr.addColorStop(1,'#1e1033');c.fillStyle=gr;c.fillRect(0,0,W,H);
+  c.fillStyle='rgba(255,255,255,.06)';for(let i=0;i<40;i++){c.beginPath();c.arc((i*277)%W,(i*911)%H,2+(i%4),0,7);c.fill()}
+  c.fillStyle='#f2b84b';c.font='700 40px system-ui,sans-serif';c.fillText('🎂 BEN DOĞDUĞUMDA',90,200);
+  c.fillStyle='#fff';c.font='800 110px Georgia,serif';c.fillText(`${SON.g} ${SON.ayAd}`,90,330);c.font='800 150px Georgia,serif';c.fillText(String(SON.y),90,480);
+  let y=620;c.font='600 50px system-ui,sans-serif';
+  const mad=[...SON.ust];if(SON.tr&&mad.length<3)mad.push(SON.tr.g+': '+SON.tr.t);
+  for(const t of mad.slice(0,3)){c.fillStyle='#f2b84b';c.fillText('●',90,y);c.fillStyle='#fff';y=sar(c,t,145,y,845,64,3)+44;if(y>1180)break}
+  const k=SON.yas[0];c.fillStyle='rgba(255,255,255,.12)';c.beginPath();c.roundRect(90,y+10,900,190,30);c.fill();
+  c.fillStyle='#f2b84b';c.font='800 80px Georgia,serif';c.fillText(k.ust,130,y+112);c.fillStyle='#fff';c.font='600 42px system-ui,sans-serif';c.fillText(k.alt,130,y+168);
+  y+=260;if(SON.un){c.fillStyle='rgba(255,255,255,.85)';c.font='500 40px system-ui,sans-serif';if(y<1560)y=sar(c,'Benimle aynı gün doğan: '+SON.un.t,90,y+30,900,54,y<1450?2:1)}
+  c.fillStyle='#fff';c.font='800 54px Georgia,serif';c.fillText('Sen doğduğunda ne oldu?',90,H-230);
+  c.fillStyle='#f2b84b';c.font='700 44px system-ui,sans-serif';c.fillText('gezginharita.com/dogdugun-gun',90,H-150);
+  const b=await new Promise(r=>cv.toBlob(r,'image/png'));const f=new File([b],`dogdugun-gun-${SON.y}.png`,{type:'image/png'});
+  try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'Ben doğduğumda…',text:'Sen doğduğunda ne oldu? gezginharita.com/dogdugun-gun'});return}}catch(e){if(e.name==='AbortError')return}
+  const u=URL.createObjectURL(b),l=document.createElement('a');l.href=u;l.download=f.name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)};
+</script>
+</body>
+</html>
