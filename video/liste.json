@@ -601,5 +601,34 @@
 "Termessos"
 ]
 }
+},
+{
+"id": "Q170495",
+"f": "topkapi",
+"en": "topkapi-en",
+"t": [
+"Topkapı Sarayı",
+"Topkapı Palace"
+],
+"at": [
+41.013,
+28.984,
+150,
+[
+"Topkapı Sarayı",
+"Topkapı Palace"
+]
+],
+"tarih": "2026-12-12",
+"paket": "gece-2026-12-12-11",
+"kalite": "temiz",
+"paylas": {
+"tr": "Osmanlı İmparatorluğu'nun yüzlerce yıl boyunca kalbi olan Topkapı Sarayı'nın büyüleyici avlularına ve zengin tarihine adım atın. Keşfetmek için hemen izleyin! #gezgin #topkapısarayı #istanbul #tarih #kültürturu",
+"en": "Step into Topkapı Palace, the legendary administrative heart and royal residence of the Ottoman Empire for centuries. Discover its secrets! #gezgin #topkapipalace #istanbul #turkey #unesco",
+"konum": [
+"Topkapı Sarayı",
+"Topkapı Palace"
+]
+}
 }
 ]
