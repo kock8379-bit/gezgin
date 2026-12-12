@@ -1,7 +1,7 @@
 """GitHub Actions'ta çalışır (tanitim.yml, betik=tools/zp_commons.py): "Aynı noktadan çek" için
 Wikimedia Commons/Vikiveri bilgisini toplar; sandbox'tan Commons'a erişim 429 verdiği için.
 İstek: tools/zp-istek.json
-{"yerler": [{"qid": "Q12506", "aramalar": ["Hagia Sophia 1890", "Hagia Sophia photochrom"], "dosyalar": ["File:...jpg"]}]}
+{"yerler": [{"qid": "Q12506" (bilinmiyorsa yerine "ara": "Galata Kulesi"), "aramalar": ["Hagia Sophia 1890", "Hagia Sophia photochrom"], "dosyalar": ["File:...jpg"]}]}
 Çıktı: cikti/cekim-veri/zp-<qid>.json  (yerin koordinatı + aday dosyalar: tarih, yazar, lisans, boyut,
 kamera konumu, 1280/500 px adresleri) ve cikti/cekim-veri/zp-<qid>-<n>.jpg (500 px önizleme, gözle bakmak için).
 Wikimedia'ya nazik: istekler arası 1,2 sn, User-Agent, en fazla 12 aday/yer."""
@@ -19,7 +19,14 @@ def al(u, ikili=False):
 def duz(h): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', h or ''))).strip()
 API = 'https://commons.wikimedia.org/w/api.php?'
 for y in json.load(open('tools/zp-istek.json', encoding='utf-8'))['yerler']:
-    q = y['qid']; print('yer', q)
+    q = y.get('qid')
+    if not q and y.get('ara'):
+        j = al('https://www.wikidata.org/w/api.php?' + urllib.parse.urlencode({'action': 'wbsearchentities', 'search': y['ara'], 'language': 'tr', 'uselang': 'tr', 'limit': 3, 'format': 'json'}))
+        bul = (j or {}).get('search', [])
+        print('ara', y['ara'], [(b['id'], b.get('label'), b.get('description')) for b in bul])
+        if not bul: continue
+        q = bul[0]['id']
+    print('yer', q)
     w = al('https://www.wikidata.org/wiki/Special:EntityData/%s.json' % q)
     ent = w and w['entities'].get(q, {})
     c = (ent or {}).get('claims', {}).get('P625', [{}])[0].get('mainsnak', {}).get('datavalue', {}).get('value', {})
