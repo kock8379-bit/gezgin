@@ -11,7 +11,7 @@ on:
         required: true
         default: kontrol
         type: choice
-        options: [kontrol, paylas, yorumlar, yorum_yaz]
+        options: [kontrol, paylas, yorumlar, yorum_yaz, hikaye]
       video_url:
         description: "Herkese açık mp4 adresi (sadece paylas için)"
         required: false
@@ -42,4 +42,4 @@ jobs:
           VIDEO_URL: ${{ inputs.video_url }}
           ACIKLAMA: ${{ inputs.aciklama }}
         run: |
-          if [ "$MOD" = "yorumlar" ]; then python3 tools/ig_yorumlar.py; elif [ "$MOD" = "yorum_yaz" ]; then python3 tools/ig_yorum_yaz.py; else python3 tools/ig_paylas.py; fi
+          if [ "$MOD" = "yorumlar" ]; then python3 tools/ig_yorumlar.py; elif [ "$MOD" = "yorum_yaz" ]; then python3 tools/ig_yorum_yaz.py; elif [ "$MOD" = "hikaye" ]; then python3 tools/ig_hikaye.py; else python3 tools/ig_paylas.py; fi
