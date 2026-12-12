@@ -572,5 +572,34 @@
 "Stonehenge"
 ]
 }
+},
+{
+"id": "Q599462",
+"f": "termessos",
+"en": "termessos-en",
+"t": [
+"Termessos",
+"Termessos"
+],
+"at": [
+36.9825,
+30.46444,
+150,
+[
+"Termessos",
+"Termessos"
+]
+],
+"tarih": "2026-12-12",
+"paket": "gece-2026-12-12-10",
+"kalite": "temiz",
+"paylas": {
+"tr": "Büyük İskender'in bile fethedemediği, bulutların arasındaki kartal yuvası Termessos'un el değmemiş kalıntılarını keşfedin! #termessos #antalya #antikşehir #tarih #arkeoloji #gezi #gezgin",
+"en": "Discover Termessos, the eagle's nest perched high in the Taurus Mountains that defied Alexander the Great! #termessos #antalya #turkey #ancientcity #history #travel #gezgin",
+"konum": [
+"Termessos",
+"Termessos"
+]
+}
 }
 ]
