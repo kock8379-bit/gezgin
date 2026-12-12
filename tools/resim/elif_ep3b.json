@@ -1,0 +1,14 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b.png",
+  "tools/resim/ref/oda_ep2_k01.png",
+  "tools/resim/ref/oda_k05.png"
+ ],
+ "items": [
+  {
+   "name": "b3_07c",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. Very low close-up at floor level of the gap under a closed white bedroom door at night: a bright strip of warm light from the hallway shines through the wide gap under the door and spills onto the dark wooden plank floor in a soft fan of light. The light is EMPTY and even: no shadows, no feet, no person, no objects anywhere. Calm but eerie. No text."
+  }
+ ]
+}
