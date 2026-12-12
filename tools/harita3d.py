@@ -34,10 +34,13 @@ class Giris:
             q = (f'[out:json][timeout:60];(way["building"]({bb});node["natural"="tree"]({bb});way["leisure"~"^(park|garden)$"]({bb});'
                  f'way["landuse"~"^(forest|grass|meadow|recreation_ground|village_green|orchard)$"]({bb});way["natural"~"^(wood|scrub)$"]({bb}););out geom;')
             ok = False
-            for ep in ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter']:
-                try: open(bf, 'wb').write(_al(ep, urllib.parse.urlencode({'data': q}).encode(), 90)); ok = True; break
-                except Exception as e: print('overpass', ep, e); time.sleep(5)
-            if not ok: json.dump({'elements': []}, open(bf, 'w'))
+            for k, ep in enumerate(['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter'] * 2):
+                try:
+                    b = _al(ep, urllib.parse.urlencode({'data': q}).encode(), 150)
+                    if len(json.loads(b).get('elements', [])) == 0 and k < 5: raise ValueError('boş yanıt')
+                    open(bf, 'wb').write(b); ok = True; break
+                except Exception as e: print('overpass', ep, e, flush=True); time.sleep(10 + 10 * k)
+            if not ok: raise RuntimeError('OSM bina/ağaç verisi alınamadı; 3B giriş atlandı')
         uc.merkez(lat, lon)
         self.DN = uc.Dunya(klasor, HM, z, tx0, ty0, bf)
         self.P = uc.wxy(lat, lon)
