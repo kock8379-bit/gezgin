@@ -1,0 +1,36 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b.png"
+ ],
+ "items": [
+  {
+   "name": "z2",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: 1896: aerial view of Zanzibar Stone Town on a tropical island coast, white coral-stone buildings, turquoise sea with wooden dhow sailboats, the white palace with a clock tower by the shore; peaceful morning."
+  },
+  {
+   "name": "z3",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: 1896 Zanzibar: a proud bearded Omani man in a white robe, black cloak and turban stands on the wooden balcony of a white palace, raising his hand, while palace guards hoist a plain red flag on the flagpole; determined mood."
+  },
+  {
+   "name": "z4",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: 1896: a stern British naval admiral in a dark blue uniform with a white beard stands on the deck of a warship holding an open golden pocket watch (dial without numbers), the white palace visible across the harbor behind him; tense mood."
+  },
+  {
+   "name": "z5",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: Close-up of the big deck cannons of a grey 1890s British warship firing toward the shore, bright muzzle flashes and big round smoke puffs, sailors in white uniforms seen small from behind; dramatic but no injuries visible."
+  },
+  {
+   "name": "z6",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: 1896 Zanzibar harbor: an old white royal steam yacht tilting and sinking with only its masts above the water, while on shore the wooden part of the white palace has collapsed into smoking timber; no people visible."
+  },
+  {
+   "name": "z7",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: 1896 Zanzibar: on the smoking ruined palace roof a plain red flag is being lowered down a flagpole by a rope, the morning sun breaking through the smoke, British ships calm in the harbor; ending mood."
+  },
+  {
+   "name": "z8",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: Close-up of an old golden pocket watch lying open on a wooden map table, its hands pointing to forty minutes past nine, warm golden light, a small toy warship model beside it; thoughtful mood. The watch dial has no numbers, only tick marks."
+  }
+ ]
+}
