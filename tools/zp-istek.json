@@ -1,1 +1,16 @@
-{"yerler": []}
+{"yerler": [
+ {"qid": "Q274141", "aramalar": ["Dolmabahce palace photochrom", "Dolma Bagtche Constantinople", "Dolmabahçe Sébah", "Dolmabahce old photograph 1890"]},
+ {"qid": "Q184534", "aramalar": ["Selimiye Edirne 1900", "Adrianople mosque Sultan Selim", "Selimiye Mosque old photograph", "Edirne Selimiye 1910"]},
+ {"ara": "Rumeli Hisarı", "aramalar": ["Rumeli Hisari photochrom", "Roumeli Hissar Constantinople", "Rumelihisarı Sébah", "Rumeli Hisarı old photograph"]},
+ {"ara": "Efes", "aramalar": ["Ephesus 1890", "Ephesus old photograph", "Ephesus Sébah", "Ephesus theatre 1900"]},
+ {"ara": "Sümela Manastırı", "aramalar": ["Sumela monastery 1900", "Sumela old photograph", "Soumela 1910", "Sumela Trebizond monastery photograph"]},
+ {"ara": "İshak Paşa Sarayı", "aramalar": ["Ishak Pasha Palace old photograph", "Bayazid palace 1900", "Ishak Pasha Palace 1910", "Doğubayazıt palace old"]},
+ {"ara": "Aspendos", "aramalar": ["Aspendos theatre 1880", "Aspendos Lanckoronski", "Aspendos old photograph", "Aspendos theater 1900"]},
+ {"qid": "Q9141", "aramalar": ["Taj Mahal photochrom", "Taj Mahal 1890", "Taj Mahal Bourne Shepherd", "Taj Mahal old photograph"]},
+ {"qid": "Q243", "aramalar": ["Eiffel Tower photochrom", "Tour Eiffel 1889", "Eiffel Tower Trocadero 1900", "Eiffel tower old photograph"]},
+ {"qid": "Q10285", "aramalar": ["Colosseum photochrom", "Colosseum Rome 1890", "Colosseo Alinari", "Coliseum Rome old photograph"]},
+ {"qid": "Q131013", "aramalar": ["Acropolis Athens photochrom", "Acropolis Athens 1890", "Acropolis from Philopappos old photograph", "Parthenon 1900 photograph"]},
+ {"qid": "Q2981", "aramalar": ["Notre Dame Paris photochrom", "Notre-Dame de Paris 1890", "Notre Dame Paris old photograph", "Notre-Dame Paris 1900"]},
+ {"qid": "Q676203", "aramalar": ["Machu Picchu 1912", "Machu Picchu Bingham", "Machu Picchu 1911 photograph", "Machu Picchu old photograph"]},
+ {"qid": "Q9202", "aramalar": ["Statue of Liberty photochrom", "Statue of Liberty 1890", "Statue of Liberty old photograph", "Bartholdi statue 1886"]}
+]}
