@@ -1,0 +1,21 @@
+{
+ "id": "sultanahmet", "sehir": "İstanbul", "rehber": "istanbul",
+ "ust": "SULTANAHMET · 5 DURAK",
+ "baslik": "Sultanahmet’te 3500 yıl",
+ "kisa": "Sultanahmet’te 3500 yıl",
+ "giris": "Mısır’dan getirilen bir dikilitaştan Osmanlı sarayının kapısına: birkaç yüz metrede üç imparatorluk. Düz ve kolay bir yürüyüş.",
+ "aciklama": "Sultanahmet’te 5 duraklık yürüyüş rotası: Dikilitaş, Sultan Ahmed Camii, Ayasofya, Yerebatan Sarnıcı ve Topkapı Sarayı kapısı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (içeri girmeden)",
+ "duraklar": [
+  {"ad": "Dikilitaş", "lat": 41.00583, "lon": 28.97515, "wiki": "en:Obelisk of Theodosius",
+   "metin": "Firavun III. Thutmose döneminde Mısır’da dikilmiş, yaklaşık 3500 yıllık bir anıt. 390 yılında İmparator Theodosius burayı, eski Hipodrom’u süslemek için getirtti."},
+  {"ad": "Sultan Ahmed Camii", "lat": 41.00539, "lon": 28.97677, "wiki": "en:Sultan Ahmed Mosque",
+   "metin": "1609–1617 arasında yapıldı. Altı minaresi ve içindeki mavi İznik çinileri yüzünden dünyada “Mavi Cami” diye bilinir."},
+  {"ad": "Ayasofya", "lat": 41.00858, "lon": 28.98016, "wiki": "en:Hagia Sophia",
+   "metin": "537’de Bizans İmparatoru I. Justinianus döneminde tamamlandı. Yaklaşık bin yıl dünyanın en büyük kubbeli yapılarından biri olarak kaldı."},
+  {"ad": "Yerebatan Sarnıcı", "lat": 41.00839, "lon": 28.97787, "wiki": "en:Basilica Cistern",
+   "metin": "6. yüzyılda şehre su depolamak için yapılan yeraltı sarnıcı. Yüzlerce sütunun arasında, sütun kaidesi olarak kullanılmış iki Medusa başı var."},
+  {"ad": "Topkapı Sarayı – Bab-ı Hümayun", "lat": 41.00994, "lon": 28.98093, "wiki": "en:Topkapı Palace",
+   "metin": "Fatih Sultan Mehmed döneminde yapılan sarayın ana kapısı. Yaklaşık 400 yıl Osmanlı padişahlarının evi ve yönetim merkezi olan saray bugün müze."}
+ ]
+}

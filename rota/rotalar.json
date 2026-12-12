@@ -1,0 +1,24 @@
+[
+ {
+  "id": "balat",
+  "url": "/rota/balat/",
+  "ad": "Herkesin kaçırdığı Balat",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 1,1 km · ~1 saat",
+  "lat": 41.0305,
+  "lon": 28.948,
+  "foto": "/rota/balat/4.jpg",
+  "wiki": ""
+ },
+ {
+  "id": "sultanahmet",
+  "url": "/rota/sultanahmet/",
+  "ad": "Sultanahmet’te 3500 yıl",
+  "sehir": "İstanbul",
+  "alt": "5 durak · 1,6 km · ~2 saat (içeri girmeden)",
+  "lat": 41.00763,
+  "lon": 28.97818,
+  "foto": "",
+  "wiki": "en:Obelisk of Theodosius"
+ }
+]

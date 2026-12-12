@@ -63,7 +63,7 @@ const svg=(d,c)=>`<svg class="${c||''}" viewBox="0 0 24 24" aria-hidden="true">$
 /* ana sayfa kartları */
 const ana=document.createElement('section');ana.id='anasayfa';
 ana.innerHTML=`<div class="wrap"><div class="sk-kartlar">${KART.map(t=>`<button type="button" class="sk-k" data-sk="${t.id}" style="background:${t.bg}">${svg(IC[t.id],'bg')}<span class="i">${svg(IC[t.id])}</span><b>${t.ad}</b><small>${t.alt}</small>${t.id==='listem'?'<i class="n" data-z></i>':''}</button>`).join('')}</div>
- <div class="sk-kis"><a href="/rota/balat/">🚶 ${TR?'Balat yürüyüş rotası':'Balat walking route'}</a><button type="button" data-ea>📜 ${TR?'Eski adlar haritası':'Old names map'}</button></div></div>`;
+ <div class="sk-kis"><a href="/rota/">🚶 ${TR?'Yürüyüş rotaları':'Walking routes'}</a><button type="button" data-ea>📜 ${TR?'Eski adlar haritası':'Old names map'}</button></div></div>`;
 const hero=document.querySelector('header.hero');(hero||document.querySelector('nav.top')).after(ana);
 /* bölüm sayfalarında geri çubuğu */
 const geri=document.createElement('div');geri.className='sk-geri';
