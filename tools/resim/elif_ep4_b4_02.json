@@ -1,0 +1,13 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/duz_b4_02.png",
+  "tools/resim/ref/duz_b4_04.png"
+ ],
+ "items": [
+  {
+   "name": "b4_02",
+   "prompt": "Edit the FIRST reference image. Keep EVERYTHING exactly the same — same camera angle, same hallway, same walls, same lamp, same floor, same lighting, same style, same character if present — and change ONLY the door chain on the white front door at the far end: the chain must be UNHOOKED and hang loose straight down from its mount on the door frame, like in the SECOND reference image, NOT stretched across to the door. No text. Vertical 9:16."
+  }
+ ]
+}
