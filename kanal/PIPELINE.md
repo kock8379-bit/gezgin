@@ -80,6 +80,7 @@ NOT: Little Moon Lullabies ve Pop Physics telefonla DOĞRULANMAMIŞ: Little Moon
 - Kapak resmi: uzun videolar ve uyku videoları için 1280x720 jpg.
 
 ## Konu kuralları
+- 13 Aralık 2026 (kullanıcı kararı): OLD CASE FILES ARCHIVE (İngilizce suç kanalı) DURDURULDU — 28 günde 35 izlenme. suc_en / uzun_en metinleri, İngilizce seslendirme ve EN render ÜRETİLMEZ. Kanal silinmez; daha önce zamanlanmış videolar olduğu gibi kalır. Tekrar açılması için kullanıcının açık kararı gerekir.
 - Tarihin Dipnotu (11 Aralık, kullanıcı onayladı) — HAFTALIK KARIŞIM: 3× "Tarihin en..." (en kısa/en garip/en pahalı...; başlıkta "en" + sayı), 2× bilmece, 1× Osmanlı/Türkiye bağlantılı az bilinen olay, Pazar 21:00 1× uzun derleme (16:9, 8–10 dk). 2 hafta sonra (25 Aralık civarı) hangi tip tuttu, verilerle karşılaştır ve kullanıcıya rapor et.
   - Görsel: gerçek arşiv/kamu malı görsel varsa ÖNCE o. Bulunamayan sahnede "?" kartı KULLANMA; Gemini ile (ses.yml kontrol=resim, tools/resim/<json>) sahneye özel çizim üret, stil hep aynı: "antique engraving / old oil painting, muted sepia and gold, no text". Çizimin köşesine küçük "temsili çizim" yaz; yüklemede YZ beyanı = Evet. Kota yetmezse görselleri iki güne böl.
   - İlk kare: videonun en çarpıcı görseli + tek şok cümlesi (ör. "1633'te bir adam roketle uçtu."); normal anlatım ondan sonra.
