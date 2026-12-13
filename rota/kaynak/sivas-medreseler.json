@@ -1,0 +1,19 @@
+{
+ "id": "sivas-medreseler", "sehir": "Sivas", "rehber": "sivas",
+ "ust": "SİVAS MERKEZ · 4 DURAK",
+ "baslik": "Sivas’ta 800 yıllık medreseler",
+ "kisa": "Sivas’ta 800 yıllık medreseler",
+ "giris": "Selçuklu Sivas’ının dört medresesi, birbirine birkaç yüz metre. Kısa ve düz bir yürüyüş.",
+ "aciklama": "Sivas yürüyüş rotası: Gök Medrese, Buruciye Medresesi, Şifaiye Medresesi ve Çifte Minareli Medrese. Harita, yol tarifi ve kısa tarih.",
+ "sure": "yaklaşık 1 saat (içeri girmeden)",
+ "duraklar": [
+  {"ad": "Gök Medrese", "lat": 39.74432, "lon": 37.0168, "wiki": "en:Gök Medrese (Sivas)",
+   "metin": "13. yüzyılda vezir Sahip Ata Fahreddin Ali yaptırdı. Adını yapıda kullanılan gök mavisi çinilerden alır."},
+  {"ad": "Buruciye Medresesi", "lat": 39.7491, "lon": 37.01551, "wiki": "en:Buruciye Medrese",
+   "metin": "1271’de III. Gıyaseddin Keyhüsrev döneminde Muzaffer Burucirdi tarafından yaptırıldı. Anadolu medreseleri içinde en düzenli simetriye sahip olanlardan sayılır."},
+  {"ad": "Şifaiye Medresesi", "lat": 39.74835, "lon": 37.01464, "wiki": "en:Sifaiye Medresesi",
+   "metin": "1217’de Selçuklu Sultanı I. İzzeddin Keykavus yaptırdı. Hem hastane (darüşşifa) hem tıp okuluydu; sultanın türbesi de içinde."},
+  {"ad": "Çifte Minareli Medrese", "lat": 39.74833, "lon": 37.01437, "wiki": "en:Çifte Minareli Medrese, Sivas",
+   "metin": "1271–72’de İlhanlı veziri Şemseddin Cüveyni yaptırdı. Şifaiye Medresesi’nin tam karşısında, aynı meydanı paylaşır."}
+ ]
+}

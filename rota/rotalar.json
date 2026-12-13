@@ -20,5 +20,60 @@
   "lon": 28.97818,
   "foto": "",
   "wiki": "en:Obelisk of Theodosius"
+ },
+ {
+  "id": "ulus-ankara",
+  "url": "/rota/ulus-ankara/",
+  "ad": "Ulus’ta Frigler’den Osmanlı’ya",
+  "sehir": "Ankara",
+  "alt": "5 durak · 3,0 km · ~2 saat (içeri girmeden)",
+  "lat": 39.94288,
+  "lon": 32.8593,
+  "foto": "",
+  "wiki": "en:Museum of Anatolian Civilizations"
+ },
+ {
+  "id": "edirne-merkez",
+  "url": "/rota/edirne-merkez/",
+  "ad": "Edirne’de dört başyapıt",
+  "sehir": "Edirne",
+  "alt": "4 durak · 1,7 km · ~1,5 saat (içeri girmeden)",
+  "lat": 41.67709,
+  "lon": 26.55594,
+  "foto": "",
+  "wiki": "en:Selimiye Mosque, Edirne"
+ },
+ {
+  "id": "sivas-medreseler",
+  "url": "/rota/sivas-medreseler/",
+  "ad": "Sivas’ta 800 yıllık medreseler",
+  "sehir": "Sivas",
+  "alt": "4 durak · 0,9 km · ~1 saat (içeri girmeden)",
+  "lat": 39.74753,
+  "lon": 37.01533,
+  "foto": "",
+  "wiki": "en:Gök Medrese (Sivas)"
+ },
+ {
+  "id": "erzurum-merkez",
+  "url": "/rota/erzurum-merkez/",
+  "ad": "Erzurum’da 1600 yıl",
+  "sehir": "Erzurum",
+  "alt": "3 durak · 1,0 km · ~1 saat (içeri girmeden)",
+  "lat": 39.90659,
+  "lon": 41.27573,
+  "foto": "",
+  "wiki": "en:Yakutiye Madrasa"
+ },
+ {
+  "id": "amasya-pontus",
+  "url": "/rota/amasya-pontus/",
+  "ad": "Amasya’da Pontus kralları",
+  "sehir": "Amasya",
+  "alt": "3 durak · 1,2 km · ~1,5 saat (içeri girmeden)",
+  "lat": 40.6509,
+  "lon": 35.82691,
+  "foto": "",
+  "wiki": "en:Amasya Museum"
  }
 ]

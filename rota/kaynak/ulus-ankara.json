@@ -1,0 +1,21 @@
+{
+ "id": "ulus-ankara", "sehir": "Ankara", "rehber": "ankara",
+ "ust": "ULUS · 5 DURAK",
+ "baslik": "Ulus’ta Frigler’den Osmanlı’ya",
+ "kisa": "Ulus’ta Frigler’den Osmanlı’ya",
+ "giris": "Ankara’nın en eski mahallesinde bir müze, bir kale, bir Roma tapınağı ve bir hamam. Kale yokuşu dışında kolay bir yürüyüş.",
+ "aciklama": "Ankara Ulus yürüyüş rotası: Anadolu Medeniyetleri Müzesi, Ankara Kalesi, Hacı Bayram Camii, Augustus Tapınağı ve Roma Hamamı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (içeri girmeden)",
+ "duraklar": [
+  {"ad": "Anadolu Medeniyetleri Müzesi", "lat": 39.93795, "lon": 32.86176, "wiki": "en:Museum of Anatolian Civilizations",
+   "metin": "Fatih döneminin veziri Mahmud Paşa’nın yaptırdığı bedesten ile Kurşunlu Han’da kurulu. 1997’de “Avrupa’da Yılın Müzesi” seçildi."},
+  {"ad": "Ankara Kalesi", "lat": 39.94149, "lon": 32.86543, "wiki": "en:Ankara Castle",
+   "metin": "Tepedeki ilk tahkimat MÖ 8. yüzyılda Frigler’e kadar gider. Roma, Bizans, Selçuklu ve Osmanlı dönemlerinde yeniden yapılıp onarıldı."},
+  {"ad": "Hacı Bayram Camii", "lat": 39.94435, "lon": 32.85791, "wiki": "en:Hacı Bayram Mosque",
+   "metin": "1427–1428 yıllarında yapıldı. Adını mutasavvıf ve şair Hacı Bayram Veli’den alır."},
+  {"ad": "Augustus Tapınağı", "lat": 39.94417, "lon": 32.85824, "wiki": "en:Temple of Augustus and Rome",
+   "metin": "Roma İmparatoru Augustus’un kendi yaptıklarını anlattığı Res Gestae yazıtı bu tapınağın duvarlarında: içeride Latince, dış duvarda Yunanca."},
+  {"ad": "Roma Hamamı", "lat": 39.94642, "lon": 32.85316, "wiki": "en:Roman Baths of Ankara",
+   "metin": "3. yüzyılda İmparator Caracalla döneminde yapıldı. 1937–1944 kazılarında ortaya çıkarıldı; bugün açık hava müzesi."}
+ ]
+}

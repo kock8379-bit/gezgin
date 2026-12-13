@@ -1,0 +1,17 @@
+{
+ "id": "amasya-pontus", "sehir": "Amasya", "rehber": "amasya",
+ "ust": "AMASYA · 3 DURAK",
+ "baslik": "Amasya’da Pontus krallarının izinde",
+ "kisa": "Amasya’da Pontus kralları",
+ "giris": "Yeşilırmak kıyısında müzeden Osmanlı külliyesine, sonra nehri geçip kayalara oyulmuş kral mezarlarına. Son kısım merdivenli.",
+ "aciklama": "Amasya yürüyüş rotası: Amasya Müzesi, II. Bayezid Külliyesi ve Kral Kaya Mezarları. Yeşilırmak kıyısında harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {"ad": "Amasya Müzesi", "lat": 40.64938, "lon": 35.82455, "wiki": "en:Amasya Museum",
+   "metin": "1958’de kuruldu. Bahçesindeki Sultan Mesud Türbesi’nde İlhanlı dönemine ait altı mumya sergileniyor."},
+  {"ad": "II. Bayezid Külliyesi", "lat": 40.65034, "lon": 35.82704, "wiki": "en:Bayezid II Mosque, Amasya",
+   "metin": "Cami 1486’da Sultan II. Bayezid’in emriyle yapıldı. Medrese, imaret ve kütüphanesiyle şehrin en büyük külliyesi."},
+  {"ad": "Kral Kaya Mezarları", "lat": 40.65299, "lon": 35.82915, "wiki": "en:Tombs of the kings of Pontus",
+   "metin": "Amasya, Pontus Krallığı’nın başkentiydi. Krallarının mezarları nehrin üstündeki kayalara oyuldu; en büyüğü I. Farnakes’e ait."}
+ ]
+}

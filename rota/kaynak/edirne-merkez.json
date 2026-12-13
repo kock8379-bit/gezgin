@@ -1,0 +1,19 @@
+{
+ "id": "edirne-merkez", "sehir": "Edirne", "rehber": "edirne",
+ "ust": "EDİRNE MERKEZ · 4 DURAK",
+ "baslik": "Edirne’de dört dönem, dört başyapıt",
+ "kisa": "Edirne’de dört başyapıt",
+ "giris": "Selimiye’den başlayıp Osmanlı mimarisinin 160 yılını geriye doğru yürüyorsunuz. Düz ve kısa bir rota.",
+ "aciklama": "Edirne yürüyüş rotası: Selimiye Camii, Üç Şerefeli Cami, Eski Cami ve Rüstem Paşa Kervansarayı. Harita, yol tarifi ve kısa bilgiler.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {"ad": "Selimiye Camii", "lat": 41.67814, "lon": 26.55934, "wiki": "en:Selimiye Mosque, Edirne",
+   "metin": "II. Selim’in emriyle Mimar Sinan 1568–1575 arasında yaptı. İçeriye tek bir dev kubbe hâkimdir; 2011’de UNESCO Dünya Mirası listesine girdi."},
+  {"ad": "Üç Şerefeli Cami", "lat": 41.67796, "lon": 26.55352, "wiki": "en:Üç Şerefeli Mosque",
+   "metin": "II. Murad döneminde 1438–1447 arasında yapıldı. 67 metreyi aşan üç şerefeli minaresi, yapıldığı dönemin en yüksek Osmanlı minaresiydi."},
+  {"ad": "Eski Cami", "lat": 41.67664, "lon": 26.55585, "wiki": "en:Old Mosque, Edirne",
+   "metin": "Emir Süleyman başlattı, kardeşi Çelebi Mehmed döneminde 1414’te tamamlandı. Dört ayağa oturan dokuz kubbeyle örtülü."},
+  {"ad": "Rüstem Paşa Kervansarayı", "lat": 41.67562, "lon": 26.55504, "wiki": "en:Rüstem Pasha Caravanserai (Edirne)",
+   "metin": "Sadrazam Rüstem Paşa için Mimar Sinan 1561’de yaptı. Restore edilen yapı bugün otel olarak kullanılıyor."}
+ ]
+}

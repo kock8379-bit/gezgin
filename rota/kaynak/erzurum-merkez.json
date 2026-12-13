@@ -1,0 +1,17 @@
+{
+ "id": "erzurum-merkez", "sehir": "Erzurum", "rehber": "erzurum",
+ "ust": "ERZURUM MERKEZ · 3 DURAK",
+ "baslik": "Erzurum’da kaleden medreseye 1600 yıl",
+ "kisa": "Erzurum’da 1600 yıl",
+ "giris": "İlhanlı medresesinden 13. yüzyıldan kalma çifte minareye, oradan Bizans’tan kalma kaleye. Kısa ama hafif yokuşlu.",
+ "aciklama": "Erzurum yürüyüş rotası: Yakutiye Medresesi, Çifte Minareli Medrese ve Erzurum Kalesi. Harita, yol tarifi ve kısa tarih bilgisi.",
+ "sure": "yaklaşık 1 saat (içeri girmeden)",
+ "duraklar": [
+  {"ad": "Yakutiye Medresesi", "lat": 39.90639, "lon": 41.27207, "wiki": "en:Yakutiye Madrasa",
+   "metin": "1310’da İlhanlıların yerel valisi Hoca Yakut yaptırdı ve adını ondan alır. Bugün Türk-İslam eserleri ve etnografya müzesi."},
+  {"ad": "Çifte Minareli Medrese", "lat": 39.90563, "lon": 41.27824, "wiki": "en:Çifte Minareli Medrese, Erzurum",
+   "metin": "13. yüzyılda yapılan medresenin anıtsal cephesini iki yivli minare taçlandırır; şehrin simgesi sayılır."},
+  {"ad": "Erzurum Kalesi", "lat": 39.90774, "lon": 41.27687, "wiki": "en:Erzurum Castle",
+   "metin": "Bizanslılar 422 yılında burada bir kale inşa etti. İçinde 12. yüzyıldan bir tuğla minare ve 19. yüzyıldan bir saat bulunur."}
+ ]
+}
