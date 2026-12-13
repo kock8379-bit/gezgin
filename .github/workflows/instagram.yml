@@ -2,9 +2,11 @@ name: Instagram
 
 # Her gün 19:30 (İstanbul) sıradaki, otomatik kontrolden 'temiz' geçmiş videoyu Reels olarak paylaşır.
 # Elle: "kontrol" hiçbir şey paylaşmaz; "paylas" verilen videoyu yükler; "otomatik" sıradakini paylaşır.
+# 13 Aralık 2026: Meta işletme hesabını otomasyon gerekçesiyle kısıtladı; kullanıcı kararıyla
+# otomatik günlük paylaşım DURDURULDU (paylaşımlar elle yapılıyor). Tekrar açmak için alttaki iki satırın başındaki # işaretini kaldır.
 on:
-  schedule:
-    - cron: "30 16 * * *"
+  # schedule:
+  #   - cron: "30 16 * * *"
   workflow_dispatch:
     inputs:
       mod:
