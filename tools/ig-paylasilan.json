@@ -42,5 +42,14 @@
   "oto": true,
   "reklam": true,
   "tur": "zaman"
+ },
+ {
+  "f": "reklam-ozellik-ai",
+  "ad": "Özellik: Gezgin AI",
+  "tarih": "2026-12-13",
+  "link": "",
+  "oto": false,
+  "reklam": true,
+  "tur": "ozellik"
  }
 ]
