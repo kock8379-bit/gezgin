@@ -17,10 +17,18 @@ def rx(ad):
     return re.compile(m.group(1), re.I)
 KOTU, KOTU_EN, POL = rx('KOTU'), rx('KOTU_EN'), rx('POL')
 # Bu sayfalara özel ek süzgeç: siyaset, ittifak, savaş/fetih, hanedan, din, salgın
-EX = re.compile(r'nato|varşova|cento|paktı|parlamento|anlaşma|antlaşma|ittifak|itilaf|iltica|devlet|cumhuriyet|imparatorlu|krallı|kuvvetleri|ele geçir|batır|zırhlı|donanma|filo|muharebe|cephe|kuşat|fethet|fethi|teslim|zafer|padişah|saltanat|sultan|halife|tahta|hükümdar|papa|konsil|kardinal|vatikan|koronavirüs|salgın|pandemi|konferans|bakanlığı|bakanı|nazır|vezir|sadrazam|elçi|büyükelçi|sınır|toprak|bölge|eyalet|koloni|sömürge|referandum|oylama|yasa|lider|komünist|sovyet|faşist|ırk|köle|kriz|borsa çök|ekonomik depresyon|büyük buhran|istiklal|millî mücadele|tbmm|mebus|ölen|kasırga|yaralı|kayıp|çıkarma|müttefik|inönü|atatürk|menderes|özal|demirel|ecevit|erdoğan|celal bayar|gürsel|başkanvekil|grup başkan|atadı|atandı|islam|islâm|hristiyan|yahudi|budist|zorunlu|vatandaş|göç|ilan et|ilan edildi|bombard|hava saldır|soykırım|esir|politik|siyas|başkanlı|başkan yardımc|başkanlarından|imparator|taç giy|avrupa birliği|\bab\b|abd kongre|sefer|birleşmiş milletler|üye oldu|üyeliğ|başkan \w+ \w|ab üye|ab ilişki|bağımsız bir ulus|yargıtay|örgüt|özelleştirme|marksist|muhafazakâr|eylemci|aktivist|istihbarat|halefi|para birliği|katılım ortaklığı|schuman|avrupa günü|han,? moğol|şah,', re.I)
+EX = re.compile(r'nato|varşova|cento|paktı|parlamento|anlaşma|antlaşma|ittifak|itilaf|iltica|devlet|cumhuriyet|imparatorlu|krallı|kuvvetleri|ele geçir|batır|zırhlı|donanma|filo|muharebe|cephe|kuşat|fethet|fethi|teslim|zafer|padişah|saltanat|sultan|halife|tahta|hükümdar|papa|konsil|kardinal|vatikan|koronavirüs|salgın|pandemi|konferans|bakanlığı|bakanı|nazır|vezir|sadrazam|elçi|büyükelçi|sınır|toprak|bölge|eyalet|koloni|sömürge|referandum|oylama|yasa|lider|komünist|sovyet|faşist|ırk|köle|kriz|borsa çök|ekonomik depresyon|büyük buhran|istiklal|millî mücadele|tbmm|mebus|kasırga|yaralı|kayıp|çıkarma|müttefik|inönü|atatürk|menderes|özal|demirel|ecevit|erdoğan|celal bayar|gürsel|başkanvekil|grup başkan|atadı|atandı|islam|islâm|hristiyan|yahudi|budist|zorunlu|vatandaş|göç|ilan et|ilan edildi|bombard|hava saldır|soykırım|esir|politik|siyas|başkanlı|başkan yardımc|başkanlarından|imparator|taç giy|avrupa birliği|\bab\b|abd kongre|sefer|birleşmiş milletler|üye oldu|üyeliğ|başkan \w+ \w|ab üye|ab ilişki|bağımsız bir ulus|yargıtay|örgüt|özelleştirme|marksist|muhafazakâr|eylemci|aktivist|istihbarat|halefi|para birliği|katılım ortaklığı|schuman|avrupa günü|han,? moğol|şah,', re.I)
 DIN = re.compile(r'imam|mezheb|şeyh|ruhban|rahip|piskopos|vaiz|aziz|evliya|tarikat|peygamber|devlet adamı|luftwaffe|wehrmacht|subay|komutan|paşa|nazi|ajan|casus|mafya|gangster', re.I)
 ONEM = re.compile(r'nobel|akademi ödül|oscar|grammy|olimpiyat|dünya şampiyon', re.I)
 MESLEK = re.compile(r'şarkıcı|oyuncu|aktör|aktris|yazar|şair|ressam|heykeltıraş|besteci|yönetmen|bilim|fizikçi|kimyager|matematikçi|astronom|mimar|mucit|mühendis|müzisyen|piyanist|filozof|komedyen|sunucu|fotoğrafçı|tasarımcı', re.I)
+# Siyasi/tarihî olaylar artık var (kullanıcı kararı, 14 Ara). Yine de dışarıda kalanlar:
+# ölüm/şiddet/afet/suç, etnik ve dinî hassas konular. Siyasi satır yalnızca kendi Vikipedi maddesine bağlıysa girer.
+HASSAS = re.compile(r'öldürül|saldır|bomba|terör|katliam|suikast|idam|infaz|deprem|kaza|düştü|çarptı|batt|batır|yaralan|yaralı|rehine|intihar|soykırım|kıyım|pkk|tutukla|gözaltı|kaçırıl|sel |selde|felaket|yangın|tecavüz|taciz|istismar|uyuşturucu|skandal|lewinsky|cinayet|suç|kovalamaca|ölen|kasırga|bombard|mülteci|sürgün|kürt|ermeni|tunceli|dersim|şeriat|mezhep|cami|kilise|aziz|imam|şeyh|rahip|piskopos|papa |tarikat|nazi|hitler|luftwaffe|wehrmacht|mafya|gangster|islam|islâm|hristiyan|yahudi|din adamı|teolog|peygamber|kardinal|işgal|rehin|darbe|cunta|kenan evren|millî birlik komitesi|milli birlik komitesi|muhtıra|12 eylül|iadesi|azınlık|kanser|hastalı|teşhis|çarpışma|çatışma|yılmaz güney|ihanet|sıkıyönetim|idam|kaçır|firar|öcalan|devrimci|dev-genç|kurtuluş ordusu|kurtuluş partisi|komünist|marksist|kapatma|dava |davası|devlet güvenlik mahkemesi|söyledi|ayrılıkçı|kanlı|casus|ak parti|adalet ve kalkınma|chp|cumhuriyet halk|demokrat parti|anavatan|doğru yol|mhp|hdp|refah partisi|fazilet|saadet partisi|işçi partisi|işçi ve çiftçi|halk kurtuluş|siyasal hak|miting|protesto|hiv|olaylı|rejim|parti|\bdedi\b|ucube|bildirdi|erken seçim|genel seçim|milletvekil|azled|tahliye|buluştu|zina|sakıncalı|tepki', re.I)
+OLUM = re.compile(r'ölü|öldü|ölüm|hayatını kaybet|yaşamını (yitir|kaybet)|can verdi|ölen', re.I)
+# 14 Ara kullanıcı kararı: siyaset, din, hanedan, savaş/ittifak ve ölümlü olaylar da girer (doğru olanlar).
+# Bu tür satırlar yalnız kendi Vikipedi maddesine bağlıysa girer. Hiç girmeyenler: etnik gerilim (Kürt/Ermeni/PKK/Dersim),
+# soykırım iddiaları, cinsel suç, uyuşturucu/aşırı doz, intihar, magazin skandalı.
+SERT = re.compile(r'kürt|ermeni|pkk|öcalan|dersim|tunceli|soykırım|tecavüz|taciz|istismar|uyuşturucu|aşırı doz|intihar|lewinsky|skandal|mafya|gangster|kovalamaca|zina', re.I)
 EK = re.compile(r'aziz|azize|şehit|bayram|kandil|oruç|noel|paskalya|ramazan|kurban|hicri|ulusal gün|zafer|kurtuluş|anma|işgal|bağımsızlık', re.I)
 
 def slug(a, g): return f'{g}-{AYS[a]}'
@@ -44,10 +52,12 @@ def olay(v, a):
     seen, out = [], []
     for x in (tr.get('selected', []) + tr.get('events', [])):
         t, y = temiz(x['t']), x.get('y')
-        if not y or len(t) < 15 or KOTU.search(t) or EX.search(t):
+        if not y or len(t) < 15 or SERT.search(t):
             continue
-        w = set(re.findall(r'\w{4,}', t.lower()))
-        if any(yy == y and len(w & ww) >= max(2, len(w) * .4) for yy, ww in seen):
+        if (KOTU.search(t) or EX.search(t) or HASSAS.search(t) or OLUM.search(t)) and not x.get('p'):
+            continue
+        w = {z[:5] for z in re.findall(r'\w{5,}', t.lower())}
+        if any(yy == y and len(w & ww) >= max(2, min(len(w), len(ww)) * .35) for yy, ww in seen):
             continue
         seen.append((y, w)); out.append((y, t, x.get('p', [])))
     out.sort(key=lambda z: -z[0])
@@ -58,7 +68,7 @@ def dogan(v):
     out, seen = [], set()
     for x in tr.get('births', []):
         t, y = temiz(x['t']), x.get('y')
-        if not y or len(t) < 8 or POL.search(t) or KOTU.search(t) or DIN.search(t) or EX.search(t) or t in seen:
+        if not y or len(t) < 8 or SERT.search(t) or t in seen:
             continue
         seen.add(t)
         puan = (3 if re.search(r'\bTürk', t) else 0) + (2 if ONEM.search(t) else 0) + (1 if MESLEK.search(t) else 0) - (1 if 'futbolcu' in t and 'millî' not in t and 'Türk' not in t else 0)
@@ -71,7 +81,7 @@ def ozel(v):
     out = []
     for x in v.get('tr', {}).get('holidays', []):
         t = temiz(x['t'])
-        if t and not KOTU.search(t) and not EK.search(t):
+        if t and not SERT.search(t):
             out.append(t)
     return out[:6]
 
@@ -91,7 +101,7 @@ def bas(t, d, url, ek=''):
 <link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-192.png">{ek}{CSS}</head><body>
 <nav><div class="wrap"><a class="l" href="/">Gezgin</a><a href="/tarihte-bugun/">Tarihte bugün</a></div></nav>'''
 
-SON = '''<footer class="wrap">Gezgin · <a href="/gizlilik.html">Gizlilik</a> · Bu sayfa çerez ya da izleme kullanmaz. Olay ve doğum bilgileri <a href="https://tr.wikipedia.org" rel="nofollow">Vikipedi</a>'den derlendi (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr" rel="nofollow">CC BY-SA 4.0</a>); siyasi, dini ve şiddet içeren olaylar bu sayfada yer almaz.</footer></body></html>\n'''
+SON = '''<footer class="wrap">Gezgin · <a href="/gizlilik.html">Gizlilik</a> · Bu sayfa çerez ya da izleme kullanmaz. Olay ve doğum bilgileri <a href="https://tr.wikipedia.org" rel="nofollow">Vikipedi</a>'den derlendi (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.tr" rel="nofollow">CC BY-SA 4.0</a>); siyasi, dinî ve ölümlü olaylar yalnızca kendi Vikipedi maddesine bağlıysa yer alır; etnik gerilim ve cinsel suç içeren satırlar alınmaz.</footer></body></html>\n'''
 
 gunler = []
 for a in range(12):

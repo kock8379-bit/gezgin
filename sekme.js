@@ -19,6 +19,7 @@ const OZ=[
  {id:'zaman',e:'⏳',ad:['Gezgin Zaman','Gezgin Time'],alt:['Yerlerin 100 yıl önceki fotoğrafları, dün–bugün ve aynı noktadan çek','Old photos of places, then vs now'],bg:'linear-gradient(150deg,#8a5a2b,#4a2e14)'},
  {id:'eski',e:'📜',ad:['Eski adlar','Old names'],alt:['Şehirlerin tarihteki adları haritada','Historic city names on the map'],bg:'linear-gradient(150deg,#6b4f2a,#3a2a14)'},
  {id:'ad',e:'🏷️',ad:['Adın hikâyesi',''],alt:['Memleketinin adı nereden geliyor?',''],bg:'linear-gradient(150deg,#2f5d7a,#173447)',tr:1},
+ {id:'tarih',e:'📅',ad:['Tarihte bugün',''],alt:['Bugün tarihte ne oldu, kimler doğdu?',''],bg:'linear-gradient(150deg,#7a2e1d,#3e150c)',tr:1},
  {id:'rota',e:'🚶',ad:['Yürüyüş rotaları','Walking routes'],alt:['Haritası ve yol tarifi hazır tarihi yürüyüşler','Ready-made historic walks with maps'],bg:'linear-gradient(150deg,#2f6b5e,#173c35)'},
  {id:'gizli',e:'💎',ad:['Gizli cennetler','Hidden gems'],alt:['Kalabalıktan uzak, az bilinen yerler','Lesser-known places away from crowds'],bg:'linear-gradient(150deg,#1f6f8b,#0e3a4a)'},
  {id:'ai',e:'✨',ad:['Gezgin AI','Gezgin AI'],alt:['Sana özel gezi planını hazırlasın','Plans your trip for you'],bg:'linear-gradient(150deg,#4a3a78,#241c45)'},
@@ -134,6 +135,7 @@ geri.querySelector('button').onclick=()=>git('ana',{ust:1});
 function ozAc(id){
   if(id==='ad'){location.href='/ad/';return}
   if(id==='rota'){location.href='/rota/';return}
+  if(id==='tarih'){const d=new Date(),A=['ocak','subat','mart','nisan','mayis','haziran','temmuz','agustos','eylul','ekim','kasim','aralik'];location.href='/tarihte-bugun/'+d.getDate()+'-'+A[d.getMonth()]+'/';return}
   if(id==='eski'){git('harita',{ust:1});setTimeout(()=>{const b=document.querySelector('.eaBtn');if(b&&b.getAttribute('aria-pressed')!=='true')b.click()},80);return}
   if(id==='ai'){const f=document.querySelector('.gzai-fab');if(f)f.click();return}
   if(id==='gizli'){git('planla',{ust:1});const t0=Date.now(),iv=setInterval(()=>{const b=document.querySelector('[data-pltab="gizli"]');if(b){clearInterval(iv);b.click();sIV.call(document.getElementById('planla'),{block:'start'})}else if(Date.now()-t0>5000)clearInterval(iv)},150);return}
