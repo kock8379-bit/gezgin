@@ -1,7 +1,15 @@
 {"yerler": [
- {"qid": "Q10285", "aramalar": ["Colosseum seen from Temple of Venus and Roma", "Colosseo dal Tempio di Venere e Roma", "Colosseum Meta Sudans Arch of Constantine view", "Colosseum from Velia"]},
- {"qid": "Q9141", "aramalar": ["Taj Mahal from the main gate", "Taj Mahal view from Darwaza", "Taj Mahal through the gateway", "Taj Mahal garden axis view"]},
- {"qid": "Q2981", "aramalar": ["Notre-Dame from Place Saint-Michel", "Quai Saint-Michel Notre-Dame", "Notre-Dame de Paris vue du quai Saint-Michel", "Pont Saint-Michel Notre-Dame view"]},
- {"qid": "Q131013", "aramalar": ["Acropolis and Olympieion from Ardettos", "Temple of Olympian Zeus and Acropolis view from southeast", "Olympieion Acropolis view", "Acropolis from Ilissos"]},
- {"qid": "Q90801", "aramalar": ["Rumelihisarı from above", "Rumeli Hisarı view from Boğaziçi University", "Rumeli Fortress view from hill", "Rumelihisarı Aşiyan view"]}
+ {"ara": "Ani Antik Kenti", "aramalar": ["Ani cathedral 1900", "Ani ruins old photograph", "Ani Armenia 1910 photograph", "Ani Kars Sevruguin OR Prokudin OR 1906"]},
+ {"ara": "Mardin", "aramalar": ["Mardin 1900", "Mardin old photograph", "Mardin Bell", "Mardin 1910 view"]},
+ {"ara": "Safranbolu", "aramalar": ["Safranbolu old photograph", "Safranbolu 1920", "Zafaranbolu", "Safranbolu eski fotoğraf"]},
+ {"ara": "Bergama Akropolü", "aramalar": ["Pergamon 1900 photograph", "Pergamon theatre old photograph", "Pergamon acropolis 1880 photograph", "Bergama old photograph"]},
+ {"ara": "Hierapolis", "aramalar": ["Hierapolis Pamukkale 1900", "Pamukkale old photograph", "Hierapolis theatre old photograph", "Hierapolis 1890 photograph"]},
+ {"ara": "Ürgüp", "aramalar": ["Urgub 1900", "Cappadocia old photograph", "Ürgüp eski fotoğraf", "Cappadocia 1910 fairy chimneys photograph"]},
+ {"ara": "Perge", "aramalar": ["Perge 1880 photograph", "Perge Lanckoronski", "Perge old photograph", "Perga Pamphylia photograph"]},
+ {"ara": "Afrodisias", "aramalar": ["Aphrodisias 1900 photograph", "Aphrodisias Geyre old photograph", "Aphrodisias temple old photograph", "Aphrodisias 1904"]},
+ {"ara": "Hattuşa", "aramalar": ["Boghazkeui 1907", "Hattusa old photograph", "Boğazköy 1906 photograph", "Boghazköy Lion gate old photograph"]},
+ {"ara": "Truva", "aramalar": ["Troy Hisarlik 1890 photograph", "Hissarlik excavation photograph", "Troy Schliemann excavation photograph", "Troia Dörpfeld 1893"]},
+ {"qid": "Q90801", "aramalar": ["Rumelihisarı from Aşiyan", "Rumeli Hisarı view from above Bosphorus Anadoluhisarı", "Boğaziçi University view Bosphorus Rumelihisarı", "Rumelihisarı towers from hill"]},
+ {"qid": "Q274141", "aramalar": ["Dolmabahçe Mosque and Palace from Gümüşsuyu", "Dolmabahçe from above", "Dolmabahçe view from Taksim", "Dolmabahçe Camii Bosphorus view from hill"]},
+ {"qid": "Q633757", "aramalar": ["Aspendos theatre view from acropolis", "Aspendos theatre from above", "Aspendos theater from hill", "Aspendos aerial"]}
 ]}
