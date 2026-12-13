@@ -630,5 +630,121 @@
 "Topkapı Palace"
 ]
 }
+},
+{
+"id": "Q1380189",
+"f": "olympos",
+"en": "olympos-en",
+"t": [
+"Olympos Antik Kenti",
+"Olympos"
+],
+"at": [
+36.39656,
+30.47354,
+150,
+[
+"Olympos Antik Kenti",
+"Olympos"
+]
+],
+"tarih": "2026-12-13",
+"paket": "gece-2026-12-13-16",
+"kalite": "temiz",
+"paylas": {
+"tr": "Likya Birliği'nin güçlü üyesiyken bir korsan kalesine dönüşen Olimpos'un dramatik tarihini keşfedin. Roma ve Bizans izlerini taşıyan vadi sizi çağırıyor! #gezgin #olimpos #antalya #likya #arkeoloji #antikkent",
+"en": "Discover the dramatic saga of Olympos, from a proud Lycian capital to a defiant pirate stronghold. Uncover its ancient secrets hidden in lush wilderness! #gezgin #olympos #antalya #turkey #ancientruins #lycia",
+"konum": [
+"Olympos Antik Kenti",
+"Olympos"
+]
+}
+},
+{
+"id": "Q233121",
+"f": "patara",
+"en": "patara-en",
+"t": [
+"Patara Antik Kenti",
+"Patara"
+],
+"at": [
+36.26028,
+29.31417,
+150,
+[
+"Patara Antik Kenti",
+"Patara"
+]
+],
+"tarih": "2026-12-13",
+"paket": "gece-2026-12-13-16",
+"kalite": "temiz",
+"paylas": {
+"tr": "Dünyanın ilk temsili meclisine ve Noel Baba'nın doğum yerine ev sahipliği yapan Patara'yı keşfedin! Kumların altından çıkan bu eşsiz antik başkent sizi bekliyor. #patara #antalya #kaş #likya #antikkent #arkeoloji #gezgin",
+"en": "Discover Patara, the ancient Lycian capital that housed the world's earliest representative assembly and was the birthplace of Saint Nicholas! #patara #antalya #lycia #ancientcity #archaeology #travel #gezgin",
+"konum": [
+"Patara Antik Kenti",
+"Patara"
+]
+}
+},
+{
+"id": "Q43473",
+"f": "angkor-wat",
+"en": "angkor-wat-en",
+"t": [
+"Angkor Vat",
+"Angkor Wat"
+],
+"at": [
+13.4125,
+103.86667,
+150,
+[
+"Angkor Vat",
+"Angkor Wat"
+]
+],
+"tarih": "2026-12-13",
+"paket": "gece-2026-12-13-16",
+"kalite": "temiz",
+"paylas": {
+"tr": "Ormanın kalbinde yükselen dünyanın en büyük dini kompleksi Angkor Vat'ın asırlık gizemine tanık olun. #gezgin #angkorwat #kambocya #tarih #seyahat",
+"en": "Discover the timeless wonder of Angkor Wat, the world's largest religious complex hidden in Cambodia. #gezgin #angkorwat #cambodia #history #travel",
+"konum": [
+"Angkor Vat",
+"Angkor Wat"
+]
+}
+},
+{
+"id": "Q37200",
+"f": "great-pyramid-of-giza",
+"en": "great-pyramid-of-giza-en",
+"t": [
+"Keops Piramidi",
+"Great Pyramid of Giza"
+],
+"at": [
+29.97915,
+31.13422,
+150,
+[
+"Keops Piramidi",
+"Great Pyramid of Giza"
+]
+],
+"tarih": "2026-12-13",
+"paket": "gece-2026-12-13-16",
+"kalite": "temiz",
+"paylas": {
+"tr": "Antik Dünyanın Yedi Harikası arasından günümüze ulaşabilen tek anıt: Keops Piramidi. Binlerce yıllık mühendislik dehasının izlerini yerinde keşfetmeye hazır mısınız? #gezgin #keopspiramidi #mısır #gize #antikdunya #tarih",
+"en": "The only surviving wonder of the ancient world: The Great Pyramid of Giza. Experience the timeless scale and precision of ancient Egyptian engineering. #gezgin #greatpyramid #giza #egypt #ancienthistory #worldwonders",
+"konum": [
+"Keops Piramidi",
+"Great Pyramid of Giza"
+]
+}
 }
 ]
