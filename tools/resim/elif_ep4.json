@@ -1,0 +1,35 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b.png",
+  "tools/resim/ref/oda_ep2_k01.png",
+  "tools/resim/ref/oda_k05.png",
+  "tools/resim/ref/oda_ep2_kapi_dis.png"
+ ],
+ "items": [
+  {
+   "name": "b4_01",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. Elif from the FIRST reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail, navy-blue pajamas with tiny white dots. Night, inside the bedroom: close-up of Elif's trembling hand pressing down the handle of the white bedroom door, the door handle is on the LEFT edge of the door and the door is starting to open toward her, a line of warm light coming through the opening gap. Her frightened face in the soft light behind the hand. Hinges on the right side."
+  },
+  {
+   "name": "b4_02",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. Apartment hallway at night: short narrow corridor with dusty blue walls and the same light-grey wooden plank floor, one warm ceiling lamp switched ON; at the far end the white apartment front door exactly like the FOURTH reference image (white door, metal door chain). View from the bedroom doorway into the hallway: completely empty, nobody there, the ceiling lamp is on, everything is quiet and still. No person, no shadow."
+  },
+  {
+   "name": "b4_03",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. Apartment hallway at night: short narrow corridor with dusty blue walls and the same light-grey wooden plank floor, one warm ceiling lamp switched ON; at the far end the white apartment front door exactly like the FOURTH reference image (white door, metal door chain). Low angle along the hallway floor: a trail of wet glistening bare footprints leads from the bedroom doorway straight down the corridor to the white front door at the far end. No person."
+  },
+  {
+   "name": "b4_04",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. Close-up of the white apartment front door from the FOURTH reference image: the metal door chain is UNHOOKED and hangs loose down the door frame, while the door itself is still closed and the deadbolt lock knob is turned to locked. Warm hallway light. No person. No text."
+  },
+  {
+   "name": "b4_05",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. Elif from the FIRST reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail, navy-blue pajamas with tiny white dots. Apartment hallway at night: short narrow corridor with dusty blue walls and the same light-grey wooden plank floor, one warm ceiling lamp switched ON; at the far end the white apartment front door exactly like the FOURTH reference image (white door, metal door chain). Elif stands in the middle of the hallway in her pajamas, holding her phone, terrified, slowly looking over her shoulder back toward her own dark bedroom doorway; whisper-like fear on her face."
+  },
+  {
+   "name": "b4_06",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. Extreme close-up of a smartphone held in a trembling hand in a warm-lit hallway: the screen shows a photo taken from inside a dark bedroom doorway, showing a girl in navy dotted pajamas standing in the lit hallway seen from BEHIND. No readable text, no names, no letters on the screen."
+  }
+ ]
+}
