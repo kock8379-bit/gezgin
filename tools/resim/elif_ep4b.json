@@ -1,0 +1,22 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b.png",
+  "tools/resim/ref/koridor_ana.png",
+  "tools/resim/ref/oda_ep2_kapi_dis.png"
+ ],
+ "items": [
+  {
+   "name": "b4_03",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. The SECOND reference image is the MASTER shot of this hallway: keep EXACTLY the same hallway — same cool dusty-blue walls, same light-grey wooden plank floor, same single ceiling lamp, same cool blue night lighting (NOT warm, NOT yellow, NOT beige), and the same white front door at the far end with its metal chain and handle on the LEFT edge of the door, exactly as in the THIRD reference image. No other doors. Camera low near the floor in the same hallway, looking toward the front door at the far end: a trail of wet glistening bare footprints goes from the camera straight down the middle of the corridor and ends right in front of the front door. No person."
+  },
+  {
+   "name": "b4_04",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. The SECOND reference image is the MASTER shot of this hallway: keep EXACTLY the same hallway — same cool dusty-blue walls, same light-grey wooden plank floor, same single ceiling lamp, same cool blue night lighting (NOT warm, NOT yellow, NOT beige), and the same white front door at the far end with its metal chain and handle on the LEFT edge of the door, exactly as in the THIRD reference image. No other doors. Close-up of the LEFT edge of that same white front door, same cool blue lighting: the metal door chain is UNHOOKED and hangs loose straight down, the door handle is right below it, the door is closed and the lock knob is turned to locked. No person. No text."
+  },
+  {
+   "name": "b4_06",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference images: soft matte shading, clean simple shapes, minimal detail. Cool muted blue palette. Vertical 9:16 frame. No text, no letters, no subtitles, no watermark. The SECOND reference image is the MASTER shot of this hallway: keep EXACTLY the same hallway — same cool dusty-blue walls, same light-grey wooden plank floor, same single ceiling lamp, same cool blue night lighting (NOT warm, NOT yellow, NOT beige), and the same white front door at the far end with its metal chain and handle on the LEFT edge of the door, exactly as in the THIRD reference image. No other doors. Close-up of a smartphone held in a trembling hand in this same cool blue hallway; the phone screen shows a photo of this same blue hallway taken from inside a dark bedroom doorway: a girl in navy dotted pajamas with a dark ponytail stands in the middle of the hallway seen from BEHIND, the front door at the end. No readable text, no letters on the screen."
+  }
+ ]
+}
