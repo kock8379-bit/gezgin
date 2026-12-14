@@ -88,7 +88,7 @@ try{const u=new URLSearchParams(location.search),ug=+u.get('g'),ua=+u.get('a');i
 // Üzücü, siyasi ve tartışmalı haberleri ayıkla
 const KOTU=/ölü|öldü|ölüm|öldürül|hayatını kaybet|yaşamını (yitir|kaybet)|can verdi|saldır|bomba|terör|darbe|muhtıra|katliam|suikast|savaş|işgal|idam|infaz|çatışma|deprem|kaza|düştü|çarptı|batt|yaralan|rehine|isyan|ayaklanma|intihar|soykırım|kırım|kıyım|pkk|seçim|parti|başbakan|cumhurbaşkan|hükû?met|hükümet|devlet başkan|anayasa|mahkeme|tutukla|gözaltı|kaçırıl|sel |selde|felaket|yangın|ambargo|ordu|asker|general|diktatör|hitler|nazi|ilhak|bağımsızlı|kürt|ermeni|kıbrıs|filistin|israil|irak|suriye|afganistan|skandal|tecavüz|taciz|istismar|uyuşturucu|lewinsky|nükleer|füze|silah|mülteci|grev|protesto|gösteri|sıkıyönetim|sürgün|cezaevi|hapis|mahkûm|istifa|görevden|başkanı oldu|başkanlığına|seçildi|yemin|kral|kraliçe|tahta|hanedan|papa |cami|kilise|mezhep|din|devrim|ihtilal|tahtt|kenan evren|darbeci|birlikleri|göreve başla|başkanı|şeriat|rejim|devlet yönetim|kararları|kararlaştır|vali|meclis|yasa|kanun|polis|kovalamaca|cinayet|suç|olağanüstü h|tunceli|dersim/i;
 const IYI=/uzay|nasa|fırlatıl|keşf|icat|ilk |ilk kez|açıldı|hizmete|kuruldu|yayınlandı|yayımlandı|şampiyon|kazandı|olimpiyat|rekor|albüm|film|oscar|nobel|internet|bilgisayar|telefon|köprü|uydu|ay'|müze|unesco|festival|kupa|konser|tanıtıldı|piyasaya|rover|mars|jüpiter|teleskop|aşı|tedavi|patent/i;
-const temiz=t=>t.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/g,'').replace(/\{\{[^{}]*\}\}/g,'').replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g,'$1').replace(/'''?/g,'').replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();
+const temiz=t=>t.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/g,'').replace(/\{\{[^{}]*\}\}/g,'').replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g,'$1').replace(/'''?/g,'').replace(/<[^>]+>/g,'').replace(/&nbsp;|&#160;/g,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#0?39;/g,"'").replace(/\s+/g,' ').trim();
 const iyi=t=>!KOTU.test(t)&&t.length>15;
 const puan=t=>(IYI.test(t)?3:0)+(/türk|istanbul|ankara|izmir/i.test(t)?1:0)-(t.length>220?1:0);
 const TRK=/türk|istanbul|ankara|izmir|bursa|antalya|anadolu|galatasaray|fenerbahçe|beşiktaş|trabzonspor|boğaziçi|kapadokya/i;
@@ -182,10 +182,11 @@ $('bak').onclick=async()=>{
     $('gok-t').textContent=`${G.sehir} · ${g} ${ayAd} ${y}, saat 22:00. `+(O.gor.length?`${O.gor.join(', ')} görünüyordu. `:'O gece çıplak gözle gezegen görünmüyordu. ')+(O.tepe?`Tepede ${O.tepe} takımyıldızı vardı.`:'');
     const ac=$('ayc').getContext('2d');ac.clearRect(0,0,120,120);ayCiz(ac,60,60,54,G.ay.faz);$('ay-b').textContent=ayEvre(G.ay.faz);$('ay-s').textContent=`Doğduğun gece Ay %${Math.round(G.ay.il*100)} oranında aydınlıktı.`;$('s-gok').hidden=false}else $('s-gok').hidden=true;
   nasaGoster(y,a,g);
-  const olay=(gunF.events||[]).map(e=>({y:e.year,t:temiz(e.text||'')})).filter(e=>iyi(e.t));
+  const olay=[...(gunF.selected||[]),...(gunF.events||[])].map(e=>({y:e.year,t:temiz(e.text||'')})).filter(e=>iyi(e.t));
   const iyiEn=t=>!KOTU_EN.test(t)&&t.length>15;
   // 1) o gün: Türkçe kaynaklar, yoksa İngilizce Vikipedi, o da yoksa en yakın günler
-  const tek=[...new Set([...olay.filter(e=>e.y===y).map(e=>e.t),...yil.filter(e=>e.g===`${g} ${ayAd}`).map(e=>e.t)].filter(iyi))];
+  const kok=t=>new Set((t.toLocaleLowerCase('tr').match(/[\p{L}\d]{5,}/gu)||[]).map(w=>w.slice(0,5))),ayni=(p,q)=>{const A=kok(p),B=kok(q);let n=0;A.forEach(w=>{if(B.has(w))n++});return n>=Math.max(2,Math.min(A.size,B.size)*.5)};
+  const tek=[...new Set([...olay.filter(e=>e.y===y).map(e=>e.t),...yil.filter(e=>e.g===`${g} ${ayAd}`).map(e=>e.t)].filter(iyi))].filter((t,i,L)=>!L.slice(0,i).some(q=>ayni(t,q)));
   const enTek=[...new Set([...(gunEn.events||[]).filter(e=>e.year===y).map(e=>temizEn(e.text||'')),...yilE.filter(e=>e.g===`${AYEN[a-1]} ${g}`).map(e=>e.t)])].filter(iyiEn);
   let gunHtml=tek.map(t=>`<li>${es(t)}</li>`).join('')+enTek.slice(0,4).map(t=>`<li>${es(t)} <small>· İngilizce Vikipedi</small></li>`).join('');
   let ustKart=[...tek,...enTek].slice(0,3);
