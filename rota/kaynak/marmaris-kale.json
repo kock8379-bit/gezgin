@@ -1,0 +1,34 @@
+{
+ "id": "marmaris-kale",
+ "sehir": "Marmaris",
+ "rehber": "mugla",
+ "ust": "MARMARİS · 3 DURAK",
+ "baslik": "Marmaris’te kaleden marinaya",
+ "kisa": "Marmaris Kalesi ve Taşhan",
+ "giris": "Kanuni döneminden kalma kaleden eteğindeki dar sokaklara, oradan yat limanına.",
+ "aciklama": "Marmaris yürüyüş rotası: Marmaris Kalesi, Kaleiçi Sokakları, Marmaris Marina. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Marmaris Kalesi",
+   "lat": 36.850556,
+   "lon": 28.274444,
+   "wiki": "en:Marmaris Castle",
+   "metin": "Kanuni Sultan Süleyman döneminde 1522 Rodos seferi sırasında yenilendi. Bugün arkeoloji müzesi."
+  },
+  {
+   "ad": "Kaleiçi Sokakları",
+   "lat": 36.855509,
+   "lon": 28.267994,
+   "wiki": "en:Marmaris",
+   "metin": "Kale eteğindeki dar sokaklı eski Marmaris; hediyelik ve el sanatları dükkânları."
+  },
+  {
+   "ad": "Marmaris Marina",
+   "lat": 36.851444,
+   "lon": 28.279046,
+   "wiki": "en:Marmaris",
+   "metin": "Yatların ve gezi teknelerinin sıralandığı liman; akşam yürüyüşü için ideal."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "samsun-merkez",
+ "sehir": "Samsun",
+ "rehber": "samsun",
+ "ust": "SAMSUN · 3 DURAK",
+ "baslik": "Samsun’da Onur Anıtı’ndan Gazi Müzesi’ne",
+ "kisa": "Samsun şehir merkezi",
+ "giris": "Şehrin simgesi atlı heykelden saat kulesi meydanına, oradan 1919’un otel binasına.",
+ "aciklama": "Samsun yürüyüş rotası: Onur Anıtı, Saathane Meydanı, Gazi Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Onur Anıtı",
+   "lat": 41.289087,
+   "lon": 36.336458,
+   "wiki": "en:Samsun",
+   "metin": "Avusturyalı heykeltıraş Heinrich Krippel’in yaptığı atlı Atatürk heykeli, 1932’de açıldı. Samsun’un en bilinen simgesi."
+  },
+  {
+   "ad": "Saathane Meydanı",
+   "lat": 41.294793,
+   "lon": 36.332039,
+   "wiki": "en:Samsun",
+   "metin": "Samsun’un tarihi saat kulesinin bulunduğu meydan; eski çarşının başladığı yer."
+  },
+  {
+   "ad": "Gazi Müzesi",
+   "lat": 41.290161,
+   "lon": 36.332395,
+   "wiki": "en:Samsun",
+   "metin": "Eski Mıntıka Palas oteli. Atatürk Mayıs 1919’da Samsun’a çıktığında burada kaldı; odası korunuyor."
+  }
+ ]
+}

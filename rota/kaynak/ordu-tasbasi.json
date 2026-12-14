@@ -1,0 +1,34 @@
+{
+ "id": "ordu-tasbasi",
+ "sehir": "Ordu",
+ "rehber": "ordu",
+ "ust": "ORDU · 3 DURAK",
+ "baslik": "Ordu’da Taşbaşı’ndan Paşaoğlu Konağı’na",
+ "kisa": "Ordu’da Taşbaşı ve konaklar",
+ "giris": "Deniz kıyısındaki eski taş yapıdan tarihi konak müzesine, oradan Boztepe’ye çıkan teleferiğe.",
+ "aciklama": "Ordu yürüyüş rotası: Taşbaşı Kültür Merkezi, Paşaoğlu Konağı, Boztepe Teleferiği. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Taşbaşı Kültür Merkezi",
+   "lat": 40.993485,
+   "lon": 37.873901,
+   "wiki": "en:Ordu",
+   "metin": "19. yüzyılda kilise olarak yapılan taş yapı; bugün kültür merkezi ve konser salonu olarak kullanılıyor."
+  },
+  {
+   "ad": "Paşaoğlu Konağı",
+   "lat": 40.982937,
+   "lon": 37.875188,
+   "wiki": "en:Ordu",
+   "metin": "1896’da yapılan konak; Atatürk 1924’te Ordu’ya geldiğinde burada kaldı. Bugün etnografya müzesi."
+  },
+  {
+   "ad": "Boztepe Teleferiği",
+   "lat": 40.9873,
+   "lon": 37.871232,
+   "wiki": "en:Ordu",
+   "metin": "Şehre tepeden bakan Boztepe’ye çıkan teleferiğin istasyonu. Yukarıdan Karadeniz ve şehir manzarası harika."
+  }
+ ]
+}

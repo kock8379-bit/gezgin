@@ -1,0 +1,34 @@
+{
+ "id": "cesme-kale",
+ "sehir": "Çeşme",
+ "rehber": "izmir",
+ "ust": "ÇEŞME · 3 DURAK",
+ "baslik": "Çeşme’de kaleden kervansaraya",
+ "kisa": "Çeşme Kalesi ve kervansaray",
+ "giris": "II. Bayezid’in kalesinden Kanuni’nin kervansarayına, oradan limandaki aslanlı heykele.",
+ "aciklama": "Çeşme yürüyüş rotası: Çeşme Kalesi, Çeşme Kervansarayı, Cezayirli Gazi Hasan Paşa Heykeli. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Çeşme Kalesi",
+   "lat": 38.3236,
+   "lon": 26.3036,
+   "wiki": "en:Çeşme Castle",
+   "metin": "II. Bayezid döneminde 1508’de yapıldı. Bugün müze; surlarından liman ve Sakız Adası yönü görünür."
+  },
+  {
+   "ad": "Çeşme Kervansarayı",
+   "lat": 38.324444,
+   "lon": 26.303056,
+   "wiki": "en:Çeşme",
+   "metin": "Kanuni Sultan Süleyman döneminde, 1528’de yapıldı. Kalenin hemen yanında."
+  },
+  {
+   "ad": "Cezayirli Gazi Hasan Paşa Heykeli",
+   "lat": 38.323611,
+   "lon": 26.303056,
+   "wiki": "en:Cezayirli Gazi Hasan Pasha",
+   "metin": "Osmanlı amirali Cezayirli Gazi Hasan Paşa’nın yanında aslanıyla duran heykeli; limanın simgesi."
+  }
+ ]
+}

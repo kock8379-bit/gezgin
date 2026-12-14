@@ -1,0 +1,34 @@
+{
+ "id": "birgi-koy",
+ "sehir": "Birgi",
+ "rehber": "izmir",
+ "ust": "BİRGİ · 3 DURAK",
+ "baslik": "Birgi’de Aydınoğulları’nın izinde",
+ "kisa": "Birgi köyü",
+ "giris": "Aydınoğulları’nın camisinden 18. yüzyıl konağına, oradan ünlü âlimin türbesine.",
+ "aciklama": "Birgi yürüyüş rotası: Birgi Ulu Camii, Çakırağa Konağı, İmam Birgivi Türbesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Birgi Ulu Camii",
+   "lat": 38.256556,
+   "lon": 28.067365,
+   "wiki": "en:Birgi",
+   "metin": "Aydınoğlu Mehmed Bey 1312’de yaptırdı. Ahşap minberi ve çinili mihrabı çok değerli."
+  },
+  {
+   "ad": "Çakırağa Konağı",
+   "lat": 38.256025,
+   "lon": 28.065373,
+   "wiki": "en:Birgi",
+   "metin": "18. yüzyıldan kalma, duvar resimleriyle süslü üç katlı konak; bugün müze."
+  },
+  {
+   "ad": "İmam Birgivi Türbesi",
+   "lat": 38.261455,
+   "lon": 28.070129,
+   "wiki": "en:Birgi",
+   "metin": "16. yüzyılın ünlü âlimi İmam Birgivi’nin türbesi; köyün yukarı kesiminde."
+  }
+ ]
+}

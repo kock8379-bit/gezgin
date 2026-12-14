@@ -680,5 +680,126 @@
   "lon": 29.04567,
   "foto": "",
   "wiki": "en:Muradiye Complex"
+ },
+ {
+  "id": "samsun-merkez",
+  "url": "/rota/samsun-merkez/",
+  "ad": "Samsun şehir merkezi",
+  "sehir": "Samsun",
+  "alt": "3 durak · 1,4 km · ~1 saat",
+  "lat": 41.29135,
+  "lon": 36.33363,
+  "foto": "",
+  "wiki": "en:Samsun"
+ },
+ {
+  "id": "ordu-tasbasi",
+  "url": "/rota/ordu-tasbasi/",
+  "ad": "Ordu’da Taşbaşı ve konaklar",
+  "sehir": "Ordu",
+  "alt": "3 durak · 2,1 km · ~1 saat",
+  "lat": 40.98791,
+  "lon": 37.87344,
+  "foto": "",
+  "wiki": "en:Ordu"
+ },
+ {
+  "id": "corum-merkez",
+  "url": "/rota/corum-merkez/",
+  "ad": "Çorum şehir merkezi",
+  "sehir": "Çorum",
+  "alt": "3 durak · 1,6 km · ~1 saat",
+  "lat": 40.54741,
+  "lon": 34.95251,
+  "foto": "",
+  "wiki": "en:Çorum"
+ },
+ {
+  "id": "ahlat-selcuklu",
+  "url": "/rota/ahlat-selcuklu/",
+  "ad": "Ahlat Selçuklu Mezarlığı",
+  "sehir": "Ahlat",
+  "alt": "3 durak · 1,2 km · ~1,5 saat",
+  "lat": 38.74289,
+  "lon": 42.45704,
+  "foto": "",
+  "wiki": "en:Ahlat"
+ },
+ {
+  "id": "birgi-koy",
+  "url": "/rota/birgi-koy/",
+  "ad": "Birgi köyü",
+  "sehir": "Birgi",
+  "alt": "3 durak · 1,3 km · ~1 saat",
+  "lat": 38.25801,
+  "lon": 28.06762,
+  "foto": "",
+  "wiki": "en:Birgi"
+ },
+ {
+  "id": "cesme-kale",
+  "url": "/rota/cesme-kale/",
+  "ad": "Çeşme Kalesi ve kervansaray",
+  "sehir": "Çeşme",
+  "alt": "3 durak · 0,2 km · ~45 dakika",
+  "lat": 38.32388,
+  "lon": 26.30324,
+  "foto": "",
+  "wiki": "en:Çeşme Castle"
+ },
+ {
+  "id": "kas-merkez",
+  "url": "/rota/kas-merkez/",
+  "ad": "Kaş’ta Antiphellos izleri",
+  "sehir": "Kaş",
+  "alt": "3 durak · 1,0 km · ~1 saat",
+  "lat": 36.19881,
+  "lon": 29.6399,
+  "foto": "",
+  "wiki": "en:Antiphellus"
+ },
+ {
+  "id": "marmaris-kale",
+  "url": "/rota/marmaris-kale/",
+  "ad": "Marmaris Kalesi ve Taşhan",
+  "sehir": "Marmaris",
+  "alt": "3 durak · 2,8 km · ~45 dakika",
+  "lat": 36.8525,
+  "lon": 28.27383,
+  "foto": "",
+  "wiki": "en:Marmaris Castle"
+ },
+ {
+  "id": "edirne-sarayici",
+  "url": "/rota/edirne-sarayici/",
+  "ad": "Edirne’de Tunca kıyısı",
+  "sehir": "Edirne",
+  "alt": "3 durak · 2,7 km · ~1,5 saat",
+  "lat": 41.68686,
+  "lon": 26.55382,
+  "foto": "",
+  "wiki": "en:Complex of Sultan Bayezid II"
+ },
+ {
+  "id": "kariye-edirnekapi",
+  "url": "/rota/kariye-edirnekapi/",
+  "ad": "Kariye ve Edirnekapı",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 0,9 km · ~1 saat",
+  "lat": 41.03142,
+  "lon": 28.93836,
+  "foto": "",
+  "wiki": "en:Mihrimah Sultan Mosque, Edirnekapı"
+ },
+ {
+  "id": "kucukayasofya-kadirga",
+  "url": "/rota/kucukayasofya-kadirga/",
+  "ad": "Küçük Ayasofya ve Kadırga",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 0,7 km · ~45 dakika",
+  "lat": 41.00397,
+  "lon": 28.97369,
+  "foto": "",
+  "wiki": "en:Great Palace Mosaic Museum"
  }
 ]

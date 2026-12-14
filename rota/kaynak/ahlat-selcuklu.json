@@ -1,0 +1,34 @@
+{
+ "id": "ahlat-selcuklu",
+ "sehir": "Ahlat",
+ "rehber": "bitlis",
+ "ust": "AHLAT · 3 DURAK",
+ "baslik": "Ahlat’ta Selçuklu mezar taşları ve kümbetler",
+ "kisa": "Ahlat Selçuklu Mezarlığı",
+ "giris": "Binlerce oymalı mezar taşının bulunduğu Selçuklu mezarlığından Akkoyunlu kümbetine.",
+ "aciklama": "Ahlat yürüyüş rotası: Ahlat Müzesi, Selçuklu Meydan Mezarlığı, Bayındır Kümbeti. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Ahlat Müzesi",
+   "lat": 38.73907,
+   "lon": 42.454488,
+   "wiki": "en:Ahlat",
+   "metin": "Mezarlığın hemen yanında; bölgeden çıkan eserler ve mezar taşı örnekleri sergileniyor."
+  },
+  {
+   "ad": "Selçuklu Meydan Mezarlığı",
+   "lat": 38.7425,
+   "lon": 42.457778,
+   "wiki": "tr:Ahlat Selçuklu Mezarlığı",
+   "metin": "Binlerce oymalı mezar taşıyla Türk-İslam dünyasının en büyük mezarlıklarından. Bazı taşlar insan boyunu aşar."
+  },
+  {
+   "ad": "Bayındır Kümbeti",
+   "lat": 38.747105,
+   "lon": 42.458862,
+   "wiki": "en:Ahlat",
+   "metin": "Akkoyunlu beyi Bayındır Bey için 15. yüzyılda yapıldı; yarısı sütunlu açık cephesiyle farklı bir kümbet."
+  }
+ ]
+}

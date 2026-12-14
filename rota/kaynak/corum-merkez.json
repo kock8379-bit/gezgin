@@ -1,0 +1,34 @@
+{
+ "id": "corum-merkez",
+ "sehir": "Çorum",
+ "rehber": "corum",
+ "ust": "ÇORUM · 3 DURAK",
+ "baslik": "Çorum’da saat kulesinden Hitit müzesine",
+ "kisa": "Çorum şehir merkezi",
+ "giris": "Şehrin ortasındaki saat kulesinden Selçuklu’dan kalan Ulu Cami’ye, oradan Hitit eserleriyle dolu müzeye.",
+ "aciklama": "Çorum yürüyüş rotası: Saat Kulesi, Çorum Ulu Camii, Çorum Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Saat Kulesi",
+   "lat": 40.54992,
+   "lon": 34.953714,
+   "wiki": "en:Çorum",
+   "metin": "19. yüzyılın sonunda yapılan saat kulesi; Çorum’un simgesi."
+  },
+  {
+   "ad": "Çorum Ulu Camii",
+   "lat": 40.551246,
+   "lon": 34.952613,
+   "wiki": "en:Çorum",
+   "metin": "Selçuklu döneminde yapılan, Osmanlı döneminde yenilenen şehrin en eski camisi."
+  },
+  {
+   "ad": "Çorum Müzesi",
+   "lat": 40.541055,
+   "lon": 34.951197,
+   "wiki": "tr:Çorum Müzesi",
+   "metin": "Alacahöyük ve çevresindeki Hitit kazılarından çıkan eserlerle ünlü müze."
+  }
+ ]
+}

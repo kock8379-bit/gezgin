@@ -1,0 +1,34 @@
+{
+ "id": "kariye-edirnekapi",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Edirnekapı’da Kariye ve Tekfur Sarayı",
+ "kisa": "Kariye ve Edirnekapı",
+ "giris": "Sinan’ın ışıklı camisinden Bizans mozaikleriyle ünlü Kariye’ye, oradan surların dibindeki Bizans sarayına.",
+ "aciklama": "İstanbul yürüyüş rotası: Mihrimah Sultan Camii, Kariye Camii, Tekfur Sarayı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Mihrimah Sultan Camii",
+   "lat": 41.029167,
+   "lon": 28.935833,
+   "wiki": "en:Mihrimah Sultan Mosque, Edirnekapı",
+   "metin": "Mimar Sinan’ın Kanuni’nin kızı Mihrimah Sultan için yaptığı cami; çok sayıda penceresiyle içi aydınlık."
+  },
+  {
+   "ad": "Kariye Camii",
+   "lat": 41.031214,
+   "lon": 28.938955,
+   "wiki": "en:The Chora",
+   "metin": "Bizans döneminde kilise olarak yapıldı; 14. yüzyıldan kalma mozaik ve freskleriyle dünyaca ünlü."
+  },
+  {
+   "ad": "Tekfur Sarayı",
+   "lat": 41.033889,
+   "lon": 28.940278,
+   "wiki": "en:Palace of the Porphyrogenitus",
+   "metin": "Kara surlarına bitişik Bizans sarayı; restore edildi, bugün müze."
+  }
+ ]
+}
