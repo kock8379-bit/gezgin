@@ -746,5 +746,121 @@
 "Great Pyramid of Giza"
 ]
 }
+},
+{
+"id": "Q192522",
+"f": "catalhoyuk",
+"en": "catalhoyuk-en",
+"t": [
+"Çatalhöyük",
+"Çatalhöyük"
+],
+"at": [
+37.6675,
+32.82833,
+150,
+[
+"Çatalhöyük",
+"Çatalhöyük"
+]
+],
+"tarih": "2026-12-14",
+"paket": "gece-2026-12-14-17",
+"kalite": "temiz",
+"paylas": {
+"tr": "Sokağı olmayan, kapısı çatıda açılan binlerce yıllık bir dünya. Çatalhöyük'ün sıra dışı yaşamını keşfet! #gezgin #çatalhöyük #konya #arkeoloji #tarih #türkiye",
+"en": "A prehistoric city with no streets and rooftop entrances. Discover the extraordinary lifestyle of Çatalhöyük! #gezgin #catalhoyuk #archaeology #ancienthistory #unesco #travelturkey",
+"konum": [
+"Çatalhöyük",
+"Çatalhöyük"
+]
+}
+},
+{
+"id": "Q902957",
+"f": "mevlana-museum",
+"en": "mevlana-museum-en",
+"t": [
+"Mevlana Müzesi",
+"Mevlana Museum"
+],
+"at": [
+37.87056,
+32.50472,
+150,
+[
+"Mevlana Müzesi",
+"Mevlana Museum"
+]
+],
+"tarih": "2026-12-14",
+"paket": "gece-2026-12-14-17",
+"kalite": "temiz",
+"paylas": {
+"tr": "Selçuklu sultanlarının gül bahçesinden asırlık bir huzur kapısına uzanan Mevlânâ Müzesi'nin büyüleyici hikâyesini keşfedin. #gezgin #mevlanamuzesi #konya #tarih #rumi #kultur",
+"en": "Discover the profound history and spiritual serenity of Konya's iconic Mevlâna Museum, once a Seljuk rose garden. #gezgin #mevlanamuseum #konya #turkey #rumi #travel",
+"konum": [
+"Mevlana Müzesi",
+"Mevlana Museum"
+]
+}
+},
+{
+"id": "Q1281985",
+"f": "akdamar-church",
+"en": "akdamar-church-en",
+"t": [
+"Akdamar Kilisesi",
+"Akdamar Church"
+],
+"at": [
+38.34167,
+43.03528,
+150,
+[
+"Akdamar Kilisesi",
+"Akdamar Church"
+]
+],
+"tarih": "2026-12-14",
+"paket": "gece-2026-12-14-17",
+"kalite": "temiz",
+"paylas": {
+"tr": "Van Gölü'nün masmavi suları ortasında bin yıllık bir mucize: Akdamar Kilisesi. Taş kabartmaları ve yok olmaktan kurtuluş hikâyesiyle büyüleyen bu adayı keşfedin. #gezgin #akdamar #akdamarkilisesi #van #tarih #kültür",
+"en": "Discover Akdamar Church, a thousand-year-old architectural gem standing proudly on an island in Lake Van. Explore its remarkable stone reliefs and incredible history. #gezgin #akdamar #akdamarchurch #van #turkey #travel",
+"konum": [
+"Akdamar Kilisesi",
+"Akdamar Church"
+]
+}
+},
+{
+"id": "Q23402",
+"f": "musee-d-orsay",
+"en": "musee-d-orsay-en",
+"t": [
+"Musée d'Orsay",
+"Musée d'Orsay"
+],
+"at": [
+48.85997,
+2.32653,
+150,
+[
+"Musée d'Orsay",
+"Musée d'Orsay"
+]
+],
+"tarih": "2026-12-14",
+"paket": "gece-2026-12-14-17",
+"kalite": "temiz",
+"paylas": {
+"tr": "Yıkılmaktan kurtarılıp dünyanın en ünlü sanat duraklarından birine dönüşen eski bir tren garı. Orsay Müzesi'nin büyüleyici atmosferini keşfedin! #gezgin #paris #fransa #orsaymuzesi #sanat #seyahat",
+"en": "A former railway station saved from demolition became home to the world's greatest Impressionist masterpieces. Discover the magic of Musée d'Orsay! #gezgin #paris #france #museedorsay #art #travel",
+"konum": [
+"Musée d'Orsay",
+"Musée d'Orsay"
+]
+}
 }
 ]
