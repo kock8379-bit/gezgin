@@ -1,0 +1,68 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b.png"
+ ],
+ "items": [
+  {
+   "name": "as1",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail; she wears a dark grey hoodie and jeans. Apartment building corridor at 2 AM, dim flickering ceiling light. Elif stands in front of a closed metal elevator; its doors are sliding open by themselves, revealing a brightly lit EMPTY elevator cabin. She looks surprised and uneasy."
+  },
+  {
+   "name": "as2",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. Inside an empty small elevator cabin: close-up of the button panel. The buttons are plain round buttons without readable numbers except ONE glowing red button at the very top above all others, labeled clearly with the number 13. No person."
+  },
+  {
+   "name": "as3",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail; she wears a dark grey hoodie and jeans. Close-up of Elif's face lit by the cold elevator light, eyes wide, realizing something is wrong; a building floor directory sign behind her is blurred and unreadable."
+  },
+  {
+   "name": "as4",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. The empty elevator cabin seen from the dark corridor, its doors slowly closing; inside, in the corner of the cabin, a faint tall dark shadow on the mirror wall where nobody stands. Creepy, subtle, no face."
+  },
+  {
+   "name": "as5",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail; she wears a dark grey hoodie and jeans. Elif standing frozen in the dark corridor, one foot stepping backward, staring at the half-closed elevator doors; the stairwell door with a green exit light is at the side of the corridor."
+  },
+  {
+   "name": "ot1",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail; she wears a dark grey hoodie and jeans. Empty city bus stop at night in light rain, one streetlight. A city bus has stopped in front of Elif with its front door open, warm light inside; the driver's seat is clearly EMPTY."
+  },
+  {
+   "name": "ot2",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. Interior of an empty night city bus, rows of seats, warm dim light. Far at the back sits a single passenger seen only from behind, a dark coat and hood, motionless. No face visible."
+  },
+  {
+   "name": "ot3",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail; she wears a dark grey hoodie and jeans. Elif standing at the open bus door outside in the rain, holding the door frame, looking inside with suspicion, rain drops on her hood."
+  },
+  {
+   "name": "ot4",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. Close-up of the dark bus window glass at night reflecting the back of the bus: the reflected passenger in the dark hood has NO face, just smooth darkness inside the hood. Eerie, not gory."
+  },
+  {
+   "name": "ot5",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail; she wears a dark grey hoodie and jeans. Elif slowly stepping back from the bus onto the wet sidewalk, terrified, the bus door still open in front of her, its warm light spilling onto the rain."
+  },
+  {
+   "name": "kz1",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. Night, inside a dark apartment entrance hall: close-up of the white front door; its doorbell button glows softly, clock on the wall is unreadable. Ominous stillness. No person."
+  },
+  {
+   "name": "kz2",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail; she wears a dark grey hoodie and jeans. Elif in pajama hoodie leaning close to the front door, one eye at the peephole, her hand on the door, tense, in a dark hallway."
+  },
+  {
+   "name": "kz3",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. Fisheye peephole view from inside an apartment: in the dim stairwell outside stands a kind-looking middle-aged woman with short dark hair in a beige coat, smiling a little too widely, looking straight into the peephole. Circular vignette. Creepy but not gory."
+  },
+  {
+   "name": "kz4",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail; she wears a dark grey hoodie and jeans. Elif's hand slowly reaching for the door lock key in the dark hallway, hesitating; light from the stairwell coming under the door."
+  },
+  {
+   "name": "kz5",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail; she wears a dark grey hoodie and jeans. Close-up of Elif's terrified face lit by her phone screen in the dark hallway, reading a message, eyes wide, the front door blurred behind her."
+  }
+ ]
+}
