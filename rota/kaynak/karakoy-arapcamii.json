@@ -1,0 +1,41 @@
+{
+ "id": "karakoy-arapcamii",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 4 DURAK",
+ "baslik": "Galata’da Arap Camii’nden Yeraltı Camii’ne",
+ "kisa": "Arap Camii ve Karaköy",
+ "giris": "Ceneviz döneminden kalan çan kulesi minareli camiden Galata Köprüsü’ne, oradan yeraltındaki camiye.",
+ "aciklama": "İstanbul yürüyüş rotası: Arap Camii, Galata Köprüsü, Karaköy İskelesi, Yeraltı Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Arap Camii",
+   "lat": 41.024342,
+   "lon": 28.971067,
+   "wiki": "en:Arap Mosque",
+   "metin": "Ceneviz Galatası’nda kilise olarak yapıldı, fetihten sonra camiye çevrildi; minaresi eski çan kulesi."
+  },
+  {
+   "ad": "Galata Köprüsü",
+   "lat": 41.020077,
+   "lon": 28.973088,
+   "wiki": "en:Galata Bridge",
+   "metin": "Haliç’in iki yakasını bağlayan köprü; üstünde oltacılar, altında balık restoranları."
+  },
+  {
+   "ad": "Karaköy İskelesi",
+   "lat": 41.021429,
+   "lon": 28.976732,
+   "wiki": "en:Karaköy",
+   "metin": "Vapurların kalktığı iskele; balık ekmekçiler ve meydan."
+  },
+  {
+   "ad": "Yeraltı Camii",
+   "lat": 41.02235,
+   "lon": 28.976632,
+   "wiki": "en:Underground Mosque",
+   "metin": "Alçak tonozlu, sütunlu yeraltı yapısı; 18. yüzyılda camiye çevrildi."
+  }
+ ]
+}

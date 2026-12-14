@@ -1,0 +1,34 @@
+{
+ "id": "kastamonu-ismailbey",
+ "sehir": "Kastamonu",
+ "rehber": "kastamonu",
+ "ust": "KASTAMONU · 3 DURAK",
+ "baslik": "Kastamonu’da İsmail Bey Külliyesi ve müzeler",
+ "kisa": "İsmail Bey Külliyesi",
+ "giris": "Candaroğulları’nın külliyesinden konaktaki etnografya müzesine, oradan arkeoloji müzesine.",
+ "aciklama": "Kastamonu yürüyüş rotası: İsmail Bey Külliyesi, Liva Paşa Konağı, Kastamonu Arkeoloji Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "İsmail Bey Külliyesi",
+   "lat": 41.383959,
+   "lon": 33.777564,
+   "wiki": "en:İsmail Bey Complex",
+   "metin": "Candaroğlu İsmail Bey’in 15. yüzyılda yaptırdığı külliye; şehre tepeden bakar."
+  },
+  {
+   "ad": "Liva Paşa Konağı",
+   "lat": 41.375064,
+   "lon": 33.7755,
+   "wiki": "en:Kastamonu",
+   "metin": "19. yüzyıl konağında etnografya müzesi; eski Kastamonu evinin odaları canlandırılmış."
+  },
+  {
+   "ad": "Kastamonu Arkeoloji Müzesi",
+   "lat": 41.373735,
+   "lon": 33.775724,
+   "wiki": "en:Kastamonu",
+   "metin": "Bölgedeki kazılardan çıkan eserlerin sergilendiği müze."
+  }
+ ]
+}

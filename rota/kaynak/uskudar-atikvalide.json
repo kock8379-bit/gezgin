@@ -1,0 +1,34 @@
+{
+ "id": "uskudar-atikvalide",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Üsküdar’da Atik Valide ve Çinili Camii",
+ "kisa": "Atik Valide ve Çinili Camii",
+ "giris": "Sinan’ın son büyük külliyelerinden birinden 17. yüzyıl hamamına, oradan çinileriyle ünlü camiye.",
+ "aciklama": "İstanbul yürüyüş rotası: Atik Valide Camii, Çinili Hamam, Çinili Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Atik Valide Camii",
+   "lat": 41.018891,
+   "lon": 29.023886,
+   "wiki": "en:Atik Valide Mosque",
+   "metin": "Mimar Sinan’ın Nurbanu Sultan için yaptığı külliyenin camisi; 1583’te tamamlandı."
+  },
+  {
+   "ad": "Çinili Hamam",
+   "lat": 41.019824,
+   "lon": 29.028246,
+   "wiki": "en:Çinili Hamam",
+   "metin": "Kösem Sultan’ın 1640’ta yaptırdığı çifte hamam; hâlâ çalışıyor."
+  },
+  {
+   "ad": "Çinili Camii",
+   "lat": 41.019899,
+   "lon": 29.029186,
+   "wiki": "en:Çinili Mosque",
+   "metin": "Kösem Sultan’ın yaptırdığı küçük cami; içi baştan sona İznik çinileriyle kaplı."
+  }
+ ]
+}

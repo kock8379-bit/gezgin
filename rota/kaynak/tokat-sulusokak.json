@@ -1,0 +1,34 @@
+{
+ "id": "tokat-sulusokak",
+ "sehir": "Tokat",
+ "rehber": "tokat",
+ "ust": "TOKAT · 3 DURAK",
+ "baslik": "Tokat’ta Sulusokak ve Mevlevihane",
+ "kisa": "Sulusokak",
+ "giris": "İpek Yolu’nun tarihi Sulusokak’ından Ali Paşa Hamamı’na, oradan Mevlevihane’ye.",
+ "aciklama": "Tokat yürüyüş rotası: Sulusokak, Ali Paşa Hamamı, Mevlevihane. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Sulusokak",
+   "lat": 40.315863,
+   "lon": 36.546498,
+   "wiki": "en:Tokat",
+   "metin": "Hanlar, camiler ve eski evlerle dolu, İpek Yolu döneminden kalma tarihi cadde."
+  },
+  {
+   "ad": "Ali Paşa Hamamı",
+   "lat": 40.314892,
+   "lon": 36.551854,
+   "wiki": "en:Tokat",
+   "metin": "16. yüzyılda Ali Paşa’nın yaptırdığı büyük çifte hamam."
+  },
+  {
+   "ad": "Mevlevihane",
+   "lat": 40.310753,
+   "lon": 36.554282,
+   "wiki": "en:Tokat",
+   "metin": "17. yüzyıldan kalma Mevlevihane; bugün müze."
+  }
+ ]
+}

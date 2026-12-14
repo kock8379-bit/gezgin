@@ -1,0 +1,34 @@
+{
+ "id": "konya-selimiye",
+ "sehir": "Konya",
+ "rehber": "konya",
+ "ust": "KONYA · 3 DURAK",
+ "baslik": "Konya’da Aziziye’den Mevlana Kültür Merkezi’ne",
+ "kisa": "Aziziye, Selimiye ve Mevlana Kültür Merkezi",
+ "giris": "Barok süslemeli Aziziye Camii’nden Mevlana Meydanı’ndaki Selimiye’ye, oradan sema gösterilerinin yapıldığı kültür merkezine.",
+ "aciklama": "Konya yürüyüş rotası: Aziziye Camii, Selimiye Camii, Mevlana Kültür Merkezi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Aziziye Camii",
+   "lat": 37.869981,
+   "lon": 32.500798,
+   "wiki": "en:Aziziye Mosque, Konya",
+   "metin": "19. yüzyılda yeniden yapılan, barok süslemeli ve köşk biçimli minareleriyle farklı bir cami; çevresi tarihi bedesten çarşısı."
+  },
+  {
+   "ad": "Selimiye Camii",
+   "lat": 37.870397,
+   "lon": 32.504136,
+   "wiki": "en:Selimiye Mosque, Konya",
+   "metin": "II. Selim şehzadeliğinde yaptırmaya başladı; Mevlana Müzesi’nin hemen yanında."
+  },
+  {
+   "ad": "Mevlana Kültür Merkezi",
+   "lat": 37.870532,
+   "lon": 32.515587,
+   "wiki": "en:Mevlana Cultural Center",
+   "metin": "Sema gösterilerinin yapıldığı büyük kültür merkezi."
+  }
+ ]
+}

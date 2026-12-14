@@ -1,0 +1,34 @@
+{
+ "id": "kayseri-kumbetler",
+ "sehir": "Kayseri",
+ "rehber": "kayseri",
+ "ust": "KAYSERİ · 3 DURAK",
+ "baslik": "Kayseri’de Döner Kümbet ve Sırçalı Kümbet",
+ "kisa": "Kayseri kümbetleri",
+ "giris": "Selçuklu kümbetlerinin en ünlüsü Döner Kümbet’ten Sırçalı Kümbet’e, oradan Hunat Hatun Külliyesi’ne.",
+ "aciklama": "Kayseri yürüyüş rotası: Döner Kümbet, Sırçalı Kümbet, Hunat Hatun Külliyesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Döner Kümbet",
+   "lat": 38.714112,
+   "lon": 35.495749,
+   "wiki": "en:Döner Kümbet",
+   "metin": "1276’da Şah Cihan Hatun için yapıldı; hayvan ve ağaç kabartmalarıyla ünlü."
+  },
+  {
+   "ad": "Sırçalı Kümbet",
+   "lat": 38.71444,
+   "lon": 35.499426,
+   "wiki": "en:Kayseri",
+   "metin": "Adını bir zamanlar kaplı olduğu sırlı çinilerden alan Selçuklu kümbeti."
+  },
+  {
+   "ad": "Hunat Hatun Külliyesi",
+   "lat": 38.720765,
+   "lon": 35.491426,
+   "wiki": "en:Hunat Hatun Complex",
+   "metin": "Selçuklu Sultanı Alaeddin Keykubad’ın eşi Mahperi Hunat Hatun 1238’de yaptırdı."
+  }
+ ]
+}

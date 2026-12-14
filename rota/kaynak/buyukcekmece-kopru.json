@@ -1,0 +1,34 @@
+{
+ "id": "buyukcekmece-kopru",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Büyükçekmece’de Mimar Sinan Köprüsü",
+ "kisa": "Kanuni Sultan Süleyman Köprüsü",
+ "giris": "Sinan’ın dört bölümlü köprüsünden kervansaraya, oradan göl kıyısındaki parka.",
+ "aciklama": "İstanbul yürüyüş rotası: Kanuni Sultan Süleyman Köprüsü, Büyükçekmece Kervansarayı, Kültür Park. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Kanuni Sultan Süleyman Köprüsü",
+   "lat": 41.021879,
+   "lon": 28.57071,
+   "wiki": "en:Büyükçekmece Bridge",
+   "metin": "Mimar Sinan’ın 1567’de tamamladığı, dört bölümden oluşan uzun taş köprü."
+  },
+  {
+   "ad": "Büyükçekmece Kervansarayı",
+   "lat": 41.021873,
+   "lon": 28.575882,
+   "wiki": "en:Büyükçekmece",
+   "metin": "Köprüyle aynı dönemde, 16. yüzyılda yapılan menzil kervansarayı."
+  },
+  {
+   "ad": "Kültür Park",
+   "lat": 41.022686,
+   "lon": 28.574898,
+   "wiki": "en:Büyükçekmece",
+   "metin": "Köprünün yanındaki park; göl ve deniz kıyısında yürüyüş."
+  }
+ ]
+}

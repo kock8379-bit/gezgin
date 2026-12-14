@@ -1,0 +1,34 @@
+{
+ "id": "erzurum-ulucami",
+ "sehir": "Erzurum",
+ "rehber": "erzurum",
+ "ust": "ERZURUM · 3 DURAK",
+ "baslik": "Erzurum’da Ulu Cami ve Üç Kümbetler",
+ "kisa": "Ulu Cami ve Üç Kümbetler",
+ "giris": "Kalenin dibinden Saltuklu Ulu Camisine, oradan Üç Kümbetler’e.",
+ "aciklama": "Erzurum yürüyüş rotası: Erzurum Kalesi, Erzurum Ulu Camii, Üç Kümbetler. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Erzurum Kalesi",
+   "lat": 39.90774,
+   "lon": 41.27687,
+   "wiki": "en:Erzurum Castle",
+   "metin": "Şehrin en yüksek noktasındaki kale; içindeki saat kulesiyle bilinir."
+  },
+  {
+   "ad": "Erzurum Ulu Camii",
+   "lat": 39.906035,
+   "lon": 41.277724,
+   "wiki": "en:Erzurum Grand Mosque",
+   "metin": "Saltuklu döneminde 1179’da yapıldı; çok sayıda ayaklı geniş iç mekânıyla etkileyici."
+  },
+  {
+   "ad": "Üç Kümbetler",
+   "lat": 39.90394,
+   "lon": 41.278684,
+   "wiki": "en:Erzurum",
+   "metin": "Saltuklu döneminden kalma üç kümbet; en büyüğü Emir Saltuk Kümbeti."
+  }
+ ]
+}

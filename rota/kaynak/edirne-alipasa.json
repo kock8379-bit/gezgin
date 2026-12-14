@@ -1,0 +1,34 @@
+{
+ "id": "edirne-alipasa",
+ "sehir": "Edirne",
+ "rehber": "edirne",
+ "ust": "EDİRNE · 3 DURAK",
+ "baslik": "Edirne’de Ali Paşa Çarşısı ve Bedesten",
+ "kisa": "Ali Paşa Çarşısı ve Bedesten",
+ "giris": "Sinan’ın uzun çarşısından Roma döneminden kalma kuleye, oradan 15. yüzyıl bedestenine.",
+ "aciklama": "Edirne yürüyüş rotası: Ali Paşa Çarşısı, Makedonya Kulesi, Bedesten. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Ali Paşa Çarşısı",
+   "lat": 41.675571,
+   "lon": 26.552701,
+   "wiki": "en:Ali Pasha Bazaar",
+   "metin": "Mimar Sinan’ın Semiz Ali Paşa için yaptığı uzun kapalı çarşı; meyve sabunu ve hediyeliklerle ünlü."
+  },
+  {
+   "ad": "Makedonya Kulesi",
+   "lat": 41.677454,
+   "lon": 26.552276,
+   "wiki": "en:Edirne",
+   "metin": "Roma döneminden kalan sur kulesi; çevresinde antik kent kalıntıları görülür."
+  },
+  {
+   "ad": "Bedesten",
+   "lat": 41.676505,
+   "lon": 26.554818,
+   "wiki": "en:Edirne",
+   "metin": "Çelebi Mehmed döneminde 15. yüzyılın başında yapılan kapalı çarşı."
+  }
+ ]
+}

@@ -1538,5 +1538,126 @@
   "lon": 40.52031,
   "foto": "",
   "wiki": "en:Rize Castle"
+ },
+ {
+  "id": "uskudar-atikvalide",
+  "url": "/rota/uskudar-atikvalide/",
+  "ad": "Atik Valide ve Çinili Camii",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 0,7 km · ~45 dakika",
+  "lat": 41.01954,
+  "lon": 29.02711,
+  "foto": "",
+  "wiki": "en:Atik Valide Mosque"
+ },
+ {
+  "id": "karakoy-arapcamii",
+  "url": "/rota/karakoy-arapcamii/",
+  "ad": "Arap Camii ve Karaköy",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 1,6 km · ~45 dakika",
+  "lat": 41.02205,
+  "lon": 28.97438,
+  "foto": "",
+  "wiki": "en:Arap Mosque"
+ },
+ {
+  "id": "anitkabir",
+  "url": "/rota/anitkabir/",
+  "ad": "Anıtkabir",
+  "sehir": "Ankara",
+  "alt": "3 durak · 1,3 km · ~1,5 saat",
+  "lat": 39.92596,
+  "lon": 32.83666,
+  "foto": "",
+  "wiki": "en:Anıtkabir"
+ },
+ {
+  "id": "konya-selimiye",
+  "url": "/rota/konya-selimiye/",
+  "ad": "Aziziye, Selimiye ve Mevlana Kültür Merkezi",
+  "sehir": "Konya",
+  "alt": "3 durak · 1,4 km · ~45 dakika",
+  "lat": 37.8703,
+  "lon": 32.50684,
+  "foto": "",
+  "wiki": "en:Aziziye Mosque, Konya"
+ },
+ {
+  "id": "gaziantep-panorama",
+  "url": "/rota/gaziantep-panorama/",
+  "ad": "Gaziantep müzeleri",
+  "sehir": "Gaziantep",
+  "alt": "3 durak · 1,4 km · ~1,5 saat",
+  "lat": 37.06396,
+  "lon": 37.38379,
+  "foto": "",
+  "wiki": "en:Gaziantep"
+ },
+ {
+  "id": "edirne-alipasa",
+  "url": "/rota/edirne-alipasa/",
+  "ad": "Ali Paşa Çarşısı ve Bedesten",
+  "sehir": "Edirne",
+  "alt": "3 durak · 0,6 km · ~45 dakika",
+  "lat": 41.67651,
+  "lon": 26.55326,
+  "foto": "",
+  "wiki": "en:Ali Pasha Bazaar"
+ },
+ {
+  "id": "kayseri-kumbetler",
+  "url": "/rota/kayseri-kumbetler/",
+  "ad": "Kayseri kümbetleri",
+  "sehir": "Kayseri",
+  "alt": "3 durak · 1,9 km · ~45 dakika",
+  "lat": 38.71644,
+  "lon": 35.49553,
+  "foto": "",
+  "wiki": "en:Döner Kümbet"
+ },
+ {
+  "id": "kastamonu-ismailbey",
+  "url": "/rota/kastamonu-ismailbey/",
+  "ad": "İsmail Bey Külliyesi",
+  "sehir": "Kastamonu",
+  "alt": "3 durak · 1,5 km · ~45 dakika",
+  "lat": 41.37759,
+  "lon": 33.77626,
+  "foto": "",
+  "wiki": "en:İsmail Bey Complex"
+ },
+ {
+  "id": "tokat-sulusokak",
+  "url": "/rota/tokat-sulusokak/",
+  "ad": "Sulusokak",
+  "sehir": "Tokat",
+  "alt": "3 durak · 1,4 km · ~45 dakika",
+  "lat": 40.31384,
+  "lon": 36.55088,
+  "foto": "",
+  "wiki": "en:Tokat"
+ },
+ {
+  "id": "buyukcekmece-kopru",
+  "url": "/rota/buyukcekmece-kopru/",
+  "ad": "Kanuni Sultan Süleyman Köprüsü",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 0,6 km · ~45 dakika",
+  "lat": 41.02215,
+  "lon": 28.57383,
+  "foto": "",
+  "wiki": "en:Büyükçekmece Bridge"
+ },
+ {
+  "id": "erzurum-ulucami",
+  "url": "/rota/erzurum-ulucami/",
+  "ad": "Ulu Cami ve Üç Kümbetler",
+  "sehir": "Erzurum",
+  "alt": "3 durak · 0,5 km · ~45 dakika",
+  "lat": 39.9059,
+  "lon": 41.27776,
+  "foto": "",
+  "wiki": "en:Erzurum Castle"
  }
 ]

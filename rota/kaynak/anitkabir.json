@@ -1,0 +1,34 @@
+{
+ "id": "anitkabir",
+ "sehir": "Ankara",
+ "rehber": "ankara",
+ "ust": "ANKARA · 3 DURAK",
+ "baslik": "Anıtkabir’de Aslanlı Yol’dan müzeye",
+ "kisa": "Anıtkabir",
+ "giris": "Aslanlı Yol’dan Tören Meydanı’na, oradan Atatürk ve Kurtuluş Savaşı Müzesi’ne.",
+ "aciklama": "Ankara yürüyüş rotası: Aslanlı Yol, Tören Meydanı ve Anıt Blok, Atatürk ve Kurtuluş Savaşı Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Aslanlı Yol",
+   "lat": 39.926225,
+   "lon": 32.835674,
+   "wiki": "en:Anıtkabir",
+   "metin": "İki yanında 24 aslan heykeli bulunan 262 metrelik yol."
+  },
+  {
+   "ad": "Tören Meydanı ve Anıt Blok",
+   "lat": 39.926738,
+   "lon": 32.836563,
+   "wiki": "en:Anıtkabir",
+   "metin": "Emin Onat ve Orhan Arda’nın tasarladığı anıt mezar 1953’te tamamlandı; Şeref Holü buradadır."
+  },
+  {
+   "ad": "Atatürk ve Kurtuluş Savaşı Müzesi",
+   "lat": 39.924929,
+   "lon": 32.83775,
+   "wiki": "en:Anıtkabir",
+   "metin": "Anıt Blok’un altındaki müzede Atatürk’ün eşyaları ve Kurtuluş Savaşı anlatılıyor."
+  }
+ ]
+}

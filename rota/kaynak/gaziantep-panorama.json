@@ -1,0 +1,34 @@
+{
+ "id": "gaziantep-panorama",
+ "sehir": "Gaziantep",
+ "rehber": "gaziantep",
+ "ust": "GAZİANTEP · 3 DURAK",
+ "baslik": "Gaziantep’te Panorama, Hamam ve Mevlevihane",
+ "kisa": "Gaziantep müzeleri",
+ "giris": "Antep savunmasını anlatan panorama müzesinden tarihi hamam müzesine, oradan Mevlevihane’ye.",
+ "aciklama": "Gaziantep yürüyüş rotası: Panorama Müzesi, Hamam Müzesi, Mevlevihane Vakıf Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Panorama Müzesi",
+   "lat": 37.066153,
+   "lon": 37.379879,
+   "wiki": "en:Gaziantep",
+   "metin": "1920–1921 Antep savunmasını panorama resimleri ve canlandırmalarla anlatan müze."
+  },
+  {
+   "ad": "Hamam Müzesi",
+   "lat": 37.064912,
+   "lon": 37.38269,
+   "wiki": "en:Gaziantep",
+   "metin": "Restore edilen 16. yüzyıl hamamında; eski hamam kültürünü anlatan müze."
+  },
+  {
+   "ad": "Mevlevihane Vakıf Müzesi",
+   "lat": 37.06082,
+   "lon": 37.388808,
+   "wiki": "en:Gaziantep",
+   "metin": "17. yüzyıldan kalma Mevlevihane; bugün halı ve vakıf eserleri müzesi."
+  }
+ ]
+}
