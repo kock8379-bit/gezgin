@@ -1,0 +1,41 @@
+{
+ "id": "aydin-merkez",
+ "sehir": "Aydın",
+ "rehber": "aydin",
+ "ust": "AYDIN · 4 DURAK",
+ "baslik": "Aydın’da tarihi camiler",
+ "kisa": "Aydın şehir merkezi",
+ "giris": "Şehitler Anıtı’ndan Bey Camii’ne, oradan 16. yüzyılın iki büyük camisine.",
+ "aciklama": "Aydın yürüyüş rotası: Şehitler Anıtı, Bey Camii, Ramazan Paşa Camii, Üveys Paşa Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Şehitler Anıtı",
+   "lat": 37.846817,
+   "lon": 27.843669,
+   "wiki": "en:Aydın",
+   "metin": "Kurtuluş Savaşı şehitleri anısına dikilen anıt."
+  },
+  {
+   "ad": "Bey Camii",
+   "lat": 37.847578,
+   "lon": 27.843373,
+   "wiki": "en:Aydın",
+   "metin": "Şehrin merkezindeki 17. yüzyıl camisi."
+  },
+  {
+   "ad": "Ramazan Paşa Camii",
+   "lat": 37.849502,
+   "lon": 27.84434,
+   "wiki": "en:Aydın",
+   "metin": "16. yüzyılın sonunda Ramazan Paşa’nın yaptırdığı cami."
+  },
+  {
+   "ad": "Üveys Paşa Camii",
+   "lat": 37.853588,
+   "lon": 27.842244,
+   "wiki": "en:Aydın",
+   "metin": "16. yüzyılda yapılan tarihi cami."
+  }
+ ]
+}

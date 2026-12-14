@@ -1,0 +1,41 @@
+{
+ "id": "denizli-kaleici",
+ "sehir": "Denizli",
+ "rehber": "denizli",
+ "ust": "DENİZLİ · 4 DURAK",
+ "baslik": "Denizli’de Kaleiçi’nden kent müzesine",
+ "kisa": "Denizli Kaleiçi",
+ "giris": "Kaleiçi çarşısından Atatürk ve Etnografya Müzesi’ne, Ulu Cami’den kent müzesine.",
+ "aciklama": "Denizli yürüyüş rotası: Kaleiçi Çarşısı, Atatürk ve Etnografya Müzesi, Denizli Ulu Camii, Denizli Kent Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Kaleiçi Çarşısı",
+   "lat": 37.785922,
+   "lon": 29.084471,
+   "wiki": "en:Denizli",
+   "metin": "Denizli’nin tarihi çarşısı; Bayramyeri Meydanı’nın yanında."
+  },
+  {
+   "ad": "Atatürk ve Etnografya Müzesi",
+   "lat": 37.783011,
+   "lon": 29.085058,
+   "wiki": "en:Denizli",
+   "metin": "Atatürk’ün Denizli ziyaretinde kaldığı tarihi ev; bugün müze."
+  },
+  {
+   "ad": "Denizli Ulu Camii",
+   "lat": 37.782858,
+   "lon": 29.086371,
+   "wiki": "en:Denizli",
+   "metin": "Şehir merkezindeki tarihi Ulu Cami."
+  },
+  {
+   "ad": "Denizli Kent Müzesi",
+   "lat": 37.781857,
+   "lon": 29.085169,
+   "wiki": "en:Denizli",
+   "metin": "Denizli’nin geçmişini ve dokumacılığını anlatan müze."
+  }
+ ]
+}

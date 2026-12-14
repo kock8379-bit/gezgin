@@ -1,0 +1,34 @@
+{
+ "id": "sivas-kongre",
+ "sehir": "Sivas",
+ "rehber": "sivas",
+ "ust": "SİVAS · 3 DURAK",
+ "baslik": "Sivas’ta arkeoloji müzesinden Kongre Binası’na",
+ "kisa": "Sivas Kongre Binası",
+ "giris": "Arkeoloji müzesinden 1919’un Kongre Binası’na, oradan Anadolu’nun en eski camilerinden Ulu Cami’ye.",
+ "aciklama": "Sivas yürüyüş rotası: Sivas Arkeoloji Müzesi, Kongre Müzesi, Sivas Ulu Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Sivas Arkeoloji Müzesi",
+   "lat": 39.75543,
+   "lon": 37.011006,
+   "wiki": "en:Sivas",
+   "metin": "Sivas ve çevresinden çıkan arkeolojik eserlerin sergilendiği müze."
+  },
+  {
+   "ad": "Kongre Müzesi",
+   "lat": 39.74967,
+   "lon": 37.013608,
+   "wiki": "en:Sivas Congress",
+   "metin": "Eylül 1919’daki Sivas Kongresi’nin toplandığı tarihi lise binası; bugün müze."
+  },
+  {
+   "ad": "Sivas Ulu Camii",
+   "lat": 39.747164,
+   "lon": 37.017617,
+   "wiki": "en:Great Mosque of Sivas",
+   "metin": "12. yüzyılın sonunda yapılan, Anadolu’nun en eski camilerinden; eğik tuğla minaresiyle bilinir."
+  }
+ ]
+}

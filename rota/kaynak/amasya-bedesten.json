@@ -1,0 +1,41 @@
+{
+ "id": "amasya-bedesten",
+ "sehir": "Amasya",
+ "rehber": "amasya",
+ "ust": "AMASYA · 4 DURAK",
+ "baslik": "Amasya’da bedestenden darüşşifaya",
+ "kisa": "Amasya bedesteni ve darüşşifa",
+ "giris": "Tarihi bedestenden Burmalı Minare Camii’ne, Pir Mehmet Çelebi Camii’nden eski darüşşifadaki tıp müzesine.",
+ "aciklama": "Amasya yürüyüş rotası: Bedesten, Burmalı Minare Camii, Pir Mehmet Çelebi Camii, Sabuncuoğlu Tıp Tarihi Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Bedesten",
+   "lat": 40.651113,
+   "lon": 35.831739,
+   "wiki": "en:Amasya",
+   "metin": "15. yüzyıldan kalma kapalı çarşı."
+  },
+  {
+   "ad": "Burmalı Minare Camii",
+   "lat": 40.65009,
+   "lon": 35.83245,
+   "wiki": "en:Burmalı Minare Mosque",
+   "metin": "Selçuklu döneminde 13. yüzyılda yapıldı; adını burmalı minaresinden alır."
+  },
+  {
+   "ad": "Pir Mehmet Çelebi Camii",
+   "lat": 40.651498,
+   "lon": 35.834005,
+   "wiki": "en:Amasya",
+   "metin": "16. yüzyılın başında yapılan, Yeşilırmak kıyısındaki küçük cami."
+  },
+  {
+   "ad": "Sabuncuoğlu Tıp Tarihi Müzesi",
+   "lat": 40.653836,
+   "lon": 35.835673,
+   "wiki": "en:Amasya Darüşşifa",
+   "metin": "14. yüzyılın başında yapılan darüşşifa binasında; tıp ve cerrahi tarihini anlatan müze."
+  }
+ ]
+}

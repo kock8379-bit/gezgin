@@ -1923,5 +1923,82 @@
   "lon": 29.97777,
   "foto": "",
   "wiki": "en:Kütahya"
+ },
+ {
+  "id": "afyon-imaret",
+  "url": "/rota/afyon-imaret/",
+  "ad": "Afyon çarşısı",
+  "sehir": "Afyonkarahisar",
+  "alt": "3 durak · 0,5 km · ~45 dakika",
+  "lat": 38.75455,
+  "lon": 30.53767,
+  "foto": "",
+  "wiki": "en:Afyonkarahisar"
+ },
+ {
+  "id": "manisa-sehzadeler",
+  "url": "/rota/manisa-sehzadeler/",
+  "ad": "Şehzadeler Müzesi ve Mevlevihane",
+  "sehir": "Manisa",
+  "alt": "4 durak · 2,0 km · ~45 dakika",
+  "lat": 38.61201,
+  "lon": 27.4339,
+  "foto": "",
+  "wiki": "en:Manisa"
+ },
+ {
+  "id": "denizli-kaleici",
+  "url": "/rota/denizli-kaleici/",
+  "ad": "Denizli Kaleiçi",
+  "sehir": "Denizli",
+  "alt": "4 durak · 0,8 km · ~45 dakika",
+  "lat": 37.78341,
+  "lon": 29.08527,
+  "foto": "",
+  "wiki": "en:Denizli"
+ },
+ {
+  "id": "denizli-delikli",
+  "url": "/rota/denizli-delikli/",
+  "ad": "Delikliçınar ve eski evler",
+  "sehir": "Denizli",
+  "alt": "4 durak · 1,5 km · ~45 dakika",
+  "lat": 37.7704,
+  "lon": 29.08737,
+  "foto": "",
+  "wiki": "en:Denizli rooster"
+ },
+ {
+  "id": "aydin-merkez",
+  "url": "/rota/aydin-merkez/",
+  "ad": "Aydın şehir merkezi",
+  "sehir": "Aydın",
+  "alt": "4 durak · 1,1 km · ~45 dakika",
+  "lat": 37.84937,
+  "lon": 27.84341,
+  "foto": "",
+  "wiki": "en:Aydın"
+ },
+ {
+  "id": "sivas-kongre",
+  "url": "/rota/sivas-kongre/",
+  "ad": "Sivas Kongre Binası",
+  "sehir": "Sivas",
+  "alt": "3 durak · 1,6 km · ~45 dakika",
+  "lat": 39.75075,
+  "lon": 37.01408,
+  "foto": "",
+  "wiki": "en:Sivas"
+ },
+ {
+  "id": "amasya-bedesten",
+  "url": "/rota/amasya-bedesten/",
+  "ad": "Amasya bedesteni ve darüşşifa",
+  "sehir": "Amasya",
+  "alt": "4 durak · 1,0 km · ~45 dakika",
+  "lat": 40.65163,
+  "lon": 35.83347,
+  "foto": "",
+  "wiki": "en:Amasya"
  }
 ]

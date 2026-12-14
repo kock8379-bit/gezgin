@@ -1,0 +1,34 @@
+{
+ "id": "afyon-imaret",
+ "sehir": "Afyonkarahisar",
+ "rehber": "afyon",
+ "ust": "AFYONKARAHİSAR · 3 DURAK",
+ "baslik": "Afyon’da arasta, Taşhan ve İmaret Camii",
+ "kisa": "Afyon çarşısı",
+ "giris": "Arasta Camii’nden tarihi Taşhan’a, oradan Gedik Ahmed Paşa’nın İmaret Camii’ne.",
+ "aciklama": "Afyonkarahisar yürüyüş rotası: Arasta Camii, Tarihi Taşhan, İmaret Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Arasta Camii",
+   "lat": 38.754946,
+   "lon": 30.535855,
+   "wiki": "en:Afyonkarahisar",
+   "metin": "Tarihi arasta çarşısının ortasındaki cami."
+  },
+  {
+   "ad": "Tarihi Taşhan",
+   "lat": 38.755193,
+   "lon": 30.536721,
+   "wiki": "en:Afyonkarahisar",
+   "metin": "Çarşı bölgesindeki tarihi taş han; bugün dükkânlar ve kafeler var."
+  },
+  {
+   "ad": "İmaret Camii",
+   "lat": 38.753524,
+   "lon": 30.540426,
+   "wiki": "en:Gedik Ahmed Pasha Mosque",
+   "metin": "Gedik Ahmed Paşa’nın 1472’de yaptırdığı külliyenin camisi; çinili minaresiyle ünlü."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "denizli-delikli",
+ "sehir": "Denizli",
+ "rehber": "denizli",
+ "ust": "DENİZLİ · 4 DURAK",
+ "baslik": "Denizli’de Cam Horoz’dan tarihi değirmene",
+ "kisa": "Delikliçınar ve eski evler",
+ "giris": "Şehrin simgesi horoz heykelinden eski Denizli evlerine, oradan tarihi su değirmenine.",
+ "aciklama": "Denizli yürüyüş rotası: Cam Horoz Heykeli, Atalar Konağı, Tarihi Sürücü Evi, Merzeci Değirmeni. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Cam Horoz Heykeli",
+   "lat": 37.773455,
+   "lon": 29.087164,
+   "wiki": "en:Denizli rooster",
+   "metin": "Şehrin simgesi Denizli horozunun heykeli; Delikliçınar Meydanı’nda."
+  },
+  {
+   "ad": "Atalar Konağı",
+   "lat": 37.769027,
+   "lon": 29.089053,
+   "wiki": "en:Denizli",
+   "metin": "Restore edilmiş tarihi Denizli konağı."
+  },
+  {
+   "ad": "Tarihi Sürücü Evi",
+   "lat": 37.769152,
+   "lon": 29.088916,
+   "wiki": "en:Denizli",
+   "metin": "Eski Denizli ev mimarisini yansıtan tarihi ev."
+  },
+  {
+   "ad": "Merzeci Değirmeni",
+   "lat": 37.769952,
+   "lon": 29.08434,
+   "wiki": "en:Denizli",
+   "metin": "Restore edilen tarihi su değirmeni."
+  }
+ ]
+}

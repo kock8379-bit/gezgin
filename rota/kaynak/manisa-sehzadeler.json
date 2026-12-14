@@ -1,0 +1,41 @@
+{
+ "id": "manisa-sehzadeler",
+ "sehir": "Manisa",
+ "rehber": "manisa",
+ "ust": "MANİSA · 4 DURAK",
+ "baslik": "Manisa’da Şehzadeler Müzesi’nden Mevlevihane’ye",
+ "kisa": "Şehzadeler Müzesi ve Mevlevihane",
+ "giris": "Manisa’da yetişen şehzadeleri anlatan müzeden tarihi hana, Hatuniye Camii’nden Mevlevihane’ye.",
+ "aciklama": "Manisa yürüyüş rotası: Şehzadeler Müzesi, Yeni Han, Hatuniye Camii, Mevlevihane Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Şehzadeler Müzesi",
+   "lat": 38.613669,
+   "lon": 27.428741,
+   "wiki": "en:Manisa",
+   "metin": "Manisa’da sancakbeyliği yapan Osmanlı şehzadelerinin hayatını anlatan müze."
+  },
+  {
+   "ad": "Yeni Han",
+   "lat": 38.61309,
+   "lon": 27.432737,
+   "wiki": "en:Manisa",
+   "metin": "Çarşı bölgesindeki tarihi han."
+  },
+  {
+   "ad": "Hatuniye Camii",
+   "lat": 38.612849,
+   "lon": 27.434145,
+   "wiki": "en:Manisa",
+   "metin": "II. Bayezid’in eşi Hüsnüşah Hatun’un 1490’da yaptırdığı cami."
+  },
+  {
+   "ad": "Mevlevihane Müzesi",
+   "lat": 38.608425,
+   "lon": 27.439982,
+   "wiki": "en:Manisa",
+   "metin": "Manisa’nın tarihi Mevlevihanesi; bugün müze."
+  }
+ ]
+}
