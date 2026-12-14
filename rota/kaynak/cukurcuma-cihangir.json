@@ -1,0 +1,34 @@
+{
+ "id": "cukurcuma-cihangir",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Çukurcuma’dan Cihangir’e",
+ "kisa": "Çukurcuma ve Cihangir",
+ "giris": "Bir romandan doğan müzeden antikacılar sokağına, oradan Boğaz’a bakan Cihangir Camii’ne.",
+ "aciklama": "İstanbul yürüyüş rotası: Masumiyet Müzesi, Firuzağa, Cihangir Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Masumiyet Müzesi",
+   "lat": 41.030853,
+   "lon": 28.979833,
+   "wiki": "en:The Museum of Innocence",
+   "metin": "Orhan Pamuk’un aynı adlı romanından doğan müze; 2012’de açıldı."
+  },
+  {
+   "ad": "Firuzağa",
+   "lat": 41.031971,
+   "lon": 28.981067,
+   "wiki": "en:Cihangir",
+   "metin": "Çukurcuma’nın antikacılarla dolu sokaklarının başladığı küçük meydan."
+  },
+  {
+   "ad": "Cihangir Camii",
+   "lat": 41.030136,
+   "lon": 28.987129,
+   "wiki": "en:Cihangir Mosque",
+   "metin": "Kanuni’nin oğlu Şehzade Cihangir adına kurulan cami; bugünkü yapı 19. yüzyılın sonundan. Avlusundan Boğaz manzarası harika."
+  }
+ ]
+}

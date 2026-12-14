@@ -1,0 +1,41 @@
+{
+ "id": "hipodrom",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 4 DURAK",
+ "baslik": "Sultanahmet’te Hipodrom’un anıtları",
+ "kisa": "At Meydanı (Hipodrom)",
+ "giris": "Alman Çeşmesi’nden Yılanlı Sütun’a ve Örme Dikilitaş’a, oradan İbrahim Paşa Sarayı’ndaki müzeye.",
+ "aciklama": "İstanbul yürüyüş rotası: Alman Çeşmesi, Yılanlı Sütun, Örme Dikilitaş, Türk ve İslam Eserleri Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Alman Çeşmesi",
+   "lat": 41.007113,
+   "lon": 28.976676,
+   "wiki": "en:German Fountain",
+   "metin": "Alman İmparatoru II. Wilhelm’in İstanbul ziyareti anısına yapıldı; 1901’de açıldı."
+  },
+  {
+   "ad": "Yılanlı Sütun",
+   "lat": 41.005665,
+   "lon": 28.97511,
+   "wiki": "en:Serpent Column",
+   "metin": "MÖ 5. yüzyılda Delfi’de yapılan tunç sütun; Bizans döneminde İstanbul’a getirildi."
+  },
+  {
+   "ad": "Örme Dikilitaş",
+   "lat": 41.005405,
+   "lon": 28.974842,
+   "wiki": "en:Walled Obelisk",
+   "metin": "Taşların örülmesiyle yapılmış Bizans dikilitaşı; 10. yüzyılda onarıldı."
+  },
+  {
+   "ad": "Türk ve İslam Eserleri Müzesi",
+   "lat": 41.00628,
+   "lon": 28.974915,
+   "wiki": "en:Museum of Turkish and Islamic Arts",
+   "metin": "16. yüzyıldan kalma İbrahim Paşa Sarayı’nda; dünyaca ünlü halı koleksiyonu var."
+  }
+ ]
+}

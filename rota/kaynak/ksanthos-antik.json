@@ -1,0 +1,34 @@
+{
+ "id": "ksanthos-antik",
+ "sehir": "Kaş",
+ "rehber": "antalya",
+ "ust": "KAŞ · 3 DURAK",
+ "baslik": "Ksanthos’ta Likya başkentinde",
+ "kisa": "Ksanthos Antik Kenti",
+ "giris": "Likya’nın başkentindeki tiyatrodan ünlü Harpy Anıtı’na, oradan Nereidler Anıtı’nın yerine.",
+ "aciklama": "Kaş yürüyüş rotası: Ksanthos Tiyatrosu, Harpy Anıtı, Nereidler Anıtı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Ksanthos Tiyatrosu",
+   "lat": 36.356528,
+   "lon": 29.318135,
+   "wiki": "en:Xanthos",
+   "metin": "Roma döneminden kalma tiyatro; yanında Likya’ya özgü sütun mezarlar duruyor."
+  },
+  {
+   "ad": "Harpy Anıtı",
+   "lat": 36.356795,
+   "lon": 29.317972,
+   "wiki": "en:Harpy Tomb",
+   "metin": "Kabartmalı sütun mezar; orijinal kabartmalar British Museum’da, yerinde kopyası var."
+  },
+  {
+   "ad": "Nereidler Anıtı",
+   "lat": 36.354732,
+   "lon": 29.320065,
+   "wiki": "en:Nereid Monument",
+   "metin": "Tapınak biçimli anıt mezarın temeli; anıtın kendisi bugün British Museum’da. Ksanthos-Letoon 1988’den beri UNESCO Dünya Mirası."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "perge-antik",
+ "sehir": "Antalya",
+ "rehber": "antalya",
+ "ust": "ANTALYA · 3 DURAK",
+ "baslik": "Perge’de Helenistik kapıdan tiyatroya",
+ "kisa": "Perge Antik Kenti",
+ "giris": "Kuleli Helenistik kapıdan Anadolu’nun en iyi korunmuş stadyumlarından birine, oradan dev tiyatroya.",
+ "aciklama": "Antalya yürüyüş rotası: Helenistik Kapı, Perge Stadyumu, Perge Tiyatrosu. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Helenistik Kapı",
+   "lat": 36.961503,
+   "lon": 30.854147,
+   "wiki": "en:Perga",
+   "metin": "İki yuvarlak kuleli anıtsal şehir kapısı; Perge’nin simgesi. Arkasında sütunlu cadde başlar."
+  },
+  {
+   "ad": "Perge Stadyumu",
+   "lat": 36.959576,
+   "lon": 30.852219,
+   "wiki": "en:Perga",
+   "metin": "Anadolu’da en iyi korunmuş antik stadyumlardan; yaklaşık 12 bin kişilikti."
+  },
+  {
+   "ad": "Perge Tiyatrosu",
+   "lat": 36.957713,
+   "lon": 30.850437,
+   "wiki": "en:Perga",
+   "metin": "Roma döneminden kalma büyük tiyatro; heykellerin çoğu bugün Antalya Müzesi’nde."
+  }
+ ]
+}

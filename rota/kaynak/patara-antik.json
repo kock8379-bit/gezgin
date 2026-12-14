@@ -1,0 +1,34 @@
+{
+ "id": "patara-antik",
+ "sehir": "Kaş",
+ "rehber": "antalya",
+ "ust": "KAŞ · 3 DURAK",
+ "baslik": "Patara’da meclis binasından antik fenere",
+ "kisa": "Patara Antik Kenti",
+ "giris": "Likya Birliği’nin meclis binasından tiyatroya, oradan antik deniz fenerine.",
+ "aciklama": "Kaş yürüyüş rotası: Meclis Binası, Patara Tiyatrosu, Patara Deniz Feneri. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Meclis Binası",
+   "lat": 36.261018,
+   "lon": 29.314672,
+   "wiki": "en:Patara",
+   "metin": "Likya Birliği’nin toplandığı meclis binası; restore edilerek ayağa kaldırıldı."
+  },
+  {
+   "ad": "Patara Tiyatrosu",
+   "lat": 36.260192,
+   "lon": 29.3142,
+   "wiki": "en:Patara",
+   "metin": "Kumullara yaslanan tiyatro; ilerisinde Türkiye’nin en uzun kumsallarından Patara Plajı başlar."
+  },
+  {
+   "ad": "Patara Deniz Feneri",
+   "lat": 36.263299,
+   "lon": 29.308134,
+   "wiki": "en:Lighthouse of Patara",
+   "metin": "Roma döneminden kalma, dünyanın bilinen en eski deniz fenerlerinden; yeniden ayağa kaldırıldı."
+  }
+ ]
+}

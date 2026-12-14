@@ -1,0 +1,34 @@
+{
+ "id": "ayvalik-carsi",
+ "sehir": "Ayvalık",
+ "rehber": "balikesir",
+ "ust": "AYVALIK · 3 DURAK",
+ "baslik": "Ayvalık’ta taş sokaklar ve çarşı",
+ "kisa": "Ayvalık çarşısı",
+ "giris": "Taş evli çarşıdan saatli camiye, oradan restore edilen eski kiliseye.",
+ "aciklama": "Ayvalık yürüyüş rotası: Ayvalık Çarşısı, Saatli Cami, Taksiyarhis Anıt Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Ayvalık Çarşısı",
+   "lat": 39.318727,
+   "lon": 26.693326,
+   "wiki": "en:Ayvalık",
+   "metin": "Taş evleri ve dar sokaklarıyla Ayvalık’ın eski merkezi; zeytinyağı, sabun ve tost dükkânlarıyla ünlü."
+  },
+  {
+   "ad": "Saatli Cami",
+   "lat": 39.319074,
+   "lon": 26.694085,
+   "wiki": "en:Ayvalık",
+   "metin": "Eski bir kiliseden camiye çevrilen yapı; adını kulesindeki saatten alır."
+  },
+  {
+   "ad": "Taksiyarhis Anıt Müzesi",
+   "lat": 39.319773,
+   "lon": 26.694892,
+   "wiki": "en:Ayvalık",
+   "metin": "19. yüzyılda kilise olarak yapılan taş yapı; bugün anıt müze."
+  }
+ ]
+}

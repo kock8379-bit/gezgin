@@ -1,0 +1,34 @@
+{
+ "id": "milet-antik",
+ "sehir": "Didim",
+ "rehber": "aydin",
+ "ust": "DİDİM · 3 DURAK",
+ "baslik": "Milet’te dev tiyatro ve İlyas Bey Camii",
+ "kisa": "Milet Antik Kenti",
+ "giris": "Antik dünyanın en büyük tiyatrolarından birinden Roma hamamlarına, oradan Menteşeoğulları’nın camisine.",
+ "aciklama": "Didim yürüyüş rotası: Milet Tiyatrosu, Faustina Hamamları, İlyas Bey Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Milet Tiyatrosu",
+   "lat": 37.531831,
+   "lon": 27.279825,
+   "wiki": "en:Miletus",
+   "metin": "Yaklaşık 15 bin kişilik dev tiyatro; tepesindeki Bizans kalesinden tüm ova görünür."
+  },
+  {
+   "ad": "Faustina Hamamları",
+   "lat": 37.528495,
+   "lon": 27.276814,
+   "wiki": "en:Baths of Faustina",
+   "metin": "İmparator Marcus Aurelius’un eşi Faustina adına yapılan Roma hamamları."
+  },
+  {
+   "ad": "İlyas Bey Camii",
+   "lat": 37.52636,
+   "lon": 27.27783,
+   "wiki": "en:İlyas Bey Mosque",
+   "metin": "Menteşeoğlu İlyas Bey 1404’te yaptırdı; mermer kaplı cephesi ve kapısıyla çok zarif."
+  }
+ ]
+}

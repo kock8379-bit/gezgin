@@ -1,0 +1,34 @@
+{
+ "id": "harbiye-askerimuze",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Harbiye’de Askeri Müze ve Açıkhava",
+ "kisa": "Askeri Müze ve Maçka",
+ "giris": "Mehter gösterileriyle ünlü Askeri Müze’den Açıkhava Tiyatrosu’na, oradan Maçka Parkı’na.",
+ "aciklama": "İstanbul yürüyüş rotası: Askeri Müze, Cemil Topuzlu Açıkhava Tiyatrosu, Maçka Parkı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Askeri Müze",
+   "lat": 41.048876,
+   "lon": 28.988243,
+   "wiki": "en:Istanbul Military Museum",
+   "metin": "Eski Harbiye Mektebi binasında; silahlar, çadırlar ve mehter takımı gösterileriyle ünlü."
+  },
+  {
+   "ad": "Cemil Topuzlu Açıkhava Tiyatrosu",
+   "lat": 41.046108,
+   "lon": 28.990042,
+   "wiki": "en:Cemil Topuzlu Open-Air Theatre",
+   "metin": "1947’de açılan açık hava tiyatrosu; yaz konserlerinin adresi."
+  },
+  {
+   "ad": "Maçka Parkı",
+   "lat": 41.044308,
+   "lon": 28.993282,
+   "wiki": "en:Maçka Park",
+   "metin": "Nişantaşı ile Beşiktaş arasındaki vadide büyük şehir parkı."
+  }
+ ]
+}

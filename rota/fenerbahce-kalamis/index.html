@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1d">
+<title>Fenerbahçe’den Kalamış’a – 3 durak, 2,3 km yürüyüş | Gezgin</title>
+<meta name="description" content="İstanbul yürüyüş rotası: Fenerbahçe Feneri, Fenerbahçe Parkı, Kalamış Parkı. Harita ve yol tarifi.">
+<link rel="canonical" href="https://gezginharita.com/rota/fenerbahce-kalamis/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Gezgin">
+<meta property="og:title" content="Fenerbahçe’den Kalamış’a · 3 durak"><meta property="og:description" content="İstanbul yürüyüş rotası: Fenerbahçe Feneri, Fenerbahçe Parkı, Kalamış Parkı. Harita ve yol tarifi.">
+<meta property="og:url" content="https://gezginharita.com/rota/fenerbahce-kalamis/"><meta property="og:image" content="https://gezginharita.com/icon-512.png"><meta property="og:locale" content="tr_TR">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon-192.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>:root{color-scheme:light dark;--bg:light-dark(#f6efe4,#17120e);--card:light-dark(#fffaf2,#241b15);--ink:light-dark(#2a1a12,#f3e9dc);--mute:light-dark(#6b5b4e,#b3a291);--brand:#7a2e1d;--cream:#fbeee0;--line:light-dark(#e4d6c4,#3a2c22);--link:light-dark(#7a2e1d,#f3c38f)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0}a{color:var(--link)}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}nav{background:var(--brand)}nav .wrap{display:flex;align-items:center;gap:12px;min-height:56px}
+nav a{color:var(--cream);text-decoration:none;font-weight:700}nav .logo{font:800 22px Georgia,serif;margin-right:auto}
+header{padding:30px 0 6px}.k{font-weight:800;letter-spacing:3px;font-size:13px;color:var(--mute)}h1{font-size:clamp(32px,7vw,48px);margin:6px 0}
+.lead{font-size:19px;margin:12px 0 18px}#map{height:58vh;min-height:360px;border-radius:16px;border:1px solid var(--line)}
+.cta{display:inline-flex;align-items:center;min-height:48px;background:var(--brand);color:var(--cream);padding:0 22px;border-radius:24px;font-weight:700;text-decoration:none;margin:14px 10px 4px 0;border:0;font-size:16px;cursor:pointer}
+.cta.sec{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+ol.d{list-style:none;padding:0;margin:22px 0}ol.d li{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:0 0 16px}
+ol.d img{width:100%;height:260px;object-fit:cover;display:block}ol.d .in{padding:14px 18px}ol.d h2{font-size:24px}ol.d .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;font:800 15px system-ui;margin-right:8px;vertical-align:3px}
+ol.d p{margin:6px 0 0}.mini{font-size:13px;color:var(--mute)}footer{background:#1f1612;color:var(--cream);padding:24px 0;font-size:14px;margin-top:30px}footer a{color:#f3c38f}
+.pin{width:30px;height:30px;border-radius:50%;background:#c22a1a;color:#fff;border:3px solid #fff;display:grid;place-items:center;font:800 14px system-ui;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+figure.wf{margin:0;height:260px;background:var(--line);position:relative}figure.wf img{height:260px}figure.wf figcaption{position:absolute;right:8px;bottom:6px;left:8px;text-align:right;font-size:11px;color:#fff;text-shadow:0 1px 3px #000;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}figure.wf figcaption a{color:#fff}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="../../">Gezgin</a><a href="../">Rotalar</a><a href="../../istanbul/">İstanbul</a></div></nav>
+<main class="wrap">
+<header><div class="k">İSTANBUL · 3 DURAK</div><h1>Fenerbahçe’den Kalamış’a</h1>
+<p class="lead">Tarihi fenerden burun üzerindeki parka, oradan deniz kıyısı boyunca Kalamış’a. Toplam 2,3 km; yaklaşık 45 dakika.</p></header>
+<div id="map" role="region" aria-label="Rota haritası"></div>
+<a class="cta" id="git" target="_blank" rel="noopener">🚶 Google Haritalar’da yürüyüş tarifi</a>
+<button class="cta sec" id="kopya">🔗 Rotayı paylaş</button>
+<ol class="d">
+<li><figure class="wf" data-wiki="en:Fenerbahçe Lighthouse"></figure><div class="in"><h2><span class="n">1</span>Fenerbahçe Feneri</h2><p>19. yüzyılın ortasında yapılan, bugün de çalışan deniz feneri; semtin adı buradan gelir.</p></div></li>
+<li><figure class="wf" data-wiki="en:Fenerbahçe"></figure><div class="in"><h2><span class="n">2</span>Fenerbahçe Parkı</h2><p>Burnun üzerindeki çam ağaçlı park; deniz manzaralı çay bahçeleri.</p></div></li>
+<li><figure class="wf" data-wiki="en:Kalamış"></figure><div class="in"><h2><span class="n">3</span>Kalamış Parkı</h2><p>Marina kıyısındaki geniş park; gün batımında yürüyüş için ideal.</p></div></li>
+</ol>
+<p class="mini">Harita ve yaya rotası © OpenStreetMap katkıcıları. Mesafe ve süre yaklaşıktır; ziyaret saatlerini gitmeden kontrol et.</p>
+<p><a class="cta sec" href="../../istanbul/">Gezgin’de İstanbul’un diğer yerleri →</a></p>
+<p><a class="cta sec" href="../">Diğer yürüyüş rotaları →</a></p>
+</main>
+<footer><div class="wrap">Gezgin · <a href="../../gizlilik.html">Gizlilik</a> · Bu sayfa çerez ya da izleme kullanmaz.</div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const D=[["Fenerbahçe Feneri", 40.96814, 29.032004], ["Fenerbahçe Parkı", 40.967818, 29.03449], ["Kalamış Parkı", 40.979833, 29.038194]];
+const R=[[40.968177, 29.032068], [40.968181, 29.032077], [40.968528, 29.032764], [40.968326, 29.032928], [40.968282, 29.032947], [40.96827, 29.032988], [40.968288, 29.033032], [40.968331, 29.033051], [40.968466, 29.033116], [40.968503, 29.033138], [40.968621, 29.033271], [40.968715, 29.033403], [40.968665, 29.033476], [40.968638, 29.033546], [40.968607, 29.033636], [40.968589, 29.033679], [40.968573, 29.033681], [40.968549, 29.033687], [40.968536, 29.033695], [40.968513, 29.033726], [40.968503, 29.033712], [40.968534, 29.033676], [40.968315, 29.033401], [40.968186, 29.033584], [40.968075, 29.033746], [40.967986, 29.033842], [40.96796, 29.033869], [40.96791, 29.033897], [40.96787, 29.033926], [40.96783, 29.033961], [40.9678, 29.033984], [40.967756, 29.033998], [40.967701, 29.03404], [40.967678, 29.034061], [40.967662, 29.034084], [40.967644, 29.034116], [40.967607, 29.034153], [40.967621, 29.034172], [40.967649, 29.034208], [40.967691, 29.034268], [40.967707, 29.034299], [40.967718, 29.03432], [40.967735, 29.034383], [40.967743, 29.034433], [40.967746, 29.03449], [40.967746, 29.03449], [40.967748, 29.034554], [40.967747, 29.034606], [40.967754, 29.03462], [40.967774, 29.034651], [40.967833, 29.034743], [40.967883, 29.034828], [40.967945, 29.034937], [40.96795, 29.034958], [40.967954, 29.034987], [40.967957, 29.035008], [40.968023, 29.035003], [40.968079, 29.035012], [40.968145, 29.035023], [40.968196, 29.035036], [40.968243, 29.035059], [40.968318, 29.035113], [40.968382, 29.035153], [40.968485, 29.035217], [40.968565, 29.035264], [40.968615, 29.035299], [40.968672, 29.035332], [40.968712, 29.035353], [40.968724, 29.03536], [40.968729, 29.035372], [40.968724, 29.035383], [40.968767, 29.03543], [40.968803, 29.035471], [40.968846, 29.035513], [40.968892, 29.035549], [40.968937, 29.035579], [40.968971, 29.035615], [40.969006, 29.035657], [40.969023, 29.035688], [40.969038, 29.035729], [40.969066, 29.035831], [40.969113, 29.035996], [40.969188, 29.036204], [40.969194, 29.036307], [40.969231, 29.036313], [40.969237, 29.036397], [40.96924, 29.036433], [40.969247, 29.036523], [40.969266, 29.0367], [40.969309, 29.036767], [40.969357, 29.036765], [40.969412, 29.036783], [40.969515, 29.036869], [40.969548, 29.036942], [40.969585, 29.037037], [40.96968, 29.036998], [40.969732, 29.037112], [40.969772, 29.037192], [40.969852, 29.037355], [40.970005, 29.037605], [40.970117, 29.037778], [40.970216, 29.037859], [40.970319, 29.037941], [40.970646, 29.038191], [40.970906, 29.038412], [40.970952, 29.038419], [40.971002, 29.038418], [40.971354, 29.038411], [40.971692, 29.038401], [40.97181, 29.038383], [40.971898, 29.038358], [40.97236, 29.038218], [40.972817, 29.038086], [40.973554, 29.037872], [40.97364, 29.037849], [40.973677, 29.037832], [40.973712, 29.0378], [40.974339, 29.037225], [40.974409, 29.037162], [40.974416, 29.037186], [40.974717, 29.038229], [40.974732, 29.038306], [40.974758, 29.038425], [40.974779, 29.038495], [40.974957, 29.03862], [40.974968, 29.038652], [40.975346, 29.039761], [40.975367, 29.039783], [40.975478, 29.039851], [40.975621, 29.039931], [40.97557, 29.040076], [40.975543, 29.040144], [40.975878, 29.040395], [40.975893, 29.040409], [40.975911, 29.04045], [40.975924, 29.040482], [40.975974, 29.040592], [40.976047, 29.04064], [40.976086, 29.040802], [40.976149, 29.041051], [40.976215, 29.041064], [40.976287, 29.04107], [40.976367, 29.041063], [40.97641, 29.041053], [40.976569, 29.040995], [40.976901, 29.04089], [40.977343, 29.040737], [40.97767, 29.040638], [40.978008, 29.040451], [40.97807, 29.040417], [40.978097, 29.040403], [40.978265, 29.040309], [40.978288, 29.040295], [40.978321, 29.040269], [40.97865, 29.040096], [40.978523, 29.039289], [40.978549, 29.039273], [40.978591, 29.039242], [40.978797, 29.039038], [40.978792, 29.039015], [40.978792, 29.03899], [40.978797, 29.038967], [40.978807, 29.038946], [40.978822, 29.038931], [40.978838, 29.038922], [40.978855, 29.03892], [40.978873, 29.038924], [40.978888, 29.038934], [40.978901, 29.03895], [40.979132, 29.038769], [40.979442, 29.038505], [40.979452, 29.038516], [40.979464, 29.038522], [40.979477, 29.038523], [40.97949, 29.038519], [40.979502, 29.038508], [40.979511, 29.038493], [40.979516, 29.038474], [40.979516, 29.038454], [40.979569, 29.038416], [40.979644, 29.038328], [40.979685, 29.03826], [40.979814, 29.038172], [40.979825, 29.038178], [40.979837, 29.038181], [40.979837, 29.038181]];
+const m=L.map('map',{scrollWheelZoom:false});
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(m);
+const pl=L.polyline(R,{color:'#c22a1a',weight:5}).addTo(m);
+D.forEach((d,i)=>L.marker([d[1],d[2]],{icon:L.divIcon({className:'',html:'<div class="pin">'+(i+1)+'</div>',iconSize:[30,30],iconAnchor:[15,15]}),title:d[0]}).addTo(m).bindPopup('<b>'+(i+1)+'. '+d[0]+'</b>'));
+m.fitBounds(pl.getBounds(),{padding:[30,30]});
+const q=a=>a[1]+','+a[2];
+document.getElementById('git').href='https://www.google.com/maps/dir/?api=1&travelmode=walking&origin='+q(D[0])+'&destination='+q(D[D.length-1])+(D.length>2?'&waypoints='+encodeURIComponent(D.slice(1,-1).map(q).join('|')):'');
+document.getElementById('kopya').onclick=async()=>{const u=location.origin+location.pathname;try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);document.getElementById('kopya').textContent='✓ Bağlantı kopyalandı'}}catch(e){}};
+/* Fotoğraflar: Wikipedia sayfasının özgür lisanslı görseli, yazar ve lisansıyla */
+const tx=h=>{const d=document.createElement('div');d.innerHTML=h||'';return (d.textContent||'').trim()};
+document.querySelectorAll('figure.wf').forEach(async f=>{try{const [lg,...t]=f.dataset.wiki.split(':'),bas=t.join(':');
+ const j=await (await fetch('https://'+lg+'.wikipedia.org/w/api.php?action=query&prop=pageimages&piprop=thumbnail|name&pithumbsize=1000&redirects=1&format=json&origin=*&titles='+encodeURIComponent(bas))).json();
+ const pg=Object.values(j.query.pages)[0];if(!pg||!pg.thumbnail||!pg.pageimage){f.remove();return}
+ const k=await (await fetch('https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata|url&format=json&origin=*&titles='+encodeURIComponent('File:'+pg.pageimage))).json();
+ const ii=Object.values(k.query.pages)[0].imageinfo;if(!ii){f.remove();return}const md=ii[0].extmetadata||{};
+ const yaz=tx(md.Artist&&md.Artist.value).slice(0,60)||'Wikimedia Commons',lis=tx(md.LicenseShortName&&md.LicenseShortName.value);
+ const im=new Image();im.loading='lazy';im.alt=f.closest('li').querySelector('h2').lastChild.textContent;im.src=pg.thumbnail.source;im.onerror=()=>f.remove();
+ const c=document.createElement('figcaption');const a=document.createElement('a');a.href=ii[0].descriptionurl;a.target='_blank';a.rel='noopener';a.textContent='Fotoğraf: '+yaz+(lis?' · '+lis:'');c.append(a);f.append(im,c)}catch(e){f.remove()}});
+</script>
+</body>
+</html>

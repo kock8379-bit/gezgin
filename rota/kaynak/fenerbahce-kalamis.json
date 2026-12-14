@@ -1,0 +1,34 @@
+{
+ "id": "fenerbahce-kalamis",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Fenerbahçe’den Kalamış’a",
+ "kisa": "Fenerbahçe Parkı ve Kalamış",
+ "giris": "Tarihi fenerden burun üzerindeki parka, oradan deniz kıyısı boyunca Kalamış’a.",
+ "aciklama": "İstanbul yürüyüş rotası: Fenerbahçe Feneri, Fenerbahçe Parkı, Kalamış Parkı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Fenerbahçe Feneri",
+   "lat": 40.96814,
+   "lon": 29.032004,
+   "wiki": "en:Fenerbahçe Lighthouse",
+   "metin": "19. yüzyılın ortasında yapılan, bugün de çalışan deniz feneri; semtin adı buradan gelir."
+  },
+  {
+   "ad": "Fenerbahçe Parkı",
+   "lat": 40.967818,
+   "lon": 29.03449,
+   "wiki": "en:Fenerbahçe",
+   "metin": "Burnun üzerindeki çam ağaçlı park; deniz manzaralı çay bahçeleri."
+  },
+  {
+   "ad": "Kalamış Parkı",
+   "lat": 40.979833,
+   "lon": 29.038194,
+   "wiki": "en:Kalamış",
+   "metin": "Marina kıyısındaki geniş park; gün batımında yürüyüş için ideal."
+  }
+ ]
+}

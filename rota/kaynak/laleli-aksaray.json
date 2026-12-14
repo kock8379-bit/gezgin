@@ -1,0 +1,34 @@
+{
+ "id": "laleli-aksaray",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Laleli’de barok camiler",
+ "kisa": "Laleli ve Aksaray",
+ "giris": "Aksaray’ın süslü sultan camisinden Bizans’tan kalan Bodrum Camii’ne, oradan barok Laleli Camii’ne.",
+ "aciklama": "İstanbul yürüyüş rotası: Pertevniyal Valide Sultan Camii, Bodrum Camii, Laleli Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Pertevniyal Valide Sultan Camii",
+   "lat": 41.010053,
+   "lon": 28.952862,
+   "wiki": "en:Pertevniyal Valide Sultan Mosque",
+   "metin": "Sultan Abdülaziz’in annesi Pertevniyal Sultan için 1871’de tamamlandı; cephe süslemeleri çok zengin."
+  },
+  {
+   "ad": "Bodrum Camii",
+   "lat": 41.00851,
+   "lon": 28.955709,
+   "wiki": "en:Myrelaion",
+   "metin": "10. yüzyılda Myrelaion Kilisesi olarak yapıldı, sonradan camiye çevrildi."
+  },
+  {
+   "ad": "Laleli Camii",
+   "lat": 41.010086,
+   "lon": 28.95667,
+   "wiki": "en:Laleli Mosque",
+   "metin": "III. Mustafa döneminde 1760–1763 arasında yapıldı; İstanbul’un en önemli barok camilerinden."
+  }
+ ]
+}

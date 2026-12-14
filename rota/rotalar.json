@@ -1263,5 +1263,170 @@
   "lon": 29.04429,
   "foto": "",
   "wiki": "en:Arnavutköy"
+ },
+ {
+  "id": "cukurcuma-cihangir",
+  "url": "/rota/cukurcuma-cihangir/",
+  "ad": "Çukurcuma ve Cihangir",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 0,8 km · ~45 dakika",
+  "lat": 41.03099,
+  "lon": 28.98268,
+  "foto": "",
+  "wiki": "en:The Museum of Innocence"
+ },
+ {
+  "id": "harbiye-askerimuze",
+  "url": "/rota/harbiye-askerimuze/",
+  "ad": "Askeri Müze ve Maçka",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,3 km · ~1 saat",
+  "lat": 41.04643,
+  "lon": 28.99052,
+  "foto": "",
+  "wiki": "en:Istanbul Military Museum"
+ },
+ {
+  "id": "ayvansaray-anemas",
+  "url": "/rota/ayvansaray-anemas/",
+  "ad": "Tekfur Sarayı ve Anemas",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,7 km · ~45 dakika",
+  "lat": 41.03675,
+  "lon": 28.94087,
+  "foto": "",
+  "wiki": "en:Palace of the Porphyrogenitus"
+ },
+ {
+  "id": "laleli-aksaray",
+  "url": "/rota/laleli-aksaray/",
+  "ad": "Laleli ve Aksaray",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 0,6 km · ~45 dakika",
+  "lat": 41.00955,
+  "lon": 28.95508,
+  "foto": "",
+  "wiki": "en:Pertevniyal Valide Sultan Mosque"
+ },
+ {
+  "id": "fenerbahce-kalamis",
+  "url": "/rota/fenerbahce-kalamis/",
+  "ad": "Fenerbahçe Parkı ve Kalamış",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 2,3 km · ~45 dakika",
+  "lat": 40.97193,
+  "lon": 29.0349,
+  "foto": "",
+  "wiki": "en:Fenerbahçe Lighthouse"
+ },
+ {
+  "id": "hipodrom",
+  "url": "/rota/hipodrom/",
+  "ad": "At Meydanı (Hipodrom)",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 0,4 km · ~1 saat",
+  "lat": 41.00612,
+  "lon": 28.97539,
+  "foto": "",
+  "wiki": "en:German Fountain"
+ },
+ {
+  "id": "cagaloglu",
+  "url": "/rota/cagaloglu/",
+  "ad": "Divanyolu ve Cağaloğlu",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,0 km · ~45 dakika",
+  "lat": 41.009,
+  "lon": 28.97479,
+  "foto": "",
+  "wiki": "en:Firuz Agha Mosque"
+ },
+ {
+  "id": "izmir-kulturpark",
+  "url": "/rota/izmir-kulturpark/",
+  "ad": "Basmane ve Kültürpark",
+  "sehir": "İzmir",
+  "alt": "3 durak · 1,1 km · ~45 dakika",
+  "lat": 38.42605,
+  "lon": 27.1436,
+  "foto": "",
+  "wiki": "en:Basmane railway station"
+ },
+ {
+  "id": "konya-sahipata",
+  "url": "/rota/konya-sahipata/",
+  "ad": "Sahip Ata Külliyesi",
+  "sehir": "Konya",
+  "alt": "3 durak · 0,4 km · ~1 saat",
+  "lat": 37.86855,
+  "lon": 32.49396,
+  "foto": "",
+  "wiki": "en:Sahib Ata Mosque"
+ },
+ {
+  "id": "perge-antik",
+  "url": "/rota/perge-antik/",
+  "ad": "Perge Antik Kenti",
+  "sehir": "Antalya",
+  "alt": "3 durak · 0,6 km · ~1,5 saat",
+  "lat": 36.9596,
+  "lon": 30.85227,
+  "foto": "",
+  "wiki": "en:Perga"
+ },
+ {
+  "id": "afrodisias-antik",
+  "url": "/rota/afrodisias-antik/",
+  "ad": "Afrodisias Antik Kenti",
+  "sehir": "Karacasu",
+  "alt": "4 durak · 0,8 km · ~2 saat",
+  "lat": 37.71018,
+  "lon": 28.7254,
+  "foto": "",
+  "wiki": "en:Aphrodisias"
+ },
+ {
+  "id": "ksanthos-antik",
+  "url": "/rota/ksanthos-antik/",
+  "ad": "Ksanthos Antik Kenti",
+  "sehir": "Kaş",
+  "alt": "3 durak · 0,4 km · ~1 saat",
+  "lat": 36.35602,
+  "lon": 29.31872,
+  "foto": "",
+  "wiki": "en:Xanthos"
+ },
+ {
+  "id": "patara-antik",
+  "url": "/rota/patara-antik/",
+  "ad": "Patara Antik Kenti",
+  "sehir": "Kaş",
+  "alt": "3 durak · 1,2 km · ~1,5 saat",
+  "lat": 36.2615,
+  "lon": 29.31234,
+  "foto": "",
+  "wiki": "en:Patara"
+ },
+ {
+  "id": "milet-antik",
+  "url": "/rota/milet-antik/",
+  "ad": "Milet Antik Kenti",
+  "sehir": "Didim",
+  "alt": "3 durak · 0,8 km · ~1,5 saat",
+  "lat": 37.5289,
+  "lon": 27.27816,
+  "foto": "",
+  "wiki": "en:Miletus"
+ },
+ {
+  "id": "ayvalik-carsi",
+  "url": "/rota/ayvalik-carsi/",
+  "ad": "Ayvalık çarşısı",
+  "sehir": "Ayvalık",
+  "alt": "3 durak · 0,3 km · ~45 dakika",
+  "lat": 39.31919,
+  "lon": 26.6941,
+  "foto": "",
+  "wiki": "en:Ayvalık"
  }
 ]

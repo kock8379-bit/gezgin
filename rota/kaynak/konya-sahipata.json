@@ -1,0 +1,34 @@
+{
+ "id": "konya-sahipata",
+ "sehir": "Konya",
+ "rehber": "konya",
+ "ust": "KONYA · 3 DURAK",
+ "baslik": "Konya’da Sahip Ata ve Sırçalı Medrese",
+ "kisa": "Sahip Ata Külliyesi",
+ "giris": "Selçuklu vezirinin külliyesinden arkeoloji müzesine, oradan çinileriyle ünlü Sırçalı Medrese’ye.",
+ "aciklama": "Konya yürüyüş rotası: Sahip Ata Külliyesi, Konya Arkeoloji Müzesi, Sırçalı Medrese. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Sahip Ata Külliyesi",
+   "lat": 37.867669,
+   "lon": 32.494232,
+   "wiki": "en:Sahib Ata Mosque",
+   "metin": "Selçuklu veziri Sahip Ata Fahreddin Ali’nin 13. yüzyılda yaptırdığı külliye; bir bölümü Vakıf Eserleri Müzesi."
+  },
+  {
+   "ad": "Konya Arkeoloji Müzesi",
+   "lat": 37.867941,
+   "lon": 32.493513,
+   "wiki": "en:Konya Archaeological Museum",
+   "metin": "Çatalhöyük buluntuları ve Herakles lahdi gibi eserlerin sergilendiği müze."
+  },
+  {
+   "ad": "Sırçalı Medrese",
+   "lat": 37.87005,
+   "lon": 32.494127,
+   "wiki": "en:Sırçalı Medrese",
+   "metin": "1242’de yapılan, çinileriyle ünlü Selçuklu medresesi; bugün Mezar Taşları Müzesi."
+  }
+ ]
+}

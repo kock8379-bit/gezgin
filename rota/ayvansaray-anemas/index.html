@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1d">
+<title>Ayvansaray’da Bizans izleri – 3 durak, 1,7 km yürüyüş | Gezgin</title>
+<meta name="description" content="İstanbul yürüyüş rotası: Tekfur Sarayı, Anemas Zindanları, İvaz Efendi Camii. Harita ve yol tarifi.">
+<link rel="canonical" href="https://gezginharita.com/rota/ayvansaray-anemas/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Gezgin">
+<meta property="og:title" content="Ayvansaray’da Bizans izleri · 3 durak"><meta property="og:description" content="İstanbul yürüyüş rotası: Tekfur Sarayı, Anemas Zindanları, İvaz Efendi Camii. Harita ve yol tarifi.">
+<meta property="og:url" content="https://gezginharita.com/rota/ayvansaray-anemas/"><meta property="og:image" content="https://gezginharita.com/icon-512.png"><meta property="og:locale" content="tr_TR">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon-192.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>:root{color-scheme:light dark;--bg:light-dark(#f6efe4,#17120e);--card:light-dark(#fffaf2,#241b15);--ink:light-dark(#2a1a12,#f3e9dc);--mute:light-dark(#6b5b4e,#b3a291);--brand:#7a2e1d;--cream:#fbeee0;--line:light-dark(#e4d6c4,#3a2c22);--link:light-dark(#7a2e1d,#f3c38f)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0}a{color:var(--link)}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}nav{background:var(--brand)}nav .wrap{display:flex;align-items:center;gap:12px;min-height:56px}
+nav a{color:var(--cream);text-decoration:none;font-weight:700}nav .logo{font:800 22px Georgia,serif;margin-right:auto}
+header{padding:30px 0 6px}.k{font-weight:800;letter-spacing:3px;font-size:13px;color:var(--mute)}h1{font-size:clamp(32px,7vw,48px);margin:6px 0}
+.lead{font-size:19px;margin:12px 0 18px}#map{height:58vh;min-height:360px;border-radius:16px;border:1px solid var(--line)}
+.cta{display:inline-flex;align-items:center;min-height:48px;background:var(--brand);color:var(--cream);padding:0 22px;border-radius:24px;font-weight:700;text-decoration:none;margin:14px 10px 4px 0;border:0;font-size:16px;cursor:pointer}
+.cta.sec{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+ol.d{list-style:none;padding:0;margin:22px 0}ol.d li{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:0 0 16px}
+ol.d img{width:100%;height:260px;object-fit:cover;display:block}ol.d .in{padding:14px 18px}ol.d h2{font-size:24px}ol.d .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;font:800 15px system-ui;margin-right:8px;vertical-align:3px}
+ol.d p{margin:6px 0 0}.mini{font-size:13px;color:var(--mute)}footer{background:#1f1612;color:var(--cream);padding:24px 0;font-size:14px;margin-top:30px}footer a{color:#f3c38f}
+.pin{width:30px;height:30px;border-radius:50%;background:#c22a1a;color:#fff;border:3px solid #fff;display:grid;place-items:center;font:800 14px system-ui;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+figure.wf{margin:0;height:260px;background:var(--line);position:relative}figure.wf img{height:260px}figure.wf figcaption{position:absolute;right:8px;bottom:6px;left:8px;text-align:right;font-size:11px;color:#fff;text-shadow:0 1px 3px #000;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}figure.wf figcaption a{color:#fff}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="../../">Gezgin</a><a href="../">Rotalar</a><a href="../../istanbul/">İstanbul</a></div></nav>
+<main class="wrap">
+<header><div class="k">İSTANBUL · 3 DURAK</div><h1>Ayvansaray’da Bizans izleri</h1>
+<p class="lead">Bizans sarayından Anemas Zindanları’na, oradan Sinan’a atfedilen camiye. Toplam 1,7 km; yaklaşık 45 dakika.</p></header>
+<div id="map" role="region" aria-label="Rota haritası"></div>
+<a class="cta" id="git" target="_blank" rel="noopener">🚶 Google Haritalar’da yürüyüş tarifi</a>
+<button class="cta sec" id="kopya">🔗 Rotayı paylaş</button>
+<ol class="d">
+<li><figure class="wf" data-wiki="en:Palace of the Porphyrogenitus"></figure><div class="in"><h2><span class="n">1</span>Tekfur Sarayı</h2><p>Kara surlarına bitişik Bizans sarayı; restore edildi, bugün müze.</p></div></li>
+<li><figure class="wf" data-wiki="en:Prison of Anemas"></figure><div class="in"><h2><span class="n">2</span>Anemas Zindanları</h2><p>Blakhernai Sarayı’nın surlarına bitişik Bizans kulesi ve zindanları.</p></div></li>
+<li><figure class="wf" data-wiki="en:Ivaz Efendi Mosque"></figure><div class="in"><h2><span class="n">3</span>İvaz Efendi Camii</h2><p>Mimar Sinan’ın eserleri arasında sayılan 16. yüzyıl camisi; surların hemen dibinde.</p></div></li>
+</ol>
+<p class="mini">Harita ve yaya rotası © OpenStreetMap katkıcıları. Mesafe ve süre yaklaşıktır; ziyaret saatlerini gitmeden kontrol et.</p>
+<p><a class="cta sec" href="../../istanbul/">Gezgin’de İstanbul’un diğer yerleri →</a></p>
+<p><a class="cta sec" href="../">Diğer yürüyüş rotaları →</a></p>
+</main>
+<footer><div class="wrap">Gezgin · <a href="../../gizlilik.html">Gizlilik</a> · Bu sayfa çerez ya da izleme kullanmaz.</div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const D=[["Tekfur Sarayı", 41.033942, 28.940656], ["Anemas Zindanları", 41.038414, 28.940798], ["İvaz Efendi Camii", 41.037889, 28.941147]];
+const R=[[41.033928, 28.940664], [41.033924, 28.940737], [41.033922, 28.940752], [41.03392, 28.940806], [41.034195, 28.94084], [41.034527, 28.940877], [41.034528, 28.940817], [41.034531, 28.940572], [41.034815, 28.940592], [41.034875, 28.940598], [41.034897, 28.93991], [41.034926, 28.939882], [41.035175, 28.939886], [41.035417, 28.939891], [41.035566, 28.939889], [41.036272, 28.939793], [41.036355, 28.93975], [41.036492, 28.939637], [41.036465, 28.939407], [41.036459, 28.939389], [41.036427, 28.939333], [41.036396, 28.93927], [41.036373, 28.93921], [41.036843, 28.939041], [41.036887, 28.938982], [41.036903, 28.938884], [41.036981, 28.938886], [41.037046, 28.938877], [41.037128, 28.938861], [41.037217, 28.938835], [41.037299, 28.938811], [41.037364, 28.938791], [41.037444, 28.93878], [41.037519, 28.938782], [41.037589, 28.938789], [41.037641, 28.938802], [41.037733, 28.93883], [41.037907, 28.938895], [41.037972, 28.938919], [41.038035, 28.938937], [41.038102, 28.938952], [41.038164, 28.938963], [41.038287, 28.938983], [41.038435, 28.938997], [41.038571, 28.939017], [41.038673, 28.939037], [41.038768, 28.939064], [41.038852, 28.939096], [41.038936, 28.939134], [41.039037, 28.939192], [41.03912, 28.939254], [41.039212, 28.93933], [41.039328, 28.939442], [41.039419, 28.93955], [41.03948, 28.939635], [41.039538, 28.93973], [41.039578, 28.939794], [41.039793, 28.940086], [41.039903, 28.940243], [41.039834, 28.940286], [41.039779, 28.940292], [41.039707, 28.940252], [41.039618, 28.940221], [41.039571, 28.940381], [41.039445, 28.940609], [41.039333, 28.94084], [41.039261, 28.940956], [41.039082, 28.94103], [41.038964, 28.94105], [41.038833, 28.940964], [41.038701, 28.940846], [41.038701, 28.940846], [41.038833, 28.940964], [41.038964, 28.94105], [41.039082, 28.94103], [41.039261, 28.940956], [41.03946, 28.941141], [41.039605, 28.940888], [41.039633, 28.940886], [41.039772, 28.941014], [41.039808, 28.941047], [41.03986, 28.941086], [41.040057, 28.94125], [41.040211, 28.941337], [41.040121, 28.941716], [41.040075, 28.941982], [41.040041, 28.942194], [41.040015, 28.942343], [41.039988, 28.942441], [41.039957, 28.942527], [41.039927, 28.942596], [41.039896, 28.942656], [41.039703, 28.942984], [41.039547, 28.943247], [41.039518, 28.943296], [41.039483, 28.943354], [41.039357, 28.943235], [41.039072, 28.943029], [41.039021, 28.942962], [41.038948, 28.94288], [41.038786, 28.942526], [41.038761, 28.94245], [41.038705, 28.94228], [41.038752, 28.942083], [41.038773, 28.941922], [41.038794, 28.941765], [41.038762, 28.941625], [41.038633, 28.941464], [41.038446, 28.941357], [41.038282, 28.941288], [41.037954, 28.941163], [41.037904, 28.94117], [41.037898, 28.941174]];
+const m=L.map('map',{scrollWheelZoom:false});
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(m);
+const pl=L.polyline(R,{color:'#c22a1a',weight:5}).addTo(m);
+D.forEach((d,i)=>L.marker([d[1],d[2]],{icon:L.divIcon({className:'',html:'<div class="pin">'+(i+1)+'</div>',iconSize:[30,30],iconAnchor:[15,15]}),title:d[0]}).addTo(m).bindPopup('<b>'+(i+1)+'. '+d[0]+'</b>'));
+m.fitBounds(pl.getBounds(),{padding:[30,30]});
+const q=a=>a[1]+','+a[2];
+document.getElementById('git').href='https://www.google.com/maps/dir/?api=1&travelmode=walking&origin='+q(D[0])+'&destination='+q(D[D.length-1])+(D.length>2?'&waypoints='+encodeURIComponent(D.slice(1,-1).map(q).join('|')):'');
+document.getElementById('kopya').onclick=async()=>{const u=location.origin+location.pathname;try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);document.getElementById('kopya').textContent='✓ Bağlantı kopyalandı'}}catch(e){}};
+/* Fotoğraflar: Wikipedia sayfasının özgür lisanslı görseli, yazar ve lisansıyla */
+const tx=h=>{const d=document.createElement('div');d.innerHTML=h||'';return (d.textContent||'').trim()};
+document.querySelectorAll('figure.wf').forEach(async f=>{try{const [lg,...t]=f.dataset.wiki.split(':'),bas=t.join(':');
+ const j=await (await fetch('https://'+lg+'.wikipedia.org/w/api.php?action=query&prop=pageimages&piprop=thumbnail|name&pithumbsize=1000&redirects=1&format=json&origin=*&titles='+encodeURIComponent(bas))).json();
+ const pg=Object.values(j.query.pages)[0];if(!pg||!pg.thumbnail||!pg.pageimage){f.remove();return}
+ const k=await (await fetch('https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata|url&format=json&origin=*&titles='+encodeURIComponent('File:'+pg.pageimage))).json();
+ const ii=Object.values(k.query.pages)[0].imageinfo;if(!ii){f.remove();return}const md=ii[0].extmetadata||{};
+ const yaz=tx(md.Artist&&md.Artist.value).slice(0,60)||'Wikimedia Commons',lis=tx(md.LicenseShortName&&md.LicenseShortName.value);
+ const im=new Image();im.loading='lazy';im.alt=f.closest('li').querySelector('h2').lastChild.textContent;im.src=pg.thumbnail.source;im.onerror=()=>f.remove();
+ const c=document.createElement('figcaption');const a=document.createElement('a');a.href=ii[0].descriptionurl;a.target='_blank';a.rel='noopener';a.textContent='Fotoğraf: '+yaz+(lis?' · '+lis:'');c.append(a);f.append(im,c)}catch(e){f.remove()}});
+</script>
+</body>
+</html>

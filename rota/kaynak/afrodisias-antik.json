@@ -1,0 +1,41 @@
+{
+ "id": "afrodisias-antik",
+ "sehir": "Karacasu",
+ "rehber": "aydin",
+ "ust": "KARACASU · 4 DURAK",
+ "baslik": "Afrodisias’ta Sebasteion’dan stadyuma",
+ "kisa": "Afrodisias Antik Kenti",
+ "giris": "Heykeltıraşlar şehrinin müzesinden Sebasteion’a, Tetrapylon’dan antik dünyanın en sağlam stadyumlarından birine.",
+ "aciklama": "Karacasu yürüyüş rotası: Afrodisias Müzesi, Sebasteion, Tetrapylon, Afrodisias Stadyumu. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat",
+ "duraklar": [
+  {
+   "ad": "Afrodisias Müzesi",
+   "lat": 37.709432,
+   "lon": 28.727058,
+   "wiki": "en:Aphrodisias",
+   "metin": "Kentin ünlü heykel atölyelerinden çıkan eserler ve Sebasteion kabartmaları burada."
+  },
+  {
+   "ad": "Sebasteion",
+   "lat": 37.708599,
+   "lon": 28.725938,
+   "wiki": "en:Sebasteion of Aphrodisias",
+   "metin": "Roma imparatorlarına adanmış, kabartmalı sütunlu yapı kompleksi."
+  },
+  {
+   "ad": "Tetrapylon",
+   "lat": 37.710054,
+   "lon": 28.725126,
+   "wiki": "en:Tetrapylon (Aphrodisias)",
+   "metin": "Afrodit Tapınağı’na giden yoldaki dört sıra sütunlu anıtsal kapı; kentin simgesi."
+  },
+  {
+   "ad": "Afrodisias Stadyumu",
+   "lat": 37.712652,
+   "lon": 28.723477,
+   "wiki": "en:Aphrodisias",
+   "metin": "Antik dünyanın en iyi korunmuş stadyumlarından; yaklaşık 30 bin kişilikti. Afrodisias 2017’de UNESCO listesine girdi."
+  }
+ ]
+}

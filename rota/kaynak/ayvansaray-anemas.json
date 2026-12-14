@@ -1,0 +1,34 @@
+{
+ "id": "ayvansaray-anemas",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Ayvansaray’da Bizans izleri",
+ "kisa": "Tekfur Sarayı ve Anemas",
+ "giris": "Bizans sarayından Anemas Zindanları’na, oradan Sinan’a atfedilen camiye.",
+ "aciklama": "İstanbul yürüyüş rotası: Tekfur Sarayı, Anemas Zindanları, İvaz Efendi Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Tekfur Sarayı",
+   "lat": 41.033942,
+   "lon": 28.940656,
+   "wiki": "en:Palace of the Porphyrogenitus",
+   "metin": "Kara surlarına bitişik Bizans sarayı; restore edildi, bugün müze."
+  },
+  {
+   "ad": "Anemas Zindanları",
+   "lat": 41.038414,
+   "lon": 28.940798,
+   "wiki": "en:Prison of Anemas",
+   "metin": "Blakhernai Sarayı’nın surlarına bitişik Bizans kulesi ve zindanları."
+  },
+  {
+   "ad": "İvaz Efendi Camii",
+   "lat": 41.037889,
+   "lon": 28.941147,
+   "wiki": "en:Ivaz Efendi Mosque",
+   "metin": "Mimar Sinan’ın eserleri arasında sayılan 16. yüzyıl camisi; surların hemen dibinde."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "cagaloglu",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Divanyolu’ndan Cağaloğlu Hamamı’na",
+ "kisa": "Divanyolu ve Cağaloğlu",
+ "giris": "15. yüzyıl camisinden tarihi hamama, oradan padişahların yattığı türbeye.",
+ "aciklama": "İstanbul yürüyüş rotası: Firuz Ağa Camii, Cağaloğlu Hamamı, II. Mahmud Türbesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Firuz Ağa Camii",
+   "lat": 41.007826,
+   "lon": 28.976133,
+   "wiki": "en:Firuz Agha Mosque",
+   "metin": "II. Bayezid’in hazinedarbaşı Firuz Ağa 1491’de yaptırdı; Divanyolu’nun başında."
+  },
+  {
+   "ad": "Cağaloğlu Hamamı",
+   "lat": 41.010691,
+   "lon": 28.975642,
+   "wiki": "en:Cağaloğlu Hamam",
+   "metin": "I. Mahmud döneminde 1741’de yapıldı; İstanbul’un en ünlü tarihi hamamlarından, hâlâ çalışıyor."
+  },
+  {
+   "ad": "II. Mahmud Türbesi",
+   "lat": 41.008481,
+   "lon": 28.972592,
+   "wiki": "en:Tomb of Mahmud II",
+   "metin": "1840’ta yapılan türbede II. Mahmud, Abdülaziz ve II. Abdülhamid yatıyor."
+  }
+ ]
+}

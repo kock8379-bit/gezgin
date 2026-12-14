@@ -1,0 +1,34 @@
+{
+ "id": "izmir-kulturpark",
+ "sehir": "İzmir",
+ "rehber": "izmir",
+ "ust": "İZMİR · 3 DURAK",
+ "baslik": "İzmir’de Basmane’den Kültürpark’a",
+ "kisa": "Basmane ve Kültürpark",
+ "giris": "1866’nın Basmane Garı’ndan Montrö Kapısı’na, oradan fuarın kurulduğu Kültürpark’a.",
+ "aciklama": "İzmir yürüyüş rotası: Basmane Garı, Montrö Kapısı, Kültürpark. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Basmane Garı",
+   "lat": 38.422373,
+   "lon": 27.143655,
+   "wiki": "en:Basmane railway station",
+   "metin": "1866’da açılan tarihi gar; İzmir–Kasaba demiryolunun başlangıcı."
+  },
+  {
+   "ad": "Montrö Kapısı",
+   "lat": 38.427886,
+   "lon": 27.141619,
+   "wiki": "en:Kültürpark",
+   "metin": "Kültürpark’ın ana kapılarından; adını 1936 Montrö Sözleşmesi’nden alır."
+  },
+  {
+   "ad": "Kültürpark",
+   "lat": 38.427893,
+   "lon": 27.145528,
+   "wiki": "en:Kültürpark",
+   "metin": "1936’da açılan büyük şehir parkı; İzmir Enternasyonal Fuarı burada yapılıyor."
+  }
+ ]
+}
