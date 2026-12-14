@@ -14,11 +14,11 @@ istek = json.load(open('tools/koord_istek.json'))
 GENEL = r'\b(camii|cami|kalesi|müzesi|kilisesi|tiyatrosu|antik|tapınağı|medresesi|konağı|köprüsü|türbesi|kümbeti|hamamı|çarşısı|meydanı|sarayı|parkı|kapısı|evi|evleri|kenti|külliyesi|kulesi|sokağı|caddesi|girişi)\b'
 
 
-def al(u, n=4, data=None):
+def al(u, n=4, data=None, zaman=40):
     for i in range(n):
         try:
             req = urllib.request.Request(u, headers=UA, data=data)
-            return json.load(urllib.request.urlopen(req, timeout=90))
+            return json.load(urllib.request.urlopen(req, timeout=zaman))
         except Exception as e:
             print('tekrar', i, str(e)[:80])
             time.sleep(6 * (i + 1))
@@ -83,8 +83,12 @@ def merkez(m):
     return MERKEZ[m]
 
 
+OP = {'hata': 0, 'i': 0}
+UCLAR = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter']
+
+
 def overpass(ad, m):
-    if not m:
+    if not m or OP['hata'] >= 8:
         return []
     adaylar = [ad]
     kisa = re.sub(GENEL, '', ad, flags=re.I).strip(' ,-')
@@ -92,9 +96,14 @@ def overpass(ad, m):
         adaylar.append(kisa)
     for a in adaylar:
         rx = re.escape(a).replace('\\ ', '.?')
-        q = f'[out:json][timeout:60];nwr["name"~"{rx}",i](around:6000,{m[0]},{m[1]});out center 8;'
-        r = al('https://overpass-api.de/api/interpreter', 3, data=urllib.parse.urlencode({'data': q}).encode())
-        time.sleep(3)
+        q = f'[out:json][timeout:20];nwr["name"~"{rx}",i](around:6000,{m[0]},{m[1]});out center 8;'
+        r = al(UCLAR[OP['i'] % len(UCLAR)], 1, data=urllib.parse.urlencode({'data': q}).encode(), zaman=30)
+        if 'elements' not in r:
+            OP['hata'] += 1; OP['i'] += 1
+            print('overpass hata', OP['hata'])
+        else:
+            OP['hata'] = 0
+        time.sleep(2)
         bul = []
         for e in r.get('elements', []):
             la = e.get('lat') or e.get('center', {}).get('lat')
@@ -150,7 +159,9 @@ for x in istek:
     if o:
         kayit['osm'] = [list(y) for y in o]
     sonuc[k] = kayit
-    print(k, json.dumps(kayit, ensure_ascii=False)[:300])
+    print(k, json.dumps(kayit, ensure_ascii=False)[:300], flush=True)
+    if len(sonuc) % 15 == 0:
+        json.dump(sonuc, open(f'{OUT}/sonuc.json', 'w'), ensure_ascii=False, indent=1)
 
 json.dump(sonuc, open(f'{OUT}/sonuc.json', 'w'), ensure_ascii=False, indent=1)
 print('bitti', len(sonuc))
