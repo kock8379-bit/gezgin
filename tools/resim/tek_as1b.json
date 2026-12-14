@@ -1,0 +1,12 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/tek_as1_base.png"
+ ],
+ "items": [
+  {
+   "name": "as1",
+   "prompt": "Edit the reference image. Keep EVERYTHING exactly the same (girl, pose, hoodie, pants, corridor, the single elevator with its empty lit cabin, lighting, camera). Change ONLY her feet: she is no longer barefoot, she wears plain grey sneakers."
+  }
+ ]
+}
