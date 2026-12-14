@@ -51,5 +51,14 @@
   "oto": false,
   "reklam": true,
   "tur": "ozellik"
+ },
+ {
+  "f": "reklam-tarihte-bugun",
+  "ad": "Özellik: Tarihte bugün",
+  "tarih": "2026-12-14",
+  "link": "",
+  "oto": false,
+  "reklam": true,
+  "tur": "ozellik"
  }
 ]
