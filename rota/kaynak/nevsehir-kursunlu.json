@@ -1,0 +1,34 @@
+{
+ "id": "nevsehir-kursunlu",
+ "sehir": "Nevşehir",
+ "rehber": "nevsehir",
+ "ust": "NEVŞEHİR · 3 DURAK",
+ "baslik": "Nevşehir’de Damat İbrahim Paşa Külliyesi",
+ "kisa": "Nevşehir şehir merkezi",
+ "giris": "Nevşehir’i kuran sadrazamın külliyesinden tepedeki kaleye.",
+ "aciklama": "Nevşehir yürüyüş rotası: Kurşunlu Camii, Damat İbrahim Paşa Külliyesi, Nevşehir Kalesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Kurşunlu Camii",
+   "lat": 38.622064,
+   "lon": 34.714817,
+   "wiki": "en:Nevşehir",
+   "metin": "Nevşehirli Damat İbrahim Paşa’nın 1726’da tamamlattığı külliyenin camisi."
+  },
+  {
+   "ad": "Damat İbrahim Paşa Külliyesi",
+   "lat": 38.622083,
+   "lon": 34.71438,
+   "wiki": "en:Nevşehir",
+   "metin": "Medrese, imaret, hamam ve kütüphaneden oluşan külliye; bugün bazı bölümleri kültür merkezi."
+  },
+  {
+   "ad": "Nevşehir Kalesi",
+   "lat": 38.619894,
+   "lon": 34.713014,
+   "wiki": "en:Nevşehir",
+   "metin": "Şehrin en yüksek tepesindeki kale; Erciyes ve Kapadokya manzarası."
+  }
+ ]
+}

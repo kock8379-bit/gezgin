@@ -1,0 +1,34 @@
+{
+ "id": "teos-antik",
+ "sehir": "Seferihisar",
+ "rehber": "izmir",
+ "ust": "SEFERİHİSAR · 3 DURAK",
+ "baslik": "Teos’ta Dionysos Tapınağı",
+ "kisa": "Teos Antik Kenti",
+ "giris": "Zeytinlikler arasındaki antik kentin tiyatrosundan meclis binasına, oradan Dionysos Tapınağı’na.",
+ "aciklama": "Seferihisar yürüyüş rotası: Teos Tiyatrosu, Bouleuterion, Dionysos Tapınağı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Teos Tiyatrosu",
+   "lat": 38.180042,
+   "lon": 26.787566,
+   "wiki": "en:Teos",
+   "metin": "Antik kentin tiyatrosu; kazılarla ortaya çıkarılıyor."
+  },
+  {
+   "ad": "Bouleuterion",
+   "lat": 38.177774,
+   "lon": 26.790056,
+   "wiki": "en:Teos",
+   "metin": "Kent meclisinin toplandığı, basamakları iyi korunmuş bina."
+  },
+  {
+   "ad": "Dionysos Tapınağı",
+   "lat": 38.176851,
+   "lon": 26.784841,
+   "wiki": "en:Teos",
+   "metin": "Antik dünyanın en büyük Dionysos tapınaklarından; bazı sütunları yeniden dikildi."
+  }
+ ]
+}

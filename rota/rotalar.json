@@ -1032,5 +1032,137 @@
   "lon": 29.17232,
   "foto": "",
   "wiki": "en:Cumalıkızık"
+ },
+ {
+  "id": "kadikoy-carsi",
+  "url": "/rota/kadikoy-carsi/",
+  "ad": "Kadıköy çarşısı ve Yeldeğirmeni",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,2 km · ~1 saat",
+  "lat": 40.99286,
+  "lon": 29.02706,
+  "foto": "",
+  "wiki": "en:Kadıköy"
+ },
+ {
+  "id": "sile-fener",
+  "url": "/rota/sile-fener/",
+  "ad": "Şile Feneri ve Şile Kalesi",
+  "sehir": "Şile",
+  "alt": "3 durak · 2,6 km · ~45 dakika",
+  "lat": 41.1772,
+  "lon": 29.60867,
+  "foto": "",
+  "wiki": "en:Şile Lighthouse"
+ },
+ {
+  "id": "cankiri-tasmescit",
+  "url": "/rota/cankiri-tasmescit/",
+  "ad": "Çankırı şehir merkezi",
+  "sehir": "Çankırı",
+  "alt": "3 durak · 3,0 km · ~1 saat",
+  "lat": 40.60392,
+  "lon": 33.61241,
+  "foto": "",
+  "wiki": "en:Çankırı"
+ },
+ {
+  "id": "alacati",
+  "url": "/rota/alacati/",
+  "ad": "Alaçatı",
+  "sehir": "Çeşme",
+  "alt": "3 durak · 0,4 km · ~1 saat",
+  "lat": 38.28486,
+  "lon": 26.37475,
+  "foto": "",
+  "wiki": "en:Alaçatı"
+ },
+ {
+  "id": "cengelkoy",
+  "url": "/rota/cengelkoy/",
+  "ad": "Çengelköy",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,1 km · ~45 dakika",
+  "lat": 41.05328,
+  "lon": 29.05317,
+  "foto": "",
+  "wiki": "en:Çengelköy"
+ },
+ {
+  "id": "ankara-genclikparki",
+  "url": "/rota/ankara-genclikparki/",
+  "ad": "Gençlik Parkı ve Ankara Garı",
+  "sehir": "Ankara",
+  "alt": "3 durak · 1,8 km · ~45 dakika",
+  "lat": 39.93638,
+  "lon": 32.8513,
+  "foto": "",
+  "wiki": "en:Ankara Opera House"
+ },
+ {
+  "id": "teos-antik",
+  "url": "/rota/teos-antik/",
+  "ad": "Teos Antik Kenti",
+  "sehir": "Seferihisar",
+  "alt": "3 durak · 1,4 km · ~1 saat",
+  "lat": 38.17822,
+  "lon": 26.78749,
+  "foto": "",
+  "wiki": "en:Teos"
+ },
+ {
+  "id": "myra-demre",
+  "url": "/rota/myra-demre/",
+  "ad": "Myra Antik Kenti",
+  "sehir": "Demre",
+  "alt": "3 durak · 0,5 km · ~1 saat",
+  "lat": 36.25886,
+  "lon": 29.98497,
+  "foto": "",
+  "wiki": "en:Myra"
+ },
+ {
+  "id": "nevsehir-kursunlu",
+  "url": "/rota/nevsehir-kursunlu/",
+  "ad": "Nevşehir şehir merkezi",
+  "sehir": "Nevşehir",
+  "alt": "3 durak · 1,2 km · ~45 dakika",
+  "lat": 38.62135,
+  "lon": 34.71407,
+  "foto": "",
+  "wiki": "en:Nevşehir"
+ },
+ {
+  "id": "ihlara-vadisi",
+  "url": "/rota/ihlara-vadisi/",
+  "ad": "Ihlara Vadisi",
+  "sehir": "Güzelyurt",
+  "alt": "3 durak · 0,7 km · ~2 saat",
+  "lat": 38.25445,
+  "lon": 34.30256,
+  "foto": "",
+  "wiki": "en:Ihlara valley"
+ },
+ {
+  "id": "bayburt-kale",
+  "url": "/rota/bayburt-kale/",
+  "ad": "Bayburt Kalesi",
+  "sehir": "Bayburt",
+  "alt": "3 durak · 1,9 km · ~1 saat",
+  "lat": 40.25986,
+  "lon": 40.22517,
+  "foto": "",
+  "wiki": "en:Bayburt"
+ },
+ {
+  "id": "polonezkoy",
+  "url": "/rota/polonezkoy/",
+  "ad": "Polonezköy",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,8 km · ~1,5 saat",
+  "lat": 41.10894,
+  "lon": 29.20606,
+  "foto": "",
+  "wiki": "en:Polonezköy"
  }
 ]

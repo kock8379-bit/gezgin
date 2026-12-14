@@ -1,0 +1,34 @@
+{
+ "id": "ankara-genclikparki",
+ "sehir": "Ankara",
+ "rehber": "ankara",
+ "ust": "ANKARA · 3 DURAK",
+ "baslik": "Ankara’da Gençlik Parkı’ndan gara",
+ "kisa": "Gençlik Parkı ve Ankara Garı",
+ "giris": "Cumhuriyet’in ilk büyük parkından Opera binasına, oradan 1937’nin tarihi garına.",
+ "aciklama": "Ankara yürüyüş rotası: Opera Sahnesi, Gençlik Parkı, Ankara Garı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Opera Sahnesi",
+   "lat": 39.9355,
+   "lon": 32.8605,
+   "wiki": "en:Ankara Opera House",
+   "metin": "Eski Sergi Evi binası 1948’de opera sahnesine dönüştürüldü."
+  },
+  {
+   "ad": "Gençlik Parkı",
+   "lat": 39.937249,
+   "lon": 32.84961,
+   "wiki": "tr:Gençlik Parkı",
+   "metin": "1943’te açılan büyük şehir parkı; gölü ve lunaparkıyla Ankara’nın simgelerinden."
+  },
+  {
+   "ad": "Ankara Garı",
+   "lat": 39.9364,
+   "lon": 32.8438,
+   "wiki": "en:Ankara railway station",
+   "metin": "1937’de açılan, Cumhuriyet dönemi mimarisinin önemli örneklerinden tarihi gar binası."
+  }
+ ]
+}

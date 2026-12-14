@@ -1,0 +1,34 @@
+{
+ "id": "cankiri-tasmescit",
+ "sehir": "Çankırı",
+ "rehber": "cankiri",
+ "ust": "ÇANKIRI · 3 DURAK",
+ "baslik": "Çankırı’da Taş Mescit ve Ulu Cami",
+ "kisa": "Çankırı şehir merkezi",
+ "giris": "Selçuklu darüşşifasından Kanuni dönemi Ulu Camisine, oradan şehre tepeden bakan kaleye.",
+ "aciklama": "Çankırı yürüyüş rotası: Taş Mescit, Çankırı Ulu Camii, Çankırı Kalesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Taş Mescit",
+   "lat": 40.60103,
+   "lon": 33.60329,
+   "wiki": "en:Çankırı",
+   "metin": "Atabey Cemaleddin Ferruh’un 1235’te yaptırdığı darüşşifa; Selçuklu taş işçiliğinin güzel örneklerinden."
+  },
+  {
+   "ad": "Çankırı Ulu Camii",
+   "lat": 40.602544,
+   "lon": 33.61737,
+   "wiki": "en:Çankırı",
+   "metin": "Kanuni Sultan Süleyman döneminde, 16. yüzyılda yapılan büyük cami."
+  },
+  {
+   "ad": "Çankırı Kalesi",
+   "lat": 40.608192,
+   "lon": 33.616566,
+   "wiki": "en:Çankırı",
+   "metin": "Şehrin üstündeki tepede kale kalıntıları; manzara için ideal."
+  }
+ ]
+}

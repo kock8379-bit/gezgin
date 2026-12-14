@@ -1,0 +1,34 @@
+{
+ "id": "polonezkoy",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Polonezköy’de orman ve köy",
+ "kisa": "Polonezköy",
+ "giris": "1842’de kurulan Polonyalı köyünün meydanından müze eve, oradan tabiat parkına.",
+ "aciklama": "İstanbul yürüyüş rotası: Polonezköy Meydanı, Zofia Ryży Evi, Polonezköy Tabiat Parkı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Polonezköy Meydanı",
+   "lat": 41.110036,
+   "lon": 29.211811,
+   "wiki": "en:Polonezköy",
+   "metin": "1842’de Polonyalı göçmenlerin kurduğu köy; kahvaltı yerleriyle ünlü."
+  },
+  {
+   "ad": "Zofia Ryży Evi",
+   "lat": 41.110014,
+   "lon": 29.209987,
+   "wiki": "en:Polonezköy",
+   "metin": "Köyün eski yaşamını anlatan küçük müze ev."
+  },
+  {
+   "ad": "Polonezköy Tabiat Parkı",
+   "lat": 41.106777,
+   "lon": 29.196375,
+   "wiki": "en:Polonezköy",
+   "metin": "Köyün yanındaki ormanlık tabiat parkı; yürüyüş yolları var."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sile-fener",
+ "sehir": "Şile",
+ "rehber": "istanbul",
+ "ust": "ŞİLE · 3 DURAK",
+ "baslik": "Şile’de fener ve kale",
+ "kisa": "Şile Feneri ve Şile Kalesi",
+ "giris": "Karadeniz kıyısındaki tarihi fenerden adacıktaki kaleye ve plaja.",
+ "aciklama": "Şile yürüyüş rotası: Şile Feneri, Şile Kalesi, Şile Plajı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Şile Feneri",
+   "lat": 41.177972,
+   "lon": 29.6165,
+   "wiki": "en:Şile Lighthouse",
+   "metin": "1859’da yapılan tarihi deniz feneri; bugün de çalışıyor."
+  },
+  {
+   "ad": "Şile Kalesi",
+   "lat": 41.181595,
+   "lon": 29.609175,
+   "wiki": "en:Şile",
+   "metin": "Kıyının hemen önündeki adacığın üzerindeki ortaçağ kalesi; Şile’nin simgesi."
+  },
+  {
+   "ad": "Şile Plajı",
+   "lat": 41.172031,
+   "lon": 29.600344,
+   "wiki": "en:Şile",
+   "metin": "Kalenin yanındaki uzun kumsal; Karadeniz dalgalarıyla."
+  }
+ ]
+}

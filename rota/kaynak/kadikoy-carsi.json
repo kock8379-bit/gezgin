@@ -1,0 +1,34 @@
+{
+ "id": "kadikoy-carsi",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Kadıköy’de Boğa’dan Yeldeğirmeni’ne",
+ "kisa": "Kadıköy çarşısı ve Yeldeğirmeni",
+ "giris": "Kadıköy’ün buluşma noktası Boğa heykelinden balıkçılı çarşıya, oradan duvar resimleriyle dolu Yeldeğirmeni’ne.",
+ "aciklama": "İstanbul yürüyüş rotası: Boğa Heykeli, Kadıköy Çarşısı, Yeldeğirmeni. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Boğa Heykeli",
+   "lat": 40.990491,
+   "lon": 29.029207,
+   "wiki": "en:Kadıköy",
+   "metin": "Fransız heykeltıraş Isidore Bonheur’ün bronz boğa heykeli; Kadıköy’ün en bilinen buluşma noktası."
+  },
+  {
+   "ad": "Kadıköy Çarşısı",
+   "lat": 40.991048,
+   "lon": 29.025424,
+   "wiki": "en:Kadıköy",
+   "metin": "Balıkçılar, turşucular, şarküteriler ve kahvecilerle dolu dar sokaklar."
+  },
+  {
+   "ad": "Yeldeğirmeni",
+   "lat": 40.997027,
+   "lon": 29.026541,
+   "wiki": "tr:Kadıköy",
+   "metin": "Eski apartmanların cephelerindeki dev duvar resimleriyle ünlü semt."
+  }
+ ]
+}

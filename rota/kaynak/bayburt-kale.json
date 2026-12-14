@@ -1,0 +1,34 @@
+{
+ "id": "bayburt-kale",
+ "sehir": "Bayburt",
+ "rehber": "bayburt",
+ "ust": "BAYBURT · 3 DURAK",
+ "baslik": "Bayburt’ta kale ve Çoruh kıyısı",
+ "kisa": "Bayburt Kalesi",
+ "giris": "Çoruh kıyısından tarihi Ulu Cami’ye, oradan şehre tepeden bakan kaleye.",
+ "aciklama": "Bayburt yürüyüş rotası: Çoruh Kıyısı, Bayburt Ulu Camii, Bayburt Kalesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Çoruh Kıyısı",
+   "lat": 40.255161,
+   "lon": 40.220504,
+   "wiki": "en:Bayburt",
+   "metin": "Şehrin ortasından geçen Çoruh Nehri boyunca yürüyüş yolu."
+  },
+  {
+   "ad": "Bayburt Ulu Camii",
+   "lat": 40.261008,
+   "lon": 40.225207,
+   "wiki": "en:Bayburt",
+   "metin": "Şehrin merkezindeki tarihi cami."
+  },
+  {
+   "ad": "Bayburt Kalesi",
+   "lat": 40.26342,
+   "lon": 40.22979,
+   "wiki": "en:Bayburt Castle",
+   "metin": "Şehre hâkim kayalık tepedeki büyük kale; surları uzaktan görünür."
+  }
+ ]
+}

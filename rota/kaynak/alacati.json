@@ -1,0 +1,34 @@
+{
+ "id": "alacati",
+ "sehir": "Çeşme",
+ "rehber": "izmir",
+ "ust": "ÇEŞME · 3 DURAK",
+ "baslik": "Alaçatı’da taş evler ve yel değirmenleri",
+ "kisa": "Alaçatı",
+ "giris": "Eski kiliseden dönüştürülen camiden taş evli Kemalpaşa Caddesi’ne, oradan yel değirmenlerine.",
+ "aciklama": "Çeşme yürüyüş rotası: Pazaryeri Camii, Kemalpaşa Caddesi, Yel Değirmenleri. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Pazaryeri Camii",
+   "lat": 38.283648,
+   "lon": 26.375278,
+   "wiki": "en:Alaçatı",
+   "metin": "19. yüzyılda kilise olarak yapıldı, sonra camiye çevrildi."
+  },
+  {
+   "ad": "Kemalpaşa Caddesi",
+   "lat": 38.284768,
+   "lon": 26.374932,
+   "wiki": "en:Alaçatı",
+   "metin": "Renkli pencereli taş evler, butik otel ve kafelerle dolu ana cadde."
+  },
+  {
+   "ad": "Yel Değirmenleri",
+   "lat": 38.286169,
+   "lon": 26.374032,
+   "wiki": "en:Alaçatı",
+   "metin": "Tepedeki tarihi yel değirmenleri; gün batımında Alaçatı’nın en güzel manzarası."
+  }
+ ]
+}

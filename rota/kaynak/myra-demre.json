@@ -1,0 +1,34 @@
+{
+ "id": "myra-demre",
+ "sehir": "Demre",
+ "rehber": "antalya",
+ "ust": "DEMRE · 3 DURAK",
+ "baslik": "Myra’da kaya mezarları ve tiyatro",
+ "kisa": "Myra Antik Kenti",
+ "giris": "Kayalara oyulmuş Likya mezarlarından Roma tiyatrosuna.",
+ "aciklama": "Demre yürüyüş rotası: Myra Girişi, Deniz Nekropolü, Myra Tiyatrosu. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Myra Girişi",
+   "lat": 36.258748,
+   "lon": 29.985205,
+   "wiki": "en:Myra",
+   "metin": "Demre’nin hemen kuzeyindeki antik kentin girişi."
+  },
+  {
+   "ad": "Deniz Nekropolü",
+   "lat": 36.25877,
+   "lon": 29.984438,
+   "wiki": "en:Myra",
+   "metin": "Kayalara ev cephesi gibi oyulmuş Likya mezarları; bazılarında kabartmalar var."
+  },
+  {
+   "ad": "Myra Tiyatrosu",
+   "lat": 36.259073,
+   "lon": 29.98526,
+   "wiki": "en:Myra",
+   "metin": "Kaya mezarlarının dibindeki büyük Roma tiyatrosu; tiyatro maskesi kabartmalarıyla ünlü."
+  }
+ ]
+}

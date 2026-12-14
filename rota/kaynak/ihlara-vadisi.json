@@ -1,0 +1,34 @@
+{
+ "id": "ihlara-vadisi",
+ "sehir": "Güzelyurt",
+ "rehber": "aksaray",
+ "ust": "GÜZELYURT · 3 DURAK",
+ "baslik": "Ihlara Vadisi’nde kaya kiliseleri",
+ "kisa": "Ihlara Vadisi",
+ "giris": "Merdivenlerle vadiye inip Melendiz Çayı boyunca kaya kiliselerine.",
+ "aciklama": "Güzelyurt yürüyüş rotası: Ihlara Vadisi Girişi, Ağaçaltı Kilisesi, Sümbüllü Kilise. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat",
+ "duraklar": [
+  {
+   "ad": "Ihlara Vadisi Girişi",
+   "lat": 38.255949,
+   "lon": 34.301047,
+   "wiki": "en:Ihlara valley",
+   "metin": "Yüzlerce basamakla 100 metreyi aşan derinlikteki kanyonun tabanına inilir."
+  },
+  {
+   "ad": "Ağaçaltı Kilisesi",
+   "lat": 38.253225,
+   "lon": 34.303657,
+   "wiki": "en:Ihlara valley",
+   "metin": "Bizans döneminden kalma, freskleriyle bilinen kaya kilisesi."
+  },
+  {
+   "ad": "Sümbüllü Kilise",
+   "lat": 38.254164,
+   "lon": 34.302972,
+   "wiki": "en:Ihlara valley",
+   "metin": "Cephesi kayaya oyulmuş kemerlerle süslü kaya kilisesi."
+  }
+ ]
+}

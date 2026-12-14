@@ -1,0 +1,34 @@
+{
+ "id": "cengelkoy",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Çengelköy’de çınaraltından Kuleli’ye",
+ "kisa": "Çengelköy",
+ "giris": "Çengelköy’ün ünlü çınaraltı çay bahçesinden sahil boyunca Kuleli’nin kuleli binasına.",
+ "aciklama": "İstanbul yürüyüş rotası: Çengelköy Çınaraltı, Çengelköy Sahili, Kuleli Askeri Lisesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Çengelköy Çınaraltı",
+   "lat": 41.0503,
+   "lon": 29.05238,
+   "wiki": "en:Çengelköy",
+   "metin": "Yaşlı çınarın altındaki çay bahçesi; Boğaz’a karşı simit ve çay keyfi."
+  },
+  {
+   "ad": "Çengelköy Sahili",
+   "lat": 41.050918,
+   "lon": 29.053802,
+   "wiki": "en:Çengelköy",
+   "metin": "Yalılar ve balıkçılar arasında sahil yürüyüşü."
+  },
+  {
+   "ad": "Kuleli Askeri Lisesi",
+   "lat": 41.058611,
+   "lon": 29.053333,
+   "wiki": "en:Kuleli Military High School",
+   "metin": "1845’te kurulan okulun Boğaz kıyısındaki iki kuleli binası; dışarıdan görülebilir."
+  }
+ ]
+}
