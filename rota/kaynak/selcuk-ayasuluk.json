@@ -1,0 +1,41 @@
+{
+ "id": "selcuk-ayasuluk",
+ "sehir": "Selçuk",
+ "rehber": "efes",
+ "ust": "SELÇUK · 4 DURAK",
+ "baslik": "Selçuk’ta üç inancın tepesi",
+ "kisa": "Selçuk’ta Ayasuluk Tepesi",
+ "giris": "Efes’in eserlerini saklayan müzeden dünya harikasının son sütununa, Aydınoğulları camisinden Justinianus’un bazilikasına.",
+ "aciklama": "Selçuk yürüyüş rotası: Efes Müzesi, Artemis Tapınağı, İsa Bey Camii ve St. Jean Bazilikası. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Efes Müzesi",
+   "lat": 37.948994,
+   "lon": 27.367853,
+   "wiki": "en:Ephesus Archaeological Museum",
+   "metin": "Efes antik kentinden çıkan heykel ve eserlerin sergilendiği müze. Efes’e gitmeden önce ya da sonra görmek için ideal."
+  },
+  {
+   "ad": "Artemis Tapınağı",
+   "lat": 37.949796,
+   "lon": 27.363633,
+   "wiki": "en:Temple of Artemis",
+   "metin": "Dünyanın yedi harikasından biri sayılan tapınaktan bugün yalnızca temeller ve tek bir sütun kaldı."
+  },
+  {
+   "ad": "İsa Bey Camii",
+   "lat": 37.952119,
+   "lon": 27.365878,
+   "wiki": "en:İsa Bey Mosque",
+   "metin": "Aydınoğlu İsa Bey 1375’te yaptırdı. Yapımında Efes’ten ve Artemis Tapınağı’ndan getirilen sütunlar da kullanıldı."
+  },
+  {
+   "ad": "St. Jean Bazilikası",
+   "lat": 37.9528,
+   "lon": 27.3681,
+   "wiki": "en:Basilica of St. John",
+   "metin": "İmparator Justinianus 6. yüzyılda Ayasuluk Tepesi’ne yaptırdı. Tepe, Efes ile birlikte UNESCO Dünya Mirası listesinde."
+  }
+ ]
+}

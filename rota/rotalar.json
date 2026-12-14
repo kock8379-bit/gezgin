@@ -350,5 +350,115 @@
   "lon": 33.77503,
   "foto": "",
   "wiki": "en:Kastamonu Clock Tower"
+ },
+ {
+  "id": "selcuk-ayasuluk",
+  "url": "/rota/selcuk-ayasuluk/",
+  "ad": "Selçuk’ta Ayasuluk Tepesi",
+  "sehir": "Selçuk",
+  "alt": "4 durak · 2,5 km · ~2 saat (içeri girmeden)",
+  "lat": 37.95093,
+  "lon": 27.36637,
+  "foto": "",
+  "wiki": "en:Ephesus Archaeological Museum"
+ },
+ {
+  "id": "kusadasi-kaleici",
+  "url": "/rota/kusadasi-kaleici/",
+  "ad": "Kuşadası’nda Güvercinada’ya",
+  "sehir": "Kuşadası",
+  "alt": "3 durak · 1,4 km · ~1 saat",
+  "lat": 37.86119,
+  "lon": 27.25404,
+  "foto": "",
+  "wiki": "en:Öküz Mehmed Pasha Caravanserai"
+ },
+ {
+  "id": "pamukkale-hierapolis",
+  "url": "/rota/pamukkale-hierapolis/",
+  "ad": "Pamukkale ve Hierapolis",
+  "sehir": "Pamukkale",
+  "alt": "4 durak · 1,2 km · ~2 saat",
+  "lat": 37.92556,
+  "lon": 29.12459,
+  "foto": "",
+  "wiki": "en:Pamukkale"
+ },
+ {
+  "id": "kayseri-merkez",
+  "url": "/rota/kayseri-merkez/",
+  "ad": "Kayseri’de kale ve külliye",
+  "sehir": "Kayseri",
+  "alt": "5 durak · 1,9 km · ~1,5 saat (içeri girmeden)",
+  "lat": 38.72022,
+  "lon": 35.48898,
+  "foto": "",
+  "wiki": "en:Great Mosque of Kayseri"
+ },
+ {
+  "id": "tokat-merkez",
+  "url": "/rota/tokat-merkez/",
+  "ad": "Tokat’ta medreseden saat kulesine",
+  "sehir": "Tokat",
+  "alt": "3 durak · 1,1 km · ~1 saat",
+  "lat": 40.31569,
+  "lon": 36.55229,
+  "foto": "",
+  "wiki": "en:Gök Medrese, Tokat"
+ },
+ {
+  "id": "kars-kale",
+  "url": "/rota/kars-kale/",
+  "ad": "Kars’ta kale ve taş köprü",
+  "sehir": "Kars",
+  "alt": "3 durak · 0,8 km · ~1 saat",
+  "lat": 40.61216,
+  "lon": 43.09002,
+  "foto": "",
+  "wiki": "en:Castle of Kars"
+ },
+ {
+  "id": "iznik-merkez",
+  "url": "/rota/iznik-merkez/",
+  "ad": "İznik’te Ayasofya ve Yeşil Cami",
+  "sehir": "İznik",
+  "alt": "3 durak · 0,8 km · ~1 saat",
+  "lat": 40.42973,
+  "lon": 29.72429,
+  "foto": "",
+  "wiki": "en:Hagia Sophia, İznik"
+ },
+ {
+  "id": "manisa-sultan",
+  "url": "/rota/manisa-sultan/",
+  "ad": "Manisa’da şehzadelerin şehri",
+  "sehir": "Manisa",
+  "alt": "3 durak · 0,6 km · ~1 saat",
+  "lat": 38.60962,
+  "lon": 27.42867,
+  "foto": "",
+  "wiki": "en:Sultan Mosque, Manisa"
+ },
+ {
+  "id": "afyon-kale",
+  "url": "/rota/afyon-kale/",
+  "ad": "Afyon’da 40 direkli cami",
+  "sehir": "Afyonkarahisar",
+  "alt": "3 durak · 1,6 km · ~2 saat (kale tırmanışı dahil)",
+  "lat": 38.75503,
+  "lon": 30.5316,
+  "foto": "",
+  "wiki": "en:Afyon Grand Mosque"
+ },
+ {
+  "id": "kutahya-germiyan",
+  "url": "/rota/kutahya-germiyan/",
+  "ad": "Kütahya’da çini ve Germiyan evleri",
+  "sehir": "Kütahya",
+  "alt": "5 durak · 2,9 km · ~2 saat (içeri girmeden)",
+  "lat": 39.41836,
+  "lon": 29.97481,
+  "foto": "",
+  "wiki": "en:Kütahya"
  }
 ]

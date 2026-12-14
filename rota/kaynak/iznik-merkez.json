@@ -1,0 +1,34 @@
+{
+ "id": "iznik-merkez",
+ "sehir": "İznik",
+ "rehber": "iznik",
+ "ust": "İZNİK · 3 DURAK",
+ "baslik": "İznik’te konsil kilisesinden Yeşil Cami’ye",
+ "kisa": "İznik’te Ayasofya ve Yeşil Cami",
+ "giris": "787’de dünyanın konuştuğu konsilin toplandığı yapıdan çinili minareli camiye, oradan Nilüfer Hatun’un imaretine.",
+ "aciklama": "İznik yürüyüş rotası: Ayasofya Camii, Yeşil Cami ve Nilüfer Hatun İmareti. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "İznik Ayasofya",
+   "lat": 40.429186,
+   "lon": 29.720196,
+   "wiki": "en:Hagia Sophia, İznik",
+   "metin": "Bizans kilisesi olarak yapıldı; 787’de İkinci İznik Konsili burada toplandı. Osmanlı döneminde camiye çevrildi."
+  },
+  {
+   "ad": "Yeşil Cami",
+   "lat": 40.429734,
+   "lon": 29.726885,
+   "wiki": "en:Green Mosque, İznik",
+   "metin": "Çandarlı Kara Halil Hayreddin Paşa için 1378–1391 arasında yapıldı. Adını çinili minaresinden alır."
+  },
+  {
+   "ad": "Nilüfer Hatun İmareti",
+   "lat": 40.43027,
+   "lon": 29.725793,
+   "wiki": "en:Nilüfer Hatun Imareti",
+   "metin": "I. Murad 1388’de annesi Nilüfer Hatun adına yaptırdı. Uzun yıllar İznik Müzesi olarak kullanıldı."
+  }
+ ]
+}

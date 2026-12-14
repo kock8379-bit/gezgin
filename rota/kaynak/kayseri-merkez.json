@@ -1,0 +1,48 @@
+{
+ "id": "kayseri-merkez",
+ "sehir": "Kayseri",
+ "rehber": "kayseri",
+ "ust": "KAYSERİ · 5 DURAK",
+ "baslik": "Kayseri’de Danişmendlilerden Selçuklulara",
+ "kisa": "Kayseri’de kale ve külliye",
+ "giris": "Danişmendlilerin camisinden kapalı çarşıya, şehrin ortasındaki kaleden Selçuklu sultanının eşinin külliyesine.",
+ "aciklama": "Kayseri yürüyüş rotası: Ulu Cami, Kapalı Çarşı, Kayseri Kalesi, Hunat Hatun Külliyesi ve Güpgüpoğlu Konağı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Kayseri Ulu Camii",
+   "lat": 38.720046,
+   "lon": 35.485722,
+   "wiki": "en:Great Mosque of Kayseri",
+   "metin": "Danişmendli hükümdarı Melik Mehmed Gazi 1134–1143 arasında yaptırdı; Selçuklular döneminde onarıldı."
+  },
+  {
+   "ad": "Kapalı Çarşı",
+   "lat": 38.720577,
+   "lon": 35.487221,
+   "wiki": "en:Kayseri",
+   "metin": "Osmanlı döneminden kalma çarşı; pastırma ve sucuk kokusuyla şehrin ticaret kalbi."
+  },
+  {
+   "ad": "Kayseri Kalesi",
+   "lat": 38.721144,
+   "lon": 35.489421,
+   "wiki": "en:Kayseri Castle",
+   "metin": "Şehrin tam ortasındaki kara taştan kale. Roma döneminden başlayıp Selçuklu ve Osmanlı dönemlerinde onarıldı."
+  },
+  {
+   "ad": "Hunat Hatun Külliyesi",
+   "lat": 38.720765,
+   "lon": 35.491426,
+   "wiki": "en:Hunat Hatun Complex",
+   "metin": "Selçuklu Sultanı Alaeddin Keykubad’ın eşi Mahperi Hunat Hatun 1238’de yaptırdı. Cami, medrese, türbe ve hamamdan oluşur."
+  },
+  {
+   "ad": "Güpgüpoğlu Konağı",
+   "lat": 38.718582,
+   "lon": 35.491119,
+   "wiki": "en:Kayseri",
+   "metin": "Kayseri’nin en eski ve en iyi korunmuş konağı; yüzyıllar içinde büyütüldü. Bugün etnografya müzesi."
+  }
+ ]
+}

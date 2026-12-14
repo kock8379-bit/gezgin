@@ -1,0 +1,34 @@
+{
+ "id": "afyon-kale",
+ "sehir": "Afyonkarahisar",
+ "rehber": "afyon",
+ "ust": "AFYONKARAHİSAR · 3 DURAK",
+ "baslik": "Afyon’da 40 direkli camiden kaleye",
+ "kisa": "Afyon’da 40 direkli cami",
+ "giris": "UNESCO listesindeki ahşap direkli Selçuklu camisinden 226 metrelik kayanın tepesindeki kaleye, oradan Mevlevi Camii’ne.",
+ "aciklama": "Afyonkarahisar yürüyüş rotası: Ulu Cami, Afyonkarahisar Kalesi ve Mevlevi Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (kale tırmanışı dahil)",
+ "duraklar": [
+  {
+   "ad": "Afyon Ulu Camii",
+   "lat": 38.755,
+   "lon": 30.52944,
+   "wiki": "en:Afyon Grand Mosque",
+   "metin": "1272–1277’de 40 ahşap direk üzerine yapıldı. Anadolu’nun ahşap direkli Selçuklu camileriyle birlikte UNESCO Dünya Mirası listesinde."
+  },
+  {
+   "ad": "Afyonkarahisar Kalesi",
+   "lat": 38.756713,
+   "lon": 30.531766,
+   "wiki": "en:Afyonkarahisar Castle",
+   "metin": "226 metre yüksekliğindeki volkanik kayanın üstünde. Yüzlerce basamakla çıkılır; tepeden bütün şehir görünür."
+  },
+  {
+   "ad": "Mevlevi Camii",
+   "lat": 38.753373,
+   "lon": 30.533583,
+   "wiki": "en:Afyonkarahisar",
+   "metin": "Afyon, Mevlevi geleneğinin Anadolu’daki önemli merkezlerinden. Caminin yanındaki Mevlevihane bugün müze olarak geziliyor."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "pamukkale-hierapolis",
+ "sehir": "Pamukkale",
+ "rehber": "pamukkale",
+ "ust": "PAMUKKALE · 4 DURAK",
+ "baslik": "Pamukkale’de travertenlerden tiyatroya",
+ "kisa": "Pamukkale ve Hierapolis",
+ "giris": "Bembeyaz travertenlerden Roma hamamındaki müzeye, sütunların içinde yüzülen havuzdan antik tiyatroya.",
+ "aciklama": "Pamukkale yürüyüş rotası: Travertenler, Hierapolis Arkeoloji Müzesi, Antik Havuz ve Hierapolis Tiyatrosu. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat",
+ "duraklar": [
+  {
+   "ad": "Pamukkale Travertenleri",
+   "lat": 37.924483,
+   "lon": 29.119012,
+   "wiki": "en:Pamukkale",
+   "metin": "Kireçli sıcak suyun bıraktığı bembeyaz teraslar. Hierapolis ile birlikte 1988’den beri UNESCO Dünya Mirası."
+  },
+  {
+   "ad": "Hierapolis Arkeoloji Müzesi",
+   "lat": 37.924948,
+   "lon": 29.124563,
+   "wiki": "en:Hierapolis",
+   "metin": "Roma hamamı binasında; Hierapolis ve çevresinden çıkan lahitler ve heykeller burada."
+  },
+  {
+   "ad": "Antik Havuz",
+   "lat": 37.926095,
+   "lon": 29.125591,
+   "wiki": "en:Hierapolis",
+   "metin": "Depremde yıkılan sütunların düştüğü termal havuz. Su yaz kış yaklaşık 36 derece; sütunların arasında yüzülür."
+  },
+  {
+   "ad": "Hierapolis Tiyatrosu",
+   "lat": 37.9267,
+   "lon": 29.1292,
+   "wiki": "en:Hierapolis",
+   "metin": "Roma döneminin büyük tiyatrosu. Sahne binasının kabartmaları ve üst sıralardan ova manzarası görülmeye değer."
+  }
+ ]
+}

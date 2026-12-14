@@ -1,0 +1,34 @@
+{
+ "id": "manisa-sultan",
+ "sehir": "Manisa",
+ "rehber": "manisa",
+ "ust": "MANİSA · 3 DURAK",
+ "baslik": "Manisa’da şehzadelerin şehri",
+ "kisa": "Manisa’da şehzadelerin şehri",
+ "giris": "Mesir macununun doğduğu külliyeden Sinan’ın tasarladığı camiye, oradan şehre tepeden bakan Saruhan camisine.",
+ "aciklama": "Manisa yürüyüş rotası: Sultan Camii, Muradiye Camii ve Manisa Ulu Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Sultan Camii",
+   "lat": 38.610849,
+   "lon": 27.426969,
+   "wiki": "en:Sultan Mosque, Manisa",
+   "metin": "Kanuni’nin annesi Hafsa Sultan 1522’de yaptırdı. Külliyesinin şifahanesi ve Mesir macunu geleneğiyle ünlü."
+  },
+  {
+   "ad": "Muradiye Camii",
+   "lat": 38.609889,
+   "lon": 27.428972,
+   "wiki": "en:Muradiye Mosque, Manisa",
+   "metin": "III. Murad için Mimar Sinan tasarladı; 1583–1586 arasında yapıldı. İçi İznik çinileriyle süslü."
+  },
+  {
+   "ad": "Manisa Ulu Camii",
+   "lat": 38.608125,
+   "lon": 27.430064,
+   "wiki": "en:Great Mosque of Manisa",
+   "metin": "Saruhanoğulları döneminde, 1366’da yapıldı; Manisa’nın en eski camisi. Avlusunu antik sütunlu revaklar çevreler."
+  }
+ ]
+}

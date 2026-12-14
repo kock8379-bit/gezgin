@@ -1,0 +1,34 @@
+{
+ "id": "kars-kale",
+ "sehir": "Kars",
+ "rehber": "kars",
+ "ust": "KARS · 3 DURAK",
+ "baslik": "Kars’ta kale ve taş köprü",
+ "kisa": "Kars’ta kale ve taş köprü",
+ "giris": "Bazalt taşlı kalenin eteğindeki bin yıllık yapıdan Kars Çayı’nın üstündeki taş köprüye.",
+ "aciklama": "Kars yürüyüş rotası: Kars Kalesi, Kümbet Camii ve Taşköprü. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Kars Kalesi",
+   "lat": 40.613466,
+   "lon": 43.089965,
+   "wiki": "en:Castle of Kars",
+   "metin": "Şehre tepeden bakan kale; III. Murad döneminde, 1579’da Lala Mustafa Paşa yeniden yaptırdı. Baltık mimarili caddeler buradan seyredilir."
+  },
+  {
+   "ad": "Kümbet Camii",
+   "lat": 40.611322,
+   "lon": 43.091506,
+   "wiki": "en:Church of the Holy Apostles, Kars",
+   "metin": "10. yüzyılda kilise olarak yapılan bazalt yapı; sonradan camiye çevrildi. Kubbesindeki kabartmalarıyla bilinir."
+  },
+  {
+   "ad": "Taşköprü",
+   "lat": 40.6117,
+   "lon": 43.0886,
+   "wiki": "en:Taşköprü (Kars)",
+   "metin": "1579’da III. Murad’ın emriyle bazalt taştan yapılan üç kemerli köprü. Kars Çayı’nın üstünde, kalenin hemen altında."
+  }
+ ]
+}

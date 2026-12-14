@@ -1,0 +1,34 @@
+{
+ "id": "kusadasi-kaleici",
+ "sehir": "Kuşadası",
+ "rehber": "kusadasi",
+ "ust": "KUŞADASI · 3 DURAK",
+ "baslik": "Kuşadası’nda kervansaraydan Güvercinada’ya",
+ "kisa": "Kuşadası’nda Güvercinada’ya",
+ "giris": "Korsanlara karşı mazgallı yapılan kervansaraydan aynı yıl yapılan camiye, oradan denizdeki küçük kaleye.",
+ "aciklama": "Kuşadası yürüyüş rotası: Öküz Mehmed Paşa Kervansarayı, Kaleiçi Camii ve Güvercinada Kalesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Öküz Mehmed Paşa Kervansarayı",
+   "lat": 37.860243,
+   "lon": 27.25636,
+   "wiki": "en:Öküz Mehmed Pasha Caravanserai",
+   "metin": "Sadrazam Öküz Mehmed Paşa 1618’de yaptırdı. Korsanlara karşı yapılan mazgallar dış duvarlarda hâlâ görülür."
+  },
+  {
+   "ad": "Kaleiçi Camii",
+   "lat": 37.859909,
+   "lon": 27.257866,
+   "wiki": "en:Kuşadası",
+   "metin": "Kervansarayla aynı dönemde, 1618’de yapıldı. Kuşadası’nın en eski ve en büyük tarihi camisi."
+  },
+  {
+   "ad": "Güvercinada Kalesi",
+   "lat": 37.863427,
+   "lon": 27.247879,
+   "wiki": "en:Güvercinada",
+   "metin": "Körfezin ağzındaki küçük adada, limanı korumak için yapılan kale. Karaya bir yolla bağlı; gün batımında en güzeli."
+  }
+ ]
+}

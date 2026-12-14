@@ -1,0 +1,48 @@
+{
+ "id": "kutahya-germiyan",
+ "sehir": "Kütahya",
+ "rehber": "kutahya",
+ "ust": "KÜTAHYA · 5 DURAK",
+ "baslik": "Kütahya’da çini ve Germiyan evleri",
+ "kisa": "Kütahya’da çini ve Germiyan evleri",
+ "giris": "Eski konakların sokağından 72 burçlu kaleye, Macar liderin evinden çini müzesine.",
+ "aciklama": "Kütahya yürüyüş rotası: Germiyan Caddesi, Kütahya Kalesi, Kossuth Evi, Çini Müzesi ve Ulu Cami. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Germiyan Caddesi",
+   "lat": 39.421508,
+   "lon": 29.97825,
+   "wiki": "en:Kütahya",
+   "metin": "Restore edilmiş eski Kütahya konaklarının sıralandığı sokak. Çini atölyeleri ve kent müzesi de burada."
+  },
+  {
+   "ad": "Kütahya Kalesi",
+   "lat": 39.41911,
+   "lon": 29.97123,
+   "wiki": "en:Kütahya Castle",
+   "metin": "Hisar Tepesi’nde, Bizans’tan Osmanlı’ya pek çok kez onarılmış kale. Şehrin en güzel manzarası buradan."
+  },
+  {
+   "ad": "Kossuth Evi",
+   "lat": 39.416567,
+   "lon": 29.973698,
+   "wiki": "en:Kossuth House (Kütahya)",
+   "metin": "Macar lider Lajos Kossuth’un 19. yüzyılda kaldığı konak. Bugün dönemin eşyalarıyla müze."
+  },
+  {
+   "ad": "Çini Müzesi",
+   "lat": 39.41744,
+   "lon": 29.975121,
+   "wiki": "en:Kütahya Tile Museum",
+   "metin": "Yakup Çelebi İmareti binasında; Kütahya ve İznik çinileri kronolojik olarak sergileniyor."
+  },
+  {
+   "ad": "Kütahya Ulu Camii",
+   "lat": 39.417151,
+   "lon": 29.975733,
+   "wiki": "en:Great Mosque of Kütahya",
+   "metin": "Yıldırım Bayezid döneminde başlandı, 1410’da tamamlandı. Çini Müzesi’nin hemen yanında; şehrin en büyük tarihi camisi."
+  }
+ ]
+}
