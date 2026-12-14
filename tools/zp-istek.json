@@ -1,15 +1,15 @@
 {"yerler": [
- {"ara": "Ani Antik Kenti", "aramalar": ["Ani cathedral 1900", "Ani ruins old photograph", "Ani Armenia 1910 photograph", "Ani Kars Sevruguin OR Prokudin OR 1906"]},
- {"ara": "Mardin", "aramalar": ["Mardin 1900", "Mardin old photograph", "Mardin Bell", "Mardin 1910 view"]},
- {"ara": "Safranbolu", "aramalar": ["Safranbolu old photograph", "Safranbolu 1920", "Zafaranbolu", "Safranbolu eski fotoğraf"]},
- {"ara": "Bergama Akropolü", "aramalar": ["Pergamon 1900 photograph", "Pergamon theatre old photograph", "Pergamon acropolis 1880 photograph", "Bergama old photograph"]},
- {"ara": "Hierapolis", "aramalar": ["Hierapolis Pamukkale 1900", "Pamukkale old photograph", "Hierapolis theatre old photograph", "Hierapolis 1890 photograph"]},
- {"ara": "Ürgüp", "aramalar": ["Urgub 1900", "Cappadocia old photograph", "Ürgüp eski fotoğraf", "Cappadocia 1910 fairy chimneys photograph"]},
- {"ara": "Perge", "aramalar": ["Perge 1880 photograph", "Perge Lanckoronski", "Perge old photograph", "Perga Pamphylia photograph"]},
- {"ara": "Afrodisias", "aramalar": ["Aphrodisias 1900 photograph", "Aphrodisias Geyre old photograph", "Aphrodisias temple old photograph", "Aphrodisias 1904"]},
- {"ara": "Hattuşa", "aramalar": ["Boghazkeui 1907", "Hattusa old photograph", "Boğazköy 1906 photograph", "Boghazköy Lion gate old photograph"]},
- {"ara": "Truva", "aramalar": ["Troy Hisarlik 1890 photograph", "Hissarlik excavation photograph", "Troy Schliemann excavation photograph", "Troia Dörpfeld 1893"]},
- {"qid": "Q90801", "aramalar": ["Rumelihisarı from Aşiyan", "Rumeli Hisarı view from above Bosphorus Anadoluhisarı", "Boğaziçi University view Bosphorus Rumelihisarı", "Rumelihisarı towers from hill"]},
- {"qid": "Q274141", "aramalar": ["Dolmabahçe Mosque and Palace from Gümüşsuyu", "Dolmabahçe from above", "Dolmabahçe view from Taksim", "Dolmabahçe Camii Bosphorus view from hill"]},
- {"qid": "Q633757", "aramalar": ["Aspendos theatre view from acropolis", "Aspendos theatre from above", "Aspendos theater from hill", "Aspendos aerial"]}
+ {"ara": "Nemrut Dağı", "aramalar": ["Nemrud Dagh 1883 photograph", "Nemrut Dağı Osman Hamdi", "Nemrud Dagh Humann Puchstein", "Nemrut heads old photograph"]},
+ {"qid": "Q902957", "aramalar": ["Konia Mevlana 1900", "Konya Mevlevi tekke old photograph", "Konia mosque Abdul Hamid album", "Mevlana Konya 1910 photograph"]},
+ {"qid": "Q1281985", "aramalar": ["Akdamar Lynch 1893", "Aghtamar church old photograph", "Akhtamar 1910 photograph", "Akdamar island church 1900"]},
+ {"qid": "Q464936", "aramalar": ["Xanthos 1880 photograph", "Xanthos old photograph", "Xanthos Lycia photograph 19th century", "Xanthus tomb old photograph"]},
+ {"qid": "Q39671", "aramalar": ["Stonehenge photochrom", "Stonehenge 1890 photograph", "Stonehenge LOC", "Stonehenge old photograph 1900"]},
+ {"qid": "Q37200", "aramalar": ["Gizeh pyramids photochrom", "Great Pyramid 1890 photograph", "Pyramids of Gizeh LOC", "Cheops pyramid old photograph"]},
+ {"qid": "Q43473", "aramalar": ["Angkor Wat 1866 Gsell", "Angkor Wat John Thomson", "Angkor Wat old photograph 1900", "Angkor Vat causeway old photograph"]},
+ {"ara": "Pisa Kulesi", "aramalar": ["Pisa leaning tower photochrom", "Pisa cathedral and leaning tower LOC", "Pisa tower 1890 photograph", "Pisa Duomo campanile photochrom"]},
+ {"ara": "Big Ben", "aramalar": ["Houses of Parliament photochrom", "Westminster photochrom LOC", "Houses of Parliament London 1890", "Westminster Bridge photochrom"]},
+ {"ara": "Tower Bridge", "aramalar": ["Tower Bridge photochrom", "Tower Bridge LOC", "Tower Bridge 1900 photograph", "Tower Bridge London 1895"]},
+ {"ara": "Neuschwanstein Şatosu", "aramalar": ["Neuschwanstein photochrom", "Neuschwanstein LOC", "Neuschwanstein 1900 photograph", "Neuschwanstein Marienbrücke old"]},
+ {"ara": "Brandenburg Kapısı", "aramalar": ["Brandenburger Tor photochrom", "Brandenburg Gate LOC", "Brandenburger Tor 1900", "Brandenburg Gate Berlin 1890 photograph"]},
+ {"ara": "Aziz Petrus Bazilikası", "aramalar": ["St. Peter's Rome photochrom", "St Peter's Basilica LOC photochrom", "Piazza San Pietro 1890", "St. Peter's Rome 1900 photograph"]}
 ]}
