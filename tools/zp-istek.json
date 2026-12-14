@@ -1,12 +1,9 @@
 {"yerler": [
- {"qid": "Q41225", "aramalar": ["Palace of Westminster from Parliament Square", "Parliament Square Big Ben view 2019", "Elizabeth Tower Parliament Square Westminster Hall"]},
- {"qid": "Q4152", "aramalar": ["Neuschwanstein from Marienbrücke", "Schloss Neuschwanstein von der Marienbrücke", "Neuschwanstein Castle Marienbrücke view"]},
- {"qid": "Q82425", "aramalar": ["Brandenburger Tor Pariser Platz Ostseite", "Brandenburg Gate from Pariser Platz", "Brandenburger Tor von Osten"]},
- {"qid": "Q39054", "aramalar": ["Leaning Tower of Pisa from south", "Torre di Pisa Monte Pisano", "Pisa tower lawn view east"]},
- {"ara": "San Marco Bazilikası", "aramalar": ["St. Mark's Venice photochrom", "Piazza San Marco photochrom LOC", "Basilica di San Marco 1890 photograph"]},
- {"ara": "Milano Katedrali", "aramalar": ["Milan cathedral photochrom", "Duomo Milano photochrom LOC", "Milan cathedral 1890 photograph"]},
- {"ara": "Aziz Vasil Katedrali", "aramalar": ["St. Basil Moscow photochrom", "Cathedral of Vasily the Blessed photochrom", "Moscow Red Square Basil 1890 photograph"]},
- {"ara": "Köln Katedrali", "aramalar": ["Cologne cathedral photochrom", "Köln Dom photochrom LOC", "Cologne cathedral 1890 photograph"]},
- {"ara": "Mevlana Müzesi", "aramalar": ["Konia 1900", "Konya Mevlana eski fotoğraf", "Mevlevi tekke Konia photograph", "Konya green dome old photograph"]},
- {"ara": "Akdamar Kilisesi", "aramalar": ["Aghtamar 1913", "Akhtamar church photograph Lynch", "Aght'amar old photograph", "Akdamar 1900"]}
+ {"ara": "Tophane Çeşmesi", "aramalar": ["fountain of Tophane photochrom", "Tophane fountain Constantinople LOC", "Tophane fountain 1890", "Tophane Çeşmesi"]},
+ {"ara": "Yeşil Cami", "aramalar": ["Brousse green mosque photochrom", "Green Mosque Bursa LOC", "Yeşil Cami Bursa 1890", "Brusa green mosque photograph"]},
+ {"ara": "Beyazıt Camii", "aramalar": ["Mosque of Bayezid Constantinople photochrom", "Bayezid mosque LOC", "Beyazıt Camii Sébah", "Bajazet mosque Constantinople photograph"]},
+ {"ara": "Duomo di Milano", "aramalar": ["Milan cathedral photochrom", "Il Duomo Milan LOC", "Milano Duomo 1890 photograph"]},
+ {"ara": "Arc de Triomphe", "aramalar": ["Arc de Triomphe photochrom", "Arc de Triomphe LOC 1890", "Arc de Triomphe Champs Elysees 1900 photograph"]},
+ {"qid": "Q83125", "aramalar": ["Tower Bridge from Butler's Wharf", "Tower Bridge from St Katharine Docks pier", "Tower Bridge from the east Thames"]},
+ {"qid": "Q39054", "aramalar": ["Torre pendente di Pisa geotagged", "Leaning tower Pisa Monte Pisano background", "Campanile Pisa from Camposanto lawn"]}
 ]}
