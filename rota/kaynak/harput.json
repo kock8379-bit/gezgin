@@ -1,0 +1,41 @@
+{
+ "id": "harput",
+ "sehir": "Elazığ",
+ "rehber": "elazig",
+ "ust": "HARPUT · 4 DURAK",
+ "baslik": "Harput’ta eğri minare ve Süt Kalesi",
+ "kisa": "Harput’ta eğri minare",
+ "giris": "Pisa’dan eğik olduğu söylenen minareden harcına süt katıldığı anlatılan kaleye, Selçuklu mescidinden kurşun kubbeli camiye.",
+ "aciklama": "Harput yürüyüş rotası: Harput Ulu Camii (Eğri Minare), Harput Kalesi, Arap Baba Mescidi ve Kurşunlu Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Harput Ulu Camii",
+   "lat": 38.706076,
+   "lon": 39.255221,
+   "wiki": "en:Harput Ulu Mosque",
+   "metin": "Artuklu hükümdarı Fahreddin Karaarslan 1156–1157’de yaptırdı. Eğik tuğla minaresi Harput’un simgesi."
+  },
+  {
+   "ad": "Harput Kalesi",
+   "lat": 38.70345,
+   "lon": 39.257224,
+   "wiki": "en:Harput Castle",
+   "metin": "Urartular döneminde kurulan kale. Rivayete göre su kıtlığında harcına süt katıldı; bu yüzden “Süt Kalesi” denir."
+  },
+  {
+   "ad": "Arap Baba Mescidi",
+   "lat": 38.70373,
+   "lon": 39.252477,
+   "wiki": "en:Harpoot",
+   "metin": "Selçuklu döneminde, 1279’da yapılan küçük mescit ve türbe. Çinili mihrabıyla bilinir."
+  },
+  {
+   "ad": "Kurşunlu Camii",
+   "lat": 38.704,
+   "lon": 39.249,
+   "wiki": "en:Harpoot",
+   "metin": "1738–1739’da yapıldı; adını kurşun kaplı kubbelerinden alır. Ulu Cami’nin tarihi minberi bugün burada."
+  }
+ ]
+}

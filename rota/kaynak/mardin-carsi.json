@@ -1,0 +1,34 @@
+{
+ "id": "mardin-carsi",
+ "sehir": "Mardin",
+ "rehber": "mardin",
+ "ust": "MARDİN · 3 DURAK",
+ "baslik": "Mardin’de Artuklu taşları",
+ "kisa": "Mardin’de Artuklu taşları",
+ "giris": "Ovaya bakan medreseden Artuklu camisine, oradan 1895 yapımı bir taş binadaki müzeye. Basamaklı sokaklarda kısa bir yürüyüş.",
+ "aciklama": "Mardin yürüyüş rotası: Zinciriye Medresesi, Mardin Ulu Camii ve Mardin Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Zinciriye Medresesi",
+   "lat": 37.31423,
+   "lon": 40.739883,
+   "wiki": "en:Sultan Isa Medrese",
+   "metin": "Artuklu Sultanı Melik Necmeddin İsa 1385’te yaptırdı; Sultan İsa Medresesi de denir. Damından Mezopotamya ovası görünür."
+  },
+  {
+   "ad": "Mardin Ulu Camii",
+   "lat": 37.312662,
+   "lon": 40.739295,
+   "wiki": "en:Great Mosque of Mardin",
+   "metin": "Artuklu döneminin camisi; şehrin en eski camisi olarak bilinir. Kabartmalı minaresi Mardin siluetinin simgesi."
+  },
+  {
+   "ad": "Mardin Müzesi",
+   "lat": 37.313782,
+   "lon": 40.734634,
+   "wiki": "en:Mardin Museum",
+   "metin": "1895’te Süryani Katolik patrikhanesi olarak yapılan taş bina. Bugün paleolitikten günümüze binlerce eser sergileniyor."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "adana-taskopru",
+ "sehir": "Adana",
+ "rehber": "adana",
+ "ust": "ADANA · 3 DURAK",
+ "baslik": "Adana’da Taşköprü’den Saat Kulesi’ne",
+ "kisa": "Adana’da Taşköprü’den Saat Kulesi’ne",
+ "giris": "Hâlâ üstünden yürünen Roma köprüsünden Ramazanoğulları’nın camisine, oradan zamanında Osmanlı’nın en yüksek saat kulesine.",
+ "aciklama": "Adana yürüyüş rotası: Taşköprü, Ulu Cami ve Büyük Saat Kulesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Taşköprü",
+   "lat": 36.986111,
+   "lon": 35.335278,
+   "wiki": "en:Stone Bridge (Adana)",
+   "metin": "2. yüzyıl Roma köprüsü; geleneksel olarak İmparator Hadrianus’a atfedilir. Yaklaşık 310 metre; 2007’den beri yalnız yayalara açık."
+  },
+  {
+   "ad": "Adana Ulu Camii",
+   "lat": 36.984826,
+   "lon": 35.330974,
+   "wiki": "en:Ulu Cami, Adana",
+   "metin": "Ramazanoğlu Halil Bey 1513’te başlattı, oğlu Piri Mehmed Paşa 1541’de tamamladı. Siyah beyaz taş işçiliği ve çinileriyle ünlü."
+  },
+  {
+   "ad": "Büyük Saat Kulesi",
+   "lat": 36.983865,
+   "lon": 35.330177,
+   "wiki": "en:Büyük Saat",
+   "metin": "1882’de tamamlandı; 32 metre. Yapıldığında Osmanlı şehirlerindeki en yüksek saat kulesiydi."
+  }
+ ]
+}

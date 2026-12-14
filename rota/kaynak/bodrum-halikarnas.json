@@ -1,0 +1,34 @@
+{
+ "id": "bodrum-halikarnas",
+ "sehir": "Bodrum",
+ "rehber": "bodrum",
+ "ust": "BODRUM · 3 DURAK",
+ "baslik": "Bodrum’da Halikarnas’ın izinde",
+ "kisa": "Bodrum’da Halikarnas’ın izinde",
+ "giris": "Şövalyelerin kalesinden dünyanın yedi harikasından birinin temellerine, oradan 13 bin kişilik antik tiyatroya.",
+ "aciklama": "Bodrum yürüyüş rotası: Bodrum Kalesi, Halikarnas Mozolesi ve Bodrum Antik Tiyatrosu. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Bodrum Kalesi",
+   "lat": 37.031767,
+   "lon": 27.429102,
+   "wiki": "en:Bodrum Castle",
+   "metin": "Rodos Şövalyeleri 1402’den itibaren yaptı; Mozole’nin taşlarını da kullandılar. İçinde Sualtı Arkeoloji Müzesi var."
+  },
+  {
+   "ad": "Halikarnas Mozolesi",
+   "lat": 37.037882,
+   "lon": 27.424145,
+   "wiki": "en:Mausoleum at Halicarnassus",
+   "metin": "Kral Mausolos için yapılan, dünyanın yedi harikasından biri olan anıt mezar. 1303 depreminde yıkıldı; temelleri bugün müze."
+  },
+  {
+   "ad": "Bodrum Antik Tiyatrosu",
+   "lat": 37.040191,
+   "lon": 27.421521,
+   "wiki": "en:Ancient theatre of Halicarnassus",
+   "metin": "Halikarnassos’tan kalan tiyatro; yaklaşık 13 bin kişilik. Yukarıdan koyun ve kalenin manzarası görünür."
+  }
+ ]
+}

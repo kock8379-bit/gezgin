@@ -1,0 +1,48 @@
+{
+ "id": "diyarbakir-sur",
+ "sehir": "Diyarbakır",
+ "rehber": "diyarbakir",
+ "ust": "DİYARBAKIR · 5 DURAK",
+ "baslik": "Diyarbakır’da Dağkapı’dan Mardinkapı’ya",
+ "kisa": "Diyarbakır surlarının içinde",
+ "giris": "Surların kapısından Anadolu’nun en eski camilerinden birine, iki büyük handan dört ayak üstündeki minareye.",
+ "aciklama": "Diyarbakır Sur yürüyüş rotası: Dağkapı, Ulu Cami, Hasan Paşa Hanı, Dört Ayaklı Minare ve Deliller Hanı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Dağkapı",
+   "lat": 37.916204,
+   "lon": 40.235159,
+   "wiki": "en:Diyarbakır Fortress",
+   "metin": "Şehri çevreleyen bazalt surların kuzey kapısı. Surlar ve Hevsel Bahçeleri UNESCO Dünya Mirası listesinde."
+  },
+  {
+   "ad": "Diyarbakır Ulu Camii",
+   "lat": 37.912477,
+   "lon": 40.236212,
+   "wiki": "en:Great Mosque of Diyarbakır",
+   "metin": "Selçuklu Sultanı Melikşah 11. yüzyıl sonunda daha eski bir caminin yerine yaptırdı. Anadolu’nun en eski camilerinden."
+  },
+  {
+   "ad": "Hasan Paşa Hanı",
+   "lat": 37.912724,
+   "lon": 40.237426,
+   "wiki": "en:Hasan Pasha Han, Diyarbakır",
+   "metin": "Sokullu Mehmed Paşa’nın oğlu Vezir Hasan Paşa’nın başlattığı han, 1575’te tamamlandı. Bugün kahvaltıcılar ve dükkânlar."
+  },
+  {
+   "ad": "Dört Ayaklı Minare",
+   "lat": 37.910696,
+   "lon": 40.237781,
+   "wiki": "en:Kasim Padishah Mosque",
+   "metin": "Akkoyunlu döneminde, 1500 civarında yapıldı. Minare dört ince taş sütunun üstünde durur; şehrin simgelerinden."
+  },
+  {
+   "ad": "Deliller Hanı",
+   "lat": 37.906848,
+   "lon": 40.235888,
+   "wiki": "en:Deliller Han",
+   "metin": "Diyarbakır’ın ikinci Osmanlı beylerbeyi Hüsrev Paşa 1527–1528’de yaptırdı. Şehrin en büyük hanı; bugün otel."
+  }
+ ]
+}

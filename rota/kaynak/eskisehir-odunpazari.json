@@ -1,0 +1,34 @@
+{
+ "id": "eskisehir-odunpazari",
+ "sehir": "Eskişehir",
+ "rehber": "eskisehir",
+ "ust": "ODUNPAZARI · 3 DURAK",
+ "baslik": "Odunpazarı’nda ahşap evler ve modern müze",
+ "kisa": "Odunpazarı’nda",
+ "giris": "16. yüzyıl külliyesinden kervansaray çarşısına, oradan eski evlerden ilham alan Japon tasarımı müzeye.",
+ "aciklama": "Eskişehir Odunpazarı yürüyüş rotası: Kurşunlu Külliyesi, Atlıhan ve Odunpazarı Modern Müze. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Kurşunlu Külliyesi",
+   "lat": 39.76278,
+   "lon": 30.52528,
+   "wiki": "en:Kurşunlu Mosque and Complex",
+   "metin": "Vezir Çoban Mustafa Paşa 1517–1525 arasında yaptırdı. İçinde Eskişehir’e özgü lületaşı müzesi var."
+  },
+  {
+   "ad": "Atlıhan",
+   "lat": 39.764136,
+   "lon": 30.523628,
+   "wiki": "en:Odunpazarı",
+   "metin": "Takattin Bey’in 1850’lerde yaptırdığı kervansaray. Bugün el sanatları çarşısı."
+  },
+  {
+   "ad": "Odunpazarı Modern Müze",
+   "lat": 39.764844,
+   "lon": 30.522503,
+   "wiki": "en:Odunpazarı Modern Museum",
+   "metin": "Japon mimar Kengo Kuma’nın ofisi tasarladı; 2019’da açıldı. Üst üste yığılmış ahşap kutular eski Odunpazarı evlerinden esinlenir."
+  }
+ ]
+}

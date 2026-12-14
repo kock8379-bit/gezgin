@@ -1,0 +1,41 @@
+{
+ "id": "sinop-kale",
+ "sehir": "Sinop",
+ "rehber": "sinop",
+ "ust": "SİNOP · 4 DURAK",
+ "baslik": "Sinop’ta kale ve cezaevi",
+ "kisa": "Sinop’ta kale ve cezaevi",
+ "giris": "Anadolu’nun “Alcatraz”ından Selçuklu camisine, müzeden bir Roma hamamının üstüne kurulmuş Bizans kilisesine.",
+ "aciklama": "Sinop yürüyüş rotası: Tarihi Sinop Cezaevi, Alaaddin Camii, Sinop Arkeoloji Müzesi ve Balatlar Kilisesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Tarihi Sinop Cezaevi",
+   "lat": 42.024382,
+   "lon": 35.143032,
+   "wiki": "en:Sinop Fortress Prison",
+   "metin": "Kalenin içinde 1887’de açıldı, 1997’ye kadar cezaevi olarak kullanıldı. Pek çok ünlü yazar burada yattı; bugün müze."
+  },
+  {
+   "ad": "Alaaddin Camii",
+   "lat": 42.026495,
+   "lon": 35.148281,
+   "wiki": "tr:Sinop Alaaddin Camii",
+   "metin": "Selçukluların 1214’te Sinop’u almasından sonra yapıldı. Şehrin en etkileyici tarihi camisi."
+  },
+  {
+   "ad": "Sinop Arkeoloji Müzesi",
+   "lat": 42.027541,
+   "lon": 35.151071,
+   "wiki": "en:Sinop Archaeology Museum",
+   "metin": "Serapis Tapınağı kalıntılarının bulunduğu alanda. Sinop’un antik Karadeniz kenti olduğu dönemin eserleri burada."
+  },
+  {
+   "ad": "Balatlar Kilisesi",
+   "lat": 42.026124,
+   "lon": 35.157483,
+   "wiki": "en:Balatlar Church",
+   "metin": "Bizans döneminin Sinop’taki en önemli yapısı. Kalıntılar daha eski bir Roma yapısının üstünde; kazılar sürüyor."
+  }
+ ]
+}

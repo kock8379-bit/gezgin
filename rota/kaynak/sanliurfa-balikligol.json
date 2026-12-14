@@ -1,0 +1,41 @@
+{
+ "id": "sanliurfa-balikligol",
+ "sehir": "Şanlıurfa",
+ "rehber": "sanliurfa",
+ "ust": "ŞANLIURFA · 4 DURAK",
+ "baslik": "Urfa’da Balıklıgöl’den çarşıya",
+ "kisa": "Urfa’da Balıklıgöl’den çarşıya",
+ "giris": "Kutsal balıkların yüzdüğü gölden kıyısındaki camiye, iki sütunlu kaleden 16. yüzyıl hanına.",
+ "aciklama": "Şanlıurfa yürüyüş rotası: Şanlıurfa Kalesi, Balıklıgöl, Rızvaniye Camii ve Gümrük Hanı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Şanlıurfa Kalesi",
+   "lat": 37.145543,
+   "lon": 38.783975,
+   "wiki": "en:Urfa Castle",
+   "metin": "Balıklıgöl’ün hemen üstündeki kayalık tepede yükselir. Rivayete göre Hz. İbrahim ateşe buradan atıldı; tepede iki büyük sütun durur."
+  },
+  {
+   "ad": "Balıklıgöl",
+   "lat": 37.147692,
+   "lon": 38.784578,
+   "wiki": "en:Pools of Abraham",
+   "metin": "Rivayete göre ateş suya, odunlar balığa dönüştü. Göldeki sazanlar kutsal sayılır; tutulmaz."
+  },
+  {
+   "ad": "Rızvaniye Camii",
+   "lat": 37.14777,
+   "lon": 38.784948,
+   "wiki": "en:Rızvaniye Mosque",
+   "metin": "Osmanlı valisi Rıdvan Ahmed Paşa 18. yüzyılda gölün kuzey kıyısına yaptırdı. Medrese odaları bugün el sanatları atölyesi."
+  },
+  {
+   "ad": "Gümrük Hanı",
+   "lat": 37.148706,
+   "lon": 38.78972,
+   "wiki": "tr:Gümrük Hanı (Şanlıurfa)",
+   "metin": "16. yüzyılda yapılan iki katlı han; avlusu bugün çay ve kahve içilen bir buluşma yeri. Çevresinde Urfa’nın kapalı çarşıları başlar."
+  }
+ ]
+}

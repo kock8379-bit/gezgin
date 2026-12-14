@@ -240,5 +240,115 @@
   "lon": 27.13266,
   "foto": "",
   "wiki": "en:İzmir Clock Tower"
+ },
+ {
+  "id": "trabzon-ortahisar",
+  "url": "/rota/trabzon-ortahisar/",
+  "ad": "Trabzon Ortahisar’da",
+  "sehir": "Trabzon",
+  "alt": "5 durak · 1,8 km · ~1,5 saat (içeri girmeden)",
+  "lat": 41.00448,
+  "lon": 39.72222,
+  "foto": "",
+  "wiki": "en:Gülbahar Hatun Mosque"
+ },
+ {
+  "id": "mardin-carsi",
+  "url": "/rota/mardin-carsi/",
+  "ad": "Mardin’de Artuklu taşları",
+  "sehir": "Mardin",
+  "alt": "3 durak · 1,0 km · ~1,5 saat (içeri girmeden)",
+  "lat": 37.31356,
+  "lon": 40.73794,
+  "foto": "",
+  "wiki": "en:Sultan Isa Medrese"
+ },
+ {
+  "id": "diyarbakir-sur",
+  "url": "/rota/diyarbakir-sur/",
+  "ad": "Diyarbakır surlarının içinde",
+  "sehir": "Diyarbakır",
+  "alt": "5 durak · 1,8 km · ~1,5 saat (içeri girmeden)",
+  "lat": 37.91179,
+  "lon": 40.23649,
+  "foto": "",
+  "wiki": "en:Diyarbakır Fortress"
+ },
+ {
+  "id": "sanliurfa-balikligol",
+  "url": "/rota/sanliurfa-balikligol/",
+  "ad": "Urfa’da Balıklıgöl’den çarşıya",
+  "sehir": "Şanlıurfa",
+  "alt": "4 durak · 1,0 km · ~1,5 saat (içeri girmeden)",
+  "lat": 37.14743,
+  "lon": 38.78581,
+  "foto": "",
+  "wiki": "en:Urfa Castle"
+ },
+ {
+  "id": "sinop-kale",
+  "url": "/rota/sinop-kale/",
+  "ad": "Sinop’ta kale ve cezaevi",
+  "sehir": "Sinop",
+  "alt": "4 durak · 2,1 km · ~1,5 saat (içeri girmeden)",
+  "lat": 42.02614,
+  "lon": 35.14997,
+  "foto": "",
+  "wiki": "en:Sinop Fortress Prison"
+ },
+ {
+  "id": "bodrum-halikarnas",
+  "url": "/rota/bodrum-halikarnas/",
+  "ad": "Bodrum’da Halikarnas’ın izinde",
+  "sehir": "Bodrum",
+  "alt": "3 durak · 2,4 km · ~1,5 saat (içeri girmeden)",
+  "lat": 37.03661,
+  "lon": 27.42492,
+  "foto": "",
+  "wiki": "en:Bodrum Castle"
+ },
+ {
+  "id": "adana-taskopru",
+  "url": "/rota/adana-taskopru/",
+  "ad": "Adana’da Taşköprü’den Saat Kulesi’ne",
+  "sehir": "Adana",
+  "alt": "3 durak · 0,7 km · ~1 saat",
+  "lat": 36.98493,
+  "lon": 35.33214,
+  "foto": "",
+  "wiki": "en:Stone Bridge (Adana)"
+ },
+ {
+  "id": "harput",
+  "url": "/rota/harput/",
+  "ad": "Harput’ta eğri minare",
+  "sehir": "Elazığ",
+  "alt": "4 durak · 1,8 km · ~1,5 saat",
+  "lat": 38.70431,
+  "lon": 39.25348,
+  "foto": "",
+  "wiki": "en:Harput Ulu Mosque"
+ },
+ {
+  "id": "eskisehir-odunpazari",
+  "url": "/rota/eskisehir-odunpazari/",
+  "ad": "Odunpazarı’nda",
+  "sehir": "Eskişehir",
+  "alt": "3 durak · 0,5 km · ~1 saat (içeri girmeden)",
+  "lat": 39.76392,
+  "lon": 30.5238,
+  "foto": "",
+  "wiki": "en:Kurşunlu Mosque and Complex"
+ },
+ {
+  "id": "kastamonu-merkez",
+  "url": "/rota/kastamonu-merkez/",
+  "ad": "Kastamonu’da kale ve saat kulesi",
+  "sehir": "Kastamonu",
+  "alt": "4 durak · 2,0 km · ~1,5 saat",
+  "lat": 41.37606,
+  "lon": 33.77503,
+  "foto": "",
+  "wiki": "en:Kastamonu Clock Tower"
  }
 ]

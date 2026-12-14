@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1d">
+<title>Mardin’de Artuklu taşları – 3 durak, 1,0 km yürüyüş | Gezgin</title>
+<meta name="description" content="Mardin yürüyüş rotası: Zinciriye Medresesi, Mardin Ulu Camii ve Mardin Müzesi. Harita ve yol tarifi.">
+<link rel="canonical" href="https://gezginharita.com/rota/mardin-carsi/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Gezgin">
+<meta property="og:title" content="Mardin’de Artuklu taşları · 3 durak"><meta property="og:description" content="Mardin yürüyüş rotası: Zinciriye Medresesi, Mardin Ulu Camii ve Mardin Müzesi. Harita ve yol tarifi.">
+<meta property="og:url" content="https://gezginharita.com/rota/mardin-carsi/"><meta property="og:image" content="https://gezginharita.com/icon-512.png"><meta property="og:locale" content="tr_TR">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon-192.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>:root{color-scheme:light dark;--bg:light-dark(#f6efe4,#17120e);--card:light-dark(#fffaf2,#241b15);--ink:light-dark(#2a1a12,#f3e9dc);--mute:light-dark(#6b5b4e,#b3a291);--brand:#7a2e1d;--cream:#fbeee0;--line:light-dark(#e4d6c4,#3a2c22);--link:light-dark(#7a2e1d,#f3c38f)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0}a{color:var(--link)}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}nav{background:var(--brand)}nav .wrap{display:flex;align-items:center;gap:12px;min-height:56px}
+nav a{color:var(--cream);text-decoration:none;font-weight:700}nav .logo{font:800 22px Georgia,serif;margin-right:auto}
+header{padding:30px 0 6px}.k{font-weight:800;letter-spacing:3px;font-size:13px;color:var(--mute)}h1{font-size:clamp(32px,7vw,48px);margin:6px 0}
+.lead{font-size:19px;margin:12px 0 18px}#map{height:58vh;min-height:360px;border-radius:16px;border:1px solid var(--line)}
+.cta{display:inline-flex;align-items:center;min-height:48px;background:var(--brand);color:var(--cream);padding:0 22px;border-radius:24px;font-weight:700;text-decoration:none;margin:14px 10px 4px 0;border:0;font-size:16px;cursor:pointer}
+.cta.sec{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+ol.d{list-style:none;padding:0;margin:22px 0}ol.d li{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:0 0 16px}
+ol.d img{width:100%;height:260px;object-fit:cover;display:block}ol.d .in{padding:14px 18px}ol.d h2{font-size:24px}ol.d .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;font:800 15px system-ui;margin-right:8px;vertical-align:3px}
+ol.d p{margin:6px 0 0}.mini{font-size:13px;color:var(--mute)}footer{background:#1f1612;color:var(--cream);padding:24px 0;font-size:14px;margin-top:30px}footer a{color:#f3c38f}
+.pin{width:30px;height:30px;border-radius:50%;background:#c22a1a;color:#fff;border:3px solid #fff;display:grid;place-items:center;font:800 14px system-ui;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+figure.wf{margin:0;height:260px;background:var(--line);position:relative}figure.wf img{height:260px}figure.wf figcaption{position:absolute;right:8px;bottom:6px;left:8px;text-align:right;font-size:11px;color:#fff;text-shadow:0 1px 3px #000;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}figure.wf figcaption a{color:#fff}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="../../">Gezgin</a><a href="../">Rotalar</a><a href="../../mardin/">Mardin</a></div></nav>
+<main class="wrap">
+<header><div class="k">MARDİN · 3 DURAK</div><h1>Mardin’de Artuklu taşları</h1>
+<p class="lead">Ovaya bakan medreseden Artuklu camisine, oradan 1895 yapımı bir taş binadaki müzeye. Basamaklı sokaklarda kısa bir yürüyüş. Toplam 1,0 km; yaklaşık 1,5 saat (içeri girmeden).</p></header>
+<div id="map" role="region" aria-label="Rota haritası"></div>
+<a class="cta" id="git" target="_blank" rel="noopener">🚶 Google Haritalar’da yürüyüş tarifi</a>
+<button class="cta sec" id="kopya">🔗 Rotayı paylaş</button>
+<ol class="d">
+<li><figure class="wf" data-wiki="en:Sultan Isa Medrese"></figure><div class="in"><h2><span class="n">1</span>Zinciriye Medresesi</h2><p>Artuklu Sultanı Melik Necmeddin İsa 1385’te yaptırdı; Sultan İsa Medresesi de denir. Damından Mezopotamya ovası görünür.</p></div></li>
+<li><figure class="wf" data-wiki="en:Great Mosque of Mardin"></figure><div class="in"><h2><span class="n">2</span>Mardin Ulu Camii</h2><p>Artuklu döneminin camisi; şehrin en eski camisi olarak bilinir. Kabartmalı minaresi Mardin siluetinin simgesi.</p></div></li>
+<li><figure class="wf" data-wiki="en:Mardin Museum"></figure><div class="in"><h2><span class="n">3</span>Mardin Müzesi</h2><p>1895’te Süryani Katolik patrikhanesi olarak yapılan taş bina. Bugün paleolitikten günümüze binlerce eser sergileniyor.</p></div></li>
+</ol>
+<p class="mini">Harita ve yaya rotası © OpenStreetMap katkıcıları. Mesafe ve süre yaklaşıktır; ziyaret saatlerini gitmeden kontrol et.</p>
+<p><a class="cta sec" href="../../mardin/">Gezgin’de Mardin’in diğer yerleri →</a></p>
+<p><a class="cta sec" href="../">Diğer yürüyüş rotaları →</a></p>
+</main>
+<footer><div class="wrap">Gezgin · <a href="../../gizlilik.html">Gizlilik</a> · Bu sayfa çerez ya da izleme kullanmaz.</div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const D=[["Zinciriye Medresesi", 37.31423, 40.739883], ["Mardin Ulu Camii", 37.312662, 40.739295], ["Mardin Müzesi", 37.313782, 40.734634]];
+const R=[[37.314024, 40.739922], [37.314049, 40.740132], [37.314052, 40.740176], [37.314021, 40.740119], [37.313994, 40.740073], [37.313967, 40.740054], [37.313932, 40.740034], [37.313915, 40.739988], [37.313899, 40.739968], [37.313856, 40.739912], [37.313816, 40.739918], [37.313772, 40.739926], [37.313652, 40.739971], [37.313557, 40.740002], [37.313538, 40.739954], [37.313492, 40.739849], [37.313476, 40.7398], [37.313462, 40.739771], [37.313447, 40.73975], [37.313422, 40.739705], [37.313396, 40.739628], [37.313386, 40.73957], [37.313375, 40.739464], [37.313363, 40.739226], [37.313351, 40.738877], [37.313341, 40.738759], [37.31333, 40.738674], [37.3133, 40.738473], [37.313286, 40.738304], [37.313277, 40.738176], [37.313282, 40.738053], [37.313261, 40.738091], [37.31323, 40.738109], [37.31323, 40.738138], [37.313243, 40.738255], [37.313168, 40.738266], [37.313157, 40.738358], [37.31315, 40.738491], [37.313084, 40.738493], [37.313084, 40.738578], [37.312919, 40.738565], [37.3129, 40.73866], [37.312907, 40.738777], [37.312752, 40.738802], [37.312763, 40.73882], [37.312778, 40.738929], [37.31278, 40.738958], [37.312778, 40.738967], [37.312769, 40.738972], [37.312731, 40.738975], [37.312631, 40.738981], [37.312564, 40.738991], [37.312557, 40.738996], [37.312556, 40.739015], [37.312566, 40.739169], [37.312572, 40.739249], [37.312573, 40.739262], [37.312576, 40.739305], [37.312573, 40.739262], [37.312572, 40.739249], [37.312566, 40.739169], [37.312556, 40.739015], [37.312557, 40.738996], [37.312564, 40.738991], [37.312631, 40.738981], [37.312731, 40.738975], [37.312769, 40.738972], [37.312778, 40.738967], [37.31278, 40.738958], [37.312778, 40.738929], [37.312763, 40.73882], [37.312752, 40.738802], [37.312907, 40.738777], [37.3129, 40.73866], [37.312919, 40.738565], [37.313084, 40.738578], [37.313084, 40.738493], [37.31315, 40.738491], [37.313157, 40.738358], [37.313168, 40.738266], [37.313243, 40.738255], [37.31323, 40.738138], [37.31323, 40.738109], [37.313229, 40.738042], [37.313248, 40.737852], [37.313308, 40.737537], [37.313367, 40.73727], [37.313383, 40.737195], [37.313447, 40.736937], [37.313483, 40.736694], [37.313511, 40.736512], [37.313521, 40.736403], [37.313521, 40.736363], [37.313507, 40.736309], [37.313464, 40.736194], [37.313389, 40.736017], [37.313286, 40.735783], [37.31322, 40.735611], [37.313148, 40.735436], [37.313175, 40.735416], [37.313196, 40.735398], [37.313209, 40.735385], [37.313252, 40.735294], [37.31328, 40.735179], [37.313282, 40.735149], [37.313292, 40.735016], [37.313292, 40.734679], [37.313364, 40.734585], [37.313451, 40.734549], [37.31348, 40.734538], [37.313506, 40.734541], [37.313612, 40.734541], [37.313657, 40.734545], [37.313702, 40.734564], [37.313726, 40.734586], [37.313761, 40.734601]];
+const m=L.map('map',{scrollWheelZoom:false});
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(m);
+const pl=L.polyline(R,{color:'#c22a1a',weight:5}).addTo(m);
+D.forEach((d,i)=>L.marker([d[1],d[2]],{icon:L.divIcon({className:'',html:'<div class="pin">'+(i+1)+'</div>',iconSize:[30,30],iconAnchor:[15,15]}),title:d[0]}).addTo(m).bindPopup('<b>'+(i+1)+'. '+d[0]+'</b>'));
+m.fitBounds(pl.getBounds(),{padding:[30,30]});
+const q=a=>a[1]+','+a[2];
+document.getElementById('git').href='https://www.google.com/maps/dir/?api=1&travelmode=walking&origin='+q(D[0])+'&destination='+q(D[D.length-1])+(D.length>2?'&waypoints='+encodeURIComponent(D.slice(1,-1).map(q).join('|')):'');
+document.getElementById('kopya').onclick=async()=>{const u=location.origin+location.pathname;try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);document.getElementById('kopya').textContent='✓ Bağlantı kopyalandı'}}catch(e){}};
+/* Fotoğraflar: Wikipedia sayfasının özgür lisanslı görseli, yazar ve lisansıyla */
+const tx=h=>{const d=document.createElement('div');d.innerHTML=h||'';return (d.textContent||'').trim()};
+document.querySelectorAll('figure.wf').forEach(async f=>{try{const [lg,...t]=f.dataset.wiki.split(':'),bas=t.join(':');
+ const j=await (await fetch('https://'+lg+'.wikipedia.org/w/api.php?action=query&prop=pageimages&piprop=thumbnail|name&pithumbsize=1000&redirects=1&format=json&origin=*&titles='+encodeURIComponent(bas))).json();
+ const pg=Object.values(j.query.pages)[0];if(!pg||!pg.thumbnail||!pg.pageimage){f.remove();return}
+ const k=await (await fetch('https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata|url&format=json&origin=*&titles='+encodeURIComponent('File:'+pg.pageimage))).json();
+ const ii=Object.values(k.query.pages)[0].imageinfo;if(!ii){f.remove();return}const md=ii[0].extmetadata||{};
+ const yaz=tx(md.Artist&&md.Artist.value).slice(0,60)||'Wikimedia Commons',lis=tx(md.LicenseShortName&&md.LicenseShortName.value);
+ const im=new Image();im.loading='lazy';im.alt=f.closest('li').querySelector('h2').lastChild.textContent;im.src=pg.thumbnail.source;im.onerror=()=>f.remove();
+ const c=document.createElement('figcaption');const a=document.createElement('a');a.href=ii[0].descriptionurl;a.target='_blank';a.rel='noopener';a.textContent='Fotoğraf: '+yaz+(lis?' · '+lis:'');c.append(a);f.append(im,c)}catch(e){f.remove()}});
+</script>
+</body>
+</html>

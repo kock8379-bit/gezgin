@@ -1,0 +1,41 @@
+{
+ "id": "kastamonu-merkez",
+ "sehir": "Kastamonu",
+ "rehber": "kastamonu",
+ "ust": "KASTAMONU · 4 DURAK",
+ "baslik": "Kastamonu’da kale ve saat kulesi",
+ "kisa": "Kastamonu’da kale ve saat kulesi",
+ "giris": "Şehri karşı tepeden selamlayan saat kulesinden 1506 yapımı camiye, kambur köprüden kayalık tepedeki kaleye.",
+ "aciklama": "Kastamonu yürüyüş rotası: Saat Kulesi, Nasrullah Köprüsü, Nasrullah Camii ve Kastamonu Kalesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Saat Kulesi",
+   "lat": 41.374609,
+   "lon": 33.778767,
+   "wiki": "en:Kastamonu Clock Tower",
+   "metin": "Vali Abdurrahman Paşa 1885’te yaptırdı. Kaleye karşı tepede durur; kırmızı çatılı şehir manzarası buradan."
+  },
+  {
+   "ad": "Nasrullah Köprüsü",
+   "lat": 41.377605,
+   "lon": 33.776442,
+   "wiki": "en:Nasrullah Bridge",
+   "metin": "16. yüzyıl taş kemer köprü; halk arasında “Kambur Köprü”. Bugün yalnızca yayalar geçer."
+  },
+  {
+   "ad": "Nasrullah Camii",
+   "lat": 41.377277,
+   "lon": 33.775221,
+   "wiki": "en:Nasrullah Mosque",
+   "metin": "Kadı Nasrullah 1506’da, II. Bayezid döneminde yaptırdı. Önündeki kubbeli şadırvanla şehrin ana meydanı."
+  },
+  {
+   "ad": "Kastamonu Kalesi",
+   "lat": 41.374768,
+   "lon": 33.76968,
+   "wiki": "en:Kastamonu Castle",
+   "metin": "12. yüzyılda Komnenoslar döneminde bir kaya kütlesinin üstüne yapıldı. Şehrin en yüksek noktalarından; panorama burada."
+  }
+ ]
+}

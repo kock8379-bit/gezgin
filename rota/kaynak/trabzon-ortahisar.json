@@ -1,0 +1,48 @@
+{
+ "id": "trabzon-ortahisar",
+ "sehir": "Trabzon",
+ "rehber": "trabzon",
+ "ust": "TRABZON · 5 DURAK",
+ "baslik": "Trabzon’da Ortahisar’dan Meydan’a",
+ "kisa": "Trabzon Ortahisar’da",
+ "giris": "Yavuz’un annesi için yapılan camiden Zağnos Vadisi’nin köprüsüne, Bizans kilisesinden konağa, sonunda şehrin meydanına.",
+ "aciklama": "Trabzon yürüyüş rotası: Gülbahar Hatun Camii, Zağnos Köprüsü, Ortahisar Fatih Camii, Trabzon Müzesi ve Atatürk Alanı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Gülbahar Hatun Camii",
+   "lat": 41.0033,
+   "lon": 39.7161,
+   "wiki": "en:Gülbahar Hatun Mosque",
+   "metin": "Yavuz Sultan Selim 1514’te annesi Gülbahar Hatun’un anısına yaptırdı. Türbesi de yanında."
+  },
+  {
+   "ad": "Zağnos Köprüsü",
+   "lat": 41.004409,
+   "lon": 39.718144,
+   "wiki": "tr:Zağnos Köprüsü",
+   "metin": "Kalenin batısındaki vadinin üstünden geçen tarihi köprü; adını bir Osmanlı paşasından alır. Altındaki vadi bugün park."
+  },
+  {
+   "ad": "Ortahisar Fatih Camii",
+   "lat": 41.004545,
+   "lon": 39.719502,
+   "wiki": "en:Fatih Mosque, Trabzon",
+   "metin": "Bizans döneminde Panagia Hrisokefalos (“Altın Başlı Meryem”) Kilisesi’ydi; Trabzon’un baş kilisesiydi. Osmanlı döneminde camiye çevrildi."
+  },
+  {
+   "ad": "Trabzon Müzesi",
+   "lat": 41.005,
+   "lon": 39.726555,
+   "wiki": "en:Trabzon Museum",
+   "metin": "1917’de bir banker için yapılan Kostaki Konağı. Bugün şehrin arkeoloji ve etnografya müzesi."
+  },
+  {
+   "ad": "Atatürk Alanı",
+   "lat": 41.005161,
+   "lon": 39.730811,
+   "wiki": "en:Trabzon",
+   "metin": "Şehrin ağaçlı ana meydanı, halk arasında “Meydan”. Çay bahçeleri ve yürüyüş sokakları buradan başlar."
+  }
+ ]
+}
