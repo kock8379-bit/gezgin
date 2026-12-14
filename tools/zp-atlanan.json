@@ -106,5 +106,83 @@
   "sayi": 1,
   "son": "2026-12-14",
   "neden": "1930 öncesi uygun fotoğraf yok ya da çekim noktası güvenilir bulunamadı"
+ },
+ "Q207917": {
+  "ad": "Nemrut Dağı",
+  "sayi": 1,
+  "son": "2026-12-15",
+  "neden": "eski fotoğraflarda yapı net değil"
+ },
+ "Q902957": {
+  "ad": "Mevlana Müzesi",
+  "sayi": 1,
+  "son": "2026-12-15",
+  "neden": "1930 öncesi fotoğraf bulunamadı"
+ },
+ "Q1281985": {
+  "ad": "Akdamar Kilisesi",
+  "sayi": 1,
+  "son": "2026-12-15",
+  "neden": "1930 öncesi fotoğraf bulunamadı"
+ },
+ "Q464936": {
+  "ad": "Ksantos",
+  "sayi": 1,
+  "son": "2026-12-15",
+  "neden": "çekim noktası belirlenemedi"
+ },
+ "Q39671": {
+  "ad": "Stonehenge",
+  "sayi": 1,
+  "son": "2026-12-15",
+  "neden": "çekim noktası güvenilir bulunamadı"
+ },
+ "Q37200": {
+  "ad": "Keops Piramidi",
+  "sayi": 1,
+  "son": "2026-12-15",
+  "neden": "çekim noktası güvenilir bulunamadı"
+ },
+ "Q43473": {
+  "ad": "Angkor Vat",
+  "sayi": 1,
+  "son": "2026-12-15",
+  "neden": "uygun büyüklükte eski fotoğraf yok"
+ },
+ "Q39054": {
+  "ad": "Pisa Kulesi",
+  "sayi": 1,
+  "son": "2026-12-15",
+  "neden": "konum etiketli karşılaştırma fotoğrafı yok"
+ },
+ "Q83125": {
+  "ad": "Tower Köprüsü",
+  "sayi": 1,
+  "son": "2026-12-15",
+  "neden": "eski fotoğraf nehirden ya da yeri belirsiz"
+ },
+ "Q12512": {
+  "ad": "San Pietro Bazilikası",
+  "sayi": 1,
+  "son": "2026-12-15",
+  "neden": "eski fotoğraflarda bazilika yok ya da nokta belirsiz"
+ },
+ "Q6077177": {
+  "ad": "Tophane Çeşmesi",
+  "sayi": 1,
+  "son": "2026-12-15",
+  "neden": "yapıya çok yakın çekilmiş (40 m altı)"
+ },
+ "Q853064": {
+  "ad": "Bayezid Camii",
+  "sayi": 1,
+  "son": "2026-12-15",
+  "neden": "eski fotoğraflar yüksek bir kuleden"
+ },
+ "Q4176": {
+  "ad": "Köln Katedrali",
+  "sayi": 1,
+  "son": "2026-12-15",
+  "neden": "arama sonuç vermedi"
  }
 }
