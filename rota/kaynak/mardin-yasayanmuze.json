@@ -1,0 +1,34 @@
+{
+ "id": "mardin-yasayanmuze",
+ "sehir": "Mardin",
+ "rehber": "mardin",
+ "ust": "MARDİN · 3 DURAK",
+ "baslik": "Mardin’de Yaşayan Müze’den Kent Müzesi’ne",
+ "kisa": "Yaşayan Müze ve Şehidiye",
+ "giris": "El sanatlarının yaşatıldığı müzeden Artuklu dönemi camisine, oradan kent müzesine.",
+ "aciklama": "Mardin yürüyüş rotası: Yaşayan Müze, Şehidiye Camii, Sabancı Kent Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Yaşayan Müze",
+   "lat": 37.314026,
+   "lon": 40.741585,
+   "wiki": "en:Mardin",
+   "metin": "Mardin’in geleneksel el sanatlarının atölyelerde yaşatıldığı müze."
+  },
+  {
+   "ad": "Şehidiye Camii",
+   "lat": 37.313833,
+   "lon": 40.743341,
+   "wiki": "en:Mardin",
+   "metin": "Artuklu döneminden kalma, ince ve süslü minaresiyle dikkat çeken cami."
+  },
+  {
+   "ad": "Sabancı Kent Müzesi",
+   "lat": 37.31448,
+   "lon": 40.746012,
+   "wiki": "en:Mardin",
+   "metin": "Eski bir kışla binasında; Mardin’in gündelik yaşamını ve el sanatlarını anlatıyor."
+  }
+ ]
+}

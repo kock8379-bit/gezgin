@@ -2000,5 +2000,71 @@
   "lon": 35.83347,
   "foto": "",
   "wiki": "en:Amasya"
+ },
+ {
+  "id": "izmit-gar-gayret",
+  "url": "/rota/izmit-gar-gayret/",
+  "ad": "Eski İzmit Garı ve Gayret",
+  "sehir": "İzmit",
+  "alt": "3 durak · 0,7 km · ~45 dakika",
+  "lat": 40.76164,
+  "lon": 29.91634,
+  "foto": "",
+  "wiki": "en:İzmit"
+ },
+ {
+  "id": "izmit-konaklar",
+  "url": "/rota/izmit-konaklar/",
+  "ad": "İzmit konakları",
+  "sehir": "İzmit",
+  "alt": "3 durak · 1,6 km · ~45 dakika",
+  "lat": 40.76692,
+  "lon": 29.92543,
+  "foto": "",
+  "wiki": "en:İzmit"
+ },
+ {
+  "id": "tekirdag-sahil",
+  "url": "/rota/tekirdag-sahil/",
+  "ad": "Tekirdağ sahili",
+  "sehir": "Tekirdağ",
+  "alt": "4 durak · 0,9 km · ~45 dakika",
+  "lat": 40.97604,
+  "lon": 27.51308,
+  "foto": "",
+  "wiki": "en:Ertuğrul (ship)"
+ },
+ {
+  "id": "sinop-kale-sahil",
+  "url": "/rota/sinop-kale-sahil/",
+  "ad": "Sinop Kalesi ve Etnografya Müzesi",
+  "sehir": "Sinop",
+  "alt": "3 durak · 0,9 km · ~45 dakika",
+  "lat": 42.02514,
+  "lon": 35.15014,
+  "foto": "",
+  "wiki": "en:Sabahattin Ali"
+ },
+ {
+  "id": "mardin-yasayanmuze",
+  "url": "/rota/mardin-yasayanmuze/",
+  "ad": "Yaşayan Müze ve Şehidiye",
+  "sehir": "Mardin",
+  "alt": "3 durak · 0,6 km · ~45 dakika",
+  "lat": 37.31411,
+  "lon": 40.74365,
+  "foto": "",
+  "wiki": "en:Mardin"
+ },
+ {
+  "id": "isparta-gul",
+  "url": "/rota/isparta-gul/",
+  "ad": "Isparta şehir merkezi",
+  "sehir": "Isparta",
+  "alt": "4 durak · 1,4 km · ~45 dakika",
+  "lat": 37.75971,
+  "lon": 30.55358,
+  "foto": "",
+  "wiki": "en:Isparta"
  }
 ]

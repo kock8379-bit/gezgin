@@ -1,0 +1,34 @@
+{
+ "id": "sinop-kale-sahil",
+ "sehir": "Sinop",
+ "rehber": "sinop",
+ "ust": "SİNOP · 3 DURAK",
+ "baslik": "Sinop’ta Sabahattin Ali’den kaleye",
+ "kisa": "Sinop Kalesi ve Etnografya Müzesi",
+ "giris": "Sabahattin Ali adına kurulan kültür merkezinden kaleye, oradan etnografya müzesine.",
+ "aciklama": "Sinop yürüyüş rotası: Sabahattin Ali Kültür Merkezi, Sinop Kalesi, Etnografya Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Sabahattin Ali Kültür Merkezi",
+   "lat": 42.024292,
+   "lon": 35.1468,
+   "wiki": "en:Sabahattin Ali",
+   "metin": "Sinop Cezaevi’nde bir dönem yatan yazar Sabahattin Ali adına kurulan kültür merkezi."
+  },
+  {
+   "ad": "Sinop Kalesi",
+   "lat": 42.024675,
+   "lon": 35.150816,
+   "wiki": "en:Sinop Fortress",
+   "metin": "Yarımadanın boynunu kesen tarihi surlar ve kale."
+  },
+  {
+   "ad": "Etnografya Müzesi",
+   "lat": 42.026441,
+   "lon": 35.152815,
+   "wiki": "en:Sinop",
+   "metin": "Tarihi bir Sinop konağında; yöresel giysiler ve eşyalar sergileniyor."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "izmit-konaklar",
+ "sehir": "İzmit",
+ "rehber": "kocaeli",
+ "ust": "İZMİT · 3 DURAK",
+ "baslik": "İzmit’te tarihi konaklar",
+ "kisa": "İzmit konakları",
+ "giris": "18. yüzyıl konağındaki etnografya müzesinden Sırrı Paşa Konağı’na, oradan Portakal Hafız Konağı’na.",
+ "aciklama": "İzmit yürüyüş rotası: Saatçi Ali Efendi Konağı, Sırrı Paşa Konağı, Portakal Hafız Konağı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Saatçi Ali Efendi Konağı",
+   "lat": 40.768098,
+   "lon": 29.924699,
+   "wiki": "en:İzmit",
+   "metin": "1776’da yapılan tarihi konak; bugün etnografya müzesi."
+  },
+  {
+   "ad": "Sırrı Paşa Konağı",
+   "lat": 40.765417,
+   "lon": 29.921323,
+   "wiki": "en:İzmit",
+   "metin": "İzmit mutasarrıfı Selim Sırrı Paşa’nın 19. yüzyılda planını kendisinin çizdiği konak."
+  },
+  {
+   "ad": "Portakal Hafız Konağı",
+   "lat": 40.76723,
+   "lon": 29.930267,
+   "wiki": "en:İzmit",
+   "metin": "Restore edilmiş tarihi İzmit konağı."
+  }
+ ]
+}

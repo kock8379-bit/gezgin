@@ -1,0 +1,34 @@
+{
+ "id": "izmit-gar-gayret",
+ "sehir": "İzmit",
+ "rehber": "kocaeli",
+ "ust": "İZMİT · 3 DURAK",
+ "baslik": "İzmit’te eski gardan Gayret Gemi Müzesi’ne",
+ "kisa": "Eski İzmit Garı ve Gayret",
+ "giris": "Arkeoloji ve etnografya müzesinden 19. yüzyıl garına, oradan kıyıdaki müze gemisine.",
+ "aciklama": "İzmit yürüyüş rotası: Kocaeli Arkeoloji ve Etnografya Müzesi, Eski İzmit Garı, Gayret Gemi Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Kocaeli Arkeoloji ve Etnografya Müzesi",
+   "lat": 40.762551,
+   "lon": 29.915892,
+   "wiki": "en:İzmit",
+   "metin": "Kocaeli’nin arkeolojik ve etnografik eserlerinin sergilendiği müze."
+  },
+  {
+   "ad": "Eski İzmit Garı",
+   "lat": 40.761972,
+   "lon": 29.916287,
+   "wiki": "en:İzmit",
+   "metin": "1873’te açılan, Anadolu’nun ilk demiryolu hattının tarihi garı."
+  },
+  {
+   "ad": "Gayret Gemi Müzesi",
+   "lat": 40.760384,
+   "lon": 29.916833,
+   "wiki": "en:İzmit",
+   "metin": "Hizmetten çıkarılan TCG Gayret savaş gemisi; içi gezilebilen müze gemi."
+  }
+ ]
+}

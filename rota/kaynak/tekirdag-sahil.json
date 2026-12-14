@@ -1,0 +1,41 @@
+{
+ "id": "tekirdag-sahil",
+ "sehir": "Tekirdağ",
+ "rehber": "tekirdag",
+ "ust": "TEKİRDAĞ · 4 DURAK",
+ "baslik": "Tekirdağ sahilinde anıtlar ve müzeler",
+ "kisa": "Tekirdağ sahili",
+ "giris": "Ertuğrul Fırkateyni Anıtı’ndan İbrahim Müteferrika Anıtı’na, ressam İbrahim Balaban’ın müzesinden Harf İnkılabı Anıtı’na.",
+ "aciklama": "Tekirdağ yürüyüş rotası: Ertuğrul Fırkateyni Anıtı, İbrahim Müteferrika Anıtı, İbrahim Balaban Müzesi, Harf İnkılabı Anıtı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Ertuğrul Fırkateyni Anıtı",
+   "lat": 40.976231,
+   "lon": 27.512608,
+   "wiki": "en:Ertuğrul (ship)",
+   "metin": "1890’da Japonya dönüşü batan Ertuğrul Fırkateyni şehitleri anısına."
+  },
+  {
+   "ad": "İbrahim Müteferrika Anıtı",
+   "lat": 40.975701,
+   "lon": 27.511809,
+   "wiki": "en:İbrahim Müteferrika",
+   "metin": "Osmanlı’da ilk Türkçe matbaayı kuran İbrahim Müteferrika’nın anıtı."
+  },
+  {
+   "ad": "İbrahim Balaban Müzesi",
+   "lat": 40.976401,
+   "lon": 27.511166,
+   "wiki": "en:İbrahim Balaban",
+   "metin": "Ressam İbrahim Balaban’ın eserlerinin sergilendiği müze."
+  },
+  {
+   "ad": "Harf İnkılabı Anıtı",
+   "lat": 40.975814,
+   "lon": 27.516731,
+   "wiki": "en:Tekirdağ",
+   "metin": "Atatürk’ün 1928’de yeni Türk harflerini halka tanıttığı yerlerden biri olan Tekirdağ’daki anıt."
+  }
+ ]
+}
