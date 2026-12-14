@@ -1,0 +1,41 @@
+{
+ "id": "tekirdag-merkez",
+ "sehir": "Tekirdağ",
+ "rehber": "tekirdag",
+ "ust": "TEKİRDAĞ · 4 DURAK",
+ "baslik": "Tekirdağ’da Sinan’dan Rakoczi’ye",
+ "kisa": "Tekirdağ’da müzeler ve Sinan camisi",
+ "giris": "Mimar Sinan’ın camisinden Namık Kemal’in doğduğu eve, eski vali konağındaki müzeden Macar prensin evine.",
+ "aciklama": "Tekirdağ yürüyüş rotası: Rüstem Paşa Camii, Namık Kemal Evi, Arkeoloji ve Etnografya Müzesi ve Rakoczi Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Rüstem Paşa Camii",
+   "lat": 40.977786,
+   "lon": 27.516257,
+   "wiki": "en:Tekirdağ",
+   "metin": "Sadrazam Rüstem Paşa için Mimar Sinan’ın yaptığı cami; 1553’te tamamlandı. Külliyesinin bedesteni hâlâ çarşı olarak kullanılıyor."
+  },
+  {
+   "ad": "Namık Kemal Evi",
+   "lat": 40.979026,
+   "lon": 27.516702,
+   "wiki": "en:Namık Kemal House Museum, Tekirdağ",
+   "metin": "Namık Kemal 1840’ta Tekirdağ’da doğdu. Ev 1993’te müze oldu; eserleri ve hayatı anlatılıyor."
+  },
+  {
+   "ad": "Arkeoloji ve Etnografya Müzesi",
+   "lat": 40.975787,
+   "lon": 27.512662,
+   "wiki": "en:Tekirdağ",
+   "metin": "1927’de yapılan ve uzun yıllar vali konağı olarak kullanılan binada; Trakya’nın arkeolojik eserleri ve yöresel eşyalar sergileniyor."
+  },
+  {
+   "ad": "Rakoczi Müzesi",
+   "lat": 40.974118,
+   "lon": 27.509949,
+   "wiki": "en:Rákóczi Museum, Tekirdağ",
+   "metin": "Macar prensi II. Ferenc Rákóczi’nin Tekirdağ’da yaşadığı ev; bugün Türk-Macar dostluğunu anlatan müze."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "goreme-acikhava",
+ "sehir": "Göreme",
+ "rehber": "nevsehir",
+ "ust": "GÖREME · 3 DURAK",
+ "baslik": "Göreme’de peri bacalarından kaya kiliselerine",
+ "kisa": "Göreme Açık Hava Müzesi",
+ "giris": "Peri bacaları arasındaki kasabadan freskleriyle ünlü kaya kilisesine, oradan UNESCO listesindeki açık hava müzesine.",
+ "aciklama": "Göreme yürüyüş rotası: Göreme kasaba merkezi, Tokalı Kilise ve Göreme Açık Hava Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (müze dahil)",
+ "duraklar": [
+  {
+   "ad": "Göreme Merkez",
+   "lat": 38.642089,
+   "lon": 34.829623,
+   "wiki": "en:Göreme",
+   "metin": "Peri bacalarının arasına kurulmuş kasaba; kaya oyma oteller ve sabah balonlarıyla ünlü."
+  },
+  {
+   "ad": "Tokalı Kilise",
+   "lat": 38.6411,
+   "lon": 34.844674,
+   "wiki": "en:Tokalı Church",
+   "metin": "10. yüzyıldan kalma, Göreme’nin en büyük kaya kiliselerinden. Mavi zeminli freskleri çok iyi korunmuş."
+  },
+  {
+   "ad": "Göreme Açık Hava Müzesi",
+   "lat": 38.639059,
+   "lon": 34.845578,
+   "wiki": "en:Göreme Open Air Museum",
+   "metin": "Kayaya oyulmuş kilise ve şapellerin toplandığı vadi. Göreme Milli Parkı ve Kapadokya 1985’ten beri UNESCO Dünya Mirası."
+  }
+ ]
+}

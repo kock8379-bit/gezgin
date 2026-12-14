@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1d">
+<title>Amasra’da müzeden kale içine – 3 durak, 0,7 km yürüyüş | Gezgin</title>
+<meta name="description" content="Amasra yürüyüş rotası: Amasra Müzesi, Kemere Köprüsü ve Fatih Camii. Harita ve yol tarifi.">
+<link rel="canonical" href="https://gezginharita.com/rota/amasra-kale/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Gezgin">
+<meta property="og:title" content="Amasra’da müzeden kale içine · 3 durak"><meta property="og:description" content="Amasra yürüyüş rotası: Amasra Müzesi, Kemere Köprüsü ve Fatih Camii. Harita ve yol tarifi.">
+<meta property="og:url" content="https://gezginharita.com/rota/amasra-kale/"><meta property="og:image" content="https://gezginharita.com/icon-512.png"><meta property="og:locale" content="tr_TR">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon-192.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>:root{color-scheme:light dark;--bg:light-dark(#f6efe4,#17120e);--card:light-dark(#fffaf2,#241b15);--ink:light-dark(#2a1a12,#f3e9dc);--mute:light-dark(#6b5b4e,#b3a291);--brand:#7a2e1d;--cream:#fbeee0;--line:light-dark(#e4d6c4,#3a2c22);--link:light-dark(#7a2e1d,#f3c38f)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0}a{color:var(--link)}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}nav{background:var(--brand)}nav .wrap{display:flex;align-items:center;gap:12px;min-height:56px}
+nav a{color:var(--cream);text-decoration:none;font-weight:700}nav .logo{font:800 22px Georgia,serif;margin-right:auto}
+header{padding:30px 0 6px}.k{font-weight:800;letter-spacing:3px;font-size:13px;color:var(--mute)}h1{font-size:clamp(32px,7vw,48px);margin:6px 0}
+.lead{font-size:19px;margin:12px 0 18px}#map{height:58vh;min-height:360px;border-radius:16px;border:1px solid var(--line)}
+.cta{display:inline-flex;align-items:center;min-height:48px;background:var(--brand);color:var(--cream);padding:0 22px;border-radius:24px;font-weight:700;text-decoration:none;margin:14px 10px 4px 0;border:0;font-size:16px;cursor:pointer}
+.cta.sec{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+ol.d{list-style:none;padding:0;margin:22px 0}ol.d li{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:0 0 16px}
+ol.d img{width:100%;height:260px;object-fit:cover;display:block}ol.d .in{padding:14px 18px}ol.d h2{font-size:24px}ol.d .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;font:800 15px system-ui;margin-right:8px;vertical-align:3px}
+ol.d p{margin:6px 0 0}.mini{font-size:13px;color:var(--mute)}footer{background:#1f1612;color:var(--cream);padding:24px 0;font-size:14px;margin-top:30px}footer a{color:#f3c38f}
+.pin{width:30px;height:30px;border-radius:50%;background:#c22a1a;color:#fff;border:3px solid #fff;display:grid;place-items:center;font:800 14px system-ui;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+figure.wf{margin:0;height:260px;background:var(--line);position:relative}figure.wf img{height:260px}figure.wf figcaption{position:absolute;right:8px;bottom:6px;left:8px;text-align:right;font-size:11px;color:#fff;text-shadow:0 1px 3px #000;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}figure.wf figcaption a{color:#fff}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="../../">Gezgin</a><a href="../">Rotalar</a></div></nav>
+<main class="wrap">
+<header><div class="k">AMASRA · 3 DURAK</div><h1>Amasra’da müzeden kale içine</h1>
+<p class="lead">İki limanlı yarımadanın müzesinden adaya geçen kemerli köprüye, oradan kiliseden camiye dönen yapıya. Toplam 0,7 km; yaklaşık 1 saat.</p></header>
+<div id="map" role="region" aria-label="Rota haritası"></div>
+<a class="cta" id="git" target="_blank" rel="noopener">🚶 Google Haritalar’da yürüyüş tarifi</a>
+<button class="cta sec" id="kopya">🔗 Rotayı paylaş</button>
+<ol class="d">
+<li><figure class="wf" data-wiki="en:Amasra"></figure><div class="in"><h2><span class="n">1</span>Amasra Müzesi</h2><p>Amasra’nın Roma, Bizans ve Ceneviz dönemlerinden kalan eserleri burada.</p></div></li>
+<li><figure class="wf" data-wiki="en:Kemere Bridge"></figure><div class="in"><h2><span class="n">2</span>Kemere Köprüsü</h2><p>Kale içine geçen kemerli köprü; Roma döneminden kalıp Bizans döneminde onarıldı. Amasra’nın en çok fotoğraflanan yeri.</p></div></li>
+<li><figure class="wf" data-wiki="en:Amasra"></figure><div class="in"><h2><span class="n">3</span>Fatih Camii</h2><p>Kale içinde, 9. yüzyılda Bizans kilisesi olarak yapıldı. Fatih Sultan Mehmed şehri alınca camiye çevrildi.</p></div></li>
+</ol>
+<p class="mini">Harita ve yaya rotası © OpenStreetMap katkıcıları. Mesafe ve süre yaklaşıktır; ziyaret saatlerini gitmeden kontrol et.</p>
+
+<p><a class="cta sec" href="../">Diğer yürüyüş rotaları →</a></p>
+</main>
+<footer><div class="wrap">Gezgin · <a href="../../gizlilik.html">Gizlilik</a> · Bu sayfa çerez ya da izleme kullanmaz.</div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const D=[["Amasra Müzesi", 41.74714, 32.383087], ["Kemere Köprüsü", 41.750352, 32.384615], ["Fatih Camii", 41.749996, 32.3858]];
+const R=[[41.746988, 32.382979], [41.746905, 32.38319], [41.746938, 32.383226], [41.74698, 32.38327], [41.747029, 32.383471], [41.747142, 32.383544], [41.747214, 32.383727], [41.747322, 32.38446], [41.747343, 32.38456], [41.747481, 32.384725], [41.747587, 32.384864], [41.747799, 32.385045], [41.747943, 32.385162], [41.748097, 32.385221], [41.748254, 32.385266], [41.748436, 32.385349], [41.748506, 32.385516], [41.748653, 32.385565], [41.748641, 32.385668], [41.748762, 32.385568], [41.748785, 32.385545], [41.748813, 32.385535], [41.748877, 32.385526], [41.748961, 32.385536], [41.749361, 32.38556], [41.749472, 32.38557], [41.749565, 32.385557], [41.749674, 32.385205], [41.749688, 32.385163], [41.749697, 32.384835], [41.749757, 32.384711], [41.749999, 32.3846], [41.750091, 32.384577], [41.750238, 32.384666], [41.750352, 32.384616], [41.750238, 32.384666], [41.750091, 32.384577], [41.749999, 32.3846], [41.749958, 32.384807], [41.749925, 32.38493], [41.74988, 32.385138], [41.749898, 32.38538], [41.749897, 32.385589], [41.750052, 32.385616], [41.750086, 32.385622], [41.750095, 32.385791]];
+const m=L.map('map',{scrollWheelZoom:false});
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(m);
+const pl=L.polyline(R,{color:'#c22a1a',weight:5}).addTo(m);
+D.forEach((d,i)=>L.marker([d[1],d[2]],{icon:L.divIcon({className:'',html:'<div class="pin">'+(i+1)+'</div>',iconSize:[30,30],iconAnchor:[15,15]}),title:d[0]}).addTo(m).bindPopup('<b>'+(i+1)+'. '+d[0]+'</b>'));
+m.fitBounds(pl.getBounds(),{padding:[30,30]});
+const q=a=>a[1]+','+a[2];
+document.getElementById('git').href='https://www.google.com/maps/dir/?api=1&travelmode=walking&origin='+q(D[0])+'&destination='+q(D[D.length-1])+(D.length>2?'&waypoints='+encodeURIComponent(D.slice(1,-1).map(q).join('|')):'');
+document.getElementById('kopya').onclick=async()=>{const u=location.origin+location.pathname;try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);document.getElementById('kopya').textContent='✓ Bağlantı kopyalandı'}}catch(e){}};
+/* Fotoğraflar: Wikipedia sayfasının özgür lisanslı görseli, yazar ve lisansıyla */
+const tx=h=>{const d=document.createElement('div');d.innerHTML=h||'';return (d.textContent||'').trim()};
+document.querySelectorAll('figure.wf').forEach(async f=>{try{const [lg,...t]=f.dataset.wiki.split(':'),bas=t.join(':');
+ const j=await (await fetch('https://'+lg+'.wikipedia.org/w/api.php?action=query&prop=pageimages&piprop=thumbnail|name&pithumbsize=1000&redirects=1&format=json&origin=*&titles='+encodeURIComponent(bas))).json();
+ const pg=Object.values(j.query.pages)[0];if(!pg||!pg.thumbnail||!pg.pageimage){f.remove();return}
+ const k=await (await fetch('https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata|url&format=json&origin=*&titles='+encodeURIComponent('File:'+pg.pageimage))).json();
+ const ii=Object.values(k.query.pages)[0].imageinfo;if(!ii){f.remove();return}const md=ii[0].extmetadata||{};
+ const yaz=tx(md.Artist&&md.Artist.value).slice(0,60)||'Wikimedia Commons',lis=tx(md.LicenseShortName&&md.LicenseShortName.value);
+ const im=new Image();im.loading='lazy';im.alt=f.closest('li').querySelector('h2').lastChild.textContent;im.src=pg.thumbnail.source;im.onerror=()=>f.remove();
+ const c=document.createElement('figcaption');const a=document.createElement('a');a.href=ii[0].descriptionurl;a.target='_blank';a.rel='noopener';a.textContent='Fotoğraf: '+yaz+(lis?' · '+lis:'');c.append(a);f.append(im,c)}catch(e){f.remove()}});
+</script>
+</body>
+</html>

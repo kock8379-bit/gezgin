@@ -1,0 +1,34 @@
+{
+ "id": "amasra-kale",
+ "sehir": "Amasra",
+ "rehber": "amasra",
+ "ust": "AMASRA · 3 DURAK",
+ "baslik": "Amasra’da müzeden kale içine",
+ "kisa": "Amasra’da Kemere Köprüsü",
+ "giris": "İki limanlı yarımadanın müzesinden adaya geçen kemerli köprüye, oradan kiliseden camiye dönen yapıya.",
+ "aciklama": "Amasra yürüyüş rotası: Amasra Müzesi, Kemere Köprüsü ve Fatih Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Amasra Müzesi",
+   "lat": 41.74714,
+   "lon": 32.383087,
+   "wiki": "en:Amasra",
+   "metin": "Amasra’nın Roma, Bizans ve Ceneviz dönemlerinden kalan eserleri burada."
+  },
+  {
+   "ad": "Kemere Köprüsü",
+   "lat": 41.750352,
+   "lon": 32.384615,
+   "wiki": "en:Kemere Bridge",
+   "metin": "Kale içine geçen kemerli köprü; Roma döneminden kalıp Bizans döneminde onarıldı. Amasra’nın en çok fotoğraflanan yeri."
+  },
+  {
+   "ad": "Fatih Camii",
+   "lat": 41.749996,
+   "lon": 32.3858,
+   "wiki": "en:Amasra",
+   "metin": "Kale içinde, 9. yüzyılda Bizans kilisesi olarak yapıldı. Fatih Sultan Mehmed şehri alınca camiye çevrildi."
+  }
+ ]
+}

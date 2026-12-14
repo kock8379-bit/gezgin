@@ -1,0 +1,34 @@
+{
+ "id": "kuzguncuk-beylerbeyi",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Kuzguncuk’tan Beylerbeyi Sarayı’na",
+ "kisa": "Kuzguncuk ve Beylerbeyi",
+ "giris": "Renkli ahşap evleriyle film setlerinin gözdesi Kuzguncuk’tan Abdülaziz’in yazlık sarayına, oradan Boğaz kıyısındaki camiye.",
+ "aciklama": "İstanbul Kuzguncuk–Beylerbeyi yürüyüş rotası: Kuzguncuk, Beylerbeyi Sarayı ve Beylerbeyi Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat (saray içi hariç)",
+ "duraklar": [
+  {
+   "ad": "Kuzguncuk",
+   "lat": 41.039538,
+   "lon": 29.034407,
+   "wiki": "en:Kuzguncuk",
+   "metin": "Cami ile kilisenin yan yana durduğu, renkli ahşap evli Boğaz köyü. Pek çok dizi ve filmde çekim yeri oldu."
+  },
+  {
+   "ad": "Beylerbeyi Sarayı",
+   "lat": 41.042718,
+   "lon": 29.040035,
+   "wiki": "en:Beylerbeyi Palace",
+   "metin": "Sultan Abdülaziz’in 1861–1865 arasında yaptırdığı yazlık saray. Boğaz kıyısındaki deniz köşkleri çok güzel."
+  },
+  {
+   "ad": "Beylerbeyi Camii",
+   "lat": 41.045132,
+   "lon": 29.045715,
+   "wiki": "en:Beylerbeyi",
+   "metin": "I. Abdülhamid 1778’de yaptırdı. Boğaz’a bakan avlusu ve çinileriyle sakin bir mola yeri."
+  }
+ ]
+}

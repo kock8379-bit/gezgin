@@ -1,0 +1,41 @@
+{
+ "id": "ortakoy-yildiz",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 4 DURAK",
+ "baslik": "Yıldız’dan Ortaköy Camii’ne",
+ "kisa": "Yıldız Parkı ve Ortaköy",
+ "giris": "Saray camisinden eski saray bahçesine, Çırağan Sarayı’ndan köprünün dibindeki zarif camiye.",
+ "aciklama": "İstanbul Yıldız–Ortaköy yürüyüş rotası: Yıldız Hamidiye Camii, Yıldız Parkı, Çırağan Sarayı ve Ortaköy Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Yıldız Hamidiye Camii",
+   "lat": 41.049397,
+   "lon": 29.009989,
+   "wiki": "en:Yıldız Mosque",
+   "metin": "II. Abdülhamid 1886’da Yıldız Sarayı’nın yanına yaptırdı; neo-gotik ayrıntılarıyla farklı bir cami."
+  },
+  {
+   "ad": "Yıldız Parkı",
+   "lat": 41.048301,
+   "lon": 29.015422,
+   "wiki": "en:Yıldız Park",
+   "metin": "Eskiden saray bahçesi olan koru; içinde köşkler ve havuzlar var. Şehrin ortasında yemyeşil bir yürüyüş."
+  },
+  {
+   "ad": "Çırağan Sarayı",
+   "lat": 41.043467,
+   "lon": 29.015314,
+   "wiki": "en:Çırağan Palace",
+   "metin": "Sultan Abdülaziz döneminde 1871’de tamamlandı; 1910’daki yangından sonra uzun yıllar harabe kaldı, bugün otel."
+  },
+  {
+   "ad": "Ortaköy Camii",
+   "lat": 41.047287,
+   "lon": 29.026772,
+   "wiki": "en:Ortaköy Mosque",
+   "metin": "Sultan Abdülmecid 1854–1856 arasında yaptırdı. Boğaz Köprüsü’nün dibindeki görüntüsü İstanbul’un en ünlü kartpostallarından."
+  }
+ ]
+}

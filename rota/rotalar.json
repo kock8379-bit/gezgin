@@ -570,5 +570,115 @@
   "lon": 34.16358,
   "foto": "",
   "wiki": "en:Tomb of Ahi Evren"
+ },
+ {
+  "id": "yozgat-merkez",
+  "url": "/rota/yozgat-merkez/",
+  "ad": "Yozgat’ta Çapanoğlu Camii",
+  "sehir": "Yozgat",
+  "alt": "3 durak · 0,6 km · ~45 dakika",
+  "lat": 39.82242,
+  "lon": 34.80626,
+  "foto": "",
+  "wiki": "en:Çapanoğlu Mosque"
+ },
+ {
+  "id": "amasra-kale",
+  "url": "/rota/amasra-kale/",
+  "ad": "Amasra’da Kemere Köprüsü",
+  "sehir": "Amasra",
+  "alt": "3 durak · 0,7 km · ~1 saat",
+  "lat": 41.74916,
+  "lon": 32.3845,
+  "foto": "",
+  "wiki": "en:Amasra"
+ },
+ {
+  "id": "izmit-merkez",
+  "url": "/rota/izmit-merkez/",
+  "ad": "İzmit’te saat kulesi ve av köşkü",
+  "sehir": "İzmit",
+  "alt": "3 durak · 1,6 km · ~45 dakika",
+  "lat": 40.7629,
+  "lon": 29.92374,
+  "foto": "",
+  "wiki": "en:İzmit Clock Tower"
+ },
+ {
+  "id": "tekirdag-merkez",
+  "url": "/rota/tekirdag-merkez/",
+  "ad": "Tekirdağ’da müzeler ve Sinan camisi",
+  "sehir": "Tekirdağ",
+  "alt": "4 durak · 1,2 km · ~1 saat",
+  "lat": 40.97668,
+  "lon": 27.51389,
+  "foto": "",
+  "wiki": "en:Tekirdağ"
+ },
+ {
+  "id": "goreme-acikhava",
+  "url": "/rota/goreme-acikhava/",
+  "ad": "Göreme Açık Hava Müzesi",
+  "sehir": "Göreme",
+  "alt": "3 durak · 2,0 km · ~2 saat (müze dahil)",
+  "lat": 38.64075,
+  "lon": 34.83996,
+  "foto": "",
+  "wiki": "en:Göreme"
+ },
+ {
+  "id": "kuzguncuk-beylerbeyi",
+  "url": "/rota/kuzguncuk-beylerbeyi/",
+  "ad": "Kuzguncuk ve Beylerbeyi",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 2,2 km · ~1 saat (saray içi hariç)",
+  "lat": 41.04246,
+  "lon": 29.04005,
+  "foto": "",
+  "wiki": "en:Kuzguncuk"
+ },
+ {
+  "id": "ortakoy-yildiz",
+  "url": "/rota/ortakoy-yildiz/",
+  "ad": "Yıldız Parkı ve Ortaköy",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 3,6 km · ~1,5 saat",
+  "lat": 41.04711,
+  "lon": 29.01687,
+  "foto": "",
+  "wiki": "en:Yıldız Mosque"
+ },
+ {
+  "id": "fatih-zeyrek",
+  "url": "/rota/fatih-zeyrek/",
+  "ad": "Zeyrek ve Fatih",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,3 km · ~1 saat",
+  "lat": 41.01856,
+  "lon": 28.9541,
+  "foto": "",
+  "wiki": "en:Valens Aqueduct"
+ },
+ {
+  "id": "ankara-cumhuriyet",
+  "url": "/rota/ankara-cumhuriyet/",
+  "ad": "Ankara’da ilk meclis binaları",
+  "sehir": "Ankara",
+  "alt": "3 durak · 2,7 km · ~1 saat",
+  "lat": 39.93865,
+  "lon": 32.85354,
+  "foto": "",
+  "wiki": "en:Museum of the War of Independence"
+ },
+ {
+  "id": "bursa-muradiye",
+  "url": "/rota/bursa-muradiye/",
+  "ad": "Bursa’da Muradiye Külliyesi",
+  "sehir": "Bursa",
+  "alt": "3 durak · 0,3 km · ~1 saat",
+  "lat": 40.19075,
+  "lon": 29.04567,
+  "foto": "",
+  "wiki": "en:Muradiye Complex"
  }
 ]

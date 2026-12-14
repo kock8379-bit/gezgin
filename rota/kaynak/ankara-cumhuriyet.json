@@ -1,0 +1,34 @@
+{
+ "id": "ankara-cumhuriyet",
+ "sehir": "Ankara",
+ "rehber": "ankara",
+ "ust": "ANKARA · 3 DURAK",
+ "baslik": "Ankara’da iki meclis binası ve Etnografya",
+ "kisa": "Ankara’da ilk meclis binaları",
+ "giris": "1920’de açılan ilk meclis binasından ikinci meclis binasına, oradan Cumhuriyet’in ilk müze binasına.",
+ "aciklama": "Ankara yürüyüş rotası: Kurtuluş Savaşı Müzesi (I. Meclis), Cumhuriyet Müzesi (II. Meclis) ve Etnografya Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Kurtuluş Savaşı Müzesi",
+   "lat": 39.941894,
+   "lon": 32.853687,
+   "wiki": "en:Museum of the War of Independence",
+   "metin": "Türkiye Büyük Millet Meclisi 23 Nisan 1920’de bu binada açıldı. Bugün o günlerin eşyaları ve belgeleriyle müze."
+  },
+  {
+   "ad": "Cumhuriyet Müzesi",
+   "lat": 39.941383,
+   "lon": 32.851622,
+   "wiki": "en:Republic Museum",
+   "metin": "1924–1960 arasında meclis binası olarak kullanılan ikinci meclis binası; bugün müze."
+  },
+  {
+   "ad": "Etnografya Müzesi",
+   "lat": 39.93267,
+   "lon": 32.855299,
+   "wiki": "en:Ethnography Museum of Ankara",
+   "metin": "Cumhuriyet döneminde müze olarak yapılan ilk binalardan. Atatürk’ün naaşı 1938–1953 arasında burada kaldı."
+  }
+ ]
+}

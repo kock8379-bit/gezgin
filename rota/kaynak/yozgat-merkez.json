@@ -1,0 +1,34 @@
+{
+ "id": "yozgat-merkez",
+ "sehir": "Yozgat",
+ "rehber": "yozgat",
+ "ust": "YOZGAT · 3 DURAK",
+ "baslik": "Yozgat’ta barok cami ve konak müzesi",
+ "kisa": "Yozgat’ta Çapanoğlu Camii",
+ "giris": "Çapanoğulları’nın batı etkili camisinden şehrin saat kulesine, oradan konaktaki müzeye.",
+ "aciklama": "Yozgat yürüyüş rotası: Çapanoğlu Camii, Saat Kulesi ve Yozgat Müzesi (Nizamoğlu Konağı). Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Çapanoğlu Camii",
+   "lat": 39.82181,
+   "lon": 34.80564,
+   "wiki": "en:Çapanoğlu Mosque",
+   "metin": "Bozok sancağı valisi Çapanoğlu Mustafa Bey 1779’da yaptırdı. Batı etkili süslemeleriyle Yozgat’ın simgesi."
+  },
+  {
+   "ad": "Saat Kulesi",
+   "lat": 39.822137,
+   "lon": 34.808141,
+   "wiki": "en:Yozgat",
+   "metin": "1908’de yapılan saat kulesi; şehir merkezinin en bilinen yapılarından."
+  },
+  {
+   "ad": "Yozgat Müzesi",
+   "lat": 39.8233,
+   "lon": 34.805,
+   "wiki": "en:Yozgat Museum",
+   "metin": "1871 yapımı Nizamoğlu Konağı’nda; Yozgat’ın eski ev yaşamı ve çevreden çıkan eserler sergileniyor."
+  }
+ ]
+}

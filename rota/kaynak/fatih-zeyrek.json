@@ -1,0 +1,34 @@
+{
+ "id": "fatih-zeyrek",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Bozdoğan Kemeri’nden Fatih Camii’ne",
+ "kisa": "Zeyrek ve Fatih",
+ "giris": "Bizans’tan kalan su kemerinden UNESCO listesindeki Zeyrek’e, oradan Fatih’in adını taşıyan camiye.",
+ "aciklama": "İstanbul Fatih–Zeyrek yürüyüş rotası: Bozdoğan Su Kemeri, Zeyrek Camii ve Fatih Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Bozdoğan Su Kemeri",
+   "lat": 41.016164,
+   "lon": 28.955207,
+   "wiki": "en:Valens Aqueduct",
+   "metin": "İmparator Valens döneminde 368’de tamamlandı. Yüzyıllarca şehre su taşıdı; bugün Atatürk Bulvarı altından geçiyor."
+  },
+  {
+   "ad": "Zeyrek Camii",
+   "lat": 41.019706,
+   "lon": 28.957197,
+   "wiki": "en:Zeyrek Mosque",
+   "metin": "12. yüzyılda Pantokrator Manastırı’nın kilisesi olarak yapıldı, fetihten sonra camiye çevrildi. Zeyrek semti UNESCO Dünya Mirası alanında."
+  },
+  {
+   "ad": "Fatih Camii",
+   "lat": 41.019816,
+   "lon": 28.949883,
+   "wiki": "en:Fatih Mosque, Istanbul",
+   "metin": "Fatih Sultan Mehmed 1463–1470 arasında yaptırdı. 1766 depreminde yıkılınca yeniden inşa edildi; Fatih’in türbesi avlusunda."
+  }
+ ]
+}

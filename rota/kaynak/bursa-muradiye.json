@@ -1,0 +1,34 @@
+{
+ "id": "bursa-muradiye",
+ "sehir": "Bursa",
+ "rehber": "bursa",
+ "ust": "BURSA · 3 DURAK",
+ "baslik": "Bursa’da Muradiye ve eski evler",
+ "kisa": "Bursa’da Muradiye Külliyesi",
+ "giris": "II. Murad’ın külliyesindeki sultan türbelerinden 17. yüzyıl Osmanlı evine, oradan eski bir Bursa konağına.",
+ "aciklama": "Bursa Muradiye yürüyüş rotası: Muradiye Külliyesi, 17. Yüzyıl Osmanlı Evi Müzesi ve Hüsnü Züber Evi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Muradiye Külliyesi",
+   "lat": 40.190853,
+   "lon": 29.046144,
+   "wiki": "en:Muradiye Complex",
+   "metin": "II. Murad 1426’da yaptırdı. Bahçesinde şehzade ve sultanlara ait türbeler var; 2014’ten beri UNESCO Dünya Mirası."
+  },
+  {
+   "ad": "17. Yüzyıl Osmanlı Evi",
+   "lat": 40.191402,
+   "lon": 29.045744,
+   "wiki": "en:Muradiye Complex",
+   "metin": "Külliyenin karşısındaki, 17. yüzyıldan kalma tarihi Bursa evi; müze olarak geziliyor."
+  },
+  {
+   "ad": "Hüsnü Züber Evi",
+   "lat": 40.190006,
+   "lon": 29.04513,
+   "wiki": "en:Bursa",
+   "metin": "Muradiye’nin dik sokaklarındaki eski bir Bursa konağı; bugün müze olarak geziliyor ve içinde eski ahşap eşyalar sergileniyor."
+  }
+ ]
+}
