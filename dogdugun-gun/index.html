@@ -188,8 +188,8 @@ $('bak').onclick=async()=>{
   const kok=t=>new Set((t.toLocaleLowerCase('tr').match(/[\p{L}\d]{5,}/gu)||[]).map(w=>w.slice(0,5))),ayni=(p,q)=>{const A=kok(p),B=kok(q);let n=0;A.forEach(w=>{if(B.has(w))n++});return n>=Math.max(2,Math.min(A.size,B.size)*.5)};
   const tek=[...new Set([...olay.filter(e=>e.y===y).map(e=>e.t),...yil.filter(e=>e.g===`${g} ${ayAd}`).map(e=>e.t)].filter(iyi))].filter((t,i,L)=>!L.slice(0,i).some(q=>ayni(t,q)));
   const enTek=[...new Set([...(gunEn.events||[]).filter(e=>e.year===y).map(e=>temizEn(e.text||'')),...yilE.filter(e=>e.g===`${AYEN[a-1]} ${g}`).map(e=>e.t)])].filter(iyiEn);
-  let gunHtml=tek.map(t=>`<li>${es(t)}</li>`).join('')+enTek.slice(0,4).map(t=>`<li>${es(t)} <small>· İngilizce Vikipedi</small></li>`).join('');
-  let ustKart=[...tek,...enTek].slice(0,3);
+  let gunHtml=tek.map(t=>`<li>${es(t)}</li>`).join('')+enTek.slice(0,tek.length?0:4).map(t=>`<li>${es(t)} <small>· İngilizce Vikipedi</small></li>`).join('');
+  let ustKart=[...tek,...(tek.length?[]:enTek)].slice(0,3);
   if(!gunHtml){
     const yk=(L,en)=>L.map(e=>({d:en?enGun(e.g):trGun(e.g),t:e.t,en})).filter(e=>e.d&&e.d[0]>=0).map(e=>({...e,fark:Math.round((new Date(y,e.d[0],e.d[1])-d)/864e5)}))
       .filter(e=>Math.abs(e.fark)<=21&&e.fark!==0).sort((p,q)=>Math.abs(p.fark)-Math.abs(q.fark));
