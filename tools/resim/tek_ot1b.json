@@ -1,0 +1,12 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/tek_ot1_base.png"
+ ],
+ "items": [
+  {
+   "name": "ot1",
+   "prompt": "Edit the reference image. Keep everything the same (girl, pose, sneakers, bus, rain, bus stop, lighting, camera). Change ONLY the bus front door: it is now CLOSED (glass folding door panels shut), and through the clear glass of the closed door and windshield the driver's seat is still clearly visible and EMPTY."
+  }
+ ]
+}
