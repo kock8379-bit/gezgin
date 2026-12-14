@@ -1,0 +1,34 @@
+{
+ "id": "bursa-panorama",
+ "sehir": "Bursa",
+ "rehber": "bursa",
+ "ust": "BURSA · 3 DURAK",
+ "baslik": "Bursa’da Panorama 1326’dan Emir Sultan’a",
+ "kisa": "Panorama 1326 ve Yeşil Medrese",
+ "giris": "Bursa’nın fethini anlatan panoramadan Yeşil Medrese’deki müzeye, oradan Emir Sultan Camii’ne.",
+ "aciklama": "Bursa yürüyüş rotası: Panorama 1326, Türk İslam Eserleri Müzesi, Emir Sultan Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Panorama 1326",
+   "lat": 40.186418,
+   "lon": 29.075158,
+   "wiki": "en:Bursa",
+   "metin": "1326’da Bursa’nın fethini 360 derecelik dev resimle anlatan panorama müzesi."
+  },
+  {
+   "ad": "Türk İslam Eserleri Müzesi",
+   "lat": 40.181579,
+   "lon": 29.07311,
+   "wiki": "en:Green Mosque, Bursa",
+   "metin": "Yeşil Külliyesi’nin 15. yüzyıl medresesinde; çini, el yazması ve ahşap eserler sergileniyor."
+  },
+  {
+   "ad": "Emir Sultan Camii",
+   "lat": 40.181108,
+   "lon": 29.081038,
+   "wiki": "en:Emir Sultan Mosque",
+   "metin": "Yıldırım Bayezid’in damadı Emir Sultan adına yapılan cami; 19. yüzyıldaki depremden sonra yenilendi."
+  }
+ ]
+}

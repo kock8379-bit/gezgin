@@ -1736,5 +1736,126 @@
   "lon": 32.86412,
   "foto": "",
   "wiki": "en:Taceddin Dervish Lodge"
+ },
+ {
+  "id": "izmir-kordon-muzeler",
+  "url": "/rota/izmir-kordon-muzeler/",
+  "ad": "Kordon müzeleri",
+  "sehir": "İzmir",
+  "alt": "3 durak · 1,7 km · ~1 saat",
+  "lat": 38.43087,
+  "lon": 27.13848,
+  "foto": "",
+  "wiki": "en:Ahmet Piriştina City Archive and Museum"
+ },
+ {
+  "id": "bursa-panorama",
+  "url": "/rota/bursa-panorama/",
+  "ad": "Panorama 1326 ve Yeşil Medrese",
+  "sehir": "Bursa",
+  "alt": "3 durak · 2,2 km · ~1 saat",
+  "lat": 40.18303,
+  "lon": 29.07644,
+  "foto": "",
+  "wiki": "en:Bursa"
+ },
+ {
+  "id": "bursa-merinos",
+  "url": "/rota/bursa-merinos/",
+  "ad": "Merinos Parkı ve müzeleri",
+  "sehir": "Bursa",
+  "alt": "4 durak · 0,6 km · ~1,5 saat",
+  "lat": 40.2001,
+  "lon": 29.05167,
+  "foto": "",
+  "wiki": "en:Merinos Park"
+ },
+ {
+  "id": "bursa-irgandi",
+  "url": "/rota/bursa-irgandi/",
+  "ad": "Kent Müzesi ve Irgandı Köprüsü",
+  "sehir": "Bursa",
+  "alt": "3 durak · 2,0 km · ~45 dakika",
+  "lat": 40.17948,
+  "lon": 29.06746,
+  "foto": "",
+  "wiki": "en:Bursa"
+ },
+ {
+  "id": "antalya-kaleici-muzeler",
+  "url": "/rota/antalya-kaleici-muzeler/",
+  "ad": "Kaleiçi müzeleri",
+  "sehir": "Antalya",
+  "alt": "3 durak · 1,1 km · ~45 dakika",
+  "lat": 36.88393,
+  "lon": 30.70671,
+  "foto": "",
+  "wiki": "en:Yivli Minaret Mosque"
+ },
+ {
+  "id": "konya-panorama",
+  "url": "/rota/konya-panorama/",
+  "ad": "Koyunoğlu ve Panorama Konya",
+  "sehir": "Konya",
+  "alt": "3 durak · 1,3 km · ~1 saat",
+  "lat": 37.8689,
+  "lon": 32.51078,
+  "foto": "",
+  "wiki": "en:Koyunoğlu Museum"
+ },
+ {
+  "id": "kayseri-gevhernesibe",
+  "url": "/rota/kayseri-gevhernesibe/",
+  "ad": "Gevher Nesibe ve Kayseri çarşısı",
+  "sehir": "Kayseri",
+  "alt": "4 durak · 1,8 km · ~1 saat",
+  "lat": 38.72166,
+  "lon": 35.48606,
+  "foto": "",
+  "wiki": "en:Gevher Nesibe Medical Museum"
+ },
+ {
+  "id": "gaziantep-hanlar",
+  "url": "/rota/gaziantep-hanlar/",
+  "ad": "Gaziantep hanları",
+  "sehir": "Gaziantep",
+  "alt": "4 durak · 1,5 km · ~45 dakika",
+  "lat": 37.0612,
+  "lon": 37.3877,
+  "foto": "",
+  "wiki": "en:Gaziantep"
+ },
+ {
+  "id": "odunpazari-muzeler",
+  "url": "/rota/odunpazari-muzeler/",
+  "ad": "Odunpazarı müzeleri",
+  "sehir": "Eskişehir",
+  "alt": "4 durak · 0,7 km · ~1,5 saat",
+  "lat": 39.76382,
+  "lon": 30.524,
+  "foto": "",
+  "wiki": "en:Odunpazarı"
+ },
+ {
+  "id": "eskisehir-haller",
+  "url": "/rota/eskisehir-haller/",
+  "ad": "Haller ve Adalar",
+  "sehir": "Eskişehir",
+  "alt": "3 durak · 1,4 km · ~45 dakika",
+  "lat": 39.77891,
+  "lon": 30.5161,
+  "foto": "",
+  "wiki": "en:Eskişehir"
+ },
+ {
+  "id": "trabzon-bedesten",
+  "url": "/rota/trabzon-bedesten/",
+  "ad": "Trabzon çarşısı",
+  "sehir": "Trabzon",
+  "alt": "4 durak · 1,1 km · ~45 dakika",
+  "lat": 41.00677,
+  "lon": 39.72415,
+  "foto": "",
+  "wiki": "en:Trabzon"
  }
 ]

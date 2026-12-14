@@ -1,0 +1,41 @@
+{
+ "id": "odunpazari-muzeler",
+ "sehir": "Eskişehir",
+ "rehber": "eskisehir",
+ "ust": "ESKİŞEHİR · 4 DURAK",
+ "baslik": "Odunpazarı’nın küçük müzeleri",
+ "kisa": "Odunpazarı müzeleri",
+ "giris": "Cam sanatları müzesinden Kurtuluş Müzesi’ne, ahşap eserler müzesinden Kazan Tatarları’nın evine.",
+ "aciklama": "Eskişehir yürüyüş rotası: Çağdaş Cam Sanatları Müzesi, Kurtuluş Müzesi, Ahşap Eserler Müzesi, Kazan Tatarları Müze Evi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Çağdaş Cam Sanatları Müzesi",
+   "lat": 39.76515,
+   "lon": 30.521873,
+   "wiki": "en:Odunpazarı",
+   "metin": "Türkiye’nin ilk çağdaş cam sanatları müzesi."
+  },
+  {
+   "ad": "Kurtuluş Müzesi",
+   "lat": 39.764696,
+   "lon": 30.523572,
+   "wiki": "en:Odunpazarı",
+   "metin": "Eskişehir’in Kurtuluş Savaşı yıllarını anlatan müze."
+  },
+  {
+   "ad": "Ahşap Eserler Müzesi",
+   "lat": 39.763295,
+   "lon": 30.524891,
+   "wiki": "en:Odunpazarı",
+   "metin": "Anadolu’nun ahşap işçiliği örneklerinin sergilendiği müze."
+  },
+  {
+   "ad": "Kazan Tatarları Müze Evi",
+   "lat": 39.762125,
+   "lon": 30.52568,
+   "wiki": "en:Odunpazarı",
+   "metin": "Eskişehir’e göç eden Kazan Tatarlarının kültürünü anlatan müze ev."
+  }
+ ]
+}

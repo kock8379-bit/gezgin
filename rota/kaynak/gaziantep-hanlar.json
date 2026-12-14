@@ -1,0 +1,41 @@
+{
+ "id": "gaziantep-hanlar",
+ "sehir": "Gaziantep",
+ "rehber": "gaziantep",
+ "ust": "GAZİANTEP · 4 DURAK",
+ "baslik": "Gaziantep’te tarihi hanlar",
+ "kisa": "Gaziantep hanları",
+ "giris": "Restore edilen tarihi hanlardan Milli Mücadele Müzesi’ne.",
+ "aciklama": "Gaziantep yürüyüş rotası: Millet Hanı, Tarihi Buğday Hanı, Mecidiye Han, Şahinbey Milli Mücadele Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Millet Hanı",
+   "lat": 37.064769,
+   "lon": 37.384205,
+   "wiki": "en:Gaziantep",
+   "metin": "Kalenin eteğindeki tarihi han."
+  },
+  {
+   "ad": "Tarihi Buğday Hanı",
+   "lat": 37.061616,
+   "lon": 37.388341,
+   "wiki": "en:Gaziantep",
+   "metin": "Restore edilen tarihi han; avlusu kafe ve konaklama yeri."
+  },
+  {
+   "ad": "Mecidiye Han",
+   "lat": 37.060509,
+   "lon": 37.38729,
+   "wiki": "en:Gaziantep",
+   "metin": "Çarşı bölgesindeki tarihi han."
+  },
+  {
+   "ad": "Şahinbey Milli Mücadele Müzesi",
+   "lat": 37.057921,
+   "lon": 37.39098,
+   "wiki": "en:Gaziantep",
+   "metin": "1920–1921 Antep savunmasını anlatan müze."
+  }
+ ]
+}

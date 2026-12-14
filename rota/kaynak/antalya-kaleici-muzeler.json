@@ -1,0 +1,34 @@
+{
+ "id": "antalya-kaleici-muzeler",
+ "sehir": "Antalya",
+ "rehber": "antalya",
+ "ust": "ANTALYA · 3 DURAK",
+ "baslik": "Kaleiçi’nin müzeleri",
+ "kisa": "Kaleiçi müzeleri",
+ "giris": "Mevlevihane’den eski bir kilisedeki Kaleiçi Müzesi’ne, oradan Atatürk Evi’ne.",
+ "aciklama": "Antalya yürüyüş rotası: Mevlevihane Müzesi, Kaleiçi Müzesi, Atatürk Evi Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Mevlevihane Müzesi",
+   "lat": 36.886937,
+   "lon": 30.704299,
+   "wiki": "en:Yivli Minaret Mosque",
+   "metin": "Yivli Minare’nin yanındaki tarihi Mevlevihane; bugün müze."
+  },
+  {
+   "ad": "Kaleiçi Müzesi",
+   "lat": 36.884165,
+   "lon": 30.7077,
+   "wiki": "en:Suna-İnan Kıraç Kaleiçi Museum",
+   "metin": "Restore edilmiş tarihi bir Antalya evi ve eski Aya Yorgi Kilisesi’nde; etnografya ve seramik koleksiyonu."
+  },
+  {
+   "ad": "Atatürk Evi Müzesi",
+   "lat": 36.880694,
+   "lon": 30.70813,
+   "wiki": "en:Antalya",
+   "metin": "Atatürk’ün Antalya ziyaretinde kaldığı ev; bugün müze."
+  }
+ ]
+}

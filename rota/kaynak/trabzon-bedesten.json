@@ -1,0 +1,41 @@
+{
+ "id": "trabzon-bedesten",
+ "sehir": "Trabzon",
+ "rehber": "trabzon",
+ "ust": "TRABZON · 4 DURAK",
+ "baslik": "Trabzon’da Ortahisar’dan bedestene",
+ "kisa": "Trabzon çarşısı",
+ "giris": "Ortahisar Tarih Müzesi’nden tarihi bedestene, Yalı Han’dan Şehir Müzesi’ne.",
+ "aciklama": "Trabzon yürüyüş rotası: Ortahisar Tarih Müzesi, Bedesten Çarşısı, Yalı Han, Trabzon Şehir Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Ortahisar Tarih Müzesi",
+   "lat": 41.004974,
+   "lon": 39.721144,
+   "wiki": "en:Trabzon",
+   "metin": "Trabzon’un tarihini anlatan müze."
+  },
+  {
+   "ad": "Bedesten Çarşısı",
+   "lat": 41.007801,
+   "lon": 39.723656,
+   "wiki": "en:Trabzon",
+   "metin": "Trabzon’un tarihi bedesteni; restore edilerek çarşı olarak kullanılıyor."
+  },
+  {
+   "ad": "Yalı Han",
+   "lat": 41.008352,
+   "lon": 39.723737,
+   "wiki": "en:Trabzon",
+   "metin": "Bedestenin yakınındaki tarihi han."
+  },
+  {
+   "ad": "Trabzon Şehir Müzesi",
+   "lat": 41.005964,
+   "lon": 39.728054,
+   "wiki": "en:Trabzon",
+   "metin": "Trabzon’un kent yaşamını ve geçmişini anlatan müze."
+  }
+ ]
+}

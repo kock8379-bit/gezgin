@@ -1,0 +1,34 @@
+{
+ "id": "izmir-kordon-muzeler",
+ "sehir": "İzmir",
+ "rehber": "izmir",
+ "ust": "İZMİR · 3 DURAK",
+ "baslik": "İzmir’de Kordon boyunca müzeler",
+ "kisa": "Kordon müzeleri",
+ "giris": "Kent arşivinden Kordon’daki sanat merkezine, oradan Atatürk Müzesi’ne.",
+ "aciklama": "İzmir yürüyüş rotası: Ahmet Piriştina Kent Arşivi ve Müzesi, Arkas Sanat Merkezi, Atatürk Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Ahmet Piriştina Kent Arşivi ve Müzesi",
+   "lat": 38.42498,
+   "lon": 27.137918,
+   "wiki": "en:Ahmet Piriştina City Archive and Museum",
+   "metin": "İzmir’in kent tarihini fotoğraflar, belgeler ve eşyalarla anlatan müze."
+  },
+  {
+   "ad": "Arkas Sanat Merkezi",
+   "lat": 38.431923,
+   "lon": 27.136958,
+   "wiki": "en:Kordon, İzmir",
+   "metin": "Kordon üzerindeki tarihi bir binada, Arkas koleksiyonundan sergilerin açıldığı sanat merkezi."
+  },
+  {
+   "ad": "Atatürk Müzesi",
+   "lat": 38.435693,
+   "lon": 27.140567,
+   "wiki": "en:Atatürk Museum (İzmir)",
+   "metin": "Kordon’daki 19. yüzyıl evi; Atatürk İzmir’e geldiğinde burada kaldı."
+  }
+ ]
+}

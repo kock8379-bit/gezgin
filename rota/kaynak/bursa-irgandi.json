@@ -1,0 +1,34 @@
+{
+ "id": "bursa-irgandi",
+ "sehir": "Bursa",
+ "rehber": "bursa",
+ "ust": "BURSA · 3 DURAK",
+ "baslik": "Bursa’da Kent Müzesi’nden Irgandı Köprüsü’ne",
+ "kisa": "Kent Müzesi ve Irgandı Köprüsü",
+ "giris": "Kent müzesinden dükkânlı Osmanlı köprüsüne, oradan Temenyeri’ndeki tarihi köşke.",
+ "aciklama": "Bursa yürüyüş rotası: Bursa Kent Müzesi, Irgandı Köprüsü, Hünkâr Köşkü. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Bursa Kent Müzesi",
+   "lat": 40.182387,
+   "lon": 29.066437,
+   "wiki": "en:Bursa",
+   "metin": "Eski adliye binasında; Bursa’nın tarihini ve zanaatlarını anlatan müze."
+  },
+  {
+   "ad": "Irgandı Köprüsü",
+   "lat": 40.181925,
+   "lon": 29.070849,
+   "wiki": "en:Irgandı Bridge",
+   "metin": "1442’de yapılan, üzerinde dükkânlar bulunan çarşılı köprü; bugün el sanatları atölyeleri var."
+  },
+  {
+   "ad": "Hünkâr Köşkü",
+   "lat": 40.174132,
+   "lon": 29.06509,
+   "wiki": "en:Bursa",
+   "metin": "Temenyeri Parkı’ndaki tarihi köşk; bugün müze olarak geziliyor."
+  }
+ ]
+}

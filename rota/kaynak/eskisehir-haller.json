@@ -1,0 +1,34 @@
+{
+ "id": "eskisehir-haller",
+ "sehir": "Eskişehir",
+ "rehber": "eskisehir",
+ "ust": "ESKİŞEHİR · 3 DURAK",
+ "baslik": "Eskişehir’de Haller’den Adalar’a",
+ "kisa": "Haller ve Adalar",
+ "giris": "Eski hal binasından Porsuk’un köprülerine, oradan Adalar’a.",
+ "aciklama": "Eskişehir yürüyüş rotası: Haller Gençlik Merkezi, Köprübaşı, Adalar. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Haller Gençlik Merkezi",
+   "lat": 39.781327,
+   "lon": 30.513094,
+   "wiki": "en:Eskişehir",
+   "metin": "Eski şehir hali binası; restore edilerek gençlik ve kültür merkezi oldu."
+  },
+  {
+   "ad": "Köprübaşı",
+   "lat": 39.779214,
+   "lon": 30.519375,
+   "wiki": "en:Eskişehir",
+   "metin": "Porsuk üzerindeki köprülerin buluştuğu, tramvayların geçtiği meydan."
+  },
+  {
+   "ad": "Adalar",
+   "lat": 39.776194,
+   "lon": 30.515821,
+   "wiki": "en:Eskişehir",
+   "metin": "Porsuk Çayı kıyısındaki kafeler ve gondol turlarıyla şehrin en canlı yeri."
+  }
+ ]
+}

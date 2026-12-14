@@ -1,0 +1,41 @@
+{
+ "id": "bursa-merinos",
+ "sehir": "Bursa",
+ "rehber": "bursa",
+ "ust": "BURSA · 4 DURAK",
+ "baslik": "Bursa’da Merinos fabrikasından müzelere",
+ "kisa": "Merinos Parkı ve müzeleri",
+ "giris": "Cumhuriyet’in ilk büyük fabrikalarından birinin bahçesinde tekstil, göç ve enerji müzelerine.",
+ "aciklama": "Bursa yürüyüş rotası: Merinos Parkı, Merinos Tekstil Sanayi Müzesi, Bursa Göç Tarihi Müzesi, Merinos Enerji Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Merinos Parkı",
+   "lat": 40.199568,
+   "lon": 29.053198,
+   "wiki": "en:Merinos Park",
+   "metin": "Eski Merinos fabrikasının yerinde kurulan büyük park."
+  },
+  {
+   "ad": "Merinos Tekstil Sanayi Müzesi",
+   "lat": 40.199686,
+   "lon": 29.051572,
+   "wiki": "en:Merinos Park",
+   "metin": "1938’de açılan Merinos fabrikasının binasında, tekstil üretiminin tarihini anlatan müze."
+  },
+  {
+   "ad": "Bursa Göç Tarihi Müzesi",
+   "lat": 40.200113,
+   "lon": 29.051363,
+   "wiki": "en:Bursa",
+   "metin": "Bursa’ya Balkanlar ve Kafkaslardan yapılan göçlerin hikâyesini anlatan müze."
+  },
+  {
+   "ad": "Merinos Enerji Müzesi",
+   "lat": 40.201026,
+   "lon": 29.050565,
+   "wiki": "en:Merinos Park",
+   "metin": "Fabrikanın eski enerji santralinde; dev makinelerin sergilendiği müze."
+  }
+ ]
+}

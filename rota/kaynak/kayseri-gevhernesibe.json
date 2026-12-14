@@ -1,0 +1,41 @@
+{
+ "id": "kayseri-gevhernesibe",
+ "sehir": "Kayseri",
+ "rehber": "kayseri",
+ "ust": "KAYSERİ · 4 DURAK",
+ "baslik": "Kayseri’de Gevher Nesibe’den bedestene",
+ "kisa": "Gevher Nesibe ve Kayseri çarşısı",
+ "giris": "Anadolu’nun ilk şifahanelerinden birinden saat kulesine, bedestenden Danişmendli beyinin türbesine.",
+ "aciklama": "Kayseri yürüyüş rotası: Gevher Nesibe Şifahanesi, Saat Kulesi, Kayseri Bedesteni, Melik Mehmed Gazi Türbesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Gevher Nesibe Şifahanesi",
+   "lat": 38.724101,
+   "lon": 35.484175,
+   "wiki": "en:Gevher Nesibe Medical Museum",
+   "metin": "1206’da yapılan şifahane ve tıp medresesi; Anadolu’nun ilk hastanelerinden. Bugün müze."
+  },
+  {
+   "ad": "Saat Kulesi",
+   "lat": 38.72228,
+   "lon": 35.487975,
+   "wiki": "en:Kayseri",
+   "metin": "Cumhuriyet Meydanı’ndaki tarihi saat kulesi."
+  },
+  {
+   "ad": "Kayseri Bedesteni",
+   "lat": 38.72058,
+   "lon": 35.486346,
+   "wiki": "en:Kayseri",
+   "metin": "15. yüzyıldan kalma tarihi bedesten; çevresi kapalı çarşı."
+  },
+  {
+   "ad": "Melik Mehmed Gazi Türbesi",
+   "lat": 38.719678,
+   "lon": 35.485746,
+   "wiki": "en:Kayseri",
+   "metin": "Danişmendli hükümdarı Melik Mehmed Gazi’nin türbesi; Ulu Cami’nin yakınında."
+  }
+ ]
+}
