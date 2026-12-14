@@ -1,0 +1,34 @@
+{
+ "id": "tophane-modern",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Tophane’den İstanbul Modern’e",
+ "kisa": "Tophane ve Galataport",
+ "giris": "Osmanlı’nın top dökümhanesinden barok camiye, oradan deniz kıyısındaki modern sanat müzesine.",
+ "aciklama": "İstanbul yürüyüş rotası: Tophane-i Amire, Nusretiye Camii, İstanbul Modern. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Tophane-i Amire",
+   "lat": 41.02671,
+   "lon": 28.982883,
+   "wiki": "tr:Tophane",
+   "metin": "Osmanlı’nın top dökümhanesi; bugün üniversite kültür ve sanat merkezi."
+  },
+  {
+   "ad": "Nusretiye Camii",
+   "lat": 41.027328,
+   "lon": 28.983161,
+   "wiki": "en:Nusretiye Mosque",
+   "metin": "II. Mahmud döneminde 1826’da tamamlandı; ince minareleri ve barok-ampir süslemeleriyle ünlü."
+  },
+  {
+   "ad": "İstanbul Modern",
+   "lat": 41.025911,
+   "lon": 28.982812,
+   "wiki": "en:Istanbul Modern",
+   "metin": "Türkiye’nin ilk modern sanat müzesi; Galataport’taki yeni binası Renzo Piano’nun tasarımı."
+  }
+ ]
+}

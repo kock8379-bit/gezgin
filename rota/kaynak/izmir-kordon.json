@@ -1,0 +1,34 @@
+{
+ "id": "izmir-kordon",
+ "sehir": "İzmir",
+ "rehber": "izmir",
+ "ust": "İZMİR · 3 DURAK",
+ "baslik": "İzmir’de Kordon boyu",
+ "kisa": "Kordon ve Alsancak",
+ "giris": "Denize sıfır Kordon’dan tarihi Alsancak Garı’na, eski Levanten evlerinin sokaklarından geçerek.",
+ "aciklama": "İzmir yürüyüş rotası: Kordon, Kıbrıs Şehitleri Caddesi, Alsancak Garı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Kordon",
+   "lat": 38.432851,
+   "lon": 27.13769,
+   "wiki": "en:Alsancak",
+   "metin": "Körfez boyunca uzanan yürüyüş yolu; gün batımında İzmir’in en kalabalık ve en güzel yeri."
+  },
+  {
+   "ad": "Kıbrıs Şehitleri Caddesi",
+   "lat": 38.437242,
+   "lon": 27.143217,
+   "wiki": "en:Alsancak",
+   "metin": "Alsancak’ın yaya caddesi; eski taş evler, dükkânlar ve kafelerle dolu."
+  },
+  {
+   "ad": "Alsancak Garı",
+   "lat": 38.438889,
+   "lon": 27.148611,
+   "wiki": "en:Alsancak railway station",
+   "metin": "1858’de yapılan, Anadolu’nun en eski garlarından. İzmir–Aydın demiryolunun başlangıcı."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "kocatepe-kizilay",
+ "sehir": "Ankara",
+ "rehber": "ankara",
+ "ust": "ANKARA · 3 DURAK",
+ "baslik": "Kocatepe’den Kızılay’a",
+ "kisa": "Kocatepe Camii ve Kızılay",
+ "giris": "Ankara’nın en büyük camisinden şehrin kalbi Kızılay meydanına, oradan Güvenpark’a.",
+ "aciklama": "Ankara yürüyüş rotası: Kocatepe Camii, Kızılay Meydanı, Güvenpark. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Kocatepe Camii",
+   "lat": 39.916667,
+   "lon": 32.860833,
+   "wiki": "en:Kocatepe Mosque",
+   "metin": "1987’de tamamlanan, Ankara’nın en büyük camisi; dört minaresiyle şehrin her yerinden görünür."
+  },
+  {
+   "ad": "Kızılay Meydanı",
+   "lat": 39.920993,
+   "lon": 32.854018,
+   "wiki": "en:Kızılay Square",
+   "metin": "Ankara’nın merkezi; adını eskiden burada bulunan Kızılay binasından alır."
+  },
+  {
+   "ad": "Güvenpark",
+   "lat": 39.9193,
+   "lon": 32.8532,
+   "wiki": "en:Güvenpark",
+   "metin": "Kızılay’ın yanındaki şehir parkı; ortasında Güven Anıtı yer alır."
+  }
+ ]
+}

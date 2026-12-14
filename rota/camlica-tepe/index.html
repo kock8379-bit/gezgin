@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1d">
+<title>Çamlıca Tepesi ve Çamlıca Camii – 3 durak, 3,3 km yürüyüş | Gezgin</title>
+<meta name="description" content="İstanbul yürüyüş rotası: Çamlıca Camii, Büyük Çamlıca Tepesi, Çamlıca Kulesi. Harita ve yol tarifi.">
+<link rel="canonical" href="https://gezginharita.com/rota/camlica-tepe/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Gezgin">
+<meta property="og:title" content="Çamlıca Tepesi ve Çamlıca Camii · 3 durak"><meta property="og:description" content="İstanbul yürüyüş rotası: Çamlıca Camii, Büyük Çamlıca Tepesi, Çamlıca Kulesi. Harita ve yol tarifi.">
+<meta property="og:url" content="https://gezginharita.com/rota/camlica-tepe/"><meta property="og:image" content="https://gezginharita.com/icon-512.png"><meta property="og:locale" content="tr_TR">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../icon-192.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>:root{color-scheme:light dark;--bg:light-dark(#f6efe4,#17120e);--card:light-dark(#fffaf2,#241b15);--ink:light-dark(#2a1a12,#f3e9dc);--mute:light-dark(#6b5b4e,#b3a291);--brand:#7a2e1d;--cream:#fbeee0;--line:light-dark(#e4d6c4,#3a2c22);--link:light-dark(#7a2e1d,#f3c38f)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0}a{color:var(--link)}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}nav{background:var(--brand)}nav .wrap{display:flex;align-items:center;gap:12px;min-height:56px}
+nav a{color:var(--cream);text-decoration:none;font-weight:700}nav .logo{font:800 22px Georgia,serif;margin-right:auto}
+header{padding:30px 0 6px}.k{font-weight:800;letter-spacing:3px;font-size:13px;color:var(--mute)}h1{font-size:clamp(32px,7vw,48px);margin:6px 0}
+.lead{font-size:19px;margin:12px 0 18px}#map{height:58vh;min-height:360px;border-radius:16px;border:1px solid var(--line)}
+.cta{display:inline-flex;align-items:center;min-height:48px;background:var(--brand);color:var(--cream);padding:0 22px;border-radius:24px;font-weight:700;text-decoration:none;margin:14px 10px 4px 0;border:0;font-size:16px;cursor:pointer}
+.cta.sec{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+ol.d{list-style:none;padding:0;margin:22px 0}ol.d li{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:0 0 16px}
+ol.d img{width:100%;height:260px;object-fit:cover;display:block}ol.d .in{padding:14px 18px}ol.d h2{font-size:24px}ol.d .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;font:800 15px system-ui;margin-right:8px;vertical-align:3px}
+ol.d p{margin:6px 0 0}.mini{font-size:13px;color:var(--mute)}footer{background:#1f1612;color:var(--cream);padding:24px 0;font-size:14px;margin-top:30px}footer a{color:#f3c38f}
+.pin{width:30px;height:30px;border-radius:50%;background:#c22a1a;color:#fff;border:3px solid #fff;display:grid;place-items:center;font:800 14px system-ui;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+figure.wf{margin:0;height:260px;background:var(--line);position:relative}figure.wf img{height:260px}figure.wf figcaption{position:absolute;right:8px;bottom:6px;left:8px;text-align:right;font-size:11px;color:#fff;text-shadow:0 1px 3px #000;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}figure.wf figcaption a{color:#fff}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="../../">Gezgin</a><a href="../">Rotalar</a><a href="../../istanbul/">İstanbul</a></div></nav>
+<main class="wrap">
+<header><div class="k">İSTANBUL · 3 DURAK</div><h1>Çamlıca Tepesi ve Çamlıca Camii</h1>
+<p class="lead">Türkiye’nin en büyük camisinden İstanbul’un en bilinen manzara tepesine. Toplam 3,3 km; yaklaşık 1 saat.</p></header>
+<div id="map" role="region" aria-label="Rota haritası"></div>
+<a class="cta" id="git" target="_blank" rel="noopener">🚶 Google Haritalar’da yürüyüş tarifi</a>
+<button class="cta sec" id="kopya">🔗 Rotayı paylaş</button>
+<ol class="d">
+<li><figure class="wf" data-wiki="en:Çamlıca Mosque"></figure><div class="in"><h2><span class="n">1</span>Çamlıca Camii</h2><p>2019’da açılan, Türkiye’nin en büyük camisi. Altında sanat galerisi ve müze var.</p></div></li>
+<li><figure class="wf" data-wiki="en:Çamlıca Hill"></figure><div class="in"><h2><span class="n">2</span>Büyük Çamlıca Tepesi</h2><p>İstanbul’un en yüksek tepelerinden; Boğaz, köprüler ve tarihi yarımada aynı anda görünür.</p></div></li>
+<li><figure class="wf" data-wiki="en:Çamlıca Tower"></figure><div class="in"><h2><span class="n">3</span>Çamlıca Kulesi</h2><p>Küçük Çamlıca’daki 369 metrelik TV-radyo kulesi; seyir terası ve restoranı var.</p></div></li>
+</ol>
+<p class="mini">Harita ve yaya rotası © OpenStreetMap katkıcıları. Mesafe ve süre yaklaşıktır; ziyaret saatlerini gitmeden kontrol et.</p>
+<p><a class="cta sec" href="../../istanbul/">Gezgin’de İstanbul’un diğer yerleri →</a></p>
+<p><a class="cta sec" href="../">Diğer yürüyüş rotaları →</a></p>
+</main>
+<footer><div class="wrap">Gezgin · <a href="../../gizlilik.html">Gizlilik</a> · Bu sayfa çerez ya da izleme kullanmaz.</div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const D=[["Çamlıca Camii", 41.0347, 29.0708], ["Büyük Çamlıca Tepesi", 41.0275, 29.068333], ["Çamlıca Kulesi", 41.01644, 29.06547]];
+const R=[[41.035143, 29.07126], [41.035116, 29.071306], [41.034863, 29.071736], [41.034795, 29.071794], [41.034842, 29.071885], [41.034956, 29.071998], [41.034965, 29.072008], [41.034994, 29.07204], [41.035063, 29.072113], [41.0351, 29.072152], [41.034878, 29.072497], [41.034829, 29.072549], [41.0348, 29.072579], [41.034746, 29.072627], [41.034684, 29.07268], [41.034464, 29.07283], [41.03438, 29.072888], [41.034259, 29.072939], [41.034102, 29.072963], [41.033749, 29.072966], [41.033455, 29.072919], [41.033176, 29.072893], [41.033094, 29.072893], [41.033022, 29.072907], [41.032951, 29.072939], [41.032894, 29.072994], [41.03288, 29.073072], [41.032862, 29.073116], [41.032842, 29.072944], [41.032835, 29.07289], [41.032809, 29.072839], [41.032772, 29.072825], [41.032741, 29.072832], [41.032709, 29.072845], [41.032694, 29.072862], [41.032662, 29.07291], [41.03267, 29.072957], [41.032677, 29.073005], [41.032666, 29.073148], [41.032208, 29.072971], [41.032179, 29.072963], [41.03215, 29.072955], [41.031926, 29.072928], [41.0318, 29.072917], [41.031332, 29.073135], [41.031108, 29.072665], [41.031001, 29.07238], [41.030881, 29.071947], [41.030862, 29.071846], [41.030854, 29.071729], [41.030827, 29.071732], [41.030786, 29.071739], [41.030071, 29.071853], [41.030045, 29.071648], [41.030011, 29.071313], [41.029967, 29.070817], [41.029823, 29.070762], [41.029642, 29.070698], [41.029442, 29.070522], [41.029293, 29.070318], [41.029269, 29.070239], [41.029204, 29.070019], [41.028712, 29.069685], [41.028672, 29.069495], [41.0285, 29.069144], [41.028314, 29.06881], [41.028185, 29.068579], [41.028153, 29.068508], [41.027768, 29.0684], [41.027766, 29.068422], [41.027758, 29.068441], [41.027736, 29.068457], [41.027705, 29.068458], [41.027675, 29.068438], [41.027659, 29.068406], [41.027653, 29.068379], [41.027502, 29.068325], [41.027111, 29.068185], [41.027144, 29.068071], [41.027165, 29.067949], [41.027169, 29.067921], [41.027057, 29.067158], [41.027032, 29.067007], [41.026992, 29.066938], [41.026716, 29.06658], [41.026466, 29.066187], [41.026283, 29.065643], [41.026254, 29.065558], [41.026107, 29.065522], [41.026076, 29.065501], [41.026067, 29.06547], [41.026067, 29.065439], [41.026082, 29.065393], [41.026168, 29.065232], [41.026208, 29.065132], [41.02621, 29.065097], [41.026198, 29.065062], [41.026093, 29.064966], [41.026047, 29.064902], [41.025999, 29.064821], [41.025964, 29.064766], [41.025872, 29.064693], [41.025831, 29.064648], [41.025791, 29.064569], [41.025762, 29.064562], [41.025695, 29.064557], [41.025399, 29.064571], [41.025277, 29.064566], [41.024848, 29.064576], [41.024455, 29.064483], [41.024243, 29.064443], [41.024157, 29.064422], [41.02384, 29.064387], [41.023639, 29.064352], [41.023613, 29.064338], [41.022674, 29.063809], [41.022716, 29.063778], [41.022498, 29.063634], [41.02209, 29.063347], [41.022093, 29.06326], [41.022109, 29.062928], [41.022105, 29.062738], [41.022104, 29.062453], [41.022106, 29.062385], [41.022028, 29.062387], [41.021955, 29.062388], [41.021956, 29.062336], [41.021964, 29.062006], [41.021969, 29.061776], [41.021969, 29.061747], [41.021658, 29.061864], [41.02157, 29.06187], [41.021496, 29.061828], [41.021432, 29.061738], [41.02139, 29.06167], [41.021352, 29.061607], [41.021292, 29.061572], [41.021252, 29.061577], [41.021233, 29.061579], [41.021203, 29.061596], [41.021154, 29.061648], [41.021125, 29.06173], [41.021091, 29.061871], [41.020993, 29.062262], [41.020926, 29.062452], [41.020906, 29.06248], [41.020888, 29.062492], [41.020871, 29.062491], [41.020774, 29.062383], [41.020734, 29.062341], [41.02064, 29.062303], [41.020589, 29.062323], [41.020544, 29.062377], [41.020389, 29.062634], [41.020343, 29.062701], [41.0203, 29.062756], [41.02026, 29.062803], [41.020228, 29.062834], [41.020114, 29.06292], [41.019792, 29.063169], [41.019782, 29.063233], [41.019785, 29.063293], [41.019824, 29.06343], [41.019843, 29.063484], [41.019542, 29.063397], [41.01946, 29.063678], [41.019397, 29.063756], [41.019368, 29.063792], [41.019302, 29.064032], [41.019277, 29.063979], [41.019211, 29.063941], [41.019166, 29.063937], [41.01909, 29.063965], [41.019033, 29.063998], [41.018975, 29.064044], [41.01889, 29.064159], [41.018836, 29.064193], [41.018796, 29.06424], [41.01878, 29.064296], [41.018783, 29.064358], [41.018749, 29.064352], [41.018722, 29.064348], [41.01868, 29.064341], [41.018686, 29.064202], [41.018548, 29.064355], [41.018109, 29.06483], [41.017741, 29.06524], [41.017516, 29.065444], [41.017275, 29.065739], [41.016855, 29.065156], [41.01682, 29.065189], [41.016743, 29.065125], [41.01674, 29.065163], [41.016717, 29.065454], [41.016574, 29.065701], [41.016581, 29.065744], [41.016585, 29.06577], [41.016461, 29.065867], [41.016117, 29.065879], [41.016167, 29.065816], [41.016303, 29.06564], [41.016303, 29.06564]];
+const m=L.map('map',{scrollWheelZoom:false});
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(m);
+const pl=L.polyline(R,{color:'#c22a1a',weight:5}).addTo(m);
+D.forEach((d,i)=>L.marker([d[1],d[2]],{icon:L.divIcon({className:'',html:'<div class="pin">'+(i+1)+'</div>',iconSize:[30,30],iconAnchor:[15,15]}),title:d[0]}).addTo(m).bindPopup('<b>'+(i+1)+'. '+d[0]+'</b>'));
+m.fitBounds(pl.getBounds(),{padding:[30,30]});
+const q=a=>a[1]+','+a[2];
+document.getElementById('git').href='https://www.google.com/maps/dir/?api=1&travelmode=walking&origin='+q(D[0])+'&destination='+q(D[D.length-1])+(D.length>2?'&waypoints='+encodeURIComponent(D.slice(1,-1).map(q).join('|')):'');
+document.getElementById('kopya').onclick=async()=>{const u=location.origin+location.pathname;try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);document.getElementById('kopya').textContent='✓ Bağlantı kopyalandı'}}catch(e){}};
+/* Fotoğraflar: Wikipedia sayfasının özgür lisanslı görseli, yazar ve lisansıyla */
+const tx=h=>{const d=document.createElement('div');d.innerHTML=h||'';return (d.textContent||'').trim()};
+document.querySelectorAll('figure.wf').forEach(async f=>{try{const [lg,...t]=f.dataset.wiki.split(':'),bas=t.join(':');
+ const j=await (await fetch('https://'+lg+'.wikipedia.org/w/api.php?action=query&prop=pageimages&piprop=thumbnail|name&pithumbsize=1000&redirects=1&format=json&origin=*&titles='+encodeURIComponent(bas))).json();
+ const pg=Object.values(j.query.pages)[0];if(!pg||!pg.thumbnail||!pg.pageimage){f.remove();return}
+ const k=await (await fetch('https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata|url&format=json&origin=*&titles='+encodeURIComponent('File:'+pg.pageimage))).json();
+ const ii=Object.values(k.query.pages)[0].imageinfo;if(!ii){f.remove();return}const md=ii[0].extmetadata||{};
+ const yaz=tx(md.Artist&&md.Artist.value).slice(0,60)||'Wikimedia Commons',lis=tx(md.LicenseShortName&&md.LicenseShortName.value);
+ const im=new Image();im.loading='lazy';im.alt=f.closest('li').querySelector('h2').lastChild.textContent;im.src=pg.thumbnail.source;im.onerror=()=>f.remove();
+ const c=document.createElement('figcaption');const a=document.createElement('a');a.href=ii[0].descriptionurl;a.target='_blank';a.rel='noopener';a.textContent='Fotoğraf: '+yaz+(lis?' · '+lis:'');c.append(a);f.append(im,c)}catch(e){f.remove()}});
+</script>
+</body>
+</html>

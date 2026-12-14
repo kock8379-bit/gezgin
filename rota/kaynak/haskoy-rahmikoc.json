@@ -1,0 +1,34 @@
+{
+ "id": "haskoy-rahmikoc",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Hasköy’de Rahmi Koç Müzesi ve Aynalıkavak",
+ "kisa": "Hasköy ve Haliç kıyısı",
+ "giris": "Haliç kıyısındaki dev sanayi müzesinden Osmanlı’nın zarif kasrına.",
+ "aciklama": "İstanbul yürüyüş rotası: Rahmi M. Koç Müzesi, Hasköy Parkı, Aynalıkavak Kasrı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (müze dahil)",
+ "duraklar": [
+  {
+   "ad": "Rahmi M. Koç Müzesi",
+   "lat": 41.041973,
+   "lon": 28.948569,
+   "wiki": "en:Rahmi M. Koç Museum",
+   "metin": "Eski Osmanlı demir döküm atölyesi ve tersane binalarında; trenler, gemiler, uçaklar ve otomobillerle dolu bir sanayi müzesi."
+  },
+  {
+   "ad": "Hasköy Parkı",
+   "lat": 41.040302,
+   "lon": 28.950885,
+   "wiki": "tr:Hasköy, Beyoğlu",
+   "metin": "Haliç kıyısındaki yürüyüş yolu; karşı kıyıda Balat ve Fener görünür."
+  },
+  {
+   "ad": "Aynalıkavak Kasrı",
+   "lat": 41.03793,
+   "lon": 28.95532,
+   "wiki": "en:Aynalıkavak Pavilion",
+   "metin": "Eski Tersane Sarayı’ndan kalan kasır; bugün Türk müziği çalgılarının sergilendiği müze."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "gulhane-sirkeci",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Gülhane’den Sirkeci Garı’na",
+ "kisa": "Gülhane ve Sirkeci",
+ "giris": "Arkeoloji müzelerinden Topkapı’nın eski bahçesine, oradan Doğu Ekspresi’nin son durağına.",
+ "aciklama": "İstanbul yürüyüş rotası: İstanbul Arkeoloji Müzeleri, Gülhane Parkı, Sirkeci Garı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "İstanbul Arkeoloji Müzeleri",
+   "lat": 41.011699,
+   "lon": 28.981323,
+   "wiki": "en:Istanbul Archaeology Museums",
+   "metin": "Osman Hamdi Bey’in kurduğu müze 1891’de açıldı. İskender Lahdi en ünlü eseri."
+  },
+  {
+   "ad": "Gülhane Parkı",
+   "lat": 41.013026,
+   "lon": 28.980902,
+   "wiki": "en:Gülhane Park",
+   "metin": "Eskiden Topkapı Sarayı’nın dış bahçesiydi; şehrin en eski parklarından. Nisanda laleleriyle ünlü."
+  },
+  {
+   "ad": "Sirkeci Garı",
+   "lat": 41.015,
+   "lon": 28.977222,
+   "wiki": "en:Sirkeci railway station",
+   "metin": "1890’da açılan gar; Doğu Ekspresi’nin son durağıydı. İçinde küçük bir demiryolu müzesi var."
+  }
+ ]
+}

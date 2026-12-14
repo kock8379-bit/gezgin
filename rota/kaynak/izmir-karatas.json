@@ -1,0 +1,34 @@
+{
+ "id": "izmir-karatas",
+ "sehir": "İzmir",
+ "rehber": "izmir",
+ "ust": "İZMİR · 3 DURAK",
+ "baslik": "İzmir’de Asansör ve Karataş",
+ "kisa": "Tarihi Asansör",
+ "giris": "Karataş’ın sahilinden 1907’den kalma asansörle tepeye, oradan Dario Moreno Sokağı’na.",
+ "aciklama": "İzmir yürüyüş rotası: Karataş Sahili, Tarihi Asansör, Dario Moreno Sokağı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Karataş Sahili",
+   "lat": 38.409876,
+   "lon": 27.120522,
+   "wiki": "en:Karataş, Konak",
+   "metin": "Mithatpaşa Caddesi boyunca sakin bir sahil yürüyüşü."
+  },
+  {
+   "ad": "Tarihi Asansör",
+   "lat": 38.408786,
+   "lon": 27.117476,
+   "wiki": "en:Asansör",
+   "metin": "1907’de Nesim Levi tarafından yaptırıldı; aşağı ve yukarı mahalleyi birbirine bağlar. Tepesinden körfez manzarası harika."
+  },
+  {
+   "ad": "Dario Moreno Sokağı",
+   "lat": 38.409129,
+   "lon": 27.117414,
+   "wiki": "en:Asansör",
+   "metin": "Ünlü şarkıcı Dario Moreno’nun çocukluğunun geçtiği, renkli evli merdivenli sokak."
+  }
+ ]
+}

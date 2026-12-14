@@ -1,0 +1,34 @@
+{
+ "id": "camlica-tepe",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Çamlıca Tepesi ve Çamlıca Camii",
+ "kisa": "Büyük Çamlıca",
+ "giris": "Türkiye’nin en büyük camisinden İstanbul’un en bilinen manzara tepesine.",
+ "aciklama": "İstanbul yürüyüş rotası: Çamlıca Camii, Büyük Çamlıca Tepesi, Çamlıca Kulesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Çamlıca Camii",
+   "lat": 41.0347,
+   "lon": 29.0708,
+   "wiki": "en:Çamlıca Mosque",
+   "metin": "2019’da açılan, Türkiye’nin en büyük camisi. Altında sanat galerisi ve müze var."
+  },
+  {
+   "ad": "Büyük Çamlıca Tepesi",
+   "lat": 41.0275,
+   "lon": 29.068333,
+   "wiki": "en:Çamlıca Hill",
+   "metin": "İstanbul’un en yüksek tepelerinden; Boğaz, köprüler ve tarihi yarımada aynı anda görünür."
+  },
+  {
+   "ad": "Çamlıca Kulesi",
+   "lat": 41.01644,
+   "lon": 29.06547,
+   "wiki": "en:Çamlıca Tower",
+   "metin": "Küçük Çamlıca’daki 369 metrelik TV-radyo kulesi; seyir terası ve restoranı var."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sehzadebasi-vefa",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Şehzadebaşı’ndan Vefa’ya",
+ "kisa": "Şehzade Camii ve Vefa",
+ "giris": "Sinan’ın ilk büyük selatin camisinden Bizans’tan kalan kilise-camiye, oradan meşhur bozacıya.",
+ "aciklama": "İstanbul yürüyüş rotası: Şehzade Camii, Kalenderhane Camii, Vefa Bozacısı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Şehzade Camii",
+   "lat": 41.013806,
+   "lon": 28.957167,
+   "wiki": "en:Şehzade Mosque",
+   "metin": "Kanuni’nin genç yaşta ölen oğlu Şehzade Mehmed için Mimar Sinan yaptı; 1548’de tamamlandı. Sinan’ın ‘çıraklık eserim’ dediği cami."
+  },
+  {
+   "ad": "Kalenderhane Camii",
+   "lat": 41.013132,
+   "lon": 28.960304,
+   "wiki": "en:Kalenderhane Mosque",
+   "metin": "Bizans döneminde kilise olarak yapıldı, fetihten sonra camiye çevrildi. Bozdoğan Kemeri’nin hemen yanında."
+  },
+  {
+   "ad": "Vefa Bozacısı",
+   "lat": 41.015324,
+   "lon": 28.958419,
+   "wiki": "en:Vefa",
+   "metin": "1876’dan beri boza satan tarihi dükkân. Kışın tarçınlı ve leblebili boza içmeden dönme."
+  }
+ ]
+}

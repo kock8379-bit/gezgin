@@ -1,0 +1,34 @@
+{
+ "id": "emirgan-koru",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Emirgan’da müzeden koruya",
+ "kisa": "Emirgan Korusu ve Sakıp Sabancı Müzesi",
+ "giris": "Boğaz kıyısındaki köşk müzesinden lale bahçeleriyle ünlü koruya.",
+ "aciklama": "İstanbul yürüyüş rotası: Sakıp Sabancı Müzesi, Emirgan Camii, Emirgan Korusu. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Sakıp Sabancı Müzesi",
+   "lat": 41.099116,
+   "lon": 29.053704,
+   "wiki": "en:Sakıp Sabancı Museum",
+   "metin": "Boğaz kıyısındaki Atlı Köşk’te; hat sanatı koleksiyonu ve büyük sergileriyle ünlü."
+  },
+  {
+   "ad": "Emirgan Camii",
+   "lat": 41.104549,
+   "lon": 29.056264,
+   "wiki": "en:Emirgan",
+   "metin": "Emirgan meydanındaki tarihi cami; önündeki çınarlı meydan çay molası için ideal."
+  },
+  {
+   "ad": "Emirgan Korusu",
+   "lat": 41.109012,
+   "lon": 29.052517,
+   "wiki": "en:Emirgan Park",
+   "metin": "Her nisan Lale Festivali’ne ev sahipliği yapan büyük koru. İçinde Sarı, Pembe ve Beyaz köşkler var."
+  }
+ ]
+}

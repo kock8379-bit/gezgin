@@ -801,5 +801,137 @@
   "lon": 28.97369,
   "foto": "",
   "wiki": "en:Great Palace Mosaic Museum"
+ },
+ {
+  "id": "emirgan-koru",
+  "url": "/rota/emirgan-koru/",
+  "ad": "Emirgan Korusu ve Sakıp Sabancı Müzesi",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,7 km · ~1,5 saat",
+  "lat": 41.10423,
+  "lon": 29.05416,
+  "foto": "",
+  "wiki": "en:Sakıp Sabancı Museum"
+ },
+ {
+  "id": "yedikule-hisar",
+  "url": "/rota/yedikule-hisar/",
+  "ad": "Yedikule Hisarı",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,5 km · ~1 saat",
+  "lat": 40.9957,
+  "lon": 28.92636,
+  "foto": "",
+  "wiki": "en:Yedikule Fortress"
+ },
+ {
+  "id": "tophane-modern",
+  "url": "/rota/tophane-modern/",
+  "ad": "Tophane ve Galataport",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 0,4 km · ~1 saat",
+  "lat": 41.02665,
+  "lon": 28.98295,
+  "foto": "",
+  "wiki": "tr:Tophane"
+ },
+ {
+  "id": "haskoy-rahmikoc",
+  "url": "/rota/haskoy-rahmikoc/",
+  "ad": "Hasköy ve Haliç kıyısı",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 0,9 km · ~2 saat (müze dahil)",
+  "lat": 41.04007,
+  "lon": 28.95159,
+  "foto": "",
+  "wiki": "en:Rahmi M. Koç Museum"
+ },
+ {
+  "id": "gulhane-sirkeci",
+  "url": "/rota/gulhane-sirkeci/",
+  "ad": "Gülhane ve Sirkeci",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,7 km · ~1 saat",
+  "lat": 41.01324,
+  "lon": 28.97982,
+  "foto": "",
+  "wiki": "en:Istanbul Archaeology Museums"
+ },
+ {
+  "id": "sehzadebasi-vefa",
+  "url": "/rota/sehzadebasi-vefa/",
+  "ad": "Şehzade Camii ve Vefa",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 0,6 km · ~45 dakika",
+  "lat": 41.01409,
+  "lon": 28.95863,
+  "foto": "",
+  "wiki": "en:Şehzade Mosque"
+ },
+ {
+  "id": "camlica-tepe",
+  "url": "/rota/camlica-tepe/",
+  "ad": "Büyük Çamlıca",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 3,3 km · ~1 saat",
+  "lat": 41.02621,
+  "lon": 29.0682,
+  "foto": "",
+  "wiki": "en:Çamlıca Mosque"
+ },
+ {
+  "id": "yavuzselim-cukurbostan",
+  "url": "/rota/yavuzselim-cukurbostan/",
+  "ad": "Yavuz Selim ve Çukurbostan",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 0,6 km · ~45 dakika",
+  "lat": 41.02634,
+  "lon": 28.95084,
+  "foto": "",
+  "wiki": "en:Yavuz Selim Mosque"
+ },
+ {
+  "id": "hamamonu-ankara",
+  "url": "/rota/hamamonu-ankara/",
+  "ad": "Hamamönü",
+  "sehir": "Ankara",
+  "alt": "3 durak · 0,7 km · ~45 dakika",
+  "lat": 39.93309,
+  "lon": 32.86483,
+  "foto": "",
+  "wiki": "tr:Hamamönü, Altındağ"
+ },
+ {
+  "id": "kocatepe-kizilay",
+  "url": "/rota/kocatepe-kizilay/",
+  "ad": "Kocatepe Camii ve Kızılay",
+  "sehir": "Ankara",
+  "alt": "3 durak · 1,5 km · ~45 dakika",
+  "lat": 39.91899,
+  "lon": 32.85602,
+  "foto": "",
+  "wiki": "en:Kocatepe Mosque"
+ },
+ {
+  "id": "izmir-kordon",
+  "url": "/rota/izmir-kordon/",
+  "ad": "Kordon ve Alsancak",
+  "sehir": "İzmir",
+  "alt": "3 durak · 1,5 km · ~1 saat",
+  "lat": 38.43633,
+  "lon": 27.14317,
+  "foto": "",
+  "wiki": "en:Alsancak"
+ },
+ {
+  "id": "izmir-karatas",
+  "url": "/rota/izmir-karatas/",
+  "ad": "Tarihi Asansör",
+  "sehir": "İzmir",
+  "alt": "3 durak · 0,4 km · ~45 dakika",
+  "lat": 38.40926,
+  "lon": 27.11847,
+  "foto": "",
+  "wiki": "en:Karataş, Konak"
  }
 ]

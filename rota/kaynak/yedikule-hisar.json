@@ -1,0 +1,34 @@
+{
+ "id": "yedikule-hisar",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Yedikule Hisarı ve kara surları",
+ "kisa": "Yedikule Hisarı",
+ "giris": "Fatih’in yedi kuleli hisarından Bizans’ın Altın Kapı’sına ve surlar boyunca.",
+ "aciklama": "İstanbul yürüyüş rotası: Yedikule Hisarı, Yedikule Kapısı, Samatya Meydanı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Yedikule Hisarı",
+   "lat": 40.993353,
+   "lon": 28.923093,
+   "wiki": "en:Yedikule Fortress",
+   "metin": "Fatih Sultan Mehmed 1458’de, Bizans surlarına yaslanarak yaptırdı. Uzun süre hazine ve zindan olarak kullanıldı."
+  },
+  {
+   "ad": "Yedikule Kapısı",
+   "lat": 40.993056,
+   "lon": 28.923333,
+   "wiki": "en:Walls of Constantinople",
+   "metin": "Kara surlarının en güneydeki kapılarından; surların bir kısmı UNESCO Dünya Mirası alanında."
+  },
+  {
+   "ad": "Samatya Meydanı",
+   "lat": 41.000679,
+   "lon": 28.932665,
+   "wiki": "en:Samatya",
+   "metin": "Eski İstanbul’un sakin semtlerinden; balıkçıları ve meyhaneleriyle bilinir."
+  }
+ ]
+}
