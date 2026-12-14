@@ -1857,5 +1857,71 @@
   "lon": 39.72415,
   "foto": "",
   "wiki": "en:Trabzon"
+ },
+ {
+  "id": "samsun-bandirma",
+  "url": "/rota/samsun-bandirma/",
+  "ad": "İlkadım ve Bandırma Vapuru",
+  "sehir": "Samsun",
+  "alt": "3 durak · 1,5 km · ~45 dakika",
+  "lat": 41.29055,
+  "lon": 36.33809,
+  "foto": "",
+  "wiki": "en:Samsun"
+ },
+ {
+  "id": "adana-ramazanoglu",
+  "url": "/rota/adana-ramazanoglu/",
+  "ad": "Adana tarihi çarşısı",
+  "sehir": "Adana",
+  "alt": "4 durak · 0,7 km · ~45 dakika",
+  "lat": 36.9865,
+  "lon": 35.33151,
+  "foto": "",
+  "wiki": "en:Adana"
+ },
+ {
+  "id": "diyarbakir-edebiyat",
+  "url": "/rota/diyarbakir-edebiyat/",
+  "ad": "Şair evleri ve Sülüklü Han",
+  "sehir": "Diyarbakır",
+  "alt": "4 durak · 1,0 km · ~45 dakika",
+  "lat": 37.91156,
+  "lon": 40.23558,
+  "foto": "",
+  "wiki": "en:Cahit Sıtkı Tarancı"
+ },
+ {
+  "id": "sanliurfa-beykapisi",
+  "url": "/rota/sanliurfa-beykapisi/",
+  "ad": "Beykapısı ve Reji Kilisesi",
+  "sehir": "Şanlıurfa",
+  "alt": "4 durak · 1,2 km · ~45 dakika",
+  "lat": 37.15108,
+  "lon": 38.7943,
+  "foto": "",
+  "wiki": "en:Şanlıurfa"
+ },
+ {
+  "id": "edirne-hanlar",
+  "url": "/rota/edirne-hanlar/",
+  "ad": "Edirne hanları ve hamamı",
+  "sehir": "Edirne",
+  "alt": "4 durak · 1,1 km · ~45 dakika",
+  "lat": 41.67796,
+  "lon": 26.55579,
+  "foto": "",
+  "wiki": "en:Sokollu Mehmed Pasha Bath (Edirne)"
+ },
+ {
+  "id": "kutahya-kenttarihi",
+  "url": "/rota/kutahya-kenttarihi/",
+  "ad": "Kütahya kent müzeleri",
+  "sehir": "Kütahya",
+  "alt": "4 durak · 0,4 km · ~45 dakika",
+  "lat": 39.42092,
+  "lon": 29.97777,
+  "foto": "",
+  "wiki": "en:Kütahya"
  }
 ]

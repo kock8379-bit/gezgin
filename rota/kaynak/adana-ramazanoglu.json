@@ -1,0 +1,41 @@
+{
+ "id": "adana-ramazanoglu",
+ "sehir": "Adana",
+ "rehber": "adana",
+ "ust": "ADANA · 4 DURAK",
+ "baslik": "Adana’da Atatürk Evi’nden Ramazanoğlu Konağı’na",
+ "kisa": "Adana tarihi çarşısı",
+ "giris": "Atatürk Evi’nden sinema müzesine, oradan 15. yüzyıl konağına ve tarihi Tuz Hanı’na.",
+ "aciklama": "Adana yürüyüş rotası: Atatürk Evi Müzesi, Sinema Müzesi, Ramazanoğlu Konağı, Tarihi Tuz Hanı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Atatürk Evi Müzesi",
+   "lat": 36.988643,
+   "lon": 35.331811,
+   "wiki": "en:Adana",
+   "metin": "Atatürk’ün Adana ziyaretlerinde kaldığı tarihi ev; bugün müze."
+  },
+  {
+   "ad": "Sinema Müzesi",
+   "lat": 36.988456,
+   "lon": 35.331931,
+   "wiki": "en:Adana",
+   "metin": "Tarihi bir Adana evinde, Adanalı sinemacıları anlatan müze."
+  },
+  {
+   "ad": "Ramazanoğlu Konağı",
+   "lat": 36.984197,
+   "lon": 35.33099,
+   "wiki": "en:Ramazanoğlu Mansion",
+   "metin": "Ramazanoğulları döneminde 15. yüzyılın sonunda yapılan konak; Anadolu’nun ayakta kalan en eski Türk evlerinden."
+  },
+  {
+   "ad": "Tarihi Tuz Hanı",
+   "lat": 36.984691,
+   "lon": 35.331327,
+   "wiki": "en:Adana",
+   "metin": "Konağın yanındaki tarihi han; çevresi kapalı çarşı."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "sanliurfa-beykapisi",
+ "sehir": "Şanlıurfa",
+ "rehber": "sanliurfa",
+ "ust": "ŞANLIURFA · 4 DURAK",
+ "baslik": "Şanlıurfa’da Beykapısı’ndan mutfak müzesine",
+ "kisa": "Beykapısı ve Reji Kilisesi",
+ "giris": "Sur kulesindeki kent müzesinden 19. yüzyıl kilisesine, oradan Urfa mutfağının müzesine.",
+ "aciklama": "Şanlıurfa yürüyüş rotası: Urfa Kent Müzesi, Mahmutoğlu Kulesi, Reji Kilisesi, Urfa Mutfak Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Urfa Kent Müzesi",
+   "lat": 37.151696,
+   "lon": 38.797012,
+   "wiki": "en:Şanlıurfa",
+   "metin": "Urfa’nın kent yaşamını ve geleneklerini anlatan müze."
+  },
+  {
+   "ad": "Mahmutoğlu Kulesi",
+   "lat": 37.151369,
+   "lon": 38.7972,
+   "wiki": "en:Şanlıurfa",
+   "metin": "Beykapısı’ndaki tarihi sur kulesi."
+  },
+  {
+   "ad": "Reji Kilisesi",
+   "lat": 37.150612,
+   "lon": 38.793302,
+   "wiki": "en:Şanlıurfa",
+   "metin": "19. yüzyılda yapılan kilise; uzun yıllar tütün deposu olarak kullanıldığı için Reji Kilisesi denir. Bugün kültür merkezi."
+  },
+  {
+   "ad": "Urfa Mutfak Müzesi",
+   "lat": 37.150637,
+   "lon": 38.789695,
+   "wiki": "en:Şanlıurfa",
+   "metin": "Restore edilmiş bir Urfa evinde, yöresel mutfak kültürünü anlatan müze."
+  }
+ ]
+}

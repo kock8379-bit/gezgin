@@ -1,0 +1,41 @@
+{
+ "id": "kutahya-kenttarihi",
+ "sehir": "Kütahya",
+ "rehber": "kutahya",
+ "ust": "KÜTAHYA · 4 DURAK",
+ "baslik": "Kütahya’da kent müzesinden bedestene",
+ "kisa": "Kütahya kent müzeleri",
+ "giris": "Kent Tarihi Müzesi’nden çini müzesine, eski zaman ayarlama evinden bedestene.",
+ "aciklama": "Kütahya yürüyüş rotası: Kent Tarihi Müzesi, Sıtkı Olçar Çini Müzesi, Muvakkithane, Tarihi Bedesten. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Kent Tarihi Müzesi",
+   "lat": 39.421648,
+   "lon": 29.978983,
+   "wiki": "en:Kütahya",
+   "metin": "Germiyan Sokağı’ndaki tarihi bir konakta; Kütahya’nın geçmişini anlatan müze."
+  },
+  {
+   "ad": "Sıtkı Olçar Çini Müzesi",
+   "lat": 39.421568,
+   "lon": 29.978879,
+   "wiki": "en:Kütahya",
+   "metin": "Kütahya çiniciliğinin ustası Sıtkı Olçar’ın eserlerinin sergilendiği müze."
+  },
+  {
+   "ad": "Muvakkithane",
+   "lat": 39.420286,
+   "lon": 29.977176,
+   "wiki": "en:Kütahya",
+   "metin": "Namaz vakitlerinin hesaplandığı tarihi zaman ayarlama binası."
+  },
+  {
+   "ad": "Tarihi Bedesten",
+   "lat": 39.420177,
+   "lon": 29.976025,
+   "wiki": "en:Kütahya",
+   "metin": "Kütahya’nın tarihi kapalı çarşısı."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "edirne-hanlar",
+ "sehir": "Edirne",
+ "rehber": "edirne",
+ "ust": "EDİRNE · 4 DURAK",
+ "baslik": "Edirne’de Sokullu Hamamı’ndan Edirne Müzesi’ne",
+ "kisa": "Edirne hanları ve hamamı",
+ "giris": "Sinan’ın çifte hamamından tarihi hanlara, oradan Selimiye’nin yanındaki müzeye.",
+ "aciklama": "Edirne yürüyüş rotası: Sokullu Hamamı, Taş Han, Havlucular Hanı, Edirne Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Sokullu Hamamı",
+   "lat": 41.678252,
+   "lon": 26.552609,
+   "wiki": "en:Sokollu Mehmed Pasha Bath (Edirne)",
+   "metin": "Mimar Sinan’ın Sokullu Mehmed Paşa için yaptığı çifte hamam; Üç Şerefeli Cami’nin karşısında, hâlâ çalışıyor."
+  },
+  {
+   "ad": "Taş Han",
+   "lat": 41.677874,
+   "lon": 26.552545,
+   "wiki": "en:Edirne",
+   "metin": "Hamamın yanındaki tarihi han."
+  },
+  {
+   "ad": "Havlucular Hanı",
+   "lat": 41.67683,
+   "lon": 26.557256,
+   "wiki": "en:Edirne",
+   "metin": "Havlu ve dokuma satıcılarının hanı olarak bilinen tarihi yapı."
+  },
+  {
+   "ad": "Edirne Müzesi",
+   "lat": 41.678894,
+   "lon": 26.560767,
+   "wiki": "en:Edirne Museum",
+   "metin": "Selimiye’nin yakınında; Trakya’nın arkeolojik ve etnografik eserleri sergileniyor."
+  }
+ ]
+}

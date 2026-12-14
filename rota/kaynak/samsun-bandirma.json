@@ -1,0 +1,34 @@
+{
+ "id": "samsun-bandirma",
+ "sehir": "Samsun",
+ "rehber": "samsun",
+ "ust": "SAMSUN · 3 DURAK",
+ "baslik": "Samsun’da İlkadım’dan Bandırma Vapuru’na",
+ "kisa": "İlkadım ve Bandırma Vapuru",
+ "giris": "19 Mayıs 1919’un ilk adım anıtından Bandırma Vapuru’nun kopyasına, oradan kent müzesine.",
+ "aciklama": "Samsun yürüyüş rotası: İlkadım Anıtı, Bandırma Gemi Müzesi, Samsun Kent Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "İlkadım Anıtı",
+   "lat": 41.29229,
+   "lon": 36.335488,
+   "wiki": "en:Samsun",
+   "metin": "Atatürk’ün 19 Mayıs 1919’da Samsun’a çıkışını simgeleyen anıt."
+  },
+  {
+   "ad": "Bandırma Gemi Müzesi",
+   "lat": 41.292904,
+   "lon": 36.338942,
+   "wiki": "en:SS Bandırma",
+   "metin": "Atatürk’ü Samsun’a getiren Bandırma Vapuru’nun aslına uygun kopyası ve Milli Mücadele açık hava müzesi."
+  },
+  {
+   "ad": "Samsun Kent Müzesi",
+   "lat": 41.286454,
+   "lon": 36.33983,
+   "wiki": "en:Samsun",
+   "metin": "Samsun’un geçmişini ve kent yaşamını anlatan müze."
+  }
+ ]
+}

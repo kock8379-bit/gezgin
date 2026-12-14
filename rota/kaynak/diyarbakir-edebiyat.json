@@ -1,0 +1,41 @@
+{
+ "id": "diyarbakir-edebiyat",
+ "sehir": "Diyarbakır",
+ "rehber": "diyarbakir",
+ "ust": "DİYARBAKIR · 4 DURAK",
+ "baslik": "Diyarbakır’da şairlerin evleri ve hanlar",
+ "kisa": "Şair evleri ve Sülüklü Han",
+ "giris": "Cahit Sıtkı Tarancı’nın doğduğu evden edebiyat müzesine, Sülüklü Han’dan kent müzesine.",
+ "aciklama": "Diyarbakır yürüyüş rotası: Cahit Sıtkı Tarancı Müzesi, Ahmet Arif Edebiyat Müzesi, Sülüklü Han, Cemil Paşa Konağı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Cahit Sıtkı Tarancı Müzesi",
+   "lat": 37.913228,
+   "lon": 40.235659,
+   "wiki": "en:Cahit Sıtkı Tarancı",
+   "metin": "Şair Cahit Sıtkı Tarancı’nın doğduğu bazalt taşlı tarihi ev; bugün müze."
+  },
+  {
+   "ad": "Ahmet Arif Edebiyat Müzesi",
+   "lat": 37.913002,
+   "lon": 40.235667,
+   "wiki": "en:Diyarbakır",
+   "metin": "Şair Ahmet Arif adına kurulan, kentin edebiyat geçmişini anlatan müze."
+  },
+  {
+   "ad": "Sülüklü Han",
+   "lat": 37.911551,
+   "lon": 40.237545,
+   "wiki": "en:Diyarbakır",
+   "metin": "17. yüzyıldan kalma tarihi han; avlusu bugün kahvaltı ve çay yeri."
+  },
+  {
+   "ad": "Cemil Paşa Konağı",
+   "lat": 37.90844,
+   "lon": 40.233467,
+   "wiki": "en:Diyarbakır",
+   "metin": "Tarihi Diyarbakır konağı; bugün kent müzesi."
+  }
+ ]
+}
