@@ -1,0 +1,41 @@
+{
+ "id": "yildiz-sarayi",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 4 DURAK",
+ "baslik": "Yıldız Sarayı ve Şale Köşkü",
+ "kisa": "Yıldız Sarayı",
+ "giris": "Saat kulesinden II. Abdülhamid’in sarayına, Şale Köşkü’nden saray porselenlerinin yapıldığı fabrikaya.",
+ "aciklama": "İstanbul yürüyüş rotası: Yıldız Saat Kulesi, Yıldız Sarayı, Şale Köşkü, Yıldız Seramik Fabrikası. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Yıldız Saat Kulesi",
+   "lat": 41.049864,
+   "lon": 29.009799,
+   "wiki": "en:Yıldız Clock Tower",
+   "metin": "II. Abdülhamid döneminde yapılan, neo-gotik süslemeli saat kulesi; Hamidiye Camii’nin yanında."
+  },
+  {
+   "ad": "Yıldız Sarayı",
+   "lat": 41.050076,
+   "lon": 29.011617,
+   "wiki": "en:Yıldız Palace",
+   "metin": "II. Abdülhamid’in otuz yılı aşkın süre yaşadığı saray kompleksi; bir bölümü müze."
+  },
+  {
+   "ad": "Şale Köşkü",
+   "lat": 41.052092,
+   "lon": 29.012626,
+   "wiki": "en:Şale Pavilion",
+   "metin": "Yıldız Parkı’nın içindeki büyük konuk köşkü; yabancı hükümdarları ağırlamak için yapıldı."
+  },
+  {
+   "ad": "Yıldız Seramik Fabrikası",
+   "lat": 41.048285,
+   "lon": 29.018819,
+   "wiki": "en:Yıldız Porcelain Factory",
+   "metin": "19. yüzyılın sonunda sarayın porselenleri için kurulan fabrika; hâlâ üretim yapıyor."
+  }
+ ]
+}

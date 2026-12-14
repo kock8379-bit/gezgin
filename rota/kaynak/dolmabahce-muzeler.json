@@ -1,0 +1,34 @@
+{
+ "id": "dolmabahce-muzeler",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Dolmabahçe’nin müzeleri",
+ "kisa": "Dolmabahçe müzeleri",
+ "giris": "Sarayın saat koleksiyonundan veliaht dairesindeki resim müzesine, oradan eski saray mutfaklarındaki koleksiyon müzesine.",
+ "aciklama": "İstanbul yürüyüş rotası: Saat Müzesi, Milli Saraylar Resim Müzesi, Saray Koleksiyonları Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Saat Müzesi",
+   "lat": 41.03769,
+   "lon": 28.996341,
+   "wiki": "en:Dolmabahçe Palace",
+   "metin": "Dolmabahçe Sarayı’nın saat koleksiyonunun sergilendiği müze."
+  },
+  {
+   "ad": "Milli Saraylar Resim Müzesi",
+   "lat": 41.039663,
+   "lon": 29.002722,
+   "wiki": "en:Dolmabahçe Palace",
+   "metin": "Sarayın veliaht dairesinde; Osmanlı ve Türk ressamlarının eserleri sergileniyor."
+  },
+  {
+   "ad": "Saray Koleksiyonları Müzesi",
+   "lat": 41.04121,
+   "lon": 29.004119,
+   "wiki": "en:Dolmabahçe Palace",
+   "metin": "Eski saray mutfaklarında; porselenler, gümüş eşyalar ve saray hayatından objeler."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "ulus-bankalar",
+ "sehir": "Ankara",
+ "rehber": "ankara",
+ "ust": "ANKARA · 4 DURAK",
+ "baslik": "Ulus’ta Zafer Anıtı ve Cumhuriyet binaları",
+ "kisa": "Ulus’un Cumhuriyet yapıları",
+ "giris": "Zafer Anıtı’ndan ilk banka binalarına, oradan Cumhuriyet’in ilk konukevi Ankara Palas’a.",
+ "aciklama": "Ankara yürüyüş rotası: Zafer Anıtı, İktisadi Bağımsızlık Müzesi, Ankara Palas, Ziraat Bankası Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Zafer Anıtı",
+   "lat": 39.941766,
+   "lon": 32.854778,
+   "wiki": "en:Victory Monument (Ankara)",
+   "metin": "1927’de Ulus Meydanı’na dikilen anıt; Avusturyalı heykeltıraş Heinrich Krippel’in eseri."
+  },
+  {
+   "ad": "İktisadi Bağımsızlık Müzesi",
+   "lat": 39.942747,
+   "lon": 32.854894,
+   "wiki": "en:Ulus, Ankara",
+   "metin": "Türkiye İş Bankası’nın ilk genel müdürlük binasında; ekonomi ve bankacılık tarihini anlatan müze."
+  },
+  {
+   "ad": "Ankara Palas",
+   "lat": 39.940555,
+   "lon": 32.852362,
+   "wiki": "en:Ankara Palas",
+   "metin": "1928’de açılan, Cumhuriyet’in ilk büyük oteli; uzun yıllar devlet konukevi olarak kullanıldı."
+  },
+  {
+   "ad": "Ziraat Bankası Müzesi",
+   "lat": 39.939236,
+   "lon": 32.853801,
+   "wiki": "en:Ulus, Ankara",
+   "metin": "1920’lerin sonunda yapılan tarihi genel müdürlük binasında banka müzesi."
+  }
+ ]
+}

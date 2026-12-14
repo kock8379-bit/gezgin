@@ -1659,5 +1659,82 @@
   "lon": 41.27776,
   "foto": "",
   "wiki": "en:Erzurum Castle"
+ },
+ {
+  "id": "divanyolu-kulliyeler",
+  "url": "/rota/divanyolu-kulliyeler/",
+  "ad": "Divanyolu külliyeleri",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 0,4 km · ~45 dakika",
+  "lat": 41.0088,
+  "lon": 28.96879,
+  "foto": "",
+  "wiki": "en:Atik Ali Pasha Mosque"
+ },
+ {
+  "id": "mahmutpasa-tahtakale",
+  "url": "/rota/mahmutpasa-tahtakale/",
+  "ad": "Mahmutpaşa ve Tahtakale",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,5 km · ~45 dakika",
+  "lat": 41.01344,
+  "lon": 28.96938,
+  "foto": "",
+  "wiki": "en:Grand Bazaar, Istanbul"
+ },
+ {
+  "id": "alaykosku-gulhane",
+  "url": "/rota/alaykosku-gulhane/",
+  "ad": "Alay Köşkü ve İslam Bilim Tarihi Müzesi",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,0 km · ~1 saat",
+  "lat": 41.01024,
+  "lon": 28.97758,
+  "foto": "",
+  "wiki": "en:Hagia Sophia"
+ },
+ {
+  "id": "yildiz-sarayi",
+  "url": "/rota/yildiz-sarayi/",
+  "ad": "Yıldız Sarayı",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 3,5 km · ~1,5 saat",
+  "lat": 41.05008,
+  "lon": 29.01322,
+  "foto": "",
+  "wiki": "en:Yıldız Clock Tower"
+ },
+ {
+  "id": "dolmabahce-muzeler",
+  "url": "/rota/dolmabahce-muzeler/",
+  "ad": "Dolmabahçe müzeleri",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,0 km · ~1,5 saat",
+  "lat": 41.03952,
+  "lon": 29.00106,
+  "foto": "",
+  "wiki": "en:Dolmabahçe Palace"
+ },
+ {
+  "id": "ulus-bankalar",
+  "url": "/rota/ulus-bankalar/",
+  "ad": "Ulus’un Cumhuriyet yapıları",
+  "sehir": "Ankara",
+  "alt": "4 durak · 0,9 km · ~45 dakika",
+  "lat": 39.94108,
+  "lon": 32.85396,
+  "foto": "",
+  "wiki": "en:Victory Monument (Ankara)"
+ },
+ {
+  "id": "ankara-kale-muzeler",
+  "url": "/rota/ankara-kale-muzeler/",
+  "ad": "Kale eteği müzeleri",
+  "sehir": "Ankara",
+  "alt": "5 durak · 1,5 km · ~1,5 saat",
+  "lat": 39.93738,
+  "lon": 32.86412,
+  "foto": "",
+  "wiki": "en:Taceddin Dervish Lodge"
  }
 ]

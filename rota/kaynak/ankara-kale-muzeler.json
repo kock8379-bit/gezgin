@@ -1,0 +1,48 @@
+{
+ "id": "ankara-kale-muzeler",
+ "sehir": "Ankara",
+ "rehber": "ankara",
+ "ust": "ANKARA · 5 DURAK",
+ "baslik": "Ankara Kalesi’nin eteğindeki müzeler",
+ "kisa": "Kale eteği müzeleri",
+ "giris": "İstiklal Marşı’nın yazıldığı yerden kale eteğindeki müzelere, oradan kalenin en yüksek noktası Akkale’ye.",
+ "aciklama": "Ankara yürüyüş rotası: Mehmet Akif Ersoy Evi, Erimtan Arkeoloji ve Sanat Müzesi, Rahmi M. Koç Müzesi, Kale Kapısı ve Saat Kulesi, Akkale. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Mehmet Akif Ersoy Evi",
+   "lat": 39.93264,
+   "lon": 32.864869,
+   "wiki": "en:Taceddin Dervish Lodge",
+   "metin": "Mehmet Akif Ersoy’un İstiklal Marşı’nı yazdığı Tacettin Dergâhı; bugün müze."
+  },
+  {
+   "ad": "Erimtan Arkeoloji ve Sanat Müzesi",
+   "lat": 39.937802,
+   "lon": 32.863002,
+   "wiki": "en:Erimtan Archaeology and Arts Museum",
+   "metin": "Anadolu’nun eski uygarlıklarından eserlerin sergilendiği özel müze."
+  },
+  {
+   "ad": "Rahmi M. Koç Müzesi",
+   "lat": 39.937065,
+   "lon": 32.863427,
+   "wiki": "en:Rahmi M. Koç Museum, Ankara",
+   "metin": "Tarihi Çengelhan’da; ulaşım, sanayi ve iletişim tarihini anlatan müze."
+  },
+  {
+   "ad": "Kale Kapısı ve Saat Kulesi",
+   "lat": 39.937739,
+   "lon": 32.863656,
+   "wiki": "en:Ankara Castle",
+   "metin": "Ankara Kalesi’nin ana kapısı; içeride eski Ankara evleri başlar."
+  },
+  {
+   "ad": "Akkale",
+   "lat": 39.941633,
+   "lon": 32.865654,
+   "wiki": "en:Ankara Castle",
+   "metin": "Kalenin en yüksek burcu; Ankara’nın 360 derece manzarası buradan."
+  }
+ ]
+}

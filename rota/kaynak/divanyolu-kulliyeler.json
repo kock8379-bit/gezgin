@@ -1,0 +1,41 @@
+{
+ "id": "divanyolu-kulliyeler",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 4 DURAK",
+ "baslik": "Divanyolu’nun küçük külliyeleri",
+ "kisa": "Divanyolu külliyeleri",
+ "giris": "Çemberlitaş ile Beyazıt arasındaki eski saltanat yolunda, yan yana sıralanan paşa külliyeleri.",
+ "aciklama": "İstanbul yürüyüş rotası: Atik Ali Paşa Külliyesi, Koca Sinan Paşa Külliyesi, Çorlulu Ali Paşa Külliyesi, Kara Mustafa Paşa Külliyesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Atik Ali Paşa Külliyesi",
+   "lat": 41.008408,
+   "lon": 28.969981,
+   "wiki": "en:Atik Ali Pasha Mosque",
+   "metin": "II. Bayezid’in veziri Hadım Atik Ali Paşa’nın 15. yüzyılın sonunda yaptırdığı külliye."
+  },
+  {
+   "ad": "Koca Sinan Paşa Külliyesi",
+   "lat": 41.008809,
+   "lon": 28.969064,
+   "wiki": "en:Divanyolu",
+   "metin": "1593’te yapılan külliye; zarif sebili ve türbesiyle Divanyolu’nun en güzel köşelerinden."
+  },
+  {
+   "ad": "Çorlulu Ali Paşa Külliyesi",
+   "lat": 41.009256,
+   "lon": 28.968356,
+   "wiki": "en:Çorlulu Ali Pasha Complex",
+   "metin": "Sadrazam Çorlulu Ali Paşa’nın 1708’de yaptırdığı külliye; avlusu bugün çay bahçesi."
+  },
+  {
+   "ad": "Kara Mustafa Paşa Külliyesi",
+   "lat": 41.008716,
+   "lon": 28.96776,
+   "wiki": "en:Divanyolu",
+   "metin": "Merzifonlu Kara Mustafa Paşa’nın 17. yüzyılın sonunda başlattığı külliye."
+  }
+ ]
+}

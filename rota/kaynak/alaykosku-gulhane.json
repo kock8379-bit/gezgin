@@ -1,0 +1,34 @@
+{
+ "id": "alaykosku-gulhane",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Ayasofya’dan Alay Köşkü’ne ve bilim müzesine",
+ "kisa": "Alay Köşkü ve İslam Bilim Tarihi Müzesi",
+ "giris": "Ayasofya’nın tarihini anlatan deneyim müzesinden padişahların alayları izlediği köşke, oradan Gülhane’deki bilim tarihi müzesine.",
+ "aciklama": "İstanbul yürüyüş rotası: Ayasofya Tarih ve Deneyim Müzesi, Alay Köşkü, İslam Bilim ve Teknoloji Tarihi Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Ayasofya Tarih ve Deneyim Müzesi",
+   "lat": 41.006455,
+   "lon": 28.975367,
+   "wiki": "en:Hagia Sophia",
+   "metin": "Ayasofya’nın 1500 yıllık hikâyesini dijital gösterilerle anlatan müze."
+  },
+  {
+   "ad": "Alay Köşkü",
+   "lat": 41.011044,
+   "lon": 28.978392,
+   "wiki": "en:Alay Köşkü",
+   "metin": "Topkapı surlarına bitişik köşk; padişahlar buradan Babıali’yi ve geçen alayları izlerdi."
+  },
+  {
+   "ad": "İslam Bilim ve Teknoloji Tarihi Müzesi",
+   "lat": 41.013219,
+   "lon": 28.978968,
+   "wiki": "en:Istanbul Museum of the History of Science and Technology in Islam",
+   "metin": "Gülhane Parkı içindeki müze; ortaçağ İslam dünyasındaki bilimsel aletlerin kopyaları sergileniyor."
+  }
+ ]
+}

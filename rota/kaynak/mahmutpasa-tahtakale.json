@@ -1,0 +1,34 @@
+{
+ "id": "mahmutpasa-tahtakale",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Mahmutpaşa’dan Tahtakale’ye",
+ "kisa": "Mahmutpaşa ve Tahtakale",
+ "giris": "Kuyumcuların hanından fetihten hemen sonra yapılan camiye, oradan Tahtakale’nin tarihi hamamına.",
+ "aciklama": "İstanbul yürüyüş rotası: Zincirli Han, Mahmut Paşa Camii, Tahtakale Hamamı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Zincirli Han",
+   "lat": 41.01138,
+   "lon": 28.968861,
+   "wiki": "en:Grand Bazaar, Istanbul",
+   "metin": "Kapalıçarşı’nın kenarındaki tarihi han; bugün kuyumcu atölyeleriyle dolu."
+  },
+  {
+   "ad": "Mahmut Paşa Camii",
+   "lat": 41.011198,
+   "lon": 28.971377,
+   "wiki": "en:Mahmut Pasha Mosque",
+   "metin": "Fatih’in sadrazamı Mahmud Paşa 1462–1463’te yaptırdı; İstanbul’un fetihten sonraki ilk büyük camilerinden."
+  },
+  {
+   "ad": "Tahtakale Hamamı",
+   "lat": 41.017753,
+   "lon": 28.967908,
+   "wiki": "en:Tahtakale",
+   "metin": "15. yüzyıldan kalma, İstanbul’un en eski hamamlarından; restore edilerek kültür ve alışveriş mekânı oldu."
+  }
+ ]
+}
