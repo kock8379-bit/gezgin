@@ -1,0 +1,13 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/tek_ot2_base.png",
+  "tools/resim/ref/tek_ot4.png"
+ ],
+ "items": [
+  {
+   "name": "ot2",
+   "prompt": "Edit the first reference image (empty night bus interior, camera at the front looking down the aisle). Keep the bus, seats, lights and camera exactly the same. Change ONLY the lone passenger in the very last row: he now sits with his BACK TURNED to the camera, facing the rear window, so we see only the back of his dark hood and shoulders (same dark hooded figure as in the second reference image). No face visible. Nobody else on the bus."
+  }
+ ]
+}
