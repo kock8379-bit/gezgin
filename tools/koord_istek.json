@@ -1,0 +1,818 @@
+[
+{
+"k": "samsun-merkez|Onur Anıtı",
+"wiki": "en:Samsun",
+"q": "Onur Anıtı, Samsun",
+"sehir": "Samsun"
+},
+{
+"k": "samsun-merkez|Samsun Müzesi",
+"wiki": "en:Samsun",
+"q": "Samsun Müzesi, Samsun",
+"sehir": "Samsun"
+},
+{
+"k": "samsun-merkez|Gazi Müzesi",
+"wiki": "en:Samsun",
+"q": "Gazi Müzesi, Samsun",
+"sehir": "Samsun"
+},
+{
+"k": "ordu-tasbasi|Taşbaşı Kültür Merkezi",
+"wiki": "en:Ordu",
+"q": "Taşbaşı, Altınordu",
+"sehir": "Ordu"
+},
+{
+"k": "ordu-tasbasi|Paşaoğlu Konağı",
+"wiki": "en:Ordu",
+"q": "Paşaoğlu Konağı, Ordu",
+"sehir": "Ordu"
+},
+{
+"k": "ordu-tasbasi|Boztepe Teleferiği",
+"wiki": "en:Ordu",
+"q": "Boztepe Teleferik, Altınordu",
+"sehir": "Ordu"
+},
+{
+"k": "giresun-kale|Giresun Kalesi",
+"wiki": "en:Giresun Castle",
+"q": "Giresun Kalesi, Giresun",
+"sehir": "Giresun"
+},
+{
+"k": "giresun-kale|Giresun Müzesi",
+"wiki": "en:Giresun",
+"q": "Giresun Müzesi, Giresun",
+"sehir": "Giresun"
+},
+{
+"k": "giresun-kale|Zeytinlik",
+"wiki": "en:Giresun",
+"q": "Zeytinlik, Giresun",
+"sehir": "Giresun"
+},
+{
+"k": "corum-merkez|Saat Kulesi",
+"wiki": "en:Çorum",
+"q": "Saat Kulesi, Çorum",
+"sehir": "Çorum"
+},
+{
+"k": "corum-merkez|Çorum Ulu Camii",
+"wiki": "en:Çorum",
+"q": "Ulu Camii, Çorum",
+"sehir": "Çorum"
+},
+{
+"k": "corum-merkez|Çorum Müzesi",
+"wiki": "en:Çorum Museum",
+"q": "Çorum Müzesi, Çorum",
+"sehir": "Çorum"
+},
+{
+"k": "egirdir-yesilada|Eğirdir Kalesi",
+"wiki": "en:Eğirdir",
+"q": "Eğirdir Kalesi, Eğirdir",
+"sehir": "Eğirdir"
+},
+{
+"k": "egirdir-yesilada|Dündar Bey Medresesi",
+"wiki": "en:Eğirdir",
+"q": "Dündar Bey Medresesi, Eğirdir",
+"sehir": "Eğirdir"
+},
+{
+"k": "egirdir-yesilada|Yeşilada",
+"wiki": "en:Eğirdir",
+"q": "Yeşilada, Eğirdir",
+"sehir": "Eğirdir"
+},
+{
+"k": "ayvalik-carsi|Ayvalık Çarşısı",
+"wiki": "en:Ayvalık",
+"q": "Ayvalık Çarşısı, Ayvalık",
+"sehir": "Ayvalık"
+},
+{
+"k": "ayvalik-carsi|Saatli Cami",
+"wiki": "en:Ayvalık",
+"q": "Saatli Cami, Ayvalık",
+"sehir": "Ayvalık"
+},
+{
+"k": "ayvalik-carsi|Taksiyarhis Anıt Müzesi",
+"wiki": "en:Ayvalık",
+"q": "Taksiyarhis Anıt Müzesi, Ayvalık",
+"sehir": "Ayvalık"
+},
+{
+"k": "van-kale|Van Kalesi",
+"wiki": "en:Van Fortress",
+"q": "Van Kalesi, Van",
+"sehir": "Van"
+},
+{
+"k": "van-kale|Hüsrev Paşa Camii",
+"wiki": "en:Van, Turkey",
+"q": "Hüsrev Paşa Camii, Van",
+"sehir": "Van"
+},
+{
+"k": "van-kale|Kaya Çelebi Camii",
+"wiki": "en:Van, Turkey",
+"q": "Kaya Çelebi Camii, Van",
+"sehir": "Van"
+},
+{
+"k": "ahlat-selcuklu|Ahlat Müzesi",
+"wiki": "en:Ahlat",
+"q": "Ahlat Müzesi, Ahlat",
+"sehir": "Ahlat"
+},
+{
+"k": "ahlat-selcuklu|Selçuklu Meydan Mezarlığı",
+"wiki": "en:Seljuk Cemetery of Ahlat",
+"q": "Selçuklu Meydan Mezarlığı, Ahlat",
+"sehir": "Ahlat"
+},
+{
+"k": "ahlat-selcuklu|Bayındır Kümbeti",
+"wiki": "en:Ahlat",
+"q": "Bayındır Kümbeti, Ahlat",
+"sehir": "Ahlat"
+},
+{
+"k": "birgi-koy|Birgi Ulu Camii",
+"wiki": "en:Birgi",
+"q": "Ulu Camii, Birgi",
+"sehir": "Birgi"
+},
+{
+"k": "birgi-koy|Çakırağa Konağı",
+"wiki": "en:Birgi",
+"q": "Çakırağa Konağı, Birgi",
+"sehir": "Birgi"
+},
+{
+"k": "birgi-koy|İmam Birgivi Türbesi",
+"wiki": "en:Birgi",
+"q": "İmam Birgivi, Birgi",
+"sehir": "Birgi"
+},
+{
+"k": "cesme-kale|Çeşme Kalesi",
+"wiki": "en:Çeşme Castle",
+"q": "Çeşme Kalesi, Çeşme",
+"sehir": "Çeşme"
+},
+{
+"k": "cesme-kale|Çeşme Kervansarayı",
+"wiki": "en:Çeşme",
+"q": "Çeşme Kervansarayı, Çeşme",
+"sehir": "Çeşme"
+},
+{
+"k": "cesme-kale|Cezayirli Gazi Hasan Paşa Heykeli",
+"wiki": "en:Cezayirli Gazi Hasan Pasha",
+"q": "Cezayirli Gazi Hasan Paşa Heykeli, Çeşme",
+"sehir": "Çeşme"
+},
+{
+"k": "kas-merkez|Antiphellos Tiyatrosu",
+"wiki": "en:Antiphellos",
+"q": "Antiphellos, Kaş",
+"sehir": "Kaş"
+},
+{
+"k": "kas-merkez|Kaş Meydanı",
+"wiki": "en:Kaş",
+"q": "Cumhuriyet Meydanı, Kaş",
+"sehir": "Kaş"
+},
+{
+"k": "kas-merkez|Aslanlı Lahit",
+"wiki": "en:Antiphellos",
+"q": "Kral Mezarı, Kaş",
+"sehir": "Kaş"
+},
+{
+"k": "marmaris-kale|Marmaris Kalesi",
+"wiki": "en:Marmaris Castle",
+"q": "Marmaris Kalesi, Marmaris",
+"sehir": "Marmaris"
+},
+{
+"k": "marmaris-kale|Taşhan",
+"wiki": "en:Marmaris",
+"q": "Taşhan, Kemeraltı, Marmaris",
+"sehir": "Marmaris"
+},
+{
+"k": "marmaris-kale|Marmaris Marina",
+"wiki": "en:Marmaris",
+"q": "Netsel Marina, Marmaris",
+"sehir": "Marmaris"
+},
+{
+"k": "edirne-sarayici|II. Bayezid Külliyesi",
+"wiki": "en:Complex of Sultan Bayezid II",
+"q": "II. Bayezid Külliyesi, Edirne",
+"sehir": "Edirne"
+},
+{
+"k": "edirne-sarayici|Sarayiçi",
+"wiki": "en:Edirne Palace",
+"q": "Sarayiçi, Edirne",
+"sehir": "Edirne"
+},
+{
+"k": "edirne-sarayici|Adalet Kasrı",
+"wiki": "en:Edirne Palace",
+"q": "Adalet Kasrı, Edirne",
+"sehir": "Edirne"
+},
+{
+"k": "kariye-edirnekapi|Mihrimah Sultan Camii",
+"wiki": "en:Mihrimah Sultan Mosque (Edirnekapı)",
+"q": "Mihrimah Sultan Camii, Edirnekapı",
+"sehir": "İstanbul"
+},
+{
+"k": "kariye-edirnekapi|Kariye Camii",
+"wiki": "en:Chora Church",
+"q": "Kariye Camii, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "kariye-edirnekapi|Tekfur Sarayı",
+"wiki": "en:Palace of the Porphyrogenitus",
+"q": "Tekfur Sarayı, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "kucukayasofya-kadirga|Büyük Saray Mozaikleri Müzesi",
+"wiki": "en:Great Palace Mosaic Museum",
+"q": "Büyük Saray Mozaikleri Müzesi, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "kucukayasofya-kadirga|Küçük Ayasofya Camii",
+"wiki": "en:Little Hagia Sophia",
+"q": "Küçük Ayasofya Camii, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "kucukayasofya-kadirga|Sokullu Mehmed Paşa Camii",
+"wiki": "en:Sokollu Mehmed Pasha Mosque (Kadırga)",
+"q": "Sokullu Mehmet Paşa Camii, Kadırga",
+"sehir": "İstanbul"
+},
+{
+"k": "anadoluhisari-kucuksu|Anadolu Hisarı",
+"wiki": "en:Anadoluhisarı",
+"q": "Anadolu Hisarı, Beykoz",
+"sehir": "İstanbul"
+},
+{
+"k": "anadoluhisari-kucuksu|Göksu Deresi",
+"wiki": "en:Anadoluhisarı",
+"q": "Göksu Deresi, Beykoz",
+"sehir": "İstanbul"
+},
+{
+"k": "anadoluhisari-kucuksu|Küçüksu Kasrı",
+"wiki": "en:Küçüksu Pavilion",
+"q": "Küçüksu Kasrı, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "emirgan-koru|Sakıp Sabancı Müzesi",
+"wiki": "en:Sakıp Sabancı Museum",
+"q": "Sakıp Sabancı Müzesi, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "emirgan-koru|Emirgan Camii",
+"wiki": "en:Emirgan",
+"q": "Emirgan Camii, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "emirgan-koru|Emirgan Korusu",
+"wiki": "en:Emirgan Park",
+"q": "Emirgan Korusu, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "yedikule-hisar|Yedikule Hisarı",
+"wiki": "en:Yedikule Fortress",
+"q": "Yedikule Hisarı, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "yedikule-hisar|Yedikule Kapısı",
+"wiki": "en:Walls of Constantinople",
+"q": "Yedikule Kapı, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "yedikule-hisar|Samatya Meydanı",
+"wiki": "en:Samatya",
+"q": "Samatya, Fatih",
+"sehir": "İstanbul"
+},
+{
+"k": "tophane-modern|Tophane-i Amire",
+"wiki": "en:Tophane-i Amire",
+"q": "Tophane-i Amire, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "tophane-modern|Nusretiye Camii",
+"wiki": "en:Nusretiye Mosque",
+"q": "Nusretiye Camii, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "tophane-modern|İstanbul Modern",
+"wiki": "en:Istanbul Modern",
+"q": "İstanbul Modern, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "haskoy-rahmikoc|Rahmi M. Koç Müzesi",
+"wiki": "en:Rahmi M. Koç Museum",
+"q": "Rahmi M. Koç Müzesi, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "haskoy-rahmikoc|Hasköy Parkı",
+"wiki": "en:Hasköy",
+"q": "Hasköy Parkı, Beyoğlu",
+"sehir": "İstanbul"
+},
+{
+"k": "haskoy-rahmikoc|Aynalıkavak Kasrı",
+"wiki": "en:Aynalıkavak Pavilion",
+"q": "Aynalıkavak Kasrı, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "gulhane-sirkeci|İstanbul Arkeoloji Müzeleri",
+"wiki": "en:Istanbul Archaeology Museums",
+"q": "İstanbul Arkeoloji Müzeleri, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "gulhane-sirkeci|Gülhane Parkı",
+"wiki": "en:Gülhane Park",
+"q": "Gülhane Parkı, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "gulhane-sirkeci|Sirkeci Garı",
+"wiki": "en:Sirkeci railway station",
+"q": "Sirkeci Garı, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "sehzadebasi-vefa|Şehzade Camii",
+"wiki": "en:Şehzade Mosque",
+"q": "Şehzade Camii, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "sehzadebasi-vefa|Kalenderhane Camii",
+"wiki": "en:Kalenderhane Mosque",
+"q": "Kalenderhane Camii, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "sehzadebasi-vefa|Vefa Bozacısı",
+"wiki": "en:Vefa",
+"q": "Vefa Bozacısı, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "camlica-tepe|Çamlıca Camii",
+"wiki": "en:Çamlıca Mosque",
+"q": "Çamlıca Camii, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "camlica-tepe|Büyük Çamlıca Tepesi",
+"wiki": "en:Çamlıca Hill",
+"q": "Büyük Çamlıca Tepesi, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "camlica-tepe|Çamlıca Kulesi",
+"wiki": "en:Küçük Çamlıca TV Radio Tower",
+"q": "Çamlıca Kulesi, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "yavuzselim-cukurbostan|Yavuz Sultan Selim Camii",
+"wiki": "en:Yavuz Selim Mosque",
+"q": "Yavuz Sultan Selim Camii, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "yavuzselim-cukurbostan|Çukurbostan",
+"wiki": "en:Cistern of Aspar",
+"q": "Aspar Sarnıcı, İstanbul",
+"sehir": "İstanbul"
+},
+{
+"k": "yavuzselim-cukurbostan|Sultan Selim Meydanı",
+"wiki": "en:Fatih",
+"q": "Sultan Selim, Fatih",
+"sehir": "İstanbul"
+},
+{
+"k": "hamamonu-ankara|Hamamönü",
+"wiki": "en:Hamamönü",
+"q": "Hamamönü, Altındağ",
+"sehir": "Ankara"
+},
+{
+"k": "hamamonu-ankara|Karacabey Hamamı",
+"wiki": "en:Karacabey Complex",
+"q": "Karacabey Hamamı, Ankara",
+"sehir": "Ankara"
+},
+{
+"k": "hamamonu-ankara|Hacettepe Parkı",
+"wiki": "en:Hamamönü",
+"q": "Hacettepe Parkı, Ankara",
+"sehir": "Ankara"
+},
+{
+"k": "kocatepe-kizilay|Kocatepe Camii",
+"wiki": "en:Kocatepe Mosque",
+"q": "Kocatepe Camii, Ankara",
+"sehir": "Ankara"
+},
+{
+"k": "kocatepe-kizilay|Kızılay Meydanı",
+"wiki": "en:Kızılay Square",
+"q": "Kızılay Meydanı, Ankara",
+"sehir": "Ankara"
+},
+{
+"k": "kocatepe-kizilay|Güvenpark",
+"wiki": "en:Güvenpark",
+"q": "Güvenpark, Ankara",
+"sehir": "Ankara"
+},
+{
+"k": "izmir-kordon|Kordon",
+"wiki": "en:Kordon, İzmir",
+"q": "Kordon, Konak, İzmir",
+"sehir": "İzmir"
+},
+{
+"k": "izmir-kordon|Kıbrıs Şehitleri Caddesi",
+"wiki": "en:Alsancak",
+"q": "Kıbrıs Şehitleri Caddesi, İzmir",
+"sehir": "İzmir"
+},
+{
+"k": "izmir-kordon|Alsancak Garı",
+"wiki": "en:Alsancak railway station",
+"q": "Alsancak Garı, İzmir",
+"sehir": "İzmir"
+},
+{
+"k": "izmir-karatas|Karataş Sahili",
+"wiki": "en:Karataş, İzmir",
+"q": "Karataş, Konak",
+"sehir": "İzmir"
+},
+{
+"k": "izmir-karatas|Tarihi Asansör",
+"wiki": "en:Asansör",
+"q": "Asansör, İzmir",
+"sehir": "İzmir"
+},
+{
+"k": "izmir-karatas|Dario Moreno Sokağı",
+"wiki": "en:Asansör",
+"q": "Dario Moreno Sokağı, İzmir",
+"sehir": "İzmir"
+},
+{
+"k": "foca-kale|Beşkapılar",
+"wiki": "en:Foça",
+"q": "Beşkapılar, Foça",
+"sehir": "Foça"
+},
+{
+"k": "foca-kale|Foça Taş Evleri",
+"wiki": "en:Foça",
+"q": "Foça Merkez, Foça",
+"sehir": "Foça"
+},
+{
+"k": "foca-kale|Kybele Açık Hava Tapınağı",
+"wiki": "en:Phocaea",
+"q": "Kybele, Foça",
+"sehir": "Foça"
+},
+{
+"k": "efes-antik|Odeon",
+"wiki": "en:Ephesus",
+"q": "Odeon, Efes",
+"sehir": "Selçuk"
+},
+{
+"k": "efes-antik|Celsus Kütüphanesi",
+"wiki": "en:Library of Celsus",
+"q": "Celsus Kütüphanesi, Selçuk",
+"sehir": "Selçuk"
+},
+{
+"k": "efes-antik|Büyük Tiyatro",
+"wiki": "en:Great Theatre of Ephesus",
+"q": "Efes Antik Tiyatrosu, Selçuk",
+"sehir": "Selçuk"
+},
+{
+"k": "perge-antik|Perge Tiyatrosu",
+"wiki": "en:Perga",
+"q": "Perge Tiyatrosu, Antalya",
+"sehir": "Antalya"
+},
+{
+"k": "perge-antik|Perge Stadyumu",
+"wiki": "en:Perga",
+"q": "Perge Stadyumu, Antalya",
+"sehir": "Antalya"
+},
+{
+"k": "perge-antik|Helenistik Kapı",
+"wiki": "en:Perga",
+"q": "Perge Helenistik Kapı, Antalya",
+"sehir": "Antalya"
+},
+{
+"k": "perge-antik|Sütunlu Cadde",
+"wiki": "en:Perga",
+"q": "Perge Sütunlu Cadde, Antalya",
+"sehir": "Antalya"
+},
+{
+"k": "phaselis-antik|Su Kemerleri",
+"wiki": "en:Phaselis",
+"q": "Phaselis Su Kemeri, Kemer",
+"sehir": "Kemer"
+},
+{
+"k": "phaselis-antik|Ana Cadde ve Tiyatro",
+"wiki": "en:Phaselis",
+"q": "Phaselis Tiyatrosu, Kemer",
+"sehir": "Kemer"
+},
+{
+"k": "phaselis-antik|Güney Liman",
+"wiki": "en:Phaselis",
+"q": "Phaselis Güney Liman, Kemer",
+"sehir": "Kemer"
+},
+{
+"k": "aspendos-tiyatro|Aspendos Tiyatrosu",
+"wiki": "en:Aspendos",
+"q": "Aspendos Antik Tiyatrosu, Serik",
+"sehir": "Serik"
+},
+{
+"k": "aspendos-tiyatro|Aspendos Akropolü",
+"wiki": "en:Aspendos",
+"q": "Aspendos Akropol, Serik",
+"sehir": "Serik"
+},
+{
+"k": "aspendos-tiyatro|Su Kemerleri Seyir Noktası",
+"wiki": "en:Aspendos",
+"q": "Aspendos Su Kemeri, Serik",
+"sehir": "Serik"
+},
+{
+"k": "afrodisias-antik|Afrodisias Müzesi",
+"wiki": "en:Aphrodisias",
+"q": "Afrodisias Müzesi, Karacasu",
+"sehir": "Karacasu"
+},
+{
+"k": "afrodisias-antik|Tetrapylon",
+"wiki": "en:Tetrapylon (Aphrodisias)",
+"q": "Tetrapylon, Afrodisias",
+"sehir": "Karacasu"
+},
+{
+"k": "afrodisias-antik|Afrodisias Stadyumu",
+"wiki": "en:Aphrodisias",
+"q": "Afrodisias Stadyumu, Karacasu",
+"sehir": "Karacasu"
+},
+{
+"k": "priene-antik|Priene Tiyatrosu",
+"wiki": "en:Priene",
+"q": "Priene Tiyatrosu, Söke",
+"sehir": "Söke"
+},
+{
+"k": "priene-antik|Bouleuterion",
+"wiki": "en:Priene",
+"q": "Priene Bouleuterion, Söke",
+"sehir": "Söke"
+},
+{
+"k": "priene-antik|Athena Tapınağı",
+"wiki": "en:Temple of Athena Polias (Priene)",
+"q": "Priene Athena Tapınağı, Söke",
+"sehir": "Söke"
+},
+{
+"k": "milet-antik|Milet Tiyatrosu",
+"wiki": "en:Miletus",
+"q": "Milet Antik Tiyatrosu, Didim",
+"sehir": "Didim"
+},
+{
+"k": "milet-antik|Faustina Hamamları",
+"wiki": "en:Baths of Faustina",
+"q": "Faustina Hamamları, Milet",
+"sehir": "Didim"
+},
+{
+"k": "milet-antik|İlyas Bey Camii",
+"wiki": "en:İlyas Bey Mosque",
+"q": "İlyas Bey Camii, Balat",
+"sehir": "Didim"
+},
+{
+"k": "laodikeia-antik|Suriye Caddesi",
+"wiki": "en:Laodicea on the Lycus",
+"q": "Laodikeia Suriye Caddesi, Denizli",
+"sehir": "Denizli"
+},
+{
+"k": "laodikeia-antik|Batı Tiyatrosu",
+"wiki": "en:Laodicea on the Lycus",
+"q": "Laodikeia Batı Tiyatrosu, Denizli",
+"sehir": "Denizli"
+},
+{
+"k": "laodikeia-antik|Kuzey Tiyatrosu",
+"wiki": "en:Laodicea on the Lycus",
+"q": "Laodikeia Kuzey Tiyatrosu, Denizli",
+"sehir": "Denizli"
+},
+{
+"k": "sagalassos-antik|Aşağı Agora",
+"wiki": "en:Sagalassos",
+"q": "Sagalassos Aşağı Agora, Ağlasun",
+"sehir": "Ağlasun"
+},
+{
+"k": "sagalassos-antik|Antoninler Çeşmesi",
+"wiki": "en:Sagalassos",
+"q": "Antoninler Çeşmesi, Sagalassos",
+"sehir": "Ağlasun"
+},
+{
+"k": "sagalassos-antik|Sagalassos Tiyatrosu",
+"wiki": "en:Sagalassos",
+"q": "Sagalassos Tiyatrosu, Ağlasun",
+"sehir": "Ağlasun"
+},
+{
+"k": "troya-antik|Troya Müzesi",
+"wiki": "en:Troy Museum",
+"q": "Troya Müzesi, Çanakkale",
+"sehir": "Çanakkale"
+},
+{
+"k": "troya-antik|Tahta At",
+"wiki": "en:Troy",
+"q": "Truva Atı, Tevfikiye",
+"sehir": "Çanakkale"
+},
+{
+"k": "troya-antik|Troya Antik Kenti",
+"wiki": "en:Troy",
+"q": "Troya Antik Kenti, Çanakkale",
+"sehir": "Çanakkale"
+},
+{
+"k": "assos-behramkale|Behramkale Köprüsü",
+"wiki": "en:Assos",
+"q": "Behramkale Köprüsü, Ayvacık",
+"sehir": "Ayvacık"
+},
+{
+"k": "assos-behramkale|Hüdavendigar Camii",
+"wiki": "en:Assos",
+"q": "Hüdavendigar Camii, Behramkale",
+"sehir": "Ayvacık"
+},
+{
+"k": "assos-behramkale|Athena Tapınağı",
+"wiki": "en:Temple of Athena (Assos)",
+"q": "Assos Athena Tapınağı, Ayvacık",
+"sehir": "Ayvacık"
+},
+{
+"k": "bozcaada-kale|Bozcaada Kalesi",
+"wiki": "en:Bozcaada Castle",
+"q": "Bozcaada Kalesi, Bozcaada",
+"sehir": "Bozcaada"
+},
+{
+"k": "bozcaada-kale|Bozcaada Müzesi",
+"wiki": "en:Bozcaada",
+"q": "Bozcaada Müzesi, Bozcaada",
+"sehir": "Bozcaada"
+},
+{
+"k": "bozcaada-kale|Bozcaada Çarşısı",
+"wiki": "en:Bozcaada",
+"q": "Bozcaada Merkez, Bozcaada",
+"sehir": "Bozcaada"
+},
+{
+"k": "cunda-ada|Cunda İskelesi",
+"wiki": "en:Cunda Island",
+"q": "Cunda İskele, Ayvalık",
+"sehir": "Ayvalık"
+},
+{
+"k": "cunda-ada|Cunda Sokakları",
+"wiki": "en:Cunda Island",
+"q": "Namık Kemal Mahallesi, Ayvalık",
+"sehir": "Ayvalık"
+},
+{
+"k": "cunda-ada|Taksiyarhis Kilisesi",
+"wiki": "en:Taksiyarhis Church (Cunda)",
+"q": "Rahmi M. Koç Müzesi Cunda, Ayvalık",
+"sehir": "Ayvalık"
+},
+{
+"k": "ksanthos-antik|Ksanthos Tiyatrosu",
+"wiki": "en:Xanthos",
+"q": "Ksanthos Tiyatrosu, Kaş",
+"sehir": "Kaş"
+},
+{
+"k": "ksanthos-antik|Harpy Anıtı",
+"wiki": "en:Harpy Tomb",
+"q": "Harpy Anıtı, Ksanthos",
+"sehir": "Kaş"
+},
+{
+"k": "ksanthos-antik|Nereidler Anıtı",
+"wiki": "en:Nereid Monument",
+"q": "Nereidler Anıtı, Ksanthos",
+"sehir": "Kaş"
+},
+{
+"k": "aizanoi-antik|Zeus Tapınağı",
+"wiki": "en:Temple of Zeus, Aizanoi",
+"q": "Aizanoi Zeus Tapınağı, Çavdarhisar",
+"sehir": "Çavdarhisar"
+},
+{
+"k": "aizanoi-antik|Macellum",
+"wiki": "en:Aizanoi",
+"q": "Aizanoi Macellum, Çavdarhisar",
+"sehir": "Çavdarhisar"
+},
+{
+"k": "aizanoi-antik|Tiyatro ve Stadyum",
+"wiki": "en:Aizanoi",
+"q": "Aizanoi Tiyatro, Çavdarhisar",
+"sehir": "Çavdarhisar"
+},
+{
+"k": "patara-antik|Modestus Takı",
+"wiki": "en:Patara",
+"q": "Patara Kemer, Kaş",
+"sehir": "Kaş"
+},
+{
+"k": "patara-antik|Meclis Binası",
+"wiki": "en:Patara",
+"q": "Patara Meclis Binası, Kaş",
+"sehir": "Kaş"
+},
+{
+"k": "patara-antik|Patara Tiyatrosu",
+"wiki": "en:Patara",
+"q": "Patara Tiyatrosu, Kaş",
+"sehir": "Kaş"
+}
+]
