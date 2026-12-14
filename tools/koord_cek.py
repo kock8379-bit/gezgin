@@ -1,28 +1,38 @@
 """Rota durakları için koordinat ve Vikipedi başlığı toplar (GitHub Actions'ta çalışır).
-Girdi : tools/koord_istek.json  -> [{"k": "rota-id|Durak adı", "wiki": "en:Başlık", "q": "arama", "sehir": "Şehir"}]
-Çıktı : cikti/cekim-koord/sonuc.json -> {k: {"lat","lon","kaynak","wiki","foto"}}
-Vikipedi'ye toplu (50'lik) ve yavaş istek atar; Nominatim'e saniyede en fazla 1 istek.
+Girdi : tools/koord_istek.json  -> [{"k": "rota-id|Durak adı", "ad": "Durak adı", "wiki": "en:Başlık",
+                                     "q": "arama", "merkez": "Şehir/semt"}]
+Çıktı : cikti/cekim-koord/sonuc.json -> {k: {...}}
+Vikipedi'ye toplu ve yavaş, Nominatim'e saniyede en fazla 1, Overpass'a birkaç saniyede 1 istek atar.
 """
-import json, os, time, urllib.request, urllib.parse
+import json, os, re, time, math, urllib.request, urllib.parse
 
 UA = {'User-Agent': 'GezginRota/1.0 (https://gezginharita.com; kock8379-bit@users.noreply.github.com)'}
 OUT = 'cikti/cekim-koord'
 os.makedirs(OUT, exist_ok=True)
 istek = json.load(open('tools/koord_istek.json'))
 
+GENEL = r'\b(camii|cami|kalesi|müzesi|kilisesi|tiyatrosu|antik|tapınağı|medresesi|konağı|köprüsü|türbesi|kümbeti|hamamı|çarşısı|meydanı|sarayı|parkı|kapısı|evi|evleri|kenti|külliyesi|kulesi|sokağı|caddesi|girişi)\b'
 
-def al(u, n=4):
+
+def al(u, n=4, data=None):
     for i in range(n):
         try:
-            return json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40))
+            req = urllib.request.Request(u, headers=UA, data=data)
+            return json.load(urllib.request.urlopen(req, timeout=90))
         except Exception as e:
-            print('tekrar', i, e)
-            time.sleep(5 * (i + 1))
+            print('tekrar', i, str(e)[:80])
+            time.sleep(6 * (i + 1))
     return {}
 
 
+def mesafe(a, b):
+    p1, p2 = math.radians(a[0]), math.radians(b[0])
+    dp, dl = p2 - p1, math.radians(b[1] - a[1])
+    h = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * 6371000 * math.asin(math.sqrt(h))
+
+
 def wiki_toplu(lang, basliklar):
-    """{istenen: {title, lat, lon, foto}}"""
     sonuc = {}
     for i in range(0, len(basliklar), 40):
         parca = basliklar[i:i + 40]
@@ -30,11 +40,7 @@ def wiki_toplu(lang, basliklar):
              f'&prop=coordinates|pageimages&piprop=name&pilimit=50&colimit=50&titles=' + urllib.parse.quote('|'.join(parca)))
         r = al(u).get('query', {})
         harita = {t: t for t in parca}
-        for n in r.get('normalized', []):
-            for k, v in list(harita.items()):
-                if v == n['from']:
-                    harita[k] = n['to']
-        for n in r.get('redirects', []):
+        for n in r.get('normalized', []) + r.get('redirects', []):
             for k, v in list(harita.items()):
                 if v == n['from']:
                     harita[k] = n['to']
@@ -61,15 +67,49 @@ def wiki_ara(lang, q):
 
 
 def nominatim(q):
-    u = 'https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=tr&q=' + urllib.parse.quote(q)
+    u = 'https://nominatim.openstreetmap.org/search?format=json&limit=3&countrycodes=tr&q=' + urllib.parse.quote(q)
     r = al(u, 2)
     time.sleep(1.2)
-    if r:
-        return dict(lat=float(r[0]['lat']), lon=float(r[0]['lon']), ad=r[0]['display_name'][:80])
-    return None
+    return [(float(x['lat']), float(x['lon']), x['display_name'][:80]) for x in (r or [])]
 
 
-# 1) Verilen Vikipedi başlıkları
+MERKEZ = {}
+
+
+def merkez(m):
+    if m not in MERKEZ:
+        n = nominatim(m)
+        MERKEZ[m] = n[0][:2] if n else None
+    return MERKEZ[m]
+
+
+def overpass(ad, m):
+    if not m:
+        return []
+    adaylar = [ad]
+    kisa = re.sub(GENEL, '', ad, flags=re.I).strip(' ,-')
+    if len(kisa) >= 4 and kisa.lower() != ad.lower():
+        adaylar.append(kisa)
+    for a in adaylar:
+        rx = re.escape(a).replace('\\ ', '.?')
+        q = f'[out:json][timeout:60];nwr["name"~"{rx}",i](around:6000,{m[0]},{m[1]});out center 8;'
+        r = al('https://overpass-api.de/api/interpreter', 3, data=urllib.parse.urlencode({'data': q}).encode())
+        time.sleep(3)
+        bul = []
+        for e in r.get('elements', []):
+            la = e.get('lat') or e.get('center', {}).get('lat')
+            lo = e.get('lon') or e.get('center', {}).get('lon')
+            if la is None:
+                continue
+            t = e.get('tags', {})
+            onem = 0 if (t.get('historic') or t.get('tourism') or t.get('amenity') in ('place_of_worship',) or t.get('building') in ('mosque', 'church')) else 1
+            bul.append((onem, mesafe((la, lo), m), la, lo, t.get('name', ''), ','.join(f'{k}={v}' for k, v in t.items() if k in ('historic', 'tourism', 'amenity', 'building', 'leisure'))))
+        if bul:
+            bul.sort()
+            return [b[2:] for b in bul[:3]]
+    return []
+
+
 diller = {}
 for x in istek:
     if x.get('wiki') and ':' in x['wiki']:
@@ -83,8 +123,8 @@ for lang, ts in diller.items():
 sonuc = {}
 for x in istek:
     k = x['k']
-    w = wbilgi.get(x.get('wiki', ''))
     kayit = {}
+    w = wbilgi.get(x.get('wiki', ''))
     if w:
         kayit['wiki'] = x['wiki'].split(':')[0] + ':' + w['title']
         kayit['foto'] = w['foto']
@@ -92,7 +132,6 @@ for x in istek:
             kayit.update(lat=w['lat'], lon=w['lon'], kaynak='wiki')
     else:
         kayit['wiki_yok'] = True
-    # 2) Koordinat yoksa: trwiki/enwiki arama
     if 'lat' not in kayit:
         for lang in ('tr', 'en'):
             a = wiki_ara(lang, x['q'])
@@ -102,12 +141,16 @@ for x in istek:
                 if not kayit.get('foto') and a['foto']:
                     kayit['oneri'] = f'{lang}:{a["title"]}'
                 break
-    # 3) Nominatim (her durumda kontrol için)
-    n = nominatim(x['q'])
+    m = merkez(x.get('merkez') or x['q'])
+    kayit['merkez'] = m
+    n = [y for y in nominatim(x['q']) if not m or mesafe(y[:2], m) < 8000]
     if n:
-        kayit['nom'] = [n['lat'], n['lon'], n['ad']]
+        kayit['nom'] = list(n[0])
+    o = overpass(x.get('ad') or x['q'].split(',')[0], m)
+    if o:
+        kayit['osm'] = [list(y) for y in o]
     sonuc[k] = kayit
-    print(k, kayit)
+    print(k, json.dumps(kayit, ensure_ascii=False)[:300])
 
 json.dump(sonuc, open(f'{OUT}/sonuc.json', 'w'), ensure_ascii=False, indent=1)
 print('bitti', len(sonuc))
