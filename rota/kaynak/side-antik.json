@@ -1,0 +1,41 @@
+{
+ "id": "side-antik",
+ "sehir": "Side",
+ "rehber": "side",
+ "ust": "SİDE · 4 DURAK",
+ "baslik": "Side’de antik kapıdan Apollon Tapınağı’na",
+ "kisa": "Side’de Apollon Tapınağı",
+ "giris": "Vespasianus anıtından Roma hamamındaki müzeye, antik tiyatrodan deniz kenarındaki tapınak sütunlarına.",
+ "aciklama": "Side yürüyüş rotası: Vespasianus Anıtı, Side Müzesi, Antik Tiyatro ve Apollon Tapınağı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Vespasianus Anıtı",
+   "lat": 36.768632,
+   "lon": 31.390553,
+   "wiki": "en:Side, Turkey",
+   "metin": "MS 74’te İmparator Vespasianus ve oğlu Titus anısına yapıldı; sonradan çeşmeye dönüştürüldü."
+  },
+  {
+   "ad": "Side Müzesi",
+   "lat": 36.769066,
+   "lon": 31.390997,
+   "wiki": "en:Side, Turkey",
+   "metin": "Roma dönemi bir hamam binasında; antik kentten çıkan heykeller ve sikkeler sergileniyor."
+  },
+  {
+   "ad": "Antik Tiyatro",
+   "lat": 36.768014,
+   "lon": 31.390487,
+   "wiki": "en:Side, Turkey",
+   "metin": "Roma döneminden kalma büyük tiyatro. Yaklaşık iki bin yıllık basamakları Side’nin en etkileyici yapılarından."
+  },
+  {
+   "ad": "Apollon Tapınağı",
+   "lat": 36.764192,
+   "lon": 31.386708,
+   "wiki": "en:Side, Turkey",
+   "metin": "MS 2. yüzyılda yapılan Apollon ve Athena tapınakları. Denize bakan beş sütun Side’nin simgesi; gün batımında en güzeli."
+  }
+ ]
+}

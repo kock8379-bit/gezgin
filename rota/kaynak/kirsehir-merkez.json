@@ -1,0 +1,34 @@
+{
+ "id": "kirsehir-merkez",
+ "sehir": "Kırşehir",
+ "rehber": "kirsehir",
+ "ust": "KIRŞEHİR · 3 DURAK",
+ "baslik": "Kırşehir’de Ahilik, gökbilim ve şiir",
+ "kisa": "Kırşehir’de Ahi Evran ve Cacabey",
+ "giris": "Ahilik geleneğinin kurucusunun külliyesinden Selçukluların gökbilim medresesine, oradan ozan Aşık Paşa’nın türbesine.",
+ "aciklama": "Kırşehir yürüyüş rotası: Ahi Evran Külliyesi, Cacabey Medresesi ve Aşık Paşa Türbesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Ahi Evran Külliyesi",
+   "lat": 39.148252,
+   "lon": 34.15887,
+   "wiki": "en:Tomb of Ahi Evren",
+   "metin": "Esnaf teşkilatı Ahiliğin kurucusu Ahi Evran’ın türbesi burada. Türbe 2014’te UNESCO Dünya Mirası Geçici Listesi’ne alındı."
+  },
+  {
+   "ad": "Cacabey Medresesi",
+   "lat": 39.145133,
+   "lon": 34.161474,
+   "wiki": "en:Cacabey Madrasa",
+   "metin": "Kırşehir emiri Nureddin Cibril bin Caca 1272’de yaptırdı. Selçuklu döneminde astronomi de öğretilen bir medreseydi; bugün cami."
+  },
+  {
+   "ad": "Aşık Paşa Türbesi",
+   "lat": 39.154228,
+   "lon": 34.170392,
+   "wiki": "en:Kırşehir",
+   "metin": "14. yüzyılda yaşamış ozan Aşık Paşa’nın türbesi. Türkçenin edebiyat dili olmasına katkısıyla anılır."
+  }
+ ]
+}

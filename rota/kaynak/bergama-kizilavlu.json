@@ -1,0 +1,34 @@
+{
+ "id": "bergama-kizilavlu",
+ "sehir": "Bergama",
+ "rehber": "bergama",
+ "ust": "BERGAMA · 3 DURAK",
+ "baslik": "Bergama’da Kızıl Avlu’dan akropole",
+ "kisa": "Bergama’da Kızıl Avlu",
+ "giris": "Pergamon’un eserlerini saklayan müzeden Mısır tanrılarına yapılmış kırmızı tuğlalı tapınağa, oradan akropole çıkan teleferiğe.",
+ "aciklama": "Bergama yürüyüş rotası: Bergama Müzesi, Kızıl Avlu ve Akropol teleferiği. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (akropol hariç)",
+ "duraklar": [
+  {
+   "ad": "Bergama Müzesi",
+   "lat": 39.116493,
+   "lon": 27.176203,
+   "wiki": "en:Bergama",
+   "metin": "Pergamon ve çevresindeki kazılardan çıkan heykeller, sikkeler ve mimari parçalar burada sergileniyor."
+  },
+  {
+   "ad": "Kızıl Avlu",
+   "lat": 39.121617,
+   "lon": 27.183359,
+   "wiki": "en:Red Basilica",
+   "metin": "MS 2. yüzyılda, büyük olasılıkla İmparator Hadrianus döneminde Mısır tanrıları Serapis ve İsis için yapıldı. Sonra kilise, daha sonra cami olarak da kullanıldı."
+  },
+  {
+   "ad": "Akropol Teleferiği",
+   "lat": 39.125404,
+   "lon": 27.18923,
+   "wiki": "en:Pergamon",
+   "metin": "Pergamon Akropolü’ne çıkan teleferiğin alt istasyonu. Pergamon 2014’ten beri UNESCO Dünya Mirası listesinde."
+  }
+ ]
+}

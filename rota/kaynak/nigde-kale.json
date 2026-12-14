@@ -1,0 +1,41 @@
+{
+ "id": "nigde-kale",
+ "sehir": "Niğde",
+ "rehber": "nigde",
+ "ust": "NİĞDE · 4 DURAK",
+ "baslik": "Niğde’de Selçuklu, İlhanlı ve Karamanoğulları",
+ "kisa": "Niğde’de dört dönem, dört yapı",
+ "giris": "Kale tepesindeki Selçuklu camisinden İlhanlı valisinin camisine, Karamanoğulları medresesinden taş işçiliğiyle ünlü kümbete.",
+ "aciklama": "Niğde yürüyüş rotası: Alaeddin Camii, Sungur Bey Camii, Ak Medrese ve Hüdavend Hatun Kümbeti. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Alaeddin Camii",
+   "lat": 37.966382,
+   "lon": 34.678762,
+   "wiki": "en:Niğde Alaaddin Mosque",
+   "metin": "1223’te Niğde sancak beyi Ziynettin Beşare yaptırdı. Kale tepesinde, şehrin en görkemli camisi."
+  },
+  {
+   "ad": "Sungur Bey Camii",
+   "lat": 37.965676,
+   "lon": 34.677374,
+   "wiki": "en:Niğde",
+   "metin": "İlhanlı döneminde Niğde valisi Sungur Bey yaptırdı; 1335’te tamamlandı. Taç kapısında Gotik etkiler görülür."
+  },
+  {
+   "ad": "Ak Medrese",
+   "lat": 37.966525,
+   "lon": 34.67541,
+   "wiki": "en:Niğde",
+   "metin": "Karamanoğlu Ali Bey 1409’da yaptırdı. Taç kapısı beyaz mermerden olduğu için “Ak Medrese” denir."
+  },
+  {
+   "ad": "Hüdavend Hatun Kümbeti",
+   "lat": 37.972366,
+   "lon": 34.67587,
+   "wiki": "en:Hudavent Hatun Tomb",
+   "metin": "Selçuklu sultanı IV. Kılıçarslan’ın kızı Hüdavend Hatun için 14. yüzyıl başında yapıldı. Bitki ve hayvan kabartmalarıyla ünlü."
+  }
+ ]
+}

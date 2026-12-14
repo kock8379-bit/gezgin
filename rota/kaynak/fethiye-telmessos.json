@@ -1,0 +1,41 @@
+{
+ "id": "fethiye-telmessos",
+ "sehir": "Fethiye",
+ "rehber": "fethiye",
+ "ust": "FETHİYE · 4 DURAK",
+ "baslik": "Fethiye’de kaya mezarlarından antik tiyatroya",
+ "kisa": "Fethiye’de Telmessos izleri",
+ "giris": "Kayaya oyulmuş Likya mezarından müzeye, eski çarşıdan liman kıyısındaki antik tiyatroya.",
+ "aciklama": "Fethiye yürüyüş rotası: Amintas Kaya Mezarı, Fethiye Müzesi, Paspatur ve Telmessos Antik Tiyatrosu. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Amintas Kaya Mezarı",
+   "lat": 36.618688,
+   "lon": 29.118143,
+   "wiki": "en:Tomb of Amyntas",
+   "metin": "MÖ 4. yüzyılda kayaya tapınak cephesi gibi oyuldu. Üzerinde “Hermapias oğlu Amintas” yazıyor; yukarıdan körfez manzarası harika."
+  },
+  {
+   "ad": "Fethiye Müzesi",
+   "lat": 36.623,
+   "lon": 29.116989,
+   "wiki": "en:Fethiye",
+   "metin": "Antik Telmessos ve çevresindeki Likya kentlerinden çıkan eserler burada. Küçük ama dolu bir müze."
+  },
+  {
+   "ad": "Paspatur Çarşısı",
+   "lat": 36.62117,
+   "lon": 29.108573,
+   "wiki": "en:Fethiye",
+   "metin": "Fethiye’nin dar sokaklı eski çarşısı; kafeler, halıcılar ve hediyelik dükkânlarla dolu."
+  },
+  {
+   "ad": "Telmessos Antik Tiyatrosu",
+   "lat": 36.620946,
+   "lon": 29.105821,
+   "wiki": "en:Telmessos",
+   "metin": "Toprağın altında kalmıştı; 1993’teki kazılarda ortaya çıktı. Limanın hemen karşısında."
+  }
+ ]
+}

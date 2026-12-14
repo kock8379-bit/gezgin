@@ -460,5 +460,115 @@
   "lon": 29.97481,
   "foto": "",
   "wiki": "en:Kütahya"
+ },
+ {
+  "id": "bergama-kizilavlu",
+  "url": "/rota/bergama-kizilavlu/",
+  "ad": "Bergama’da Kızıl Avlu",
+  "sehir": "Bergama",
+  "alt": "3 durak · 2,1 km · ~1,5 saat (akropol hariç)",
+  "lat": 39.12117,
+  "lon": 27.18293,
+  "foto": "",
+  "wiki": "en:Bergama"
+ },
+ {
+  "id": "canakkale-kordon",
+  "url": "/rota/canakkale-kordon/",
+  "ad": "Çanakkale’de kordon boyu",
+  "sehir": "Çanakkale",
+  "alt": "4 durak · 1,8 km · ~1 saat",
+  "lat": 40.14859,
+  "lon": 26.40257,
+  "foto": "",
+  "wiki": "en:Çanakkale"
+ },
+ {
+  "id": "tarsus-merkez",
+  "url": "/rota/tarsus-merkez/",
+  "ad": "Tarsus’ta Kleopatra Kapısı",
+  "sehir": "Tarsus",
+  "alt": "3 durak · 1,5 km · ~1 saat",
+  "lat": 36.91664,
+  "lon": 34.89444,
+  "foto": "",
+  "wiki": "en:Cleopatra's Gate"
+ },
+ {
+  "id": "alanya-kizilkule",
+  "url": "/rota/alanya-kizilkule/",
+  "ad": "Alanya’da Kızıl Kule ve Tersane",
+  "sehir": "Alanya",
+  "alt": "3 durak · 1,8 km · ~1,5 saat",
+  "lat": 36.53749,
+  "lon": 31.99522,
+  "foto": "",
+  "wiki": "en:Damlataş Cave"
+ },
+ {
+  "id": "side-antik",
+  "url": "/rota/side-antik/",
+  "ad": "Side’de Apollon Tapınağı",
+  "sehir": "Side",
+  "alt": "4 durak · 1,4 km · ~1,5 saat",
+  "lat": 36.76748,
+  "lon": 31.38969,
+  "foto": "",
+  "wiki": "en:Side, Turkey"
+ },
+ {
+  "id": "fethiye-telmessos",
+  "url": "/rota/fethiye-telmessos/",
+  "ad": "Fethiye’de Telmessos izleri",
+  "sehir": "Fethiye",
+  "alt": "4 durak · 1,9 km · ~1,5 saat",
+  "lat": 36.62095,
+  "lon": 29.11238,
+  "foto": "",
+  "wiki": "en:Tomb of Amyntas"
+ },
+ {
+  "id": "beypazari-carsi",
+  "url": "/rota/beypazari-carsi/",
+  "ad": "Beypazarı’nda han ve konaklar",
+  "sehir": "Beypazarı",
+  "alt": "3 durak · 0,7 km · ~1 saat",
+  "lat": 40.16957,
+  "lon": 31.91864,
+  "foto": "",
+  "wiki": "en:Beypazarı"
+ },
+ {
+  "id": "nigde-kale",
+  "url": "/rota/nigde-kale/",
+  "ad": "Niğde’de dört dönem, dört yapı",
+  "sehir": "Niğde",
+  "alt": "4 durak · 1,5 km · ~1 saat",
+  "lat": 37.96774,
+  "lon": 34.67685,
+  "foto": "",
+  "wiki": "en:Niğde Alaaddin Mosque"
+ },
+ {
+  "id": "karaman-merkez",
+  "url": "/rota/karaman-merkez/",
+  "ad": "Karaman’da kale ve medrese",
+  "sehir": "Karaman",
+  "alt": "3 durak · 1,1 km · ~1 saat",
+  "lat": 37.18257,
+  "lon": 33.21054,
+  "foto": "",
+  "wiki": "en:Karaman"
+ },
+ {
+  "id": "kirsehir-merkez",
+  "url": "/rota/kirsehir-merkez/",
+  "ad": "Kırşehir’de Ahi Evran ve Cacabey",
+  "sehir": "Kırşehir",
+  "alt": "3 durak · 2,8 km · ~1 saat",
+  "lat": 39.1492,
+  "lon": 34.16358,
+  "foto": "",
+  "wiki": "en:Tomb of Ahi Evren"
  }
 ]

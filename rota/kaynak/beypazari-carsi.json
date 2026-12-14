@@ -1,0 +1,34 @@
+{
+ "id": "beypazari-carsi",
+ "sehir": "Beypazarı",
+ "rehber": "beypazari",
+ "ust": "BEYPAZARI · 3 DURAK",
+ "baslik": "Beypazarı’nda han, hamam ve konaklar",
+ "kisa": "Beypazarı’nda han ve konaklar",
+ "giris": "Osmanlı hanından Türkiye’nin ilk hamam müzesine, oradan eski okul binasındaki kent müzesine.",
+ "aciklama": "Beypazarı yürüyüş rotası: Suluhan, Türk Hamam Müzesi ve Kent Tarihi Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Suluhan",
+   "lat": 40.168677,
+   "lon": 31.918516,
+   "wiki": "en:Beypazarı",
+   "metin": "Çarşının ortasında, iki katlı klasik bir Osmanlı şehir hanı. Bugün kafeler ve el sanatları dükkânları var."
+  },
+  {
+   "ad": "Türk Hamam Müzesi",
+   "lat": 40.169708,
+   "lon": 31.91696,
+   "wiki": "en:Beypazarı",
+   "metin": "16. yüzyıldan kalma Rüstem Paşa Hamamı’nda; hamam kültürünü anlatan Türkiye’nin ilk müzesi."
+  },
+  {
+   "ad": "Kent Tarihi Müzesi",
+   "lat": 40.170318,
+   "lon": 31.920437,
+   "wiki": "en:Beypazarı",
+   "metin": "1928 yapımı eski Rüstem Paşa Okulu binasında; Beypazarı’nın geçmişini eşyalar ve fotoğraflarla anlatıyor."
+  }
+ ]
+}

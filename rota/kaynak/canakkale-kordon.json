@@ -1,0 +1,41 @@
+{
+ "id": "canakkale-kordon",
+ "sehir": "Çanakkale",
+ "rehber": "canakkale",
+ "ust": "ÇANAKKALE · 4 DURAK",
+ "baslik": "Çanakkale’de kaleden Truva Atı’na",
+ "kisa": "Çanakkale’de kordon boyu",
+ "giris": "Fatih’in Boğaz’ı korumak için yaptırdığı kaleden türkülere giren çarşıya, saat kulesinden kordondaki tahta ata.",
+ "aciklama": "Çanakkale yürüyüş rotası: Çimenlik Kalesi, Aynalı Çarşı, Saat Kulesi ve Truva Atı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Çimenlik Kalesi",
+   "lat": 40.146338,
+   "lon": 26.399088,
+   "wiki": "en:Çanakkale",
+   "metin": "Fatih Sultan Mehmed 1462’de Boğaz’ın en dar yerine Kale-i Sultaniye adıyla yaptırdı. Bugün Deniz Müzesi olarak geziliyor."
+  },
+  {
+   "ad": "Aynalı Çarşı",
+   "lat": 40.146316,
+   "lon": 26.403724,
+   "wiki": "en:Çanakkale",
+   "metin": "Adı türkülere giren tarihi çarşı. Bugün hediyelik ve el sanatları dükkânlarıyla dolu."
+  },
+  {
+   "ad": "Saat Kulesi",
+   "lat": 40.14959,
+   "lon": 26.401996,
+   "wiki": "en:Çanakkale",
+   "metin": "1897’de, İtalyan konsolosluğu da yapan tüccar Vitalis’in vasiyetiyle yapıldı. Dört yüzünde birer saat var."
+  },
+  {
+   "ad": "Truva Atı",
+   "lat": 40.152098,
+   "lon": 26.405484,
+   "wiki": "en:Troy",
+   "metin": "Kordon boyunda duran dev tahta at, 2004 yapımı Truva filminde kullanıldı ve sonra şehre hediye edildi."
+  }
+ ]
+}

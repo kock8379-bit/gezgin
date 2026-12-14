@@ -1,0 +1,34 @@
+{
+ "id": "tarsus-merkez",
+ "sehir": "Tarsus",
+ "rehber": "tarsus",
+ "ust": "TARSUS · 3 DURAK",
+ "baslik": "Tarsus’ta Kleopatra Kapısı’ndan St. Paul Kuyusu’na",
+ "kisa": "Tarsus’ta Kleopatra Kapısı",
+ "giris": "Kleopatra’nın adını taşıyan antik kapıdan kiliseden camiye dönen yapıya, oradan St. Paul Kuyusu’na.",
+ "aciklama": "Tarsus yürüyüş rotası: Kleopatra Kapısı, Eski Cami ve St. Paul Kuyusu. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Kleopatra Kapısı",
+   "lat": 36.91305,
+   "lon": 34.892008,
+   "wiki": "en:Cleopatra's Gate",
+   "metin": "Antik şehrin deniz kapısı. Rivayete göre Kleopatra, Marcus Antonius’la buluşmaya geldiğinde şehre buradan girdi; adı da buradan."
+  },
+  {
+   "ad": "Eski Cami",
+   "lat": 36.917744,
+   "lon": 34.897831,
+   "wiki": "en:Tarsus, Mersin",
+   "metin": "Orta Çağ’da St. Paul’e adanmış bir kilise olarak yapıldı, sonradan camiye çevrildi."
+  },
+  {
+   "ad": "St. Paul Kuyusu",
+   "lat": 36.919138,
+   "lon": 34.893472,
+   "wiki": "en:Tarsus, Mersin",
+   "metin": "Tarsus, Aziz Pavlus’un doğduğu şehir. Rivayete göre kuyu onun evinin avlusundaydı; yakınında 1993’te bulunan antik Roma yolu da görülebilir."
+  }
+ ]
+}

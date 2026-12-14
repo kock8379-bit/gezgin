@@ -1,0 +1,34 @@
+{
+ "id": "karaman-merkez",
+ "sehir": "Karaman",
+ "rehber": "karaman",
+ "ust": "KARAMAN · 3 DURAK",
+ "baslik": "Karaman’da kale, medrese ve Mevlana’nın annesi",
+ "kisa": "Karaman’da kale ve medrese",
+ "giris": "Şehre tepeden bakan kaleden mermer taç kapılı medreseye, oradan Mevlana’nın annesinin yattığı camiye.",
+ "aciklama": "Karaman yürüyüş rotası: Karaman Kalesi, Hatuniye Medresesi ve Aktekke Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Karaman Kalesi",
+   "lat": 37.18203,
+   "lon": 33.206464,
+   "wiki": "en:Karaman",
+   "metin": "İç, orta ve dış kale olarak üç kat surdan oluşan kale. Karamanoğulları döneminde şehrin kalbiydi."
+  },
+  {
+   "ad": "Hatuniye Medresesi",
+   "lat": 37.182838,
+   "lon": 33.211506,
+   "wiki": "en:Hatuniye Medresesi",
+   "metin": "1382’de, I. Murad’ın kızı ve Karamanoğlu Alaaddin Bey’in eşi Nefise Sultan adına yapıldı. Mermer taç kapısı çok gösterişli."
+  },
+  {
+   "ad": "Aktekke Camii",
+   "lat": 37.182853,
+   "lon": 33.213648,
+   "wiki": "en:Karaman",
+   "metin": "Karamanoğlu Alaaddin Bey 1370’te yaptırdı. Mevlana’nın annesi Mümine Hatun burada yattığı için Mader-i Mevlana Camii de denir."
+  }
+ ]
+}

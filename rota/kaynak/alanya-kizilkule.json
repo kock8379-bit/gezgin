@@ -1,0 +1,34 @@
+{
+ "id": "alanya-kizilkule",
+ "sehir": "Alanya",
+ "rehber": "alanya",
+ "ust": "ALANYA · 3 DURAK",
+ "baslik": "Alanya’da mağaradan Kızıl Kule’ye",
+ "kisa": "Alanya’da Kızıl Kule ve Tersane",
+ "giris": "Taş ocağında tesadüfen bulunan mağaradan şehrin simgesi sekizgen kuleye, oradan Selçuklu tersanesine.",
+ "aciklama": "Alanya yürüyüş rotası: Damlataş Mağarası, Kızıl Kule ve Tersane. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Damlataş Mağarası",
+   "lat": 36.541868,
+   "lon": 31.98879,
+   "wiki": "en:Damlataş Cave",
+   "metin": "1948’de liman için taş çıkarılırken tesadüfen bulundu. Sarkıt ve dikitleriyle Alanya’nın en bilinen doğa harikalarından."
+  },
+  {
+   "ad": "Kızıl Kule",
+   "lat": 36.53639,
+   "lon": 31.998253,
+   "wiki": "en:Red Tower (Alanya)",
+   "metin": "Alaeddin Keykubad 1226’da yaptırdı. Sekizgen, 33 metre yüksekliğinde; Alanya’nın simgesi. İçinde etnografya müzesi var."
+  },
+  {
+   "ad": "Tersane",
+   "lat": 36.534218,
+   "lon": 31.998609,
+   "wiki": "en:Alanya Castle",
+   "metin": "1228’de yapılan, beş gözlü Selçuklu tersanesi; türünün günümüze ulaşan tek örneği. Bugün denizcilik müzesi olarak geziliyor."
+  }
+ ]
+}
