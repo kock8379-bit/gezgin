@@ -1,15 +1,12 @@
 {"yerler": [
- {"ara": "Nemrut Dağı", "aramalar": ["Nemrud Dagh 1883 photograph", "Nemrut Dağı Osman Hamdi", "Nemrud Dagh Humann Puchstein", "Nemrut heads old photograph"]},
- {"qid": "Q902957", "aramalar": ["Konia Mevlana 1900", "Konya Mevlevi tekke old photograph", "Konia mosque Abdul Hamid album", "Mevlana Konya 1910 photograph"]},
- {"qid": "Q1281985", "aramalar": ["Akdamar Lynch 1893", "Aghtamar church old photograph", "Akhtamar 1910 photograph", "Akdamar island church 1900"]},
- {"qid": "Q464936", "aramalar": ["Xanthos 1880 photograph", "Xanthos old photograph", "Xanthos Lycia photograph 19th century", "Xanthus tomb old photograph"]},
- {"qid": "Q39671", "aramalar": ["Stonehenge photochrom", "Stonehenge 1890 photograph", "Stonehenge LOC", "Stonehenge old photograph 1900"]},
- {"qid": "Q37200", "aramalar": ["Gizeh pyramids photochrom", "Great Pyramid 1890 photograph", "Pyramids of Gizeh LOC", "Cheops pyramid old photograph"]},
- {"qid": "Q43473", "aramalar": ["Angkor Wat 1866 Gsell", "Angkor Wat John Thomson", "Angkor Wat old photograph 1900", "Angkor Vat causeway old photograph"]},
- {"ara": "Pisa Kulesi", "aramalar": ["Pisa leaning tower photochrom", "Pisa cathedral and leaning tower LOC", "Pisa tower 1890 photograph", "Pisa Duomo campanile photochrom"]},
- {"ara": "Big Ben", "aramalar": ["Houses of Parliament photochrom", "Westminster photochrom LOC", "Houses of Parliament London 1890", "Westminster Bridge photochrom"]},
- {"ara": "Tower Bridge", "aramalar": ["Tower Bridge photochrom", "Tower Bridge LOC", "Tower Bridge 1900 photograph", "Tower Bridge London 1895"]},
- {"ara": "Neuschwanstein Şatosu", "aramalar": ["Neuschwanstein photochrom", "Neuschwanstein LOC", "Neuschwanstein 1900 photograph", "Neuschwanstein Marienbrücke old"]},
- {"ara": "Brandenburg Kapısı", "aramalar": ["Brandenburger Tor photochrom", "Brandenburg Gate LOC", "Brandenburger Tor 1900", "Brandenburg Gate Berlin 1890 photograph"]},
- {"ara": "Aziz Petrus Bazilikası", "aramalar": ["St. Peter's Rome photochrom", "St Peter's Basilica LOC photochrom", "Piazza San Pietro 1890", "St. Peter's Rome 1900 photograph"]}
+ {"qid": "Q41225", "aramalar": ["Palace of Westminster from Parliament Square", "Parliament Square Big Ben view 2019", "Elizabeth Tower Parliament Square Westminster Hall"]},
+ {"qid": "Q4152", "aramalar": ["Neuschwanstein from Marienbrücke", "Schloss Neuschwanstein von der Marienbrücke", "Neuschwanstein Castle Marienbrücke view"]},
+ {"qid": "Q82425", "aramalar": ["Brandenburger Tor Pariser Platz Ostseite", "Brandenburg Gate from Pariser Platz", "Brandenburger Tor von Osten"]},
+ {"qid": "Q39054", "aramalar": ["Leaning Tower of Pisa from south", "Torre di Pisa Monte Pisano", "Pisa tower lawn view east"]},
+ {"ara": "San Marco Bazilikası", "aramalar": ["St. Mark's Venice photochrom", "Piazza San Marco photochrom LOC", "Basilica di San Marco 1890 photograph"]},
+ {"ara": "Milano Katedrali", "aramalar": ["Milan cathedral photochrom", "Duomo Milano photochrom LOC", "Milan cathedral 1890 photograph"]},
+ {"ara": "Aziz Vasil Katedrali", "aramalar": ["St. Basil Moscow photochrom", "Cathedral of Vasily the Blessed photochrom", "Moscow Red Square Basil 1890 photograph"]},
+ {"ara": "Köln Katedrali", "aramalar": ["Cologne cathedral photochrom", "Köln Dom photochrom LOC", "Cologne cathedral 1890 photograph"]},
+ {"ara": "Mevlana Müzesi", "aramalar": ["Konia 1900", "Konya Mevlana eski fotoğraf", "Mevlevi tekke Konia photograph", "Konya green dome old photograph"]},
+ {"ara": "Akdamar Kilisesi", "aramalar": ["Aghtamar 1913", "Akhtamar church photograph Lynch", "Aght'amar old photograph", "Akdamar 1900"]}
 ]}
