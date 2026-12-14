@@ -1,0 +1,34 @@
+{
+ "id": "arnavutkoy",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Arnavutköy’de yalılar",
+ "kisa": "Arnavutköy",
+ "giris": "Arnavutköy iskelesinden ahşap yalılar boyunca Akıntıburnu’na.",
+ "aciklama": "İstanbul yürüyüş rotası: Arnavutköy İskelesi, Arnavutköy Yalıları, Akıntıburnu. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Arnavutköy İskelesi",
+   "lat": 41.067229,
+   "lon": 29.043323,
+   "wiki": "en:Arnavutköy",
+   "metin": "Boğaz’ın Avrupa yakasındaki sevimli iskele."
+  },
+  {
+   "ad": "Arnavutköy Yalıları",
+   "lat": 41.067234,
+   "lon": 29.043254,
+   "wiki": "en:Arnavutköy",
+   "metin": "Sahil boyunca sıralanan renkli ahşap yalılar ve arka sokaklardaki eski evler."
+  },
+  {
+   "ad": "Akıntıburnu",
+   "lat": 41.067905,
+   "lon": 29.046278,
+   "wiki": "en:Arnavutköy",
+   "metin": "Boğaz’ın akıntısının en güçlü olduğu burun; balıkçılar ve manzara."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "bozcaada-kale",
+ "sehir": "Bozcaada",
+ "rehber": "canakkale",
+ "ust": "BOZCAADA · 3 DURAK",
+ "baslik": "Bozcaada’da kaleden çarşıya",
+ "kisa": "Bozcaada Kalesi ve çarşı",
+ "giris": "Adanın limanındaki kaleden yerel müzeye, oradan asma çiçekli sokaklara.",
+ "aciklama": "Bozcaada yürüyüş rotası: Bozcaada Kalesi, Bozcaada Müzesi, Bozcaada Çarşısı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Bozcaada Kalesi",
+   "lat": 39.833333,
+   "lon": 26.066667,
+   "wiki": "en:Bozcaada Castle",
+   "metin": "Limanın yanındaki kale; Bizans, Venedik ve Osmanlı dönemlerinde onarılarak bugüne geldi."
+  },
+  {
+   "ad": "Bozcaada Müzesi",
+   "lat": 39.834926,
+   "lon": 26.069489,
+   "wiki": "en:Tenedos",
+   "metin": "Adanın geçmişini fotoğraflar ve eşyalarla anlatan küçük yerel müze."
+  },
+  {
+   "ad": "Bozcaada Çarşısı",
+   "lat": 39.834154,
+   "lon": 26.070453,
+   "wiki": "en:Tenedos",
+   "metin": "Dar sokaklardaki şarap evleri, kafeler ve domates reçeli satan dükkânlar."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "trabzon-ayasofya",
+ "sehir": "Trabzon",
+ "rehber": "trabzon",
+ "ust": "TRABZON · 3 DURAK",
+ "baslik": "Trabzon Ayasofya’da freskler",
+ "kisa": "Trabzon Ayasofya",
+ "giris": "Denize bakan 13. yüzyıl yapısının fresklerinden çan kulesine.",
+ "aciklama": "Trabzon yürüyüş rotası: Ayasofya Camii, Çan Kulesi, Ayasofya Parkı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Ayasofya Camii",
+   "lat": 41.002194,
+   "lon": 39.696225,
+   "wiki": "en:Hagia Sophia, Trabzon",
+   "metin": "13. yüzyılda Trabzon’da kilise olarak yapıldı; freskleri ve taş kabartmalarıyla ünlü. Bugün cami."
+  },
+  {
+   "ad": "Çan Kulesi",
+   "lat": 41.003092,
+   "lon": 39.696108,
+   "wiki": "en:Hagia Sophia, Trabzon",
+   "metin": "Ana yapının yanındaki 15. yüzyıl kulesi."
+  },
+  {
+   "ad": "Ayasofya Parkı",
+   "lat": 41.002194,
+   "lon": 39.696225,
+   "wiki": "en:Hagia Sophia, Trabzon",
+   "metin": "Karadeniz’e bakan bahçe; çay molası için ideal."
+  }
+ ]
+}

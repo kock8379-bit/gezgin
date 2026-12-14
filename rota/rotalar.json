@@ -1164,5 +1164,104 @@
   "lon": 29.20606,
   "foto": "",
   "wiki": "en:Polonezköy"
+ },
+ {
+  "id": "bozcaada-kale",
+  "url": "/rota/bozcaada-kale/",
+  "ad": "Bozcaada Kalesi ve çarşı",
+  "sehir": "Bozcaada",
+  "alt": "3 durak · 0,5 km · ~1 saat",
+  "lat": 39.83414,
+  "lon": 26.06887,
+  "foto": "",
+  "wiki": "en:Bozcaada Castle"
+ },
+ {
+  "id": "bergama-akropol",
+  "url": "/rota/bergama-akropol/",
+  "ad": "Pergamon Akropolü",
+  "sehir": "Bergama",
+  "alt": "3 durak · 0,6 km · ~1,5 saat",
+  "lat": 39.13229,
+  "lon": 27.18356,
+  "foto": "",
+  "wiki": "tr:Efes"
+ },
+ {
+  "id": "eskihisar-gebze",
+  "url": "/rota/eskihisar-gebze/",
+  "ad": "Eskihisar",
+  "sehir": "Gebze",
+  "alt": "3 durak · 1,2 km · ~45 dakika",
+  "lat": 40.77068,
+  "lon": 29.42909,
+  "foto": "",
+  "wiki": "en:Gebze"
+ },
+ {
+  "id": "sigacik-kale",
+  "url": "/rota/sigacik-kale/",
+  "ad": "Sığacık",
+  "sehir": "Seferihisar",
+  "alt": "3 durak · 0,8 km · ~45 dakika",
+  "lat": 38.19283,
+  "lon": 26.78452,
+  "foto": "",
+  "wiki": "en:Sığacık"
+ },
+ {
+  "id": "trabzon-ayasofya",
+  "url": "/rota/trabzon-ayasofya/",
+  "ad": "Trabzon Ayasofya",
+  "sehir": "Trabzon",
+  "alt": "3 durak · 0,7 km · ~45 dakika",
+  "lat": 41.00249,
+  "lon": 39.69619,
+  "foto": "",
+  "wiki": "en:Hagia Sophia, Trabzon"
+ },
+ {
+  "id": "bodrum-myndos",
+  "url": "/rota/bodrum-myndos/",
+  "ad": "Myndos Kapısı",
+  "sehir": "Bodrum",
+  "alt": "3 durak · 2,8 km · ~1 saat",
+  "lat": 37.03255,
+  "lon": 27.41726,
+  "foto": "",
+  "wiki": "en:Myndos Gate"
+ },
+ {
+  "id": "sanliurfa-muze",
+  "url": "/rota/sanliurfa-muze/",
+  "ad": "Şanlıurfa müzeleri",
+  "sehir": "Şanlıurfa",
+  "alt": "3 durak · 1,2 km · ~2 saat (müzeler dahil)",
+  "lat": 37.15242,
+  "lon": 38.78169,
+  "foto": "",
+  "wiki": "en:Şanlıurfa Archaeology and Mosaic Museum"
+ },
+ {
+  "id": "beykoz-kasri",
+  "url": "/rota/beykoz-kasri/",
+  "ad": "Beykoz",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 2,6 km · ~45 dakika",
+  "lat": 41.13557,
+  "lon": 29.08882,
+  "foto": "",
+  "wiki": "en:Beykoz"
+ },
+ {
+  "id": "arnavutkoy",
+  "url": "/rota/arnavutkoy/",
+  "ad": "Arnavutköy",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 0,3 km · ~45 dakika",
+  "lat": 41.06746,
+  "lon": 29.04429,
+  "foto": "",
+  "wiki": "en:Arnavutköy"
  }
 ]

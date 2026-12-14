@@ -1,0 +1,34 @@
+{
+ "id": "eskihisar-gebze",
+ "sehir": "Gebze",
+ "rehber": "kocaeli",
+ "ust": "GEBZE · 3 DURAK",
+ "baslik": "Eskihisar’da Osman Hamdi Bey’in evi",
+ "kisa": "Eskihisar",
+ "giris": "Küçük balıkçı limanından Osman Hamdi Bey’in müze evine, oradan Bizans kalesine.",
+ "aciklama": "Gebze yürüyüş rotası: Eskihisar Limanı, Osman Hamdi Bey Müze Evi, Eskihisar Kalesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Eskihisar Limanı",
+   "lat": 40.771595,
+   "lon": 29.42863,
+   "wiki": "en:Gebze",
+   "metin": "Tekne ve balıkçılarla dolu küçük liman."
+  },
+  {
+   "ad": "Osman Hamdi Bey Müze Evi",
+   "lat": 40.769444,
+   "lon": 29.426667,
+   "wiki": "en:Osman Hamdi Bey",
+   "metin": "Ressam ve müzeci Osman Hamdi Bey’in yazları yaşadığı ev; bugün müze."
+  },
+  {
+   "ad": "Eskihisar Kalesi",
+   "lat": 40.771,
+   "lon": 29.431959,
+   "wiki": "tr:Eskihisar Kalesi",
+   "metin": "Limana tepeden bakan Bizans dönemi kale."
+  }
+ ]
+}

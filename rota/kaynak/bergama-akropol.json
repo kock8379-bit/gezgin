@@ -1,0 +1,34 @@
+{
+ "id": "bergama-akropol",
+ "sehir": "Bergama",
+ "rehber": "bergama",
+ "ust": "BERGAMA · 3 DURAK",
+ "baslik": "Pergamon Akropolü’nde dik tiyatro",
+ "kisa": "Pergamon Akropolü",
+ "giris": "Teleferikle çıkılan akropolde Trajan Tapınağı’ndan kütüphaneye, oradan dünyanın en dik tiyatrolarından birine.",
+ "aciklama": "Bergama yürüyüş rotası: Trajan Tapınağı, Pergamon Kütüphanesi, Akropol Tiyatrosu. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Trajan Tapınağı",
+   "lat": 39.132802,
+   "lon": 27.183256,
+   "wiki": "tr:Efes",
+   "metin": "Akropolün en yükseğindeki mermer tapınak; sütunlarının bir kısmı yeniden dikildi."
+  },
+  {
+   "ad": "Pergamon Kütüphanesi",
+   "lat": 39.132222,
+   "lon": 27.184167,
+   "wiki": "en:Library of Pergamum",
+   "metin": "Antik dünyanın en büyük kütüphanelerinden birinin kalıntıları; parşömenin adı Pergamon’dan gelir."
+  },
+  {
+   "ad": "Akropol Tiyatrosu",
+   "lat": 39.131844,
+   "lon": 27.18326,
+   "wiki": "en:Pergamon",
+   "metin": "Yamaca kurulmuş, antik dünyanın en dik tiyatrolarından; yakınında Zeus Sunağı’nın temeli var."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sigacik-kale",
+ "sehir": "Seferihisar",
+ "rehber": "izmir",
+ "ust": "SEFERİHİSAR · 3 DURAK",
+ "baslik": "Sığacık’ta kale içi",
+ "kisa": "Sığacık",
+ "giris": "Osmanlı kalesinin içindeki taş evli sokaklardan marinaya.",
+ "aciklama": "Seferihisar yürüyüş rotası: Sığacık Kalesi, Kale İçi Sokakları, Sığacık Marina. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Sığacık Kalesi",
+   "lat": 38.194512,
+   "lon": 26.784461,
+   "wiki": "en:Sığacık",
+   "metin": "16. yüzyılda Osmanlı döneminde yapılan kale; içinde hâlâ insanlar yaşıyor."
+  },
+  {
+   "ad": "Kale İçi Sokakları",
+   "lat": 38.193186,
+   "lon": 26.786015,
+   "wiki": "en:Sığacık",
+   "metin": "Kale içindeki taş evler ve el sanatları dükkânları; Seferihisar Türkiye’nin ilk Cittaslow kasabası."
+  },
+  {
+   "ad": "Sığacık Marina",
+   "lat": 38.190779,
+   "lon": 26.783094,
+   "wiki": "en:Sığacık",
+   "metin": "Kalenin önündeki marina ve sahil yürüyüş yolu."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "sanliurfa-muze",
+ "sehir": "Şanlıurfa",
+ "rehber": "sanliurfa",
+ "ust": "ŞANLIURFA · 3 DURAK",
+ "baslik": "Şanlıurfa’da arkeoloji ve mozaik müzeleri",
+ "kisa": "Şanlıurfa müzeleri",
+ "giris": "Türkiye’nin en büyük arkeoloji müzelerinden birinden Haleplibahçe mozaiklerine.",
+ "aciklama": "Şanlıurfa yürüyüş rotası: Şanlıurfa Arkeoloji Müzesi, Haleplibahçe Mozaik Müzesi, Haleplibahçe Parkı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (müzeler dahil)",
+ "duraklar": [
+  {
+   "ad": "Şanlıurfa Arkeoloji Müzesi",
+   "lat": 37.153611,
+   "lon": 38.781667,
+   "wiki": "en:Şanlıurfa Archaeology and Mosaic Museum",
+   "metin": "Göbeklitepe ve çevresinden çıkan eserlerle Türkiye’nin en büyük müzelerinden."
+  },
+  {
+   "ad": "Haleplibahçe Mozaik Müzesi",
+   "lat": 37.150909,
+   "lon": 38.782497,
+   "wiki": "tr:Haleplibahçe Mozaik Müzesi",
+   "metin": "Yerinde korunan Roma villası mozaikleri; Amazon kraliçeleri mozaiği en ünlüsü."
+  },
+  {
+   "ad": "Haleplibahçe Parkı",
+   "lat": 37.152728,
+   "lon": 38.780891,
+   "wiki": "en:Urfa",
+   "metin": "Müzelerin çevresindeki geniş park; Balıklıgöl’e yürüme mesafesinde."
+  }
+ ]
+}

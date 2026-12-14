@@ -1,0 +1,34 @@
+{
+ "id": "bodrum-myndos",
+ "sehir": "Bodrum",
+ "rehber": "mugla",
+ "ust": "BODRUM · 3 DURAK",
+ "baslik": "Bodrum’da Myndos Kapısı ve yel değirmenleri",
+ "kisa": "Myndos Kapısı",
+ "giris": "Büyük İskender’in kuşattığı antik kapıdan tepedeki yel değirmenlerine.",
+ "aciklama": "Bodrum yürüyüş rotası: Myndos Kapısı, Bodrum Marina, Yel Değirmenleri. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Myndos Kapısı",
+   "lat": 37.037679,
+   "lon": 27.41356,
+   "wiki": "en:Myndos Gate",
+   "metin": "Antik Halikarnassos’un batı kapısı; Büyük İskender MÖ 334’te kenti burada kuşattı."
+  },
+  {
+   "ad": "Bodrum Marina",
+   "lat": 37.034134,
+   "lon": 27.424226,
+   "wiki": "en:Bodrum",
+   "metin": "Yatların sıralandığı marina ve sahil yolu."
+  },
+  {
+   "ad": "Yel Değirmenleri",
+   "lat": 37.025842,
+   "lon": 27.413992,
+   "wiki": "en:Bodrum",
+   "metin": "Bodrum ile Gümbet arasındaki tepedeki tarihi yel değirmenleri; iki koya birden bakar."
+  }
+ ]
+}

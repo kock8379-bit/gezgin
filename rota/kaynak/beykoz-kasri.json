@@ -1,0 +1,34 @@
+{
+ "id": "beykoz-kasri",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Beykoz’da kasır ve çeşme",
+ "kisa": "Beykoz",
+ "giris": "Beykoz’un tarihi çeşmesinden 19. yüzyıl kasrına, oradan Boğaz kıyısına.",
+ "aciklama": "İstanbul yürüyüş rotası: İshak Ağa Çeşmesi, Beykoz Kasrı, Beykoz Sahili. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "İshak Ağa Çeşmesi",
+   "lat": 41.134375,
+   "lon": 29.092551,
+   "wiki": "en:Beykoz",
+   "metin": "18. yüzyıldan kalma, on musluklu tarihi çeşme; meydanın simgesi."
+  },
+  {
+   "ad": "Beykoz Kasrı",
+   "lat": 41.137941,
+   "lon": 29.08154,
+   "wiki": "tr:Beykoz Kasrı",
+   "metin": "19. yüzyılda yapılan köşk; bahçesi ve iç süslemeleriyle ünlü."
+  },
+  {
+   "ad": "Beykoz Sahili",
+   "lat": 41.134381,
+   "lon": 29.092378,
+   "wiki": "en:Beykoz",
+   "metin": "Boğaz’ın Anadolu yakasının kuzeyindeki sakin sahil."
+  }
+ ]
+}
