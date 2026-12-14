@@ -1,0 +1,48 @@
+{
+ "id": "bursa-hanlar",
+ "sehir": "Bursa",
+ "rehber": "bursa",
+ "ust": "BURSA · 5 DURAK",
+ "baslik": "Bursa’da ilk başkentin izinde",
+ "kisa": "Bursa’da ilk başkentin izinde",
+ "giris": "Osmanlı’nın ilk başkentinde kurucunun türbesinden 20 kubbeli camiye, ipek hanından Yeşil’e. UNESCO listesindeki bir yürüyüş.",
+ "aciklama": "Bursa yürüyüş rotası: Osman Gazi Türbesi, Ulu Cami, Koza Han, Yeşil Cami ve Yeşil Türbe. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Osman Gazi Türbesi",
+   "lat": 40.186775,
+   "lon": 29.057322,
+   "wiki": "tr:Osman Gazi Türbesi",
+   "metin": "Osmanlı Devleti’nin kurucusu Osman Gazi burada yatıyor. Tophane’deki türbe, 1855 depreminden sonra yeniden yapıldı."
+  },
+  {
+   "ad": "Ulu Cami",
+   "lat": 40.183805,
+   "lon": 29.061899,
+   "wiki": "en:Bursa Grand Mosque",
+   "metin": "Yıldırım Bayezid, Niğbolu zaferinden sonra 1396–1399 arasında yaptırdı. 20 kubbesiyle Osmanlı’nın ilk çok kubbeli büyük camisi."
+  },
+  {
+   "ad": "Koza Han",
+   "lat": 40.184446,
+   "lon": 29.063251,
+   "wiki": "en:Koza Han",
+   "metin": "II. Bayezid’in emriyle 1490–1491’de yapıldı. Adını ipek kozasından alır; yüzyıllarca koza ticaretinin merkeziydi."
+  },
+  {
+   "ad": "Yeşil Cami",
+   "lat": 40.182205,
+   "lon": 29.074646,
+   "wiki": "en:Green Mosque, Bursa",
+   "metin": "Çelebi Sultan Mehmed için 1419–1421’de yapıldı. Adını içindeki yeşil ve mavi çinilerden alır."
+  },
+  {
+   "ad": "Yeşil Türbe",
+   "lat": 40.181411,
+   "lon": 29.074882,
+   "wiki": "en:Green Tomb",
+   "metin": "Çelebi Mehmed’in 1421’deki ölümünden sonra oğlu II. Murad yaptırdı. Dışındaki mavi çiniler 1855 depreminden sonraki onarımdan."
+  }
+ ]
+}

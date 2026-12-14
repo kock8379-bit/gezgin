@@ -1,0 +1,41 @@
+{
+ "id": "antalya-kaleici",
+ "sehir": "Antalya",
+ "rehber": "antalya",
+ "ust": "ANTALYA KALEİÇİ · 4 DURAK",
+ "baslik": "Kaleiçi’nde 1900 yıl",
+ "kisa": "Kaleiçi’nde 1900 yıl",
+ "giris": "Antalya’nın simgesi Yivli Minare’den Roma imparatoru için yapılan kapıya, kilise iken camiye dönen yapıdan denizi gören Roma kulesine.",
+ "aciklama": "Antalya Kaleiçi yürüyüş rotası: Yivli Minare, Hadrian Kapısı, Kesik Minare ve Hıdırlık Kulesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Yivli Minare",
+   "lat": 36.886503,
+   "lon": 30.70467,
+   "wiki": "en:Yivli Minaret Mosque",
+   "metin": "Selçuklu Sultanı I. Alaeddin Keykubad 13. yüzyıl başında yaptırdı. Oluklu gövdesiyle Antalya’nın simgesi."
+  },
+  {
+   "ad": "Hadrian Kapısı",
+   "lat": 36.885264,
+   "lon": 30.708548,
+   "wiki": "tr:Hadrian Kapısı",
+   "metin": "Roma İmparatoru Hadrianus’un MS 130’daki ziyareti için yapıldı. Halk arasında “Üçkapılar” denir; büyük kısmı beyaz mermer."
+  },
+  {
+   "ad": "Kesik Minare",
+   "lat": 36.882708,
+   "lon": 30.705727,
+   "wiki": "en:Kesik Minare",
+   "metin": "Bizans döneminde Panagia Kilisesi’ydi, Osmanlı’da Korkut Camii oldu. 1896’daki yangından sonra kullanılamaz hâle geldi ve “Kesik Minare” diye anıldı."
+  },
+  {
+   "ad": "Hıdırlık Kulesi",
+   "lat": 36.881252,
+   "lon": 30.703652,
+   "wiki": "en:Hıdırlık Tower",
+   "metin": "Roma döneminden kalma yuvarlak kule, Kaleiçi’nin denize bakan köşesinde. Gün batımını izlemek için şehrin en sevilen noktalarından."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "konya-selcuklu",
+ "sehir": "Konya",
+ "rehber": "konya",
+ "ust": "KONYA · 4 DURAK",
+ "baslik": "Konya’da Selçuklu başkenti",
+ "kisa": "Konya’da Selçuklu başkenti",
+ "giris": "Selçukluların başkentinde Alaeddin Tepesi’nin çevresinde iki medrese, sultanların camisi ve sonunda Mevlâna’nın türbesi.",
+ "aciklama": "Konya yürüyüş rotası: İnce Minareli Medrese, Alaeddin Camii, Karatay Medresesi ve Mevlâna Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "İnce Minareli Medrese",
+   "lat": 37.87288,
+   "lon": 32.490003,
+   "wiki": "en:Ince Minaret Madrasa",
+   "metin": "Vezir Sahip Ata 1264’te hadis öğretimi için yaptırdı; mimarı Kölük bin Abdullah. Adını veren uzun minarenin büyük kısmı 20. yüzyıl başında yıkıldı."
+  },
+  {
+   "ad": "Alaeddin Camii",
+   "lat": 37.873428,
+   "lon": 32.492785,
+   "wiki": "en:Alâeddin Mosque",
+   "metin": "Alaeddin Tepesi’nin üstündeki Selçuklu ulucamisi; bugünkü hâliyle 1220’de tamamlandı. Avlusunda Selçuklu sultanlarının türbesi var."
+  },
+  {
+   "ad": "Karatay Medresesi",
+   "lat": 37.87497,
+   "lon": 32.49285,
+   "wiki": "en:Karatay Madrasa",
+   "metin": "Celaleddin Karatay 1251’de yaptırdı. 1955’ten beri çini eserler müzesi; kubbesindeki çini süsleme ünlüdür."
+  },
+  {
+   "ad": "Mevlâna Müzesi",
+   "lat": 37.870962,
+   "lon": 32.50571,
+   "wiki": "en:Mevlana Museum",
+   "metin": "Mevlâna Celaleddin Rumi’nin türbesi, yeşil kubbesiyle şehrin simgesi. 1926’da müze olarak açıldı."
+  }
+ ]
+}

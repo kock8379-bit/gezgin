@@ -1,0 +1,48 @@
+{
+ "id": "gaziantep-carsi",
+ "sehir": "Gaziantep",
+ "rehber": "gaziantep",
+ "ust": "GAZİANTEP · 5 DURAK",
+ "baslik": "Gaziantep’te mozaikten menengice",
+ "kisa": "Gaziantep’te mozaikten menengice",
+ "giris": "Dünyanın en büyük mozaik müzelerinden birinden kaleye, oradan bakırcıların sesine ve 1635’ten beri açık bir kahvehaneye.",
+ "aciklama": "Gaziantep yürüyüş rotası: Zeugma Mozaik Müzesi, Gaziantep Kalesi, Zincirli Bedesten, Bakırcılar Çarşısı ve Tahmis Kahvesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Zeugma Mozaik Müzesi",
+   "lat": 37.07558,
+   "lon": 37.385606,
+   "wiki": "en:Zeugma Mosaic Museum",
+   "metin": "9 Eylül 2011’de açıldı; dünyanın en büyük mozaik müzelerinden. Simgesi, MS 2. yüzyıldan kalma “Çingene Kızı” mozaiği."
+  },
+  {
+   "ad": "Gaziantep Kalesi",
+   "lat": 37.066459,
+   "lon": 37.383206,
+   "wiki": "en:Gaziantep Castle",
+   "metin": "Şehrin ortasındaki tepenin üstündeki tarihi kale. İçinde Gaziantep Savunması Panorama Müzesi var; çevresindeki sokaklarda tarihi çarşı başlıyor."
+  },
+  {
+   "ad": "Zincirli Bedesten",
+   "lat": 37.06297,
+   "lon": 37.385466,
+   "wiki": "tr:Zincirli Bedesten",
+   "metin": "1718’de Darendeli Hüseyin Paşa yaptırdı; uzun süre et hali olarak kullanıldı. Bugün 73 dükkânıyla çarşının en canlı köşesi."
+  },
+  {
+   "ad": "Bakırcılar Çarşısı",
+   "lat": 37.06225,
+   "lon": 37.38642,
+   "wiki": "tr:Bakırcılar Çarşısı",
+   "metin": "Bakır döven ustaların çekiç sesleri hâlâ duyulur. Cezve, tepsi ve sahan gibi el işlerinin yapıldığı tarihi sokak."
+  },
+  {
+   "ad": "Tahmis Kahvesi",
+   "lat": 37.061218,
+   "lon": 37.387718,
+   "wiki": "tr:Tahmis Kahvesi",
+   "metin": "1635’te Mustafa Ağa, Mevlevihane’ye gelir sağlasın diye yaptırdı. Adı “kahvenin dövüldüğü yer” demek; menengiç kahvesi burada içilir."
+  }
+ ]
+}

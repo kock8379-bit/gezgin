@@ -1,0 +1,48 @@
+{
+ "id": "safranbolu-carsi",
+ "sehir": "Safranbolu",
+ "rehber": "safranbolu",
+ "ust": "SAFRANBOLU · 5 DURAK",
+ "baslik": "Safranbolu’da Osmanlı çarşısı",
+ "kisa": "Safranbolu’da Osmanlı çarşısı",
+ "giris": "UNESCO listesindeki Safranbolu’nun kalbi: saat kulesinden çarşıya, handan konağa, sonunda bütün şehri gören bir tepe. Taş sokaklarda kısa bir yürüyüş.",
+ "aciklama": "Safranbolu yürüyüş rotası: Saat Kulesi, İzzet Mehmet Paşa Camii, Cinci Hanı, Kaymakamlar Evi ve Hıdırlık Tepesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Saat Kulesi",
+   "lat": 41.246165,
+   "lon": 32.690392,
+   "wiki": "tr:Safranbolu Saat Kulesi",
+   "metin": "Safranbolulu Sadrazam İzzet Mehmet Paşa 1794–1797 arasında yaptırdı. Hemen yanındaki 1904–1906 yapımı Eski Hükümet Konağı bugün Kent Tarihi Müzesi."
+  },
+  {
+   "ad": "İzzet Mehmet Paşa Camii",
+   "lat": 41.243876,
+   "lon": 32.693112,
+   "wiki": "en:İzzet Mehmet Pasha Mosque",
+   "metin": "Aynı paşanın 1796’da çarşının ortasına yaptırdığı cami. Anadolu’da az görülen geç klasik Osmanlı camilerinden."
+  },
+  {
+   "ad": "Cinci Hanı",
+   "lat": 41.244604,
+   "lon": 32.693464,
+   "wiki": "tr:Cinci Hanı",
+   "metin": "Kitabesi yok; Sultan İbrahim döneminde (1640–1648) Kazasker Cinci Hoca’nın yaptırdığı kabul ediliyor. Restorasyondan sonra 2004’ten beri otel olarak kullanılıyor."
+  },
+  {
+   "ad": "Kaymakamlar Evi",
+   "lat": 41.244129,
+   "lon": 32.694191,
+   "wiki": "tr:Kaymakamlar Evi",
+   "metin": "Gezi evi olarak açık olan geleneksel bir Safranbolu konağı. Adına rağmen bir kaymakamın değil, Hacı Mehmet Efendi’nin eviydi."
+  },
+  {
+   "ad": "Hıdırlık Tepesi",
+   "lat": 41.243873,
+   "lon": 32.695739,
+   "wiki": "en:Safranbolu",
+   "metin": "Çarşının hemen üstündeki seyir tepesi. Kırmızı kiremitli evlerin vadiye dizildiği Safranbolu manzarasını en iyi buradan görürsün."
+  }
+ ]
+}

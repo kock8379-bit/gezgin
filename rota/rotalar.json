@@ -75,5 +75,60 @@
   "lon": 35.82691,
   "foto": "",
   "wiki": "en:Amasya Museum"
+ },
+ {
+  "id": "safranbolu-carsi",
+  "url": "/rota/safranbolu-carsi/",
+  "ad": "Safranbolu’da Osmanlı çarşısı",
+  "sehir": "Safranbolu",
+  "alt": "5 durak · 1,4 km · ~1,5 saat (içeri girmeden)",
+  "lat": 41.24453,
+  "lon": 32.69338,
+  "foto": "",
+  "wiki": "tr:Safranbolu Saat Kulesi"
+ },
+ {
+  "id": "gaziantep-carsi",
+  "url": "/rota/gaziantep-carsi/",
+  "ad": "Gaziantep’te mozaikten menengice",
+  "sehir": "Gaziantep",
+  "alt": "5 durak · 2,9 km · ~2 saat (içeri girmeden)",
+  "lat": 37.0657,
+  "lon": 37.38568,
+  "foto": "",
+  "wiki": "en:Zeugma Mosaic Museum"
+ },
+ {
+  "id": "bursa-hanlar",
+  "url": "/rota/bursa-hanlar/",
+  "ad": "Bursa’da ilk başkentin izinde",
+  "sehir": "Bursa",
+  "alt": "5 durak · 2,2 km · ~2 saat (içeri girmeden)",
+  "lat": 40.18373,
+  "lon": 29.0664,
+  "foto": "",
+  "wiki": "tr:Osman Gazi Türbesi"
+ },
+ {
+  "id": "konya-selcuklu",
+  "url": "/rota/konya-selcuklu/",
+  "ad": "Konya’da Selçuklu başkenti",
+  "sehir": "Konya",
+  "alt": "4 durak · 2,8 km · ~2 saat (içeri girmeden)",
+  "lat": 37.87306,
+  "lon": 32.49534,
+  "foto": "",
+  "wiki": "en:Ince Minaret Madrasa"
+ },
+ {
+  "id": "antalya-kaleici",
+  "url": "/rota/antalya-kaleici/",
+  "ad": "Kaleiçi’nde 1900 yıl",
+  "sehir": "Antalya",
+  "alt": "4 durak · 1,2 km · ~1,5 saat (içeri girmeden)",
+  "lat": 36.88393,
+  "lon": 30.70565,
+  "foto": "",
+  "wiki": "en:Yivli Minaret Mosque"
  }
 ]
