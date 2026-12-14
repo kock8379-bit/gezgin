@@ -1,0 +1,34 @@
+{
+ "id": "avanos-comlek",
+ "sehir": "Avanos",
+ "rehber": "nevsehir",
+ "ust": "AVANOS · 3 DURAK",
+ "baslik": "Avanos’ta Kızılırmak ve çömlekçiler",
+ "kisa": "Avanos",
+ "giris": "Kızılırmak üzerindeki asma köprüden çömlek atölyelerinin sokaklarına.",
+ "aciklama": "Avanos yürüyüş rotası: Kızılırmak Asma Köprü, Avanos Çarşısı, Çömlek Atölyeleri. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Kızılırmak Asma Köprü",
+   "lat": 38.717126,
+   "lon": 34.848156,
+   "wiki": "en:Avanos",
+   "metin": "Türkiye’nin en uzun nehri Kızılırmak üzerindeki yaya köprüsü."
+  },
+  {
+   "ad": "Avanos Çarşısı",
+   "lat": 38.718737,
+   "lon": 34.846866,
+   "wiki": "en:Avanos",
+   "metin": "Kızılırmak’ın kırmızı kilinden yapılan çömleklerin satıldığı dükkânlar; çömlekçilik burada Hititlerden beri sürüyor."
+  },
+  {
+   "ad": "Çömlek Atölyeleri",
+   "lat": 38.720218,
+   "lon": 34.847861,
+   "wiki": "en:Avanos",
+   "metin": "Ayakla çevrilen tornada çömlek yapımını izleyip denemek mümkün."
+  }
+ ]
+}

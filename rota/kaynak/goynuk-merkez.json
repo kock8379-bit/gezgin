@@ -1,0 +1,34 @@
+{
+ "id": "goynuk-merkez",
+ "sehir": "Göynük",
+ "rehber": "bolu",
+ "ust": "GÖYNÜK · 3 DURAK",
+ "baslik": "Göynük’te Akşemseddin ve ahşap evler",
+ "kisa": "Göynük",
+ "giris": "Fatih’in hocası Akşemseddin’in türbesinden kasabanın tepesindeki saat kulesine.",
+ "aciklama": "Göynük yürüyüş rotası: Akşemseddin Türbesi, Gazi Süleyman Paşa Camii, Zafer Kulesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Akşemseddin Türbesi",
+   "lat": 40.3997,
+   "lon": 30.7853,
+   "wiki": "tr:Göynük",
+   "metin": "Fatih Sultan Mehmed’in hocası Akşemseddin’in türbesi; 1459’da vefat etti."
+  },
+  {
+   "ad": "Gazi Süleyman Paşa Camii",
+   "lat": 40.399189,
+   "lon": 30.787306,
+   "wiki": "en:Göynük",
+   "metin": "Kasabanın merkezindeki tarihi cami."
+  },
+  {
+   "ad": "Zafer Kulesi",
+   "lat": 40.400256,
+   "lon": 30.786128,
+   "wiki": "en:Göynük",
+   "metin": "Kasabaya tepeden bakan saat kulesi; ahşap evlerin manzarası buradan."
+  }
+ ]
+}

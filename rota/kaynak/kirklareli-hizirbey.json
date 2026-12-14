@@ -1,0 +1,34 @@
+{
+ "id": "kirklareli-hizirbey",
+ "sehir": "Kırklareli",
+ "rehber": "kirklareli",
+ "ust": "KIRKLARELİ · 3 DURAK",
+ "baslik": "Kırklareli’de Hızırbey Külliyesi",
+ "kisa": "Hızırbey Külliyesi",
+ "giris": "14. yüzyıldan kalma caminin çevresindeki arastadan hamama, oradan şehir müzesine.",
+ "aciklama": "Kırklareli yürüyüş rotası: Hızırbey Camii, Hızırbey Arastası, Kırklareli Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Hızırbey Camii",
+   "lat": 41.735556,
+   "lon": 27.223889,
+   "wiki": "tr:Hızırbey Hamamı",
+   "metin": "Kırklareli’nin fatihi Hızır Bey 1383’te yaptırdı; şehrin en eski yapısı."
+  },
+  {
+   "ad": "Hızırbey Arastası",
+   "lat": 41.735556,
+   "lon": 27.224167,
+   "wiki": "tr:Hızırbey Arastası",
+   "metin": "Caminin yanındaki tarihi çarşı; bugün de dükkânlar çalışıyor."
+  },
+  {
+   "ad": "Kırklareli Müzesi",
+   "lat": 41.733711,
+   "lon": 27.224834,
+   "wiki": "en:Kırklareli",
+   "metin": "Trakya’nın arkeolojisi ve doğa tarihini anlatan müze."
+  }
+ ]
+}

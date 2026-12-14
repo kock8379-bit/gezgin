@@ -1,0 +1,34 @@
+{
+ "id": "cumalikizik-koy",
+ "sehir": "Bursa",
+ "rehber": "bursa",
+ "ust": "BURSA · 3 DURAK",
+ "baslik": "Cumalıkızık köyünde",
+ "kisa": "Cumalıkızık",
+ "giris": "Uludağ eteğindeki 700 yıllık köyün meydanından taş sokaklarına ve köy müzesine.",
+ "aciklama": "Bursa yürüyüş rotası: Cumalıkızık Meydanı, Cumalıkızık Camii, Cumalıkızık Evleri. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Cumalıkızık Meydanı",
+   "lat": 40.175213,
+   "lon": 29.172688,
+   "wiki": "en:Cumalıkızık",
+   "metin": "Osmanlı’nın ilk dönemlerinden kalma köy; 2014’te Bursa ile birlikte UNESCO Dünya Mirası oldu."
+  },
+  {
+   "ad": "Cumalıkızık Camii",
+   "lat": 40.174879,
+   "lon": 29.171997,
+   "wiki": "en:Cumalıkızık",
+   "metin": "Köyün ortasındaki tarihi cami ve çevresindeki çeşmeler."
+  },
+  {
+   "ad": "Cumalıkızık Evleri",
+   "lat": 40.176352,
+   "lon": 29.172269,
+   "wiki": "en:Cumalıkızık",
+   "metin": "Renkli ahşap evler ve dar taş sokaklar; köy kahvaltısıyla ünlü."
+  }
+ ]
+}

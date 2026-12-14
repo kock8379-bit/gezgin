@@ -1,0 +1,34 @@
+{
+ "id": "merzifon-merkez",
+ "sehir": "Merzifon",
+ "rehber": "amasya",
+ "ust": "MERZİFON · 3 DURAK",
+ "baslik": "Merzifon’da Kara Mustafa Paşa’nın eserleri",
+ "kisa": "Merzifon",
+ "giris": "Merzifonlu Kara Mustafa Paşa’nın camisinden taş hanına, oradan şehrin saat kulesine.",
+ "aciklama": "Merzifon yürüyüş rotası: Kara Mustafa Paşa Camii, Taşhan, Saat Kulesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Kara Mustafa Paşa Camii",
+   "lat": 40.872564,
+   "lon": 35.464043,
+   "wiki": "en:Merzifon",
+   "metin": "Sadrazam Merzifonlu Kara Mustafa Paşa’nın 17. yüzyılda yaptırdığı külliyenin camisi."
+  },
+  {
+   "ad": "Taşhan",
+   "lat": 40.872818,
+   "lon": 35.464378,
+   "wiki": "en:Merzifon",
+   "metin": "Yine Kara Mustafa Paşa’nın yaptırdığı iki katlı Osmanlı hanı; bugün çarşı."
+  },
+  {
+   "ad": "Saat Kulesi",
+   "lat": 40.87403,
+   "lon": 35.461783,
+   "wiki": "en:Merzifon",
+   "metin": "Şehrin ortasındaki tarihi saat kulesi."
+  }
+ ]
+}

@@ -933,5 +933,104 @@
   "lon": 27.11847,
   "foto": "",
   "wiki": "en:Karataş, Konak"
+ },
+ {
+  "id": "uchisar-kale",
+  "url": "/rota/uchisar-kale/",
+  "ad": "Uçhisar Kalesi",
+  "sehir": "Uçhisar",
+  "alt": "3 durak · 1,8 km · ~1 saat",
+  "lat": 38.63165,
+  "lon": 34.80938,
+  "foto": "",
+  "wiki": "en:Uçhisar"
+ },
+ {
+  "id": "avanos-comlek",
+  "url": "/rota/avanos-comlek/",
+  "ad": "Avanos",
+  "sehir": "Avanos",
+  "alt": "3 durak · 0,5 km · ~1 saat",
+  "lat": 38.71869,
+  "lon": 34.84763,
+  "foto": "",
+  "wiki": "en:Avanos"
+ },
+ {
+  "id": "sille-koy",
+  "url": "/rota/sille-koy/",
+  "ad": "Sille",
+  "sehir": "Konya",
+  "alt": "3 durak · 1,3 km · ~1 saat",
+  "lat": 37.92672,
+  "lon": 32.41662,
+  "foto": "",
+  "wiki": "tr:Selçuklu, Konya"
+ },
+ {
+  "id": "beysehir-esrefoglu",
+  "url": "/rota/beysehir-esrefoglu/",
+  "ad": "Beyşehir ve Eşrefoğlu Camii",
+  "sehir": "Beyşehir",
+  "alt": "3 durak · 0,8 km · ~45 dakika",
+  "lat": 37.68256,
+  "lon": 31.72003,
+  "foto": "",
+  "wiki": "en:Eşrefoğlu Mosque"
+ },
+ {
+  "id": "merzifon-merkez",
+  "url": "/rota/merzifon-merkez/",
+  "ad": "Merzifon",
+  "sehir": "Merzifon",
+  "alt": "3 durak · 1,1 km · ~45 dakika",
+  "lat": 40.87314,
+  "lon": 35.4634,
+  "foto": "",
+  "wiki": "en:Merzifon"
+ },
+ {
+  "id": "kirklareli-hizirbey",
+  "url": "/rota/kirklareli-hizirbey/",
+  "ad": "Hızırbey Külliyesi",
+  "sehir": "Kırklareli",
+  "alt": "3 durak · 0,3 km · ~45 dakika",
+  "lat": 41.73494,
+  "lon": 27.2243,
+  "foto": "",
+  "wiki": "tr:Hızırbey Hamamı"
+ },
+ {
+  "id": "tarakli-konaklar",
+  "url": "/rota/tarakli-konaklar/",
+  "ad": "Taraklı",
+  "sehir": "Taraklı",
+  "alt": "3 durak · 0,2 km · ~1 saat",
+  "lat": 40.39633,
+  "lon": 30.4926,
+  "foto": "",
+  "wiki": "en:Taraklı"
+ },
+ {
+  "id": "goynuk-merkez",
+  "url": "/rota/goynuk-merkez/",
+  "ad": "Göynük",
+  "sehir": "Göynük",
+  "alt": "3 durak · 1,4 km · ~45 dakika",
+  "lat": 40.39972,
+  "lon": 30.78624,
+  "foto": "",
+  "wiki": "tr:Göynük"
+ },
+ {
+  "id": "cumalikizik-koy",
+  "url": "/rota/cumalikizik-koy/",
+  "ad": "Cumalıkızık",
+  "sehir": "Bursa",
+  "alt": "3 durak · 0,2 km · ~1 saat",
+  "lat": 40.17548,
+  "lon": 29.17232,
+  "foto": "",
+  "wiki": "en:Cumalıkızık"
  }
 ]

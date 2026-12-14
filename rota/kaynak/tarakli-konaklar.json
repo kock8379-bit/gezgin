@@ -1,0 +1,34 @@
+{
+ "id": "tarakli-konaklar",
+ "sehir": "Taraklı",
+ "rehber": "sakarya",
+ "ust": "TARAKLI · 3 DURAK",
+ "baslik": "Taraklı’da Osmanlı konakları",
+ "kisa": "Taraklı",
+ "giris": "Osmanlı dönemi camisinden ahşap konaklı sokaklara ve çarşıya.",
+ "aciklama": "Taraklı yürüyüş rotası: Yunus Paşa Camii, Taraklı Çarşısı, Taraklı Konakları. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Yunus Paşa Camii",
+   "lat": 40.395777,
+   "lon": 30.49232,
+   "wiki": "en:Taraklı",
+   "metin": "Sadrazam Yunus Paşa 16. yüzyılın başında yaptırdı; Taraklı’nın en önemli yapısı."
+  },
+  {
+   "ad": "Taraklı Çarşısı",
+   "lat": 40.396641,
+   "lon": 30.493305,
+   "wiki": "en:Taraklı",
+   "metin": "Kaşıkçıların ve el sanatları dükkânlarının bulunduğu tarihi çarşı."
+  },
+  {
+   "ad": "Taraklı Konakları",
+   "lat": 40.396578,
+   "lon": 30.492161,
+   "wiki": "en:Taraklı",
+   "metin": "Yokuş sokaklardaki iki-üç katlı ahşap Osmanlı evleri; Cittaslow kasabası."
+  }
+ ]
+}

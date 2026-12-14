@@ -1,0 +1,34 @@
+{
+ "id": "sille-koy",
+ "sehir": "Konya",
+ "rehber": "konya",
+ "ust": "KONYA · 3 DURAK",
+ "baslik": "Sille’de taş evler ve Aya Elena",
+ "kisa": "Sille",
+ "giris": "Konya’nın yanı başındaki taş köyün meydanından restore edilen eski kiliseye.",
+ "aciklama": "Konya yürüyüş rotası: Sille Meydanı, Aya Elena Kilisesi, Sille Taş Köprü. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Sille Meydanı",
+   "lat": 37.928207,
+   "lon": 32.418475,
+   "wiki": "tr:Selçuklu, Konya",
+   "metin": "Konya’ya 8 km uzaklıktaki tarihi köy; taş evleri ve kayalara oyulmuş odalarıyla bilinir."
+  },
+  {
+   "ad": "Aya Elena Kilisesi",
+   "lat": 37.925556,
+   "lon": 32.413889,
+   "wiki": "tr:Aya Elenia Kilisesi",
+   "metin": "Kitabesine göre 19. yüzyılda yeniden yapılan kilise; restore edilerek müze olarak açıldı."
+  },
+  {
+   "ad": "Sille Taş Köprü",
+   "lat": 37.926389,
+   "lon": 32.4175,
+   "wiki": "tr:Çay Camii, Sille",
+   "metin": "Köyün içinden geçen derenin üzerindeki tarihi taş köprü."
+  }
+ ]
+}

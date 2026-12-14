@@ -1,0 +1,34 @@
+{
+ "id": "beysehir-esrefoglu",
+ "sehir": "Beyşehir",
+ "rehber": "konya",
+ "ust": "BEYŞEHİR · 3 DURAK",
+ "baslik": "Beyşehir’de Eşrefoğlu Camii",
+ "kisa": "Beyşehir ve Eşrefoğlu Camii",
+ "giris": "UNESCO listesindeki ahşap direkli camiden bedestene, oradan gölün ağzındaki köprüye.",
+ "aciklama": "Beyşehir yürüyüş rotası: Eşrefoğlu Camii, Eşrefoğlu Bedesteni, Beyşehir Taş Köprü. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Eşrefoğlu Camii",
+   "lat": 37.6832,
+   "lon": 31.7197,
+   "wiki": "en:Eşrefoğlu Mosque",
+   "metin": "Eşrefoğlu Süleyman Bey 1296–1299 arasında yaptırdı. 46 ahşap direği ve çinili mihrabıyla 2023’te UNESCO listesine girdi."
+  },
+  {
+   "ad": "Eşrefoğlu Bedesteni",
+   "lat": 37.683956,
+   "lon": 31.718376,
+   "wiki": "en:Beyşehir",
+   "metin": "Caminin yakınındaki tarihi bedesten; bugün de çarşı olarak kullanılıyor."
+  },
+  {
+   "ad": "Beyşehir Taş Köprü",
+   "lat": 37.680518,
+   "lon": 31.722011,
+   "wiki": "en:Beyşehir",
+   "metin": "Beyşehir Gölü’nün suyunu ayarlayan kapaklı taş köprü; gün batımında göl manzarası çok güzel."
+  }
+ ]
+}

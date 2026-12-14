@@ -1,0 +1,34 @@
+{
+ "id": "uchisar-kale",
+ "sehir": "Uçhisar",
+ "rehber": "nevsehir",
+ "ust": "UÇHİSAR · 3 DURAK",
+ "baslik": "Uçhisar Kalesi ve Güvercinlik Vadisi",
+ "kisa": "Uçhisar Kalesi",
+ "giris": "Kapadokya’nın en yüksek noktasındaki kaya kaleden güvercinliklerle dolu vadiye.",
+ "aciklama": "Uçhisar yürüyüş rotası: Uçhisar Kalesi, Uçhisar Meydanı, Güvercinlik Vadisi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Uçhisar Kalesi",
+   "lat": 38.630443,
+   "lon": 34.805323,
+   "wiki": "en:Uçhisar",
+   "metin": "İçi oyulmuş dev bir kaya kütlesi; tepesinden Erciyes ve tüm Kapadokya görünür."
+  },
+  {
+   "ad": "Uçhisar Meydanı",
+   "lat": 38.634131,
+   "lon": 34.809746,
+   "wiki": "en:Uçhisar",
+   "metin": "Kalenin eteğindeki köy meydanı; kafeler ve el sanatları dükkânlarıyla."
+  },
+  {
+   "ad": "Güvercinlik Vadisi",
+   "lat": 38.630378,
+   "lon": 34.813069,
+   "wiki": "en:Uçhisar",
+   "metin": "Kayalara oyulmuş yüzlerce güvercinlikle dolu vadi; gübresi eskiden bağlarda kullanılırdı."
+  }
+ ]
+}
