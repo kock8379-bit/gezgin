@@ -1,0 +1,34 @@
+{
+ "id": "balikesir-merkez",
+ "sehir": "Balıkesir",
+ "rehber": "balikesir",
+ "ust": "BALIKESİR · 3 DURAK",
+ "baslik": "Balıkesir’de Zağanos Paşa Camii ve Saat Kulesi",
+ "kisa": "Balıkesir şehir merkezi",
+ "giris": "Fatih’in vezirinin camisinden Galata Kulesi’ni andıran saat kulesine, oradan Kuva-yi Milliye Müzesi’ne.",
+ "aciklama": "Balıkesir yürüyüş rotası: Zağanos Paşa Camii, Saat Kulesi, Kuva-yi Milliye Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Zağanos Paşa Camii",
+   "lat": 39.648761,
+   "lon": 27.879987,
+   "wiki": "en:Zağanos Pasha Mosque",
+   "metin": "Fatih Sultan Mehmed’in veziri Zağanos Paşa 1461’de yaptırdı."
+  },
+  {
+   "ad": "Saat Kulesi",
+   "lat": 39.645488,
+   "lon": 27.879332,
+   "wiki": "en:Balıkesir",
+   "metin": "Galata Kulesi’ni andıran biçimiyle şehrin simgesi."
+  },
+  {
+   "ad": "Kuva-yi Milliye Müzesi",
+   "lat": 39.645839,
+   "lon": 27.879582,
+   "wiki": "en:Balıkesir",
+   "metin": "Tarihi bir konakta; Kurtuluş Savaşı yıllarında Balıkesir’deki Kuva-yi Milliye’yi anlatan müze."
+  }
+ ]
+}

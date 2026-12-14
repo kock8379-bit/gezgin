@@ -1,0 +1,34 @@
+{
+ "id": "rize-merkez",
+ "sehir": "Rize",
+ "rehber": "rize",
+ "ust": "RİZE · 3 DURAK",
+ "baslik": "Rize’de kaleden Atatürk Evi’ne",
+ "kisa": "Rize şehir merkezi",
+ "giris": "Şehre tepeden bakan kaleden merkezdeki tarihi camiye, oradan Atatürk Evi Müzesi’ne.",
+ "aciklama": "Rize yürüyüş rotası: Rize Kalesi, Şeyh Camii, Atatürk Evi Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Rize Kalesi",
+   "lat": 41.027635,
+   "lon": 40.510132,
+   "wiki": "en:Rize Castle",
+   "metin": "Şehre hâkim tepedeki ortaçağ kalesinin kalıntıları; Karadeniz manzarası."
+  },
+  {
+   "ad": "Şeyh Camii",
+   "lat": 41.024822,
+   "lon": 40.516649,
+   "wiki": "en:Rize",
+   "metin": "Şehrin merkezindeki tarihi cami."
+  },
+  {
+   "ad": "Atatürk Evi Müzesi",
+   "lat": 41.023404,
+   "lon": 40.534152,
+   "wiki": "en:Rize",
+   "metin": "Atatürk’ün 1924’te Rize’ye geldiğinde kaldığı ev; bugün müze."
+  }
+ ]
+}

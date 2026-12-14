@@ -1,0 +1,34 @@
+{
+ "id": "sarniclar",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Sultanahmet’in yeraltı sarnıçları",
+ "kisa": "Şerefiye ve Binbirdirek sarnıçları",
+ "giris": "Bizans’ın yeraltındaki iki sarnıcından Çemberlitaş’a.",
+ "aciklama": "İstanbul yürüyüş rotası: Şerefiye Sarnıcı, Binbirdirek Sarnıcı, Çemberlitaş. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Şerefiye Sarnıcı",
+   "lat": 41.007415,
+   "lon": 28.972395,
+   "wiki": "en:Cistern of Theodosius",
+   "metin": "5. yüzyılda İmparator II. Theodosius döneminde yapılan sarnıç; restore edilerek ziyarete açıldı."
+  },
+  {
+   "ad": "Binbirdirek Sarnıcı",
+   "lat": 41.007606,
+   "lon": 28.974417,
+   "wiki": "en:Cistern of Philoxenos",
+   "metin": "İstanbul’un en büyük kapalı sarnıçlarından; çift katlı sütunlarıyla ünlü."
+  },
+  {
+   "ad": "Çemberlitaş",
+   "lat": 41.008553,
+   "lon": 28.971282,
+   "wiki": "en:Column of Constantine",
+   "metin": "İmparator Konstantin’in 4. yüzyılda diktirdiği sütun; sonradan çemberlerle sağlamlaştırıldı."
+  }
+ ]
+}

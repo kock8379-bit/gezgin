@@ -1428,5 +1428,115 @@
   "lon": 26.6941,
   "foto": "",
   "wiki": "en:Ayvalık"
+ },
+ {
+  "id": "besiktas-ihlamur",
+  "url": "/rota/besiktas-ihlamur/",
+  "ad": "Ihlamur Kasrı ve Beşiktaş",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,3 km · ~1 saat",
+  "lat": 41.04513,
+  "lon": 29.00446,
+  "foto": "",
+  "wiki": "en:Ihlamur Pavilion"
+ },
+ {
+  "id": "sarniclar",
+  "url": "/rota/sarniclar/",
+  "ad": "Şerefiye ve Binbirdirek sarnıçları",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 0,8 km · ~1 saat",
+  "lat": 41.00786,
+  "lon": 28.9727,
+  "foto": "",
+  "wiki": "en:Cistern of Theodosius"
+ },
+ {
+  "id": "ankara-tunali",
+  "url": "/rota/ankara-tunali/",
+  "ad": "Seğmenler, Kuğulu Park ve Tunalı",
+  "sehir": "Ankara",
+  "alt": "3 durak · 2,0 km · ~45 dakika",
+  "lat": 39.90324,
+  "lon": 32.86178,
+  "foto": "",
+  "wiki": "en:Çankaya, Ankara"
+ },
+ {
+  "id": "antalya-karaalioglu",
+  "url": "/rota/antalya-karaalioglu/",
+  "ad": "Saat Kulesi ve Karaalioğlu Parkı",
+  "sehir": "Antalya",
+  "alt": "3 durak · 1,3 km · ~45 dakika",
+  "lat": 36.88436,
+  "lon": 30.70455,
+  "foto": "",
+  "wiki": "en:Antalya Clock Tower"
+ },
+ {
+  "id": "balikesir-merkez",
+  "url": "/rota/balikesir-merkez/",
+  "ad": "Balıkesir şehir merkezi",
+  "sehir": "Balıkesir",
+  "alt": "3 durak · 0,6 km · ~45 dakika",
+  "lat": 39.6467,
+  "lon": 27.87963,
+  "foto": "",
+  "wiki": "en:Zağanos Pasha Mosque"
+ },
+ {
+  "id": "bilecik-edebali",
+  "url": "/rota/bilecik-edebali/",
+  "ad": "Şeyh Edebali ve Orhan Gazi Camii",
+  "sehir": "Bilecik",
+  "alt": "3 durak · 1,3 km · ~45 dakika",
+  "lat": 40.14156,
+  "lon": 29.98662,
+  "foto": "",
+  "wiki": "en:Sheikh Edebali"
+ },
+ {
+  "id": "mersin-merkez",
+  "url": "/rota/mersin-merkez/",
+  "ad": "Mersin şehir merkezi",
+  "sehir": "Mersin",
+  "alt": "3 durak · 1,0 km · ~45 dakika",
+  "lat": 36.79412,
+  "lon": 34.62741,
+  "foto": "",
+  "wiki": "en:Mersin"
+ },
+ {
+  "id": "bitlis-kale",
+  "url": "/rota/bitlis-kale/",
+  "ad": "Bitlis Kalesi ve Ulu Cami",
+  "sehir": "Bitlis",
+  "alt": "3 durak · 0,4 km · ~45 dakika",
+  "lat": 38.40073,
+  "lon": 42.10801,
+  "foto": "",
+  "wiki": "en:Bitlis Castle"
+ },
+ {
+  "id": "aksaray-zinciriye",
+  "url": "/rota/aksaray-zinciriye/",
+  "ad": "Aksaray şehir merkezi",
+  "sehir": "Aksaray",
+  "alt": "3 durak · 1,1 km · ~45 dakika",
+  "lat": 38.37425,
+  "lon": 34.02783,
+  "foto": "",
+  "wiki": "en:Aksaray"
+ },
+ {
+  "id": "rize-merkez",
+  "url": "/rota/rize-merkez/",
+  "ad": "Rize şehir merkezi",
+  "sehir": "Rize",
+  "alt": "3 durak · 2,8 km · ~1 saat",
+  "lat": 41.02529,
+  "lon": 40.52031,
+  "foto": "",
+  "wiki": "en:Rize Castle"
  }
 ]

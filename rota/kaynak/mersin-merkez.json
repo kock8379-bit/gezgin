@@ -1,0 +1,34 @@
+{
+ "id": "mersin-merkez",
+ "sehir": "Mersin",
+ "rehber": "mersin",
+ "ust": "MERSİN · 3 DURAK",
+ "baslik": "Mersin’de Atatürk Evi’nden marinaya",
+ "kisa": "Mersin şehir merkezi",
+ "giris": "Şehir merkezindeki tarihi camiden Atatürk Evi’ne, oradan deniz kıyısındaki marinaya.",
+ "aciklama": "Mersin yürüyüş rotası: Mersin Ulu Camii, Atatürk Evi Müzesi, Mersin Marina. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Mersin Ulu Camii",
+   "lat": 36.79687,
+   "lon": 34.629573,
+   "wiki": "en:Mersin",
+   "metin": "Şehrin eski merkezindeki tarihi cami."
+  },
+  {
+   "ad": "Atatürk Evi Müzesi",
+   "lat": 36.795052,
+   "lon": 34.626601,
+   "wiki": "en:Mersin",
+   "metin": "Atatürk’ün Mersin ziyaretinde kaldığı 19. yüzyıl evi; bugün müze."
+  },
+  {
+   "ad": "Mersin Marina",
+   "lat": 36.790449,
+   "lon": 34.626055,
+   "wiki": "en:Mersin",
+   "metin": "Yatların bağlandığı marina ve uzun sahil yürüyüş yolu."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "bitlis-kale",
+ "sehir": "Bitlis",
+ "rehber": "bitlis",
+ "ust": "BİTLİS · 3 DURAK",
+ "baslik": "Bitlis’te kale ve tarihi camiler",
+ "kisa": "Bitlis Kalesi ve Ulu Cami",
+ "giris": "Şehrin ortasındaki kayalık kaleden Artuklu dönemi Ulu Camisine, oradan Şerefiye Camii’ne.",
+ "aciklama": "Bitlis yürüyüş rotası: Bitlis Kalesi, Bitlis Ulu Camii, Şerefiye Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Bitlis Kalesi",
+   "lat": 38.401688,
+   "lon": 42.107721,
+   "wiki": "en:Bitlis Castle",
+   "metin": "Şehrin ortasındaki kayalık tepeye kurulmuş kale; vadiye yayılan eski Bitlis buradan görünür."
+  },
+  {
+   "ad": "Bitlis Ulu Camii",
+   "lat": 38.400956,
+   "lon": 42.109123,
+   "wiki": "en:Bitlis Grand Mosque",
+   "metin": "12. yüzyılda Artuklular döneminde yapıldı; şehrin en eski camisi."
+  },
+  {
+   "ad": "Şerefiye Camii",
+   "lat": 38.399534,
+   "lon": 42.1072,
+   "wiki": "en:Bitlis",
+   "metin": "16. yüzyılda Bitlis Beyi Şeref Han’ın yaptırdığı külliyenin camisi."
+  }
+ ]
+}

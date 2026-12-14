@@ -1,0 +1,34 @@
+{
+ "id": "bilecik-edebali",
+ "sehir": "Bilecik",
+ "rehber": "bilecik",
+ "ust": "BİLECİK · 3 DURAK",
+ "baslik": "Bilecik’te Şeyh Edebali Türbesi",
+ "kisa": "Şeyh Edebali ve Orhan Gazi Camii",
+ "giris": "Osmanlı’nın kuruluş yıllarının izinde Şeyh Edebali Türbesi’nden şehrin saat kulesine.",
+ "aciklama": "Bilecik yürüyüş rotası: Şeyh Edebali Türbesi, Orhan Gazi Camii, Bilecik Saat Kulesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Şeyh Edebali Türbesi",
+   "lat": 40.143716,
+   "lon": 29.988341,
+   "wiki": "en:Sheikh Edebali",
+   "metin": "Osman Gazi’nin kayınpederi ve hocası Şeyh Edebali’nin türbesi."
+  },
+  {
+   "ad": "Orhan Gazi Camii",
+   "lat": 40.1431,
+   "lon": 29.9878,
+   "wiki": "en:Bilecik",
+   "metin": "Türbenin yanındaki, Osmanlı’nın ilk dönemlerine uzanan tarihi cami."
+  },
+  {
+   "ad": "Bilecik Saat Kulesi",
+   "lat": 40.137855,
+   "lon": 29.983713,
+   "wiki": "en:Bilecik",
+   "metin": "Şehrin tepesindeki saat kulesi; vadiye bakan manzarası güzel."
+  }
+ ]
+}

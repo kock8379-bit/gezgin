@@ -1,0 +1,34 @@
+{
+ "id": "besiktas-ihlamur",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Ihlamur Kasrı’ndan Beşiktaş Çarşısı’na",
+ "kisa": "Ihlamur Kasrı ve Beşiktaş",
+ "giris": "Abdülmecid’in bahçeli kasrından Beşiktaş çarşısına, oradan Barbaros Hayreddin Paşa’nın türbesine.",
+ "aciklama": "İstanbul yürüyüş rotası: Ihlamur Kasrı, Beşiktaş Çarşısı, Barbaros Hayreddin Paşa Türbesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Ihlamur Kasrı",
+   "lat": 41.050713,
+   "lon": 29.001198,
+   "wiki": "en:Ihlamur Pavilion",
+   "metin": "Sultan Abdülmecid döneminde yapılan iki köşk ve büyük bahçe; bugün müze."
+  },
+  {
+   "ad": "Beşiktaş Çarşısı",
+   "lat": 41.042739,
+   "lon": 29.005255,
+   "wiki": "en:Beşiktaş",
+   "metin": "Kahvaltıcıları, balıkçıları ve kalabalık sokaklarıyla Beşiktaş’ın kalbi."
+  },
+  {
+   "ad": "Barbaros Hayreddin Paşa Türbesi",
+   "lat": 41.04194,
+   "lon": 29.00694,
+   "wiki": "en:Hayreddin Barbarossa",
+   "metin": "Osmanlı’nın ünlü kaptan-ı deryası Barbaros Hayreddin Paşa’nın türbesi; Mimar Sinan’ın eseri."
+  }
+ ]
+}

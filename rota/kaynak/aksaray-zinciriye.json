@@ -1,0 +1,34 @@
+{
+ "id": "aksaray-zinciriye",
+ "sehir": "Aksaray",
+ "rehber": "aksaray",
+ "ust": "AKSARAY · 3 DURAK",
+ "baslik": "Aksaray’da Ulu Cami, Zinciriye ve Eğri Minare",
+ "kisa": "Aksaray şehir merkezi",
+ "giris": "Karamanoğulları’nın Ulu Camisinden 14. yüzyıl medresesine, oradan eğik duruşuyla ünlü minareye.",
+ "aciklama": "Aksaray yürüyüş rotası: Aksaray Ulu Camii, Zinciriye Medresesi, Eğri Minare. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Aksaray Ulu Camii",
+   "lat": 38.373114,
+   "lon": 34.029071,
+   "wiki": "en:Aksaray",
+   "metin": "Karamanoğulları döneminde 15. yüzyılın başında yapıldı; ahşap minberi çok değerli."
+  },
+  {
+   "ad": "Zinciriye Medresesi",
+   "lat": 38.372861,
+   "lon": 34.02506,
+   "wiki": "en:Aksaray",
+   "metin": "14. yüzyıldan kalma, taş işçiliğiyle dikkat çeken medrese."
+  },
+  {
+   "ad": "Eğri Minare",
+   "lat": 38.37677,
+   "lon": 34.029366,
+   "wiki": "en:Aksaray",
+   "metin": "Selçuklu döneminden kalma tuğla minare; eğik duruşu yüzünden ‘Anadolu’nun Pisa Kulesi’ diye anılır."
+  }
+ ]
+}

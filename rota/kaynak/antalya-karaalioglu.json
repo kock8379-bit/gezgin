@@ -1,0 +1,34 @@
+{
+ "id": "antalya-karaalioglu",
+ "sehir": "Antalya",
+ "rehber": "antalya",
+ "ust": "ANTALYA · 3 DURAK",
+ "baslik": "Antalya’da Saat Kulesi’nden Karaalioğlu Parkı’na",
+ "kisa": "Saat Kulesi ve Karaalioğlu Parkı",
+ "giris": "Kaleiçi’nin girişindeki saat kulesinden Cumhuriyet Meydanı’na, oradan falezlerin üstündeki parka.",
+ "aciklama": "Antalya yürüyüş rotası: Saat Kulesi, Cumhuriyet Meydanı, Karaalioğlu Parkı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Saat Kulesi",
+   "lat": 36.886837,
+   "lon": 30.705852,
+   "wiki": "en:Antalya Clock Tower",
+   "metin": "1901’de II. Abdülhamid döneminde eski surların bir kulesine eklenen saat kulesi."
+  },
+  {
+   "ad": "Cumhuriyet Meydanı",
+   "lat": 36.886565,
+   "lon": 30.702972,
+   "wiki": "en:Antalya",
+   "metin": "Limana ve Beydağları’na bakan büyük meydan; ortasında Atatürk heykeli var."
+  },
+  {
+   "ad": "Karaalioğlu Parkı",
+   "lat": 36.879682,
+   "lon": 30.704812,
+   "wiki": "en:Antalya",
+   "metin": "Falezlerin üstündeki büyük park; gün batımında denize karşı yürüyüş."
+  }
+ ]
+}
