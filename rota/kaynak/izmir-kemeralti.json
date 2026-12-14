@@ -1,0 +1,48 @@
+{
+ "id": "izmir-kemeralti",
+ "sehir": "İzmir",
+ "rehber": "izmir",
+ "ust": "İZMİR · 5 DURAK",
+ "baslik": "İzmir’de Konak’tan Agora’ya",
+ "kisa": "İzmir Kemeraltı’nda",
+ "giris": "Şehrin simgesi saat kulesinden çarşının kalbine, Osmanlı hanından Roma agorasına.",
+ "aciklama": "İzmir Kemeraltı yürüyüş rotası: Saat Kulesi, Konak Camii, Kızlarağası Hanı, Hisar Camii ve Agora. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "İzmir Saat Kulesi",
+   "lat": 38.418862,
+   "lon": 27.128695,
+   "wiki": "en:İzmir Clock Tower",
+   "metin": "II. Abdülhamid’in tahta çıkışının 25. yılı için 1901’de yapıldı. Levanten mimar Raymond Charles Père tasarladı; İzmir’in simgesi."
+  },
+  {
+   "ad": "Konak Camii",
+   "lat": 38.41906,
+   "lon": 27.129317,
+   "wiki": "en:Konak Mosque",
+   "metin": "Ayşe Hanım’ın 1755’te yaptırdığı küçük, tek kubbeli cami. Dış yüzü çinileriyle dikkat çeker; Yalı Camii de denir."
+  },
+  {
+   "ad": "Kızlarağası Hanı",
+   "lat": 38.421234,
+   "lon": 27.13326,
+   "wiki": "en:Kızlarağası Han",
+   "metin": "Hacı Beşir Ağa 1744’te yaptırdı. İzmir’in en büyük Osmanlı hanı; bugün çarşı ve kahveler."
+  },
+  {
+   "ad": "Hisar Camii",
+   "lat": 38.421491,
+   "lon": 27.133587,
+   "wiki": "en:Hisar Mosque",
+   "metin": "16. yüzyıl sonunda yapıldı; İzmir’in en büyük tarihi camilerinden. Adını eskiden önünde duran kale kapısından alır."
+  },
+  {
+   "ad": "İzmir Agorası",
+   "lat": 38.41907,
+   "lon": 27.138434,
+   "wiki": "en:Agora of Smyrna",
+   "metin": "Roma döneminin pazar yeri. Bugün açık hava müzesi; sütunlu galerileri ve bodrum katı gezilebilir."
+  }
+ ]
+}

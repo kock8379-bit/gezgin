@@ -1,0 +1,34 @@
+{
+ "id": "eyup-pierreloti",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "EYÜP · 3 DURAK",
+ "baslik": "Eyüp’ten Pierre Loti Tepesi’ne",
+ "kisa": "Eyüp’ten Pierre Loti’ye",
+ "giris": "Sinan’ın son dönem camisinden fetihten beş yıl sonra kurulan külliyeye, oradan Haliç’i tepeden gören kahveye.",
+ "aciklama": "Eyüp yürüyüş rotası: Zal Mahmud Paşa Camii, Eyüp Sultan Camii ve Pierre Loti Tepesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Zal Mahmud Paşa Camii",
+   "lat": 41.044778,
+   "lon": 28.935821,
+   "wiki": "en:Zal Mahmud Pasha Mosque",
+   "metin": "Mimar Sinan’ın eseri; 1590’da tamamlandı. Şah Sultan ile eşi Zal Mahmud Paşa’nın vakfı."
+  },
+  {
+   "ad": "Eyüp Sultan Camii",
+   "lat": 41.048011,
+   "lon": 28.933745,
+   "wiki": "en:Eyüp Sultan Mosque",
+   "metin": "İlki 1458’de, fetihten beş yıl sonra yapıldı. Depremde harap olunca III. Selim yeniden yaptırdı; 1800’de ibadete açıldı."
+  },
+  {
+   "ad": "Pierre Loti Tepesi",
+   "lat": 41.053707,
+   "lon": 28.933537,
+   "wiki": "en:Eyüp",
+   "metin": "Adını 19. yüzyıl Fransız yazarı Pierre Loti’den alan kahve. Haliç’in en geniş manzarası buradan; teleferikle de çıkılır."
+  }
+ ]
+}

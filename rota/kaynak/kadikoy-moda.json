@@ -1,0 +1,34 @@
+{
+ "id": "kadikoy-moda",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "KADIKÖY · 3 DURAK",
+ "baslik": "Kadıköy’den Moda’ya",
+ "kisa": "Kadıköy’den Moda’ya",
+ "giris": "Alman mimarların gar binasından Anadolu yakasının ilk müzikli tiyatrosuna, oradan gün batımında Moda sahiline.",
+ "aciklama": "Kadıköy–Moda yürüyüş rotası: Haydarpaşa Garı, Süreyya Operası ve Moda Burnu. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Haydarpaşa Garı",
+   "lat": 40.996546,
+   "lon": 29.019263,
+   "wiki": "en:Haydarpaşa railway station",
+   "metin": "Alman mimarlar Otto Ritter ve Helmut Cuno tasarladı; 1908’de açıldı. Denize uzanan iskelesiyle İstanbul’un simgelerinden."
+  },
+  {
+   "ad": "Süreyya Operası",
+   "lat": 40.987996,
+   "lon": 29.029026,
+   "wiki": "en:Süreyya Opera House",
+   "metin": "Süreyya İlmen Paşa yaptırdı, 6 Mart 1927’de açıldı. Anadolu yakasının ilk müzikli tiyatrosu; uzun yıllar sinema olarak kullanıldı."
+  },
+  {
+   "ad": "Moda Burnu",
+   "lat": 40.980569,
+   "lon": 29.026734,
+   "wiki": "en:Moda, Kadıköy",
+   "metin": "Kadıköy’ün denize uzanan ucu. Çay bahçeleri ve gün batımı manzarasıyla semtin en sevilen köşesi."
+  }
+ ]
+}

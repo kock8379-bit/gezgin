@@ -1,0 +1,34 @@
+{
+ "id": "rumelihisari-bebek",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "BOĞAZ · 3 DURAK",
+ "baslik": "Rumeli Hisarı’ndan Bebek’e",
+ "kisa": "Rumeli Hisarı’ndan Bebek’e",
+ "giris": "Boğaz’ın en dar yerinde dört ayda yükselen hisardan bir şairin kuş yuvasına, oradan Bebek sahiline.",
+ "aciklama": "Boğaz yürüyüş rotası: Rumeli Hisarı, Aşiyan Müzesi (Tevfik Fikret’in evi) ve Bebek Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Rumeli Hisarı",
+   "lat": 41.084917,
+   "lon": 29.056712,
+   "wiki": "en:Rumelihisarı",
+   "metin": "Fatih Sultan Mehmed, İstanbul kuşatmasından bir yıl önce 1452 baharında yaklaşık dört ayda yaptırdı. Boğaz’ın en dar noktasında."
+  },
+  {
+   "ad": "Aşiyan Müzesi",
+   "lat": 41.082657,
+   "lon": 29.053451,
+   "wiki": "en:Aşiyan Museum",
+   "metin": "Şair Tevfik Fikret’in kendi çizdiği ev; 1906–1915 arasında burada yaşadı. “Aşiyan” kuş yuvası demek; mezarı da bahçede."
+  },
+  {
+   "ad": "Bebek Camii",
+   "lat": 41.07745,
+   "lon": 29.04368,
+   "wiki": "en:Bebek Mosque",
+   "metin": "Mimar Kemaleddin’in tasarladığı, Bebek sahilindeki zarif cami. Önünden Boğaz’ın en güzel kıyı yürüyüşlerinden biri başlar."
+  }
+ ]
+}

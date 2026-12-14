@@ -1,0 +1,48 @@
+{
+ "id": "beyazit-kapalicarsi",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "BEYAZIT · 5 DURAK",
+ "baslik": "Beyazıt’tan Çemberlitaş’a çarşı yolu",
+ "kisa": "Beyazıt’tan Çemberlitaş’a",
+ "giris": "Yangın gözetleme kulesinden dünyanın en eski kapalı çarşılarından birine, İstanbul’un ilk barok camisinden Konstantin’in sütununa.",
+ "aciklama": "Beyazıt yürüyüş rotası: Beyazıt Kulesi, Beyazıt Camii, Kapalıçarşı, Nuruosmaniye Camii ve Çemberlitaş. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Beyazıt Kulesi",
+   "lat": 41.012804,
+   "lon": 28.964926,
+   "wiki": "en:Beyazıt Tower",
+   "metin": "Yangınları gözetlemek için yapıldı; bugünkü taş kuleyi II. Mahmud 1828’de yaptırdı. 85 metre; İstanbul Üniversitesi’nin bahçesinde."
+  },
+  {
+   "ad": "Beyazıt Camii",
+   "lat": 41.010277,
+   "lon": 28.965386,
+   "wiki": "en:Bayezid II Mosque",
+   "metin": "II. Bayezid’in 16. yüzyıl başında yaptırdığı cami; İstanbul’da ayakta kalan en eski selatin camisi."
+  },
+  {
+   "ad": "Kapalıçarşı",
+   "lat": 41.0106,
+   "lon": 28.968,
+   "wiki": "en:Grand Bazaar, Istanbul",
+   "metin": "Fatih döneminde yapılan Cevahir Bedesteni’nin çevresinde büyüyen çarşı. Onlarca sokak ve binlerce dükkândan oluşur."
+  },
+  {
+   "ad": "Nuruosmaniye Camii",
+   "lat": 41.0107,
+   "lon": 28.9705,
+   "wiki": "en:Nuruosmaniye Mosque",
+   "metin": "I. Mahmud 1748’de başlattı, III. Osman 1755’te tamamlattı. İstanbul’un ilk barok camisi; adı “Osman’ın nuru” demek."
+  },
+  {
+   "ad": "Çemberlitaş",
+   "lat": 41.008553,
+   "lon": 28.971282,
+   "wiki": "en:Column of Constantine",
+   "metin": "Konstantin’in 330’da şehri başkent ilan ettiğinde diktirdiği sütun. Çevresindeki demir çemberler adını verir."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "dolmabahce-besiktas",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "BEŞİKTAŞ · 4 DURAK",
+ "baslik": "Dolmabahçe’den Beşiktaş’a",
+ "kisa": "Dolmabahçe’den Beşiktaş’a",
+ "giris": "Boğaz kıyısındaki saraydan Balyan’ın saat kulesine, deniz müzesinden Barbaros’un türbesine.",
+ "aciklama": "Beşiktaş yürüyüş rotası: Dolmabahçe Saat Kulesi, Dolmabahçe Sarayı, Deniz Müzesi ve Barbaros Hayreddin Paşa Türbesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Dolmabahçe Saat Kulesi",
+   "lat": 41.037657,
+   "lon": 28.996363,
+   "wiki": "en:Dolmabahçe Clock Tower",
+   "metin": "II. Abdülhamid’in emriyle Sarkis Balyan tasarladı; 1890–1895 arasında yapıldı. 27 metre yüksekliğinde."
+  },
+  {
+   "ad": "Dolmabahçe Sarayı",
+   "lat": 41.03896,
+   "lon": 28.999773,
+   "wiki": "en:Dolmabahçe Palace",
+   "metin": "Sultan Abdülmecid’in yaptırdığı Boğaz kıyısındaki saray. Osmanlı padişahlarının son dönemdeki yönetim merkezi; bugün müze."
+  },
+  {
+   "ad": "Deniz Müzesi",
+   "lat": 41.041059,
+   "lon": 29.005691,
+   "wiki": "en:Istanbul Naval Museum",
+   "metin": "Osmanlı ve Türk denizciliğinin müzesi. Padişahların saltanat kayıkları burada sergilenir."
+  },
+  {
+   "ad": "Barbaros Hayreddin Paşa Türbesi",
+   "lat": 41.04194,
+   "lon": 29.00694,
+   "wiki": "en:Tomb of Hayreddin Barbarossa",
+   "metin": "Osmanlı donanmasının efsanevi kaptanı için Mimar Sinan 1541’de yaptı. Beşiktaş iskelesinin önünde."
+  }
+ ]
+}

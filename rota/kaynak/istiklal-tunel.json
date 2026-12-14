@@ -1,0 +1,48 @@
+{
+ "id": "istiklal-tunel",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "BEYOĞLU · 5 DURAK",
+ "baslik": "İstiklal’de Taksim’den Tünel’e",
+ "kisa": "İstiklal’de Taksim’den Tünel’e",
+ "giris": "Şehrin suyunu dağıtan sekizgen yapıdan pasajlara, tarihi liseden müzeye, sonunda bir mevlevihaneye. Hep düz ve yokuş aşağı.",
+ "aciklama": "İstiklal Caddesi yürüyüş rotası: Taksim Maksemi, Çiçek Pasajı, Galatasaray Lisesi, Pera Müzesi, Galata Mevlevihanesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Taksim Maksemi",
+   "lat": 41.03697,
+   "lon": 28.98492,
+   "wiki": "en:Taksim Square",
+   "metin": "1732’de I. Mahmud döneminde yapılan su dağıtım yapısı; meydana adını verdi. “Taksim” suyun bölüştürüldüğü yer demek."
+  },
+  {
+   "ad": "Çiçek Pasajı",
+   "lat": 41.034099,
+   "lon": 28.977921,
+   "wiki": "en:Çiçek Pasajı",
+   "metin": "1870 Pera yangınında hasar gören tiyatronun yerine 1876’da “Cité de Péra” adıyla yapıldı. 1940’larda çiçekçiler yerleşince adı değişti."
+  },
+  {
+   "ad": "Galatasaray Lisesi",
+   "lat": 41.032813,
+   "lon": 28.978792,
+   "wiki": "en:Galatasaray High School",
+   "metin": "Kökü 15. yüzyıla uzanan okul. Mezunları arasında şair Tevfik Fikret ve Galatasaray kulübünün kurucusu Ali Sami Yen var."
+  },
+  {
+   "ad": "Pera Müzesi",
+   "lat": 41.031803,
+   "lon": 28.975203,
+   "wiki": "en:Pera Museum",
+   "metin": "“Kaplumbağa Terbiyecisi” tablosunun da bulunduğu sanat müzesi. Eski Bristol Oteli binasında."
+  },
+  {
+   "ad": "Galata Mevlevihanesi",
+   "lat": 41.028014,
+   "lon": 28.975115,
+   "wiki": "en:Galata Mevlevi Lodge Museum",
+   "metin": "İskender Paşa 1491’de kurdu; İstanbul’un en eski mevlevihanesi. Bugün müze, sema gösterileri de yapılır."
+  }
+ ]
+}

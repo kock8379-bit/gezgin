@@ -1,0 +1,41 @@
+{
+ "id": "eminonu-suleymaniye",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "EMİNÖNÜ · 4 DURAK",
+ "baslik": "Eminönü’nden Süleymaniye’ye",
+ "kisa": "Eminönü’nden Süleymaniye’ye",
+ "giris": "66 yılda biten camiden baharat kokulu çarşıya, çini kaplı gizli bir camiden Sinan’ın başyapıtına. Kısa ama yokuşlu.",
+ "aciklama": "Eminönü yürüyüş rotası: Yeni Cami, Mısır Çarşısı, Rüstem Paşa Camii ve Süleymaniye Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Yeni Cami",
+   "lat": 41.016948,
+   "lon": 28.972111,
+   "wiki": "en:New Mosque, Istanbul",
+   "metin": "Temeli 1597’de Safiye Sultan’ın emriyle atıldı, yarım kaldı; Turhan Hatice Sultan tamamlattı ve 1665’te ibadete açıldı."
+  },
+  {
+   "ad": "Mısır Çarşısı",
+   "lat": 41.016478,
+   "lon": 28.970537,
+   "wiki": "en:Spice Bazaar",
+   "metin": "Yeni Cami külliyesinin çarşısı olarak yapıldı. Baharatçıları ve lokumcularıyla şehrin en kokulu çarşısı."
+  },
+  {
+   "ad": "Rüstem Paşa Camii",
+   "lat": 41.017665,
+   "lon": 28.968699,
+   "wiki": "en:Rüstem Pasha Mosque",
+   "metin": "Sadrazam Rüstem Paşa için Mimar Sinan yaptı. Dükkânların üstüne yükseltilmiş küçük caminin içi baştan sona İznik çinileriyle kaplı."
+  },
+  {
+   "ad": "Süleymaniye Camii",
+   "lat": 41.016228,
+   "lon": 28.963954,
+   "wiki": "en:Süleymaniye Mosque",
+   "metin": "Kanuni Sultan Süleyman için Mimar Sinan’ın yaptığı külliye. Avlusundan Haliç’e bakan manzara bedava."
+  }
+ ]
+}

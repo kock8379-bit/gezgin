@@ -130,5 +130,115 @@
   "lon": 30.70565,
   "foto": "",
   "wiki": "en:Yivli Minaret Mosque"
+ },
+ {
+  "id": "galata-karakoy",
+  "url": "/rota/galata-karakoy/",
+  "ad": "Galata’dan Karaköy’e",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 1,0 km · ~1,5 saat (içeri girmeden)",
+  "lat": 41.02497,
+  "lon": 28.97561,
+  "foto": "",
+  "wiki": "en:Galata Tower"
+ },
+ {
+  "id": "eminonu-suleymaniye",
+  "url": "/rota/eminonu-suleymaniye/",
+  "ad": "Eminönü’nden Süleymaniye’ye",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 1,2 km · ~2 saat (içeri girmeden)",
+  "lat": 41.01683,
+  "lon": 28.96883,
+  "foto": "",
+  "wiki": "en:New Mosque, Istanbul"
+ },
+ {
+  "id": "beyazit-kapalicarsi",
+  "url": "/rota/beyazit-kapalicarsi/",
+  "ad": "Beyazıt’tan Çemberlitaş’a",
+  "sehir": "İstanbul",
+  "alt": "5 durak · 1,6 km · ~1,5 saat (içeri girmeden)",
+  "lat": 41.01059,
+  "lon": 28.96802,
+  "foto": "",
+  "wiki": "en:Beyazıt Tower"
+ },
+ {
+  "id": "kadikoy-moda",
+  "url": "/rota/kadikoy-moda/",
+  "ad": "Kadıköy’den Moda’ya",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 2,7 km · ~1,5 saat",
+  "lat": 40.98837,
+  "lon": 29.02501,
+  "foto": "",
+  "wiki": "en:Haydarpaşa railway station"
+ },
+ {
+  "id": "uskudar-sahil",
+  "url": "/rota/uskudar-sahil/",
+  "ad": "Üsküdar’da Sinan’ın izinde",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 3,1 km · ~1,5 saat",
+  "lat": 41.02465,
+  "lon": 29.01165,
+  "foto": "",
+  "wiki": "en:Yeni Valide Mosque"
+ },
+ {
+  "id": "eyup-pierreloti",
+  "url": "/rota/eyup-pierreloti/",
+  "ad": "Eyüp’ten Pierre Loti’ye",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,8 km · ~1,5 saat",
+  "lat": 41.04883,
+  "lon": 28.93437,
+  "foto": "",
+  "wiki": "en:Zal Mahmud Pasha Mosque"
+ },
+ {
+  "id": "dolmabahce-besiktas",
+  "url": "/rota/dolmabahce-besiktas/",
+  "ad": "Dolmabahçe’den Beşiktaş’a",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 1,4 km · ~1,5 saat (içeri girmeden)",
+  "lat": 41.0399,
+  "lon": 29.00219,
+  "foto": "",
+  "wiki": "en:Dolmabahçe Clock Tower"
+ },
+ {
+  "id": "istiklal-tunel",
+  "url": "/rota/istiklal-tunel/",
+  "ad": "İstiklal’de Taksim’den Tünel’e",
+  "sehir": "İstanbul",
+  "alt": "5 durak · 1,9 km · ~1,5 saat (içeri girmeden)",
+  "lat": 41.03274,
+  "lon": 28.97839,
+  "foto": "",
+  "wiki": "en:Taksim Square"
+ },
+ {
+  "id": "rumelihisari-bebek",
+  "url": "/rota/rumelihisari-bebek/",
+  "ad": "Rumeli Hisarı’ndan Bebek’e",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 2,5 km · ~1,5 saat (içeri girmeden)",
+  "lat": 41.08167,
+  "lon": 29.05128,
+  "foto": "",
+  "wiki": "en:Rumelihisarı"
+ },
+ {
+  "id": "izmir-kemeralti",
+  "url": "/rota/izmir-kemeralti/",
+  "ad": "İzmir Kemeraltı’nda",
+  "sehir": "İzmir",
+  "alt": "5 durak · 1,6 km · ~2 saat (içeri girmeden)",
+  "lat": 38.41994,
+  "lon": 27.13266,
+  "foto": "",
+  "wiki": "en:İzmir Clock Tower"
  }
 ]

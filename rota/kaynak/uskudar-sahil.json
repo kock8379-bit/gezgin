@@ -1,0 +1,41 @@
+{
+ "id": "uskudar-sahil",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "ÜSKÜDAR · 4 DURAK",
+ "baslik": "Üsküdar’da Sinan ve Kız Kulesi",
+ "kisa": "Üsküdar’da Sinan’ın izinde",
+ "giris": "Sinan’ın baş mimar olduktan hemen sonra yaptığı camiden 90 yaşında yaptığı küçük camiye, oradan Kız Kulesi manzarasına.",
+ "aciklama": "Üsküdar yürüyüş rotası: Yeni Valide Camii, Mihrimah Sultan Camii, Şemsi Paşa Camii ve Kız Kulesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Yeni Valide Camii",
+   "lat": 41.024792,
+   "lon": 29.015148,
+   "wiki": "en:Yeni Valide Mosque",
+   "metin": "III. Ahmed’in annesi Gülnuş Emetullah Sultan için 18. yüzyıl başında yapıldı. Üsküdar meydanının büyük camisi."
+  },
+  {
+   "ad": "Mihrimah Sultan Camii",
+   "lat": 41.026822,
+   "lon": 29.015967,
+   "wiki": "en:Mihrimah Sultan Mosque, Üsküdar",
+   "metin": "Kanuni’nin kızı Mihrimah Sultan için Mimar Sinan 1548’de tamamladı. İskeleye yakınlığından “İskele Camii” de denir."
+  },
+  {
+   "ad": "Şemsi Paşa Camii",
+   "lat": 41.025944,
+   "lon": 29.011352,
+   "wiki": "en:Şemsi Pasha Mosque",
+   "metin": "Sinan’ın ileri yaşında, 1580’de bitirdiği küçük cami. Denizin hemen kıyısında, medresesiyle birlikte."
+  },
+  {
+   "ad": "Kız Kulesi",
+   "lat": 41.021048,
+   "lon": 29.004132,
+   "wiki": "en:Maiden's Tower",
+   "metin": "Boğaz’ın girişinde, küçük bir adacığın üstündeki kule. Salacak sahilinden en güzel hâliyle görünür."
+  }
+ ]
+}

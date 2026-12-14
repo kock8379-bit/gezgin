@@ -1,0 +1,41 @@
+{
+ "id": "galata-karakoy",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "GALATA · 5 DURAK",
+ "baslik": "Galata’dan Karaköy’e bankerler yokuşu",
+ "kisa": "Galata’dan Karaköy’e",
+ "giris": "Ceneviz kulesinden Osmanlı bankasının mermer merdivenlerine, oradan Sinan’ın denize bakan camisine. Hep yokuş aşağı.",
+ "aciklama": "Galata–Karaköy yürüyüş rotası: Galata Kulesi, Kamondo Merdivenleri, SALT Galata, Kılıç Ali Paşa Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Galata Kulesi",
+   "lat": 41.02564,
+   "lon": 28.974213,
+   "wiki": "en:Galata Tower",
+   "metin": "Cenevizliler 1348’de “İsa’nın Kulesi” adıyla yaptı. Yüzyıllarca yangın gözetleme kulesi oldu; bugün müze."
+  },
+  {
+   "ad": "Kamondo Merdivenleri",
+   "lat": 41.023967,
+   "lon": 28.973778,
+   "wiki": "en:Camondo Stairs",
+   "metin": "Galata’nın ünlü banker ailesi Kamondolar’ın 19. yüzyılda yaptırdığı kıvrımlı merdivenler. İstanbul’un en çok fotoğraflanan basamakları."
+  },
+  {
+   "ad": "SALT Galata",
+   "lat": 41.023872,
+   "lon": 28.973473,
+   "wiki": "en:Bankalar Caddesi",
+   "metin": "Alexandre Vallaury’nin tasarladığı Osmanlı Bankası binası 1892’de açıldı. 2011’den beri kütüphanesi ve sergileriyle SALT Galata."
+  },
+  {
+   "ad": "Kılıç Ali Paşa Camii",
+   "lat": 41.026415,
+   "lon": 28.980962,
+   "wiki": "en:Kılıç Ali Pasha Complex",
+   "metin": "Kaptan-ı Derya Kılıç Ali Paşa için Mimar Sinan yaptı; 1580’de tamamlandı. Tophane sahilinde, külliyesinin hamamıyla birlikte."
+  }
+ ]
+}
