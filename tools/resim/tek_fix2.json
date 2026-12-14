@@ -1,0 +1,20 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b.png"
+ ],
+ "items": [
+  {
+   "name": "as5",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail; she wears a dark grey hoodie and jeans.  She wears grey sneakers (NOT barefoot). Dim apartment corridor at night: Elif stands FROZEN in place, feet still, staring in fear at a single metal elevator on the right whose doors are half closed with bright light inside; a stairwell door with a green exit sign is behind her on the left. Tense, still moment."
+  },
+  {
+   "name": "ot1",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail; she wears a dark grey hoodie and jeans.  She wears grey sneakers (NOT barefoot). Night, light rain, empty city bus stop. Front three-quarter view of a city bus that has stopped at the curb with its front door OPEN: through the big clear windshield the DRIVER'S SEAT IS CLEARLY EMPTY, nobody at the steering wheel. Elif stands on the sidewalk next to the bus stop sign, looking at the empty driver's seat in disbelief. Warm light inside the bus."
+  },
+  {
+   "name": "ot5",
+   "prompt": "Stylized 3D animated short film still in exactly the same simple style as the reference character sheet: soft matte shading, clean simple shapes, minimal detail, smooth surfaces. Night, cool muted blue palette, soft low light. Vertical 9:16 frame. Clean composition, one clear subject. No text, no letters, no numbers unless stated, no subtitles, no watermark. The character is Elif from the reference image: same face, big dark brown eyes, dark brown hair in a low loose ponytail; she wears a dark grey hoodie and jeans.  She wears grey sneakers (NOT barefoot). Night, rain: Elif slowly stepping backward away from the bus onto the wet sidewalk, terrified, the bus door still open in front of her with warm light spilling onto the rain."
+  }
+ ]
+}
