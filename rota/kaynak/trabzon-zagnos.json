@@ -1,0 +1,34 @@
+{
+ "id": "trabzon-zagnos",
+ "sehir": "Trabzon",
+ "rehber": "trabzon",
+ "ust": "TRABZON · 3 DURAK",
+ "baslik": "Trabzon’da Gülbahar Hatun Türbesi’nden Zağnos Kulesi’ne",
+ "kisa": "Zağnos Kulesi ve surlar",
+ "giris": "Gülbahar Hatun Türbesi’nden surların Zağnos Kulesi’ne, oradan edebiyat müzesine.",
+ "aciklama": "Trabzon yürüyüş rotası: Gülbahar Hatun Türbesi, Zağnos Paşa Kulesi, Trabzon Edebiyat Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Gülbahar Hatun Türbesi",
+   "lat": 41.00338,
+   "lon": 39.716398,
+   "wiki": "en:Gülbahar Hatun Mosque",
+   "metin": "Yavuz Sultan Selim’in annesi Gülbahar Hatun’un türbesi; caminin yanında."
+  },
+  {
+   "ad": "Zağnos Paşa Kulesi",
+   "lat": 41.004536,
+   "lon": 39.716869,
+   "wiki": "en:Trabzon",
+   "metin": "Trabzon surlarının tarihi kulelerinden."
+  },
+  {
+   "ad": "Trabzon Edebiyat Müzesi",
+   "lat": 41.004573,
+   "lon": 39.71878,
+   "wiki": "en:Trabzon",
+   "metin": "Trabzonlu yazar ve şairleri anlatan müze."
+  }
+ ]
+}

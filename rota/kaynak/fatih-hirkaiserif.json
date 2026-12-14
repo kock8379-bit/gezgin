@@ -1,0 +1,34 @@
+{
+ "id": "fatih-hirkaiserif",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 3 DURAK",
+ "baslik": "Hırka-i Şerif’ten Fethiye Camii’ne",
+ "kisa": "Hırka-i Şerif ve Fethiye Camii",
+ "giris": "Abdülmecid’in camisinden Bizans mozaikleriyle ünlü Fethiye Camii’ne, oradan Yavuz Selim Camii’ne.",
+ "aciklama": "İstanbul yürüyüş rotası: Hırka-i Şerif Camii, Fethiye Camii, Yavuz Sultan Selim Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Hırka-i Şerif Camii",
+   "lat": 41.021864,
+   "lon": 28.941632,
+   "wiki": "en:Hırka-i Şerif Mosque",
+   "metin": "Sultan Abdülmecid döneminde 1851’de yapıldı; Hz. Muhammed’e ait olduğu kabul edilen hırka burada saklanır."
+  },
+  {
+   "ad": "Fethiye Camii",
+   "lat": 41.029076,
+   "lon": 28.946407,
+   "wiki": "en:Pammakaristos Church",
+   "metin": "Bizans döneminde Pammakaristos Kilisesi olarak yapıldı; şapelindeki mozaikler müze olarak geziliyor."
+  },
+  {
+   "ad": "Yavuz Sultan Selim Camii",
+   "lat": 41.026556,
+   "lon": 28.951333,
+   "wiki": "en:Yavuz Selim Mosque",
+   "metin": "Kanuni babası Yavuz Sultan Selim adına yaptırdı; 1522’de tamamlandı."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "kayseri-kumbetler2",
+ "sehir": "Kayseri",
+ "rehber": "kayseri",
+ "ust": "KAYSERİ · 3 DURAK",
+ "baslik": "Kayseri’nin az bilinen kümbetleri",
+ "kisa": "Kayseri kümbetleri II",
+ "giris": "Selçuklu döneminden kalma üç kümbet arasında kısa bir yürüyüş.",
+ "aciklama": "Kayseri yürüyüş rotası: Alaca Kümbet, Suya Kanmış Hatun Kümbeti, Ali Cafer Kümbeti. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Alaca Kümbet",
+   "lat": 38.718708,
+   "lon": 35.492064,
+   "wiki": "en:Kayseri",
+   "metin": "Selçuklu döneminden kalma kümbet."
+  },
+  {
+   "ad": "Suya Kanmış Hatun Kümbeti",
+   "lat": 38.720462,
+   "lon": 35.495556,
+   "wiki": "en:Kayseri",
+   "metin": "Selçuklu dönemi kümbeti; ilginç adıyla bilinir."
+  },
+  {
+   "ad": "Ali Cafer Kümbeti",
+   "lat": 38.721973,
+   "lon": 35.500372,
+   "wiki": "en:Kayseri",
+   "metin": "Selçuklu döneminden kalma taş kümbet."
+  }
+ ]
+}

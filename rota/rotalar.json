@@ -2066,5 +2066,137 @@
   "lon": 30.55358,
   "foto": "",
   "wiki": "en:Isparta"
+ },
+ {
+  "id": "kayseri-millimucadele",
+  "url": "/rota/kayseri-millimucadele/",
+  "ad": "Atatürk Evi ve konaklar",
+  "sehir": "Kayseri",
+  "alt": "3 durak · 0,4 km · ~45 dakika",
+  "lat": 38.71753,
+  "lon": 35.48986,
+  "foto": "",
+  "wiki": "en:Kayseri"
+ },
+ {
+  "id": "gaziantep-muze",
+  "url": "/rota/gaziantep-muze/",
+  "ad": "Gaziantep Müzesi ve konaklar",
+  "sehir": "Gaziantep",
+  "alt": "3 durak · 0,9 km · ~45 dakika",
+  "lat": 37.06603,
+  "lon": 37.38007,
+  "foto": "",
+  "wiki": "en:Gaziantep Archaeological Museum"
+ },
+ {
+  "id": "trabzon-zagnos",
+  "url": "/rota/trabzon-zagnos/",
+  "ad": "Zağnos Kulesi ve surlar",
+  "sehir": "Trabzon",
+  "alt": "3 durak · 0,6 km · ~45 dakika",
+  "lat": 41.00416,
+  "lon": 39.71735,
+  "foto": "",
+  "wiki": "en:Gülbahar Hatun Mosque"
+ },
+ {
+  "id": "konya-kemerli",
+  "url": "/rota/konya-kemerli/",
+  "ad": "Kemerli Çarşı ve Atatürk Evi",
+  "sehir": "Konya",
+  "alt": "3 durak · 1,9 km · ~45 dakika",
+  "lat": 37.87158,
+  "lon": 32.48776,
+  "foto": "",
+  "wiki": "en:Konya"
+ },
+ {
+  "id": "izmir-hukumetkonagi",
+  "url": "/rota/izmir-hukumetkonagi/",
+  "ad": "Konak ve Zübeyde Hanım Müze Gemisi",
+  "sehir": "İzmir",
+  "alt": "3 durak · 0,9 km · ~45 dakika",
+  "lat": 38.42103,
+  "lon": 27.13,
+  "foto": "",
+  "wiki": "en:Konak, İzmir"
+ },
+ {
+  "id": "bursa-uluumay",
+  "url": "/rota/bursa-uluumay/",
+  "ad": "Uluumay ve Reşat Oyal Kültür Parkı",
+  "sehir": "Bursa",
+  "alt": "3 durak · 1,1 km · ~45 dakika",
+  "lat": 40.19285,
+  "lon": 29.04513,
+  "foto": "",
+  "wiki": "en:Bursa"
+ },
+ {
+  "id": "fatih-hirkaiserif",
+  "url": "/rota/fatih-hirkaiserif/",
+  "ad": "Hırka-i Şerif ve Fethiye Camii",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,9 km · ~1 saat",
+  "lat": 41.02583,
+  "lon": 28.94646,
+  "foto": "",
+  "wiki": "en:Hırka-i Şerif Mosque"
+ },
+ {
+  "id": "canakkale-hamidiye",
+  "url": "/rota/canakkale-hamidiye/",
+  "ad": "Çimenlik ve Anadolu Hamidiye Tabyası",
+  "sehir": "Çanakkale",
+  "alt": "3 durak · 2,1 km · ~45 dakika",
+  "lat": 40.14339,
+  "lon": 26.40215,
+  "foto": "",
+  "wiki": "en:Çanakkale"
+ },
+ {
+  "id": "kayseri-kumbetler2",
+  "url": "/rota/kayseri-kumbetler2/",
+  "ad": "Kayseri kümbetleri II",
+  "sehir": "Kayseri",
+  "alt": "3 durak · 1,5 km · ~45 dakika",
+  "lat": 38.72038,
+  "lon": 35.496,
+  "foto": "",
+  "wiki": "en:Kayseri"
+ },
+ {
+  "id": "diyarbakir-burclar",
+  "url": "/rota/diyarbakir-burclar/",
+  "ad": "Diyarbakır surları",
+  "sehir": "Diyarbakır",
+  "alt": "3 durak · 3,2 km · ~1 saat",
+  "lat": 37.90555,
+  "lon": 40.2313,
+  "foto": "",
+  "wiki": "en:Diyarbakır Fortress"
+ },
+ {
+  "id": "kadikoy-gazhane",
+  "url": "/rota/kadikoy-gazhane/",
+  "ad": "Gazhane ve Moda",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 3,6 km · ~1 saat",
+  "lat": 40.99002,
+  "lon": 29.03583,
+  "foto": "",
+  "wiki": "en:Müze Gazhane"
+ },
+ {
+  "id": "amasya-hazeranlar",
+  "url": "/rota/amasya-hazeranlar/",
+  "ad": "Hazeranlar ve Minyatür Amasya",
+  "sehir": "Amasya",
+  "alt": "3 durak · 0,6 km · ~45 dakika",
+  "lat": 40.65099,
+  "lon": 35.82821,
+  "foto": "",
+  "wiki": "en:Amasya"
  }
 ]

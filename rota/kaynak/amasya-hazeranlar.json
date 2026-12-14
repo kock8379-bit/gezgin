@@ -1,0 +1,34 @@
+{
+ "id": "amasya-hazeranlar",
+ "sehir": "Amasya",
+ "rehber": "amasya",
+ "ust": "AMASYA · 3 DURAK",
+ "baslik": "Amasya’da Hazeranlar’dan II. Bayezid Külliyesi’ne",
+ "kisa": "Hazeranlar ve Minyatür Amasya",
+ "giris": "Hazeranlar Konağı’ndan minyatür Amasya müzesine, oradan Yeşilırmak kıyısındaki külliyeye.",
+ "aciklama": "Amasya yürüyüş rotası: Hazeranlar Konağı, Minyatür Amasya Müzesi, II. Bayezid Külliyesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Hazeranlar Konağı",
+   "lat": 40.652291,
+   "lon": 35.829787,
+   "wiki": "en:Amasya",
+   "metin": "1872’de yapılan konak; bugün etnografya müzesi ve sanat galerisi."
+  },
+  {
+   "ad": "Minyatür Amasya Müzesi",
+   "lat": 40.650332,
+   "lon": 35.82782,
+   "wiki": "en:Amasya",
+   "metin": "Amasya’nın tarihi yapılarının maketlerinin sergilendiği müze."
+  },
+  {
+   "ad": "II. Bayezid Külliyesi",
+   "lat": 40.650344,
+   "lon": 35.827037,
+   "wiki": "en:Sultan Bayezid II Complex (Amasya)",
+   "metin": "II. Bayezid’in 1486’da tamamlattığı külliye; Yeşilırmak kıyısında, önündeki çınarlarla ünlü."
+  }
+ ]
+}

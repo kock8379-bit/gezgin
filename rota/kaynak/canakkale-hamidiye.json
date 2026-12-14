@@ -1,0 +1,34 @@
+{
+ "id": "canakkale-hamidiye",
+ "sehir": "Çanakkale",
+ "rehber": "canakkale",
+ "ust": "ÇANAKKALE · 3 DURAK",
+ "baslik": "Çanakkale’de kaleden Hamidiye Tabyası’na",
+ "kisa": "Çimenlik ve Anadolu Hamidiye Tabyası",
+ "giris": "Çimenlik Kalesi’nden tarihi hamama, oradan 18 Mart 1915’in tabyasına.",
+ "aciklama": "Çanakkale yürüyüş rotası: Çimenlik Kalesi, Büyük Hamam, Anadolu Hamidiye Tabyası. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Çimenlik Kalesi",
+   "lat": 40.146338,
+   "lon": 26.399088,
+   "wiki": "en:Çanakkale",
+   "metin": "Fatih Sultan Mehmed 1462’de yaptırdı; bugün Deniz Müzesi."
+  },
+  {
+   "ad": "Büyük Hamam",
+   "lat": 40.145515,
+   "lon": 26.404937,
+   "wiki": "en:Çanakkale",
+   "metin": "Şehrin tarihi Osmanlı hamamı."
+  },
+  {
+   "ad": "Anadolu Hamidiye Tabyası",
+   "lat": 40.138326,
+   "lon": 26.402434,
+   "wiki": "en:Çanakkale",
+   "metin": "Boğaz’ın savunmasında 18 Mart 1915’te önemli rol oynayan tabya; bugün açık hava müzesi."
+  }
+ ]
+}

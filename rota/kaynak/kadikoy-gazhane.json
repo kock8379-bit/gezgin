@@ -1,0 +1,41 @@
+{
+ "id": "kadikoy-gazhane",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "İSTANBUL · 4 DURAK",
+ "baslik": "Kadıköy’de Müze Gazhane’den Barış Manço Evi’ne",
+ "kisa": "Gazhane ve Moda",
+ "giris": "Eski gazhanedeki müzelerden Yoğurtçu Parkı’na, oradan Barış Manço’nun evine.",
+ "aciklama": "İstanbul yürüyüş rotası: Müze Gazhane, İklim Müzesi, Yoğurtçu Parkı, Barış Manço Evi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Müze Gazhane",
+   "lat": 40.996758,
+   "lon": 29.042901,
+   "wiki": "en:Müze Gazhane",
+   "metin": "19. yüzyılın sonunda kurulan Hasanpaşa Gazhanesi; restore edilerek müze ve kültür merkezi oldu."
+  },
+  {
+   "ad": "İklim Müzesi",
+   "lat": 40.996329,
+   "lon": 29.041814,
+   "wiki": "en:Müze Gazhane",
+   "metin": "Gazhane içindeki, iklim değişikliğini anlatan müze."
+  },
+  {
+   "ad": "Yoğurtçu Parkı",
+   "lat": 40.985266,
+   "lon": 29.033671,
+   "wiki": "en:Kadıköy",
+   "metin": "Kurbağalıdere kıyısındaki park."
+  },
+  {
+   "ad": "Barış Manço Evi",
+   "lat": 40.981745,
+   "lon": 29.024932,
+   "wiki": "en:Barış Manço",
+   "metin": "Ünlü müzisyen Barış Manço’nun Moda’daki evi; bugün müze."
+  }
+ ]
+}

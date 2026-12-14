@@ -1,0 +1,34 @@
+{
+ "id": "kayseri-millimucadele",
+ "sehir": "Kayseri",
+ "rehber": "kayseri",
+ "ust": "KAYSERİ · 3 DURAK",
+ "baslik": "Kayseri’de Atatürk Evi ve Milli Mücadele Müzesi",
+ "kisa": "Atatürk Evi ve konaklar",
+ "giris": "Atatürk Evi’nden tarihi Çalıka Konağı’na, oradan Milli Mücadele Müzesi’ne.",
+ "aciklama": "Kayseri yürüyüş rotası: Atatürk Evi Müzesi, Çalıka Konağı, Milli Mücadele Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Atatürk Evi Müzesi",
+   "lat": 38.719167,
+   "lon": 35.490433,
+   "wiki": "en:Kayseri",
+   "metin": "Atatürk’ün Kayseri’ye geldiğinde kaldığı tarihi ev; bugün müze."
+  },
+  {
+   "ad": "Çalıka Konağı",
+   "lat": 38.716698,
+   "lon": 35.490161,
+   "wiki": "en:Kayseri",
+   "metin": "Restore edilmiş tarihi Kayseri konağı."
+  },
+  {
+   "ad": "Milli Mücadele Müzesi",
+   "lat": 38.71673,
+   "lon": 35.488991,
+   "wiki": "en:Kayseri",
+   "metin": "Kurtuluş Savaşı yıllarında Kayseri’yi anlatan müze."
+  }
+ ]
+}

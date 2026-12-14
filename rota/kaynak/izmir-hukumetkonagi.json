@@ -1,0 +1,34 @@
+{
+ "id": "izmir-hukumetkonagi",
+ "sehir": "İzmir",
+ "rehber": "izmir",
+ "ust": "İZMİR · 3 DURAK",
+ "baslik": "İzmir’de Hükümet Konağı’ndan müze gemisine",
+ "kisa": "Konak ve Zübeyde Hanım Müze Gemisi",
+ "giris": "1872’nin Hükümet Konağı’ndan saat kulesine, oradan körfezdeki müze gemisine.",
+ "aciklama": "İzmir yürüyüş rotası: İzmir Hükümet Konağı, İzmir Saat Kulesi, Zübeyde Hanım Müze Gemisi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "İzmir Hükümet Konağı",
+   "lat": 38.418714,
+   "lon": 27.129718,
+   "wiki": "en:Konak, İzmir",
+   "metin": "Konak semtine adını veren tarihi hükümet binası; 19. yüzyılda yapıldı."
+  },
+  {
+   "ad": "İzmir Saat Kulesi",
+   "lat": 38.418862,
+   "lon": 27.128695,
+   "wiki": "en:İzmir Clock Tower",
+   "metin": "1901’de yapılan saat kulesi; İzmir’in simgesi."
+  },
+  {
+   "ad": "Zübeyde Hanım Müze Gemisi",
+   "lat": 38.425522,
+   "lon": 27.131586,
+   "wiki": "en:Konak, İzmir",
+   "metin": "Konak kıyısında demirli, içi müze olarak düzenlenmiş eski gemi."
+  }
+ ]
+}

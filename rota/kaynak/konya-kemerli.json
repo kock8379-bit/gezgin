@@ -1,0 +1,34 @@
+{
+ "id": "konya-kemerli",
+ "sehir": "Konya",
+ "rehber": "konya",
+ "ust": "KONYA · 3 DURAK",
+ "baslik": "Konya’da Kemerli Çarşı’dan Etnografya Müzesi’ne",
+ "kisa": "Kemerli Çarşı ve Atatürk Evi",
+ "giris": "Kemerli Çarşı’dan Atatürk Evi’ne, oradan etnografya müzesine.",
+ "aciklama": "Konya yürüyüş rotası: Kemerli Çarşı, Atatürk Evi Müzesi, Etnografya Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Kemerli Çarşı",
+   "lat": 37.877817,
+   "lon": 32.483896,
+   "wiki": "en:Konya",
+   "metin": "Konya’nın tarihi alışveriş caddelerinden."
+  },
+  {
+   "ad": "Atatürk Evi Müzesi",
+   "lat": 37.870235,
+   "lon": 32.487704,
+   "wiki": "en:Konya",
+   "metin": "Atatürk’ün Konya ziyaretlerinde kaldığı tarihi ev; bugün müze."
+  },
+  {
+   "ad": "Etnografya Müzesi",
+   "lat": 37.866697,
+   "lon": 32.491679,
+   "wiki": "en:Konya",
+   "metin": "Konya yöresinin giysi, halı ve eşyalarının sergilendiği müze."
+  }
+ ]
+}

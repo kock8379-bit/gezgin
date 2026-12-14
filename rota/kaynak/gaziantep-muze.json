@@ -1,0 +1,34 @@
+{
+ "id": "gaziantep-muze",
+ "sehir": "Gaziantep",
+ "rehber": "gaziantep",
+ "ust": "GAZİANTEP · 3 DURAK",
+ "baslik": "Gaziantep Müzesi’nden Para Müzesi’ne",
+ "kisa": "Gaziantep Müzesi ve konaklar",
+ "giris": "Arkeoloji müzesinden tarihi Antep konağına, oradan para müzesine.",
+ "aciklama": "Gaziantep yürüyüş rotası: Gaziantep Müzesi, Dayı Ahmet Ağa Konağı, Devr-i Alem Para Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Gaziantep Müzesi",
+   "lat": 37.069028,
+   "lon": 37.37856,
+   "wiki": "en:Gaziantep Archaeological Museum",
+   "metin": "Gaziantep ve çevresinden çıkan arkeolojik eserlerin sergilendiği müze."
+  },
+  {
+   "ad": "Dayı Ahmet Ağa Konağı",
+   "lat": 37.064465,
+   "lon": 37.379761,
+   "wiki": "en:Gaziantep",
+   "metin": "Restore edilmiş tarihi Antep konağı."
+  },
+  {
+   "ad": "Devr-i Alem Para Müzesi",
+   "lat": 37.064597,
+   "lon": 37.381903,
+   "wiki": "en:Gaziantep",
+   "metin": "Farklı dönemlere ait madeni ve kâğıt paraların sergilendiği müze."
+  }
+ ]
+}

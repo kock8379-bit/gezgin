@@ -1,0 +1,34 @@
+{
+ "id": "bursa-uluumay",
+ "sehir": "Bursa",
+ "rehber": "bursa",
+ "ust": "BURSA · 3 DURAK",
+ "baslik": "Bursa’da Uluumay Müzesi ve Kültür Parkı",
+ "kisa": "Uluumay ve Reşat Oyal Kültür Parkı",
+ "giris": "Osmanlı kıyafetleri müzesinden el yazmaları müzesine, oradan geniş kültür parkına.",
+ "aciklama": "Bursa yürüyüş rotası: Uluumay Müzesi, Kuran ve El Yazmaları Müzesi, Reşat Oyal Kültür Parkı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Uluumay Müzesi",
+   "lat": 40.191853,
+   "lon": 29.045857,
+   "wiki": "en:Bursa",
+   "metin": "Osmanlı halk kıyafetleri ve takılarının sergilendiği müze; Muradiye’de tarihi bir medresede."
+  },
+  {
+   "ad": "Kuran ve El Yazmaları Müzesi",
+   "lat": 40.19101,
+   "lon": 29.045723,
+   "wiki": "en:Bursa",
+   "metin": "Tarihi el yazması Kuranların ve hat eserlerinin sergilendiği müze."
+  },
+  {
+   "ad": "Reşat Oyal Kültür Parkı",
+   "lat": 40.195685,
+   "lon": 29.043801,
+   "wiki": "en:Bursa",
+   "metin": "Muradiye’nin yanındaki büyük şehir parkı."
+  }
+ ]
+}

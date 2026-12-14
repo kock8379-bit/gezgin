@@ -1,0 +1,34 @@
+{
+ "id": "diyarbakir-burclar",
+ "sehir": "Diyarbakır",
+ "rehber": "diyarbakir",
+ "ust": "DİYARBAKIR · 3 DURAK",
+ "baslik": "Diyarbakır surlarında burçlar",
+ "kisa": "Diyarbakır surları",
+ "giris": "Keçi Burcu’ndan Yedi Kardeş Burcu’na, oradan Ulu Beden Burcu’na; Dicle vadisine bakan surlar boyunca.",
+ "aciklama": "Diyarbakır yürüyüş rotası: Keçi Burcu, Yedi Kardeş Burcu, Ulu Beden Burcu. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Keçi Burcu",
+   "lat": 37.905454,
+   "lon": 40.236874,
+   "wiki": "en:Diyarbakır Fortress",
+   "metin": "Surların en eski burçlarından; Hevsel Bahçeleri ve Dicle manzarası."
+  },
+  {
+   "ad": "Yedi Kardeş Burcu",
+   "lat": 37.904533,
+   "lon": 40.230497,
+   "wiki": "en:Diyarbakır Fortress",
+   "metin": "Artuklu döneminde 13. yüzyılın başında yapılan, kabartmalı büyük burç."
+  },
+  {
+   "ad": "Ulu Beden Burcu",
+   "lat": 37.906675,
+   "lon": 40.226532,
+   "wiki": "en:Diyarbakır Fortress",
+   "metin": "Kartal ve kanatlı hayvan kabartmalarıyla süslü Artuklu burcu. Surlar 2015’ten beri UNESCO Dünya Mirası."
+  }
+ ]
+}
