@@ -1,5 +1,15 @@
 # Haftalık Video Üretim Hattı (Abdulkadir'in 6 YouTube kanalı)
 
+## !! BÜTÇE MODU (15 Aralık 2026, kullanıcı kararı — 1 Ocak'a kadar ZORUNLU) !!
+Gemini API faturası aylık ₺1.500 limitine yaklaştı (harcamanın ~%70'i resim üretimi). Limit dolarsa API durur ve hafta yarım kalır. Bu yüzden:
+- RESİMLER YALNIZ TOPLU MODLA: `ses.yml` ile `kontrol=toplu` ve `metin=<json>` (img.mjs ile aynı JSON biçimi; %50 ucuz). Bütün kareleri TEK JSON'da TEK iste. Çalışma "Henüz bitmedi" ile çıkarsa (exit 2), loglardaki `TOPLU_AD: batches/...` değerini `metin` olarak verip `kontrol=toplu` ile tekrar çalıştır: o işin sonucunu alır, yeniden ücret ödemez. Sonuç dosyaları artifact'ın resim/ klasöründe.
+- Her kare TEK varyant. Aynı JSON'u iki kez gönderme.
+- Short başına EN FAZLA 4 kare (8 sahne → kareleri tekrar kullan; aynı kareyi farklı kırpma/yakınlaştırma ile 2 sahnede göster). Uzun video başına EN FAZLA 8 kare.
+- Bozuk kare yalnız bir kez yeniden üretilir (yine toplu modda, sadece bozuk kareler). İkinci kez de bozuksa önceki iyi bir kareyi tekrar kullan.
+- Video üretimi (kontrol=video, Veo/Omni) YOK.
+- Seslendirme istek sayısı mevcut sınırlarda kalır; aynı metni yeniden seslendirme.
+- DURUM.md'ye bu hafta kaç kare istendiğini yaz.
+
 ## !! SES KONTROLÜ (2026-12-09 hatası) !!
 - sound.py read_wav örnekleme hızına BAKMAZ, 44100 Hz varsayar. Sahne sesleri (vo/{slug}_{i}.wav) MUTLAKA `-ar 44100 -ac 1 pcm_s16le` olmalı.
   Gemini kayıtları 24000 Hz'dir; .flac/.wav'dan kesim yaparken `-ar 44100` ver. (24 kHz kesilen sesler hızlı ve tiz çıktı, kullanıcı fark etti.)
