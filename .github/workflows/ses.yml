@@ -55,6 +55,6 @@ jobs:
           path: |
             ses/
             resim/
-            video/
+            klip/
           retention-days: 14
           if-no-files-found: ignore

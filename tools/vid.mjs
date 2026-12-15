@@ -13,10 +13,10 @@ console.log('Veo modelleri:', ms.join(', '));
 const spec = JSON.parse(fs.readFileSync(process.env.TANIM, 'utf8'));
 const model = process.env.MODEL || spec.model || ms.find(n => /3\.1.*lite/.test(n)) || ms.find(n => /lite/.test(n)) || ms.find(n => /fast/.test(n)) || ms[0];
 console.log('Model:', model);
-fs.mkdirSync('video', { recursive: true });
+fs.mkdirSync('klip', { recursive: true });
 async function omni(it) {
   const body = { model, input: [{ type: 'image', data: fs.readFileSync(it.image).toString('base64'), mime_type: 'image/png' }, { type: 'text', text: it.prompt }],
-    response_format: { type: 'video', aspect_ratio: spec.aspect || '9:16' } };
+    response_format: { type: 'klip', aspect_ratio: spec.aspect || '9:16' } };
   let r = await fetch(`${API}/interactions`, { method: 'POST', headers: H, body: JSON.stringify(body), signal: AbortSignal.timeout(900000) });
   let j = await r.json().catch(() => ({}));
   if (!r.ok) throw new Error(`${r.status} ${JSON.stringify(j).slice(0, 500)}`);
@@ -25,14 +25,14 @@ async function omni(it) {
   }
   console.log('  durum', j.status, JSON.stringify(j.usage || {}).slice(0, 300));
   for (const st of (j.steps || []).slice().reverse()) for (const c of (st.content || [])) {
-    if (c.type === 'video' && c.data) return Buffer.from(c.data, 'base64');
-    if (c.type === 'video' && c.uri) return Buffer.from(await (await fetch(c.uri, { headers: { 'x-goog-api-key': KEY } })).arrayBuffer());
+    if (c.type === 'klip' && c.data) return Buffer.from(c.data, 'base64');
+    if (c.type === 'klip' && c.uri) return Buffer.from(await (await fetch(c.uri, { headers: { 'x-goog-api-key': KEY } })).arrayBuffer());
   }
   throw new Error('video yok: ' + JSON.stringify(j).slice(0, 500));
 }
 for (const it of spec.items) {
   try {
-    if (/omni/.test(model)) { fs.writeFileSync(`video/${it.name}.mp4`, await omni(it)); console.log('✓', it.name); continue; }
+    if (/omni/.test(model)) { fs.writeFileSync(`klip/${it.name}.mp4`, await omni(it)); console.log('✓', it.name); continue; }
     const img = fs.readFileSync(it.image).toString('base64');
     const body = { instances: [{ prompt: it.prompt, image: { bytesBase64Encoded: img, mimeType: it.image.endsWith('.png') ? 'image/png' : 'image/jpeg' } }],
       parameters: { aspectRatio: spec.aspect || '9:16', durationSeconds: spec.sure || 6, ...(spec.resolution ? { resolution: spec.resolution } : {}) } };
@@ -50,7 +50,7 @@ for (const it of spec.items) {
     const s = j.response?.generateVideoResponse?.generatedSamples?.[0]?.video?.uri;
     if (!s) throw new Error('video dönmedi: ' + JSON.stringify(j).slice(0, 400));
     const v = await fetch(s, { headers: { 'x-goog-api-key': KEY }, redirect: 'follow' });
-    fs.writeFileSync(`video/${it.name}.mp4`, Buffer.from(await v.arrayBuffer()));
+    fs.writeFileSync(`klip/${it.name}.mp4`, Buffer.from(await v.arrayBuffer()));
     console.log('✓', it.name);
   } catch (e) { console.log('✗', it.name, e.message) }
 }
