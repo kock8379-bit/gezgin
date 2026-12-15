@@ -15,22 +15,20 @@ const model = process.env.MODEL || spec.model || ms.find(n => /3\.1.*lite/.test(
 console.log('Model:', model);
 fs.mkdirSync('video', { recursive: true });
 async function omni(it) {
-  const parts = [{ inlineData: { mimeType: 'image/png', data: fs.readFileSync(it.image).toString('base64') } }, { text: it.prompt + ` Output: a ${spec.sure || 6} second vertical 9:16 video.` }];
-  const bodies = [
-    { contents: [{ role: 'user', parts }], generationConfig: { responseModalities: ['VIDEO'] } },
-    { contents: [{ role: 'user', parts }], generationConfig: { responseModalities: ['TEXT', 'VIDEO'] } },
-    { contents: [{ role: 'user', parts }] }];
-  for (const b of bodies) {
-    const r = await fetch(`${API}/models/${model}:generateContent`, { method: 'POST', headers: H, body: JSON.stringify(b), signal: AbortSignal.timeout(600000) });
-    const j = await r.json().catch(() => ({}));
-    const ps = j.candidates?.[0]?.content?.parts || [];
-    console.log('  yanıt', r.status, JSON.stringify(ps.map(p => p.inlineData ? { mime: p.inlineData.mimeType, len: p.inlineData.data.length } : p.fileData ? p.fileData : (p.text || '').slice(0, 120))).slice(0, 500), r.ok ? '' : JSON.stringify(j).slice(0, 400));
-    const v = ps.find(p => p.inlineData && /video/.test(p.inlineData.mimeType));
-    if (v) return Buffer.from(v.inlineData.data, 'base64');
-    const f = ps.find(p => p.fileData?.fileUri);
-    if (f) return Buffer.from(await (await fetch(f.fileData.fileUri, { headers: { 'x-goog-api-key': KEY } })).arrayBuffer());
+  const body = { model, input: [{ type: 'image', data: fs.readFileSync(it.image).toString('base64'), mime_type: 'image/png' }, { type: 'text', text: it.prompt }],
+    response_format: { type: 'video', aspect_ratio: spec.aspect || '9:16' } };
+  let r = await fetch(`${API}/interactions`, { method: 'POST', headers: H, body: JSON.stringify(body), signal: AbortSignal.timeout(900000) });
+  let j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(`${r.status} ${JSON.stringify(j).slice(0, 500)}`);
+  for (let t = 0; t < 90 && j.status && j.status !== 'completed' && j.status !== 'failed'; t++) {
+    await sleep(10000); j = await (await fetch(`${API}/interactions/${j.id}`, { headers: H })).json();
   }
-  throw new Error('omni video dönmedi');
+  console.log('  durum', j.status, JSON.stringify(j.usage || {}).slice(0, 300));
+  for (const st of (j.steps || []).slice().reverse()) for (const c of (st.content || [])) {
+    if (c.type === 'video' && c.data) return Buffer.from(c.data, 'base64');
+    if (c.type === 'video' && c.uri) return Buffer.from(await (await fetch(c.uri, { headers: { 'x-goog-api-key': KEY } })).arrayBuffer());
+  }
+  throw new Error('video yok: ' + JSON.stringify(j).slice(0, 500));
 }
 for (const it of spec.items) {
   try {
