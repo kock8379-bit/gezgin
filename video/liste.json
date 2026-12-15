@@ -862,5 +862,121 @@
 "Musée d'Orsay"
 ]
 }
+},
+{
+"id": "Q3187042",
+"f": "van-fortress",
+"en": "van-fortress-en",
+"t": [
+"Van Kalesi",
+"Van Fortress"
+],
+"at": [
+38.5025,
+43.34,
+150,
+[
+"Van Kalesi",
+"Van Fortress"
+]
+],
+"tarih": "2026-12-15",
+"paket": "gece-2026-12-15-18",
+"kalite": "temiz",
+"paylas": {
+"tr": "Urartu Krallığı'nın başkenti Tuşba'ya tepeden bakan, devlerin inşa ettiğine inanılan asırlık efsanevi yapı: Van Kalesi. Kayalara kazınan kadim sırları keşfedin! #gezgin #vankalesi #van #urartu #tarih #türkiye",
+"en": "Discover the Fortress of Van, an awe-inspiring ancient stronghold built by the Kingdom of Urartu overlooking Lake Van. #gezgin #vanfortress #van #urartu #history #turkey",
+"konum": [
+"Van Kalesi",
+"Van Fortress"
+]
+}
+},
+{
+"id": "Q199547",
+"f": "harran",
+"en": "harran-en",
+"t": [
+"Harran",
+"Harran"
+],
+"at": [
+36.87083,
+39.025,
+150,
+[
+"Harran",
+"Harran"
+]
+],
+"tarih": "2026-12-15",
+"paket": "gece-2026-12-15-18",
+"kalite": "temiz",
+"paylas": {
+"tr": "Dünyanın en eski yerleşimlerinden biri olan Harran'ın gizemli tarihini ve asırlık kovan evlerini keşfedin. #harran #şanlıurfa #mezopotamya #tarih #antikkent #arkeoloji #gezgin",
+"en": "Discover the timeless history of Harran, one of the world's oldest settlements with its iconic beehive houses. #harran #sanliurfa #mesopotamia #ancientcity #history #travel #gezgin",
+"konum": [
+"Harran",
+"Harran"
+]
+}
+},
+{
+"id": "Q2981",
+"f": "notre-dame-de-paris",
+"en": "notre-dame-de-paris-en",
+"t": [
+"Notre Dame Katedrali",
+"Notre-Dame de Paris"
+],
+"at": [
+48.853,
+2.3498,
+150,
+[
+"Notre Dame Katedrali",
+"Notre-Dame de Paris"
+]
+],
+"tarih": "2026-12-15",
+"paket": "gece-2026-12-15-18",
+"kalite": "temiz",
+"paylas": {
+"tr": "Bir romanla yıkımdan kurtulan, devrimleri ve büyük yangınları atlatan Gotik bir şaheser. Notre Dame Katedrali'nin büyüleyici tarihini keşfedin! #gezgin #notredame #paris #fransa #tarih #mimari",
+"en": "A Gothic legend saved from demolition by a novel, having survived revolutions and fire. Discover the story of Notre-Dame Cathedral! #gezgin #notredame #paris #france #history #architecture",
+"konum": [
+"Notre Dame Katedrali",
+"Notre-Dame de Paris"
+]
+}
+},
+{
+"id": "Q43332",
+"f": "pompeii",
+"en": "pompeii-en",
+"t": [
+"Pompeii",
+"Pompeii"
+],
+"at": [
+40.75056,
+14.48972,
+150,
+[
+"Pompeii",
+"Pompeii"
+]
+],
+"tarih": "2026-12-15",
+"paket": "gece-2026-12-15-18",
+"kalite": "temiz",
+"paylas": {
+"tr": "MS 79 yılında Vezüv'ün külleri altına gömülen Pompeii, zamanda donup kalan sokaklarıyla seni bekliyor. Zamanda eşsiz bir yolculuğa hazır mısın? #gezgin #pompeii #italya #roma #antiksehirkentleri #arkeoloji",
+"en": "Buried beneath Vesuvius's ash in 79 AD, Pompeii preserves ancient Roman life frozen in time. Ready to step into the past? #gezgin #pompeii #italy #ancientrome #archaeology #travel",
+"konum": [
+"Pompeii",
+"Pompeii"
+]
+}
 }
 ]
