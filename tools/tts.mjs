@@ -68,7 +68,11 @@ async function say(model, text, lang) {
   throw new Error(last);
 }
 
-const parts = fs.readFileSync(FILE, 'utf8').split(/^# +/m).map(s => s.trim()).filter(Boolean)
+// Dosyanın başındaki "!stil: …" satırı Türkçe üslubu bu dosya için değiştirir (ör. maskot Kadir'in çocuk sesi)
+let _metin = fs.readFileSync(FILE, 'utf8');
+const _stil = _metin.match(/^!stil:\s*(.+)$/m);
+if (_stil) { STYLE.tr = _stil[1].trim(); _metin = _metin.replace(/^!stil:.*$/m, ''); console.log('Üslup:', STYLE.tr) }
+const parts = _metin.split(/^# +/m).map(s => s.trim()).filter(Boolean)
   .map(s => { const [ad, ...rest] = s.split('\n'); return { ad: ad.trim(), text: rest.join('\n').trim() } });
 fs.mkdirSync('ses', { recursive: true });
 const list = await models();
