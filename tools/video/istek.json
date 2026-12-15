@@ -1,56 +1,12 @@
 {
  "fotolar": [
   {
-   "ad": "edirne-merkez-1",
-   "wiki": "en:Selimiye Mosque, Edirne"
-  },
-  {
-   "ad": "edirne-merkez-2",
-   "wiki": "en:Üç Şerefeli Mosque"
-  },
-  {
-   "ad": "edirne-merkez-3",
-   "wiki": "en:Old Mosque, Edirne"
-  },
-  {
-   "ad": "edirne-merkez-4",
-   "wiki": "en:Rüstem Pasha Caravanserai (Edirne)"
-  },
-  {
-   "ad": "mardin-carsi-1",
-   "wiki": "en:Sultan Isa Medrese"
-  },
-  {
    "ad": "mardin-carsi-2",
    "wiki": "en:Great Mosque of Mardin"
   },
   {
-   "ad": "mardin-carsi-3",
-   "wiki": "en:Mardin Museum"
-  },
-  {
-   "ad": "galata-eski",
-   "dosya": "File:Galata Tower.jpg"
-  },
-  {
-   "ad": "galata-yeni",
-   "wiki": "en:Galata Tower"
-  },
-  {
-   "ad": "galata-yeni2",
-   "wiki": "tr:Galata Kulesi"
-  },
-  {
-   "ad": "kiz-eski",
-   "dosya": "File:Constantinople. Tour de Leandre - Photochrom - ZB Zürich 400018458.jpg"
-  },
-  {
-   "ad": "kiz-yeni",
-   "wiki": "en:Maiden's Tower"
-  },
-  {
-   "ad": "kiz-yeni2",
-   "wiki": "tr:Kız Kulesi"
+   "ad": "mardin-ulu-tr",
+   "wiki": "tr:Mardin Ulu Camii"
   }
  ],
  "binalar": [

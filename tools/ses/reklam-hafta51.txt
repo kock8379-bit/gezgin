@@ -21,17 +21,15 @@ Mardin Müzesi. 1895'te Süryani Katolik patrikhanesi olarak yapılmış bir ta�
 # reklam-rm-4
 Kaydet, Mardin'e birlikte gideceğin kişiye gönder. Haritası ve yol tarifi gezginharita nokta kom'da.
 # reklam-zg-1
-Galata Kulesi'nin o meşhur sivri külahı… 1880'de yoktu.
-# reklam-zg-1b
-140 yıl önce Galata Kulesi böyle görünüyordu. Farkı görebiliyor musun?
+Galata Kulesi'nin o meşhur sivri külahı… bu eski fotoğrafta yok.
 # reklam-zg-2
-Külah 19. yüzyılda kaldırıldı, tepesine ahşap odalar yapıldı. Bugünkü külah ise 1967'deki restorasyonda yeniden yapıldı.
+Külah 19. yüzyılda kaldırıldı, yerine ahşap odalar yapıldı. Bugünkü külah ise 1967'deki restorasyonda yeniden yapıldı.
 # reklam-zg-3
 Gezgin'de Galata Kulesi'ni aç, "Aynı noktadan çek"e dokun. Harita seni eski fotoğrafın çekildiği yere götürür.
 # reklam-zg-4
 Kaydet, İstanbul'a gidecek arkadaşına gönder. Gezginharita nokta kom.
 # reklam-zk-1
-Bu fotoğraf yaklaşık 125 yıllık. Peki Kız Kulesi bugün nasıl görünüyor?
+Bu fotoğraf yüz yılı aşkın bir süre önce çekildi. Peki Kız Kulesi bugün nasıl görünüyor?
 # reklam-zk-2
 2021'de başlayan restorasyonda, kuleden 500 tonu aşkın beton söküldü.
 # reklam-zk-3
