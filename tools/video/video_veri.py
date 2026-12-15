@@ -63,5 +63,5 @@ for b in I.get('binalar', []):
 # Aynı çalışmada seslendirilen reklam seslerini de indirilebilir yap (metin girdisindeki "# reklam-…" bölümleri)
 import glob, shutil
 os.makedirs('cikti/cekim-ses', exist_ok=True)
-for f in glob.glob('ses/reklam-*.wav'): shutil.copy(f, 'cikti/cekim-ses/')
+for f in glob.glob('ses/reklam-*.wav') + glob.glob('ses/kadir-*.wav'): shutil.copy(f, 'cikti/cekim-ses/')
 print('ses', len(os.listdir('cikti/cekim-ses')))
