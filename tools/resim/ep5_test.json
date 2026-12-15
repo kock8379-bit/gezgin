@@ -1,0 +1,13 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b.png",
+  "tools/resim/ref/oda_ep2_k01.png"
+ ],
+ "items": [
+  {
+   "name": "ep5_k01",
+   "prompt": "Same 3D animated style, same girl Elif (first reference: same face, ponytail, navy dotted pajamas, barefoot) and the same bedroom (second reference). Night, 03:17. Elif stands just inside her bedroom doorway, having slowly come back in, looking warily into the dark room. The bedroom door: hinges on the RIGHT side, handle on the LEFT edge, door half open behind her. Dim blue moonlight from the window, bed and nightstand as in the reference. Tense, quiet."
+  }
+ ]
+}
