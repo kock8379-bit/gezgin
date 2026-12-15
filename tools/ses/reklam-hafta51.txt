@@ -27,7 +27,7 @@ Külah 19. yüzyılda kaldırıldı, yerine ahşap odalar yapıldı. Bugünkü k
 # reklam-zg-3
 Gezgin'de Galata Kulesi'ni aç, "Aynı noktadan çek"e dokun. Harita seni eski fotoğrafın çekildiği yere götürür.
 # reklam-zg-4
-Kaydet, İstanbul'a gidecek arkadaşına gönder. Gezginharita nokta kom.
+Bu videoyu kaydet, İstanbul'a gidecek arkadaşına gönder. Gezginharita nokta kom.
 # reklam-zk-1
 Bu fotoğraf yüz yılı aşkın bir süre önce çekildi. Peki Kız Kulesi bugün nasıl görünüyor?
 # reklam-zk-2
@@ -37,13 +37,13 @@ Bu fotoğraf yüz yılı aşkın bir süre önce çekildi. Peki Kız Kulesi bug�
 # reklam-zk-4
 Gezgin'de Kız Kulesi'ni aç, "Aynı noktadan çek"e dokun. Eskiyle bugünü kendi fotoğrafında buluştur.
 # reklam-zk-5
-Kaydet, İstanbul'daki arkadaşına gönder. Gezginharita nokta kom.
+Bu videoyu kaydet, İstanbul'daki arkadaşına gönder. Gezginharita nokta kom.
 # reklam-op-1
 Bugüne kadar kaç şehir gezdin? Saymadıysan, Gezgin senin yerine sayıyor.
 # reklam-op-2
 Gezdiğin bir yerin kartını aç, "Gezdim olarak işaretle"ye dokun.
 # reklam-op-3
-Oradaysan "Damga al"a dokun. Konumun doğrulanır, pasaportuna damga basılır.
+Oradaysan, damga düğmesine dokun. Konumun doğrulanır, pasaportuna damga basılır.
 # reklam-op-4
 Listem sekmesinde pasaportun seni bekliyor. Yer, şehir, ülke, müze sayın ve kazandığın rozetler.
 # reklam-op-5
