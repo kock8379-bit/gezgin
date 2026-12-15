@@ -440,7 +440,7 @@ async function esitleAl(req, env, h, kod) {
 async function apodAl(req, env, h, ctx, tar) {
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(tar);
   if (!m || tar < '1995-06-16') return json({ hata: 'tarih geçersiz' }, 400, h);
-  const cache = caches.default, anahtar = new Request('https://gezgin-apod/' + tar);
+  const cache = caches.default, anahtar = new Request('https://gezgin-apod2/' + tar);
   let r = await cache.match(anahtar);
   if (!r) {
     const url = `https://apod.nasa.gov/apod/ap${m[1].slice(2)}${m[2]}${m[3]}.html`;
@@ -453,7 +453,7 @@ async function apodAl(req, env, h, ctx, tar) {
     if (yeni) {
       bas = ((/<meta property="og:title" content="([^"]+)"/.exec(t) || [])[1] || '').replace(/^APOD:\s*\d{4} \w+ \d+\s*[-–]\s*/, '').replace(/\s*-\s*NASA Science\s*$/, '').replace(/&#8211;/g, '–').replace(/&amp;/g, '&');
       const im = /https:\/\/assets\.science\.nasa\.gov\/(?:dynamicimage\/assets|content\/dam)\/science\/cds\/apod\/[^"?]+\.(?:jpe?g|png|gif)/i.exec(t);
-      if (im) { resim = im[0].replace('/content/dam/', '/dynamicimage/assets/') + '?w=1024'; tur = 'resim' } else if (/<iframe/i.test(t)) tur = 'video';
+      if (im) { resim = /\.gif$/i.test(im[0]) ? im[0].replace('/dynamicimage/assets/', '/content/dam/') : im[0].replace('/content/dam/', '/dynamicimage/assets/') + '?w=1024'; tur = 'resim' } else if (/<iframe/i.test(t)) tur = 'video';
       const kr = /<th[^>]*>\s*Credit\s*<\/th>\s*<td[^>]*>([\s\S]*?)<\/td>/i.exec(t);
       kredi = kr ? kr[1].replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim().slice(0, 160) : '';
       telif = /copyright/i.test(kredi);

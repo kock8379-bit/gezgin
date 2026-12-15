@@ -164,7 +164,7 @@ async function nasaGoster(y,a,g){const sec=$('s-nasa'),k=$('nasa');sec.hidden=tr
   const tar=`${yy}-${String(a).padStart(2,'0')}-${String(g).padStart(2,'0')}`;
   try{const j=await js('https://gezgin-api.gezginharita.workers.dev/apod/'+tar);
     const serbest=!j.telif,resim=j.tur==='resim'?j.resim:'';
-    k.innerHTML=`<figure>${serbest&&resim?`<img src="${es(resim)}" alt="${es(j.baslik)}" loading="lazy">`:''}<figcaption><b>${es(j.baslik||'NASA APOD')}</b> · ${es(tar.split('-').reverse().join('.'))}<br>${not?es(not)+'<br>':''}${serbest&&resim?'Görsel: NASA':(j.tur==='video'?'Bu günün seçimi bir video.':'Bu görselin telif hakkı başkasına ait olduğu için burada gösterilmiyor.')} · <a href="${es(j.sayfa)}" target="_blank" rel="noopener">NASA'da aç</a></figcaption></figure>`;sec.hidden=false}catch(e){}}
+    k.innerHTML=`<figure>${serbest&&resim?`<img src="${es(resim)}" alt="${es(j.baslik)}" loading="lazy" onerror="if(!this.dataset.y&&/dynamicimage/.test(this.src)){this.dataset.y=1;this.src=this.src.replace('/dynamicimage/assets/','/content/dam/').split('?')[0]}else{this.remove()}">`:''}<figcaption><b>${es(j.baslik||'NASA APOD')}</b> · ${es(tar.split('-').reverse().join('.'))}<br>${not?es(not)+'<br>':''}${serbest&&resim?'Görsel: NASA':(j.tur==='video'?'Bu günün seçimi bir video.':'Bu görselin telif hakkı başkasına ait olduğu için burada gösterilmiyor.')} · <a href="${es(j.sayfa)}" target="_blank" rel="noopener">NASA'da aç</a></figcaption></figure>`;sec.hidden=false}catch(e){}}
 let SON=null;
 $('bak').onclick=async()=>{
   const g=+$('g').value,a=+$('a').value,y=+$('y').value,ayAd=AY[a-1];
