@@ -132,10 +132,15 @@ def merkez_sayfa(L):
     sehirler = {}
     for r in L:
         sehirler.setdefault(r['sehir'], []).append(r)
+    def duraklar(r):
+        try:
+            return ' '.join(d['ad'] for d in json.load(open(os.path.join(KOK, 'rota', 'kaynak', r['id'] + '.json'), encoding='utf-8'))['duraklar'])
+        except Exception:
+            return ''
     bol = []
     for sh in sorted(sehirler, key=lambda x: x.replace('İ', 'I')):
-        bol.append(f'<h2>{E(sh)}</h2><ul class="rl">' + ''.join(
-            f'<li><a href="{E(r["url"])}"><b>{E(r["ad"])}</b><span>{E(r["alt"])}</span></a></li>' for r in sehirler[sh]) + '</ul>')
+        bol.append(f'<section><h2>{E(sh)}</h2><ul class="rl">' + ''.join(
+            f'<li data-k="{E(sh + " " + r["ad"] + " " + duraklar(r))}"><a href="{E(r["url"])}"><b>{E(r["ad"])}</b><span>{E(r["alt"])}</span></a></li>' for r in sehirler[sh]) + '</ul></section>')
     h = f'''<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#7a2e1d"><title>Yürüyüş rotaları – {len(L)} tarihi rota | Gezgin</title>
 <meta name="description" content="Türkiye’de tarihi yerleri birbirine bağlayan {len(L)} yürüyüş rotası: haritası, durakları ve yol tarifiyle, ücretsiz.">
@@ -145,10 +150,20 @@ body{{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-ap
 nav{{background:#7a2e1d}}nav a{{color:#fbeee0;font:800 22px Georgia,serif;text-decoration:none;display:inline-block;padding:14px 0}}
 h1,h2{{font-family:Georgia,serif}}h1{{font-size:clamp(30px,6vw,44px);margin:26px 0 4px}}h2{{margin:26px 0 10px}}
 .rl{{list-style:none;padding:0;margin:0;display:grid;gap:10px}}.rl a{{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;color:inherit;text-decoration:none}}
-.rl b{{display:block;font-size:18px}}.rl span{{color:var(--mute);font-size:14px}}footer{{margin-top:36px;padding:24px 0;font-size:14px;color:var(--mute)}}</style></head>
+.rl b{{display:block;font-size:18px}}.rl span{{color:var(--mute);font-size:14px}}footer{{margin-top:36px;padding:24px 0;font-size:14px;color:var(--mute)}}
+.ara{{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px}}.ara input{{width:100%;box-sizing:border-box;font:17px system-ui,sans-serif;padding:13px 16px 13px 44px;border-radius:14px;border:1px solid var(--line);background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23998877' stroke-width='2.2'%3E%3Ccircle cx='8.5' cy='8.5' r='6'/%3E%3Cpath d='M13 13l5 5'/%3E%3C/svg%3E") no-repeat 15px center;color:var(--ink)}}
+.ara small{{display:block;color:var(--mute);font-size:13px;margin:6px 2px 0}}#yok{{display:none;color:var(--mute);margin:24px 2px}}</style></head>
 <body><nav><div class="wrap"><a href="../">Gezgin</a></div></nav><main class="wrap"><h1>Yürüyüş rotaları</h1>
 <p>Tarihi yerleri birbirine bağlayan, haritası ve yol tarifi hazır kısa yürüyüşler.</p>
-{''.join(bol)}</main><footer class="wrap">Harita verisi © OpenStreetMap katkıcıları · <a href="../gizlilik.html">Gizlilik</a></footer></body></html>
+<div class="ara"><input id="q" type="search" placeholder="Şehir, semt ya da yer ara… (ör. Ayasofya)" aria-label="Rota ara" autocomplete="off"><small id="say">{len(L)} rota · {len(sehirler)} şehir</small></div>
+{''.join(bol)}<p id="yok">Bu aramayla eşleşen rota bulunamadı.</p></main>
+<script>(function(){{var q=document.getElementById('q'),say=document.getElementById('say'),yok=document.getElementById('yok'),t=say.textContent;
+function n(x){{return x.toLocaleLowerCase('tr').replace(/[çğıöşüâîû]/g,function(c){{return {{'ç':'c','ğ':'g','ı':'i','ö':'o','ş':'s','ü':'u','â':'a','î':'i','û':'u'}}[c]}})}}
+var li=[].slice.call(document.querySelectorAll('.rl li'));li.forEach(function(e){{e._k=n(e.getAttribute('data-k'))}});
+function f(){{var w=n(q.value.trim()).split(/\\s+/).filter(Boolean),c=0;li.forEach(function(e){{var ok=w.every(function(x){{return e._k.indexOf(x)>-1}});e.style.display=ok?'':'none';if(ok)c++}});
+[].forEach.call(document.querySelectorAll('main section'),function(s){{s.style.display=s.querySelector('li:not([style*="none"])')?'':'none'}});
+say.textContent=w.length?c+' rota bulundu':t;yok.style.display=c?'none':'block';try{{history.replaceState(null,'',w.length?'?q='+encodeURIComponent(q.value):location.pathname)}}catch(e){{}}}}
+q.addEventListener('input',f);var p=new URLSearchParams(location.search).get('q');if(p){{q.value=p;f()}}}})();</script><footer class="wrap">Harita verisi © OpenStreetMap katkıcıları · <a href="../gizlilik.html">Gizlilik</a></footer></body></html>
 '''
     open(os.path.join(KOK, 'rota', 'index.html'), 'w', encoding='utf-8').write(h)
 
