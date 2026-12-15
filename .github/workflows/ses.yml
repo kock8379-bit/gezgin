@@ -40,7 +40,10 @@ jobs:
           STIL: ${{ inputs.stil }}
           KONTROL: ${{ inputs.kontrol }}
         run: |
-          if [ "$KONTROL" = "video" ]; then
+          if [ "$KONTROL" = "toplu" ]; then
+            # %50 ucuz toplu mod; metin = JSON (yeni iş) ya da "batches/..." (bekleyen işin sonucunu al)
+            case "${{ inputs.metin }}" in batches/*) TOPLU_AD="${{ inputs.metin }}" node tools/img_toplu.mjs ;; *) TANIM="tools/resim/${{ inputs.metin }}" node tools/img_toplu.mjs ;; esac
+          elif [ "$KONTROL" = "video" ]; then
             TANIM="tools/resim/${{ inputs.metin }}" node tools/vid.mjs
           elif [ "${KONTROL#resim}" != "$KONTROL" ]; then
             # resim modu: kontrol=resim (üret) ya da kontrol=resimliste (sadece modelleri listele); metin = tools/resim altındaki JSON
