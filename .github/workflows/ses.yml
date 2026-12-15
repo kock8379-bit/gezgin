@@ -40,7 +40,9 @@ jobs:
           STIL: ${{ inputs.stil }}
           KONTROL: ${{ inputs.kontrol }}
         run: |
-          if [ "${KONTROL#resim}" != "$KONTROL" ]; then
+          if [ "$KONTROL" = "video" ]; then
+            TANIM="tools/resim/${{ inputs.metin }}" node tools/vid.mjs
+          elif [ "${KONTROL#resim}" != "$KONTROL" ]; then
             # resim modu: kontrol=resim (üret) ya da kontrol=resimliste (sadece modelleri listele); metin = tools/resim altındaki JSON
             if [ "$KONTROL" = "resimliste" ]; then KONTROL=1 node tools/img.mjs; else KONTROL= TANIM="tools/resim/${{ inputs.metin }}" node tools/img.mjs; fi
           else
@@ -53,5 +55,6 @@ jobs:
           path: |
             ses/
             resim/
+            video/
           retention-days: 14
           if-no-files-found: ignore
