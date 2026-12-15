@@ -5,8 +5,10 @@ if (!KEY) { console.error('GEMINI_API_KEY yok'); process.exit(1) }
 const API = 'https://generativelanguage.googleapis.com/v1beta';
 const H = { 'x-goog-api-key': KEY, 'content-type': 'application/json' };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-const r0 = await fetch(`${API}/models?pageSize=300`, { headers: H });
-const ms = ((await r0.json()).models || []).filter(m => /veo/i.test(m.name)).map(m => m.name.replace('models/', ''));
+let all = [], tok = '';
+do { const j0 = await (await fetch(`${API}/models?pageSize=1000${tok ? '&pageToken=' + tok : ''}`, { headers: H })).json(); all.push(...(j0.models || [])); tok = j0.nextPageToken || ''; } while (tok);
+console.log('Tüm modeller:', all.map(m => m.name.replace('models/', '') + '[' + (m.supportedGenerationMethods || []).join('/') + ']').join(', '));
+const ms = all.filter(m => /veo|video/i.test(m.name)).map(m => m.name.replace('models/', ''));
 console.log('Veo modelleri:', ms.join(', '));
 const spec = JSON.parse(fs.readFileSync(process.env.TANIM, 'utf8'));
 const model = process.env.MODEL || spec.model || ms.find(n => /3\.1.*lite/.test(n)) || ms.find(n => /lite/.test(n)) || ms.find(n => /fast/.test(n)) || ms[0];
