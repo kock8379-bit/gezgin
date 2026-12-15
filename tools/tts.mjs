@@ -36,6 +36,30 @@ function wav(pcm, rate = 24000) {
   return Buffer.concat([h, pcm]);
 }
 
+// Yeni TTS modelleri bazen ham PCM yerine hazır WAV döndürüyor (başta 44 baytlık başlık = "tık" sesi)
+// ve sona ~0,16 sn'lik cızırtı ekliyor. Başlığı atıp yalnız veri bölümünü al, sondaki cızırtıyı kes.
+function temizPcm(b) {
+  if (b.length > 44 && b.toString('ascii', 0, 4) === 'RIFF') {
+    let o = 12;
+    while (o + 8 <= b.length) {
+      const id = b.toString('ascii', o, o + 4), n = b.readUInt32LE(o + 4);
+      if (id === 'data') { b = b.subarray(o + 8, Math.min(b.length, o + 8 + n)); break }
+      o += 8 + n + (n & 1);
+    }
+  }
+  // sondan geriye: son 0,6 sn içinde, en az 10 ms sessizlikten sonra gelen ve 0,3 sn'den kısa yüksek sesli parça varsa kes
+  const s = new Int16Array(b.buffer.slice(b.byteOffset, b.byteOffset + (b.length & ~1)));
+  const h = 240, nf = Math.floor(s.length / h), rms = [];
+  for (let k = 0; k < nf; k++) { let t = 0; for (let i = k * h; i < (k + 1) * h; i++) t += (s[i] / 32768) ** 2; rms.push(Math.sqrt(t / h)) }
+  let e = nf - 1; while (e > 0 && rms[e] < 0.01) e--;
+  let k = e; while (k > 0 && rms[k] >= 0.012 && e - k < 30) k--;
+  if (e - k < 30 && e - k > 3 && Math.max(...rms.slice(k + 1, e + 1)) > 0.35) {
+    const cut = (k + 1) * h; console.log(`  sondaki cızırtı kesildi (${((s.length - cut) / 24000).toFixed(2)} sn)`);
+    return Buffer.from(s.slice(0, cut).buffer);
+  }
+  return Buffer.from(s.buffer);
+}
+
 async function say(model, text, lang) {
   // Yeni modeller üslubu speech_metadata ile alır (metne yazılırsa okunur); eskiler için yedek biçimler.
   const st = STYLE[lang].replace(/:$/, '');
@@ -61,7 +85,7 @@ async function say(model, text, lang) {
       const j = await r.json().catch(() => ({}));
       if (!r.ok) { last = `${r.status} ${JSON.stringify(j).slice(0, 300)}`; console.log('  biçim reddedildi:', last.slice(0, 160)); break }
       const p = (j.candidates?.[0]?.content?.parts || []).find(x => x.inlineData?.data);
-      if (p) return Buffer.from(p.inlineData.data, 'base64');
+      if (p) return temizPcm(Buffer.from(p.inlineData.data, 'base64'));
       last = 'ses dönmedi: ' + JSON.stringify(j).slice(0, 300); break;
     }
   }
