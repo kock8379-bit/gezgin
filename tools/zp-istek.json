@@ -1,16 +1,8 @@
 {"yerler": [
- {"qid": "Q43332", "aramalar": ["Pompeii forum Vesuvius LCCN", "Pompeii photochrom", "Pompei 1890 photograph Sommer", "Pompeii old photograph"]},
- {"ara": "Theodosius Dikilitaşı", "aramalar": ["Obelisk Constantinople LOC", "Obelisk of Theodosius photochrom", "Hippodrome Constantinople Sébah", "obelisk Hippodrome Constantinople 1890"]},
- {"ara": "Bozdoğan Kemeri", "aramalar": ["Aqueduct of Valens Constantinople LOC", "Aqueduct Valens photochrom", "aqueduct Constantinople Sébah", "Bozdoğan aqueduct 1890"]},
- {"qid": "Q5788", "aramalar": ["Petra Khazneh Matson LOC", "Petra treasury photochrom", "Petra El Khazneh 1900", "Petra Khazneh LCCN"]},
- {"ara": "Elhamra", "aramalar": ["Alhambra Granada photochrom", "Alhambra Granada LCCN", "Alhambra 1890 photograph Laurent", "Alhambra old photograph"]},
- {"qid": "Q99309", "aramalar": ["Pantheon Rome LCCN", "Pantheon Rome photochrom", "Pantheon Roma 1890 photograph", "Pantheon Rome old photograph"]},
- {"qid": "Q185915", "aramalar": ["Trevi fountain LCCN", "Fontana di Trevi photochrom", "Trevi Fountain 1890", "Fontana di Trevi old photograph"]},
- {"qid": "Q125006", "aramalar": ["Brooklyn Bridge Detroit Publishing", "Brooklyn Bridge LCCN 1900", "Brooklyn Bridge photochrom", "Brooklyn Bridge old photograph"]},
- {"ara": "Flatiron Binası", "aramalar": ["Flatiron Building Detroit Publishing", "Flatiron Building LCCN", "Flatiron Building 1903", "Flatiron Building Stieglitz"]},
- {"qid": "Q5933", "aramalar": ["Westminster Abbey LCCN", "Westminster Abbey photochrom", "Westminster Abbey 1890", "Westminster Abbey old photograph"]},
- {"qid": "Q173882", "aramalar": ["St. Paul's Cathedral London LCCN", "St Paul's Cathedral photochrom", "St Paul's Cathedral Ludgate Hill 1890", "St Paul's Cathedral old photograph"]},
- {"ara": "Karl Köprüsü", "aramalar": ["Charles Bridge Prague photochrom", "Prague Karlsbrücke LCCN", "Charles Bridge Prague 1900", "Karlův most old photograph"]},
- {"qid": "Q54109", "aramalar": ["United States Capitol Detroit Publishing", "Capitol Washington LCCN 1900", "Capitol Washington photochrom", "United States Capitol old photograph"]},
- {"qid": "Q180212", "aramalar": ["Roman Forum LCCN", "Forum Romanum photochrom", "Forum Romanum 1890", "Roman Forum old photograph"]}
+ {"qid": "Q99309", "aramalar": ["Pantheon Piazza della Rotonda fountain obelisk", "Pantheon Rome facade from Piazza della Rotonda", "Fontana del Pantheon Rome"]},
+ {"qid": "Q173882", "aramalar": ["St Paul's Cathedral west front Ludgate Hill", "St Paul's Cathedral from Ludgate Hill", "Queen Anne statue St Paul's west front"]},
+ {"qid": "Q5933", "aramalar": ["Westminster Abbey north west towers Broad Sanctuary", "Westminster Abbey from Parliament Square", "Westminster Abbey west towers north side"]},
+ {"qid": "Q5788", "aramalar": ["Al Khazneh front view plaza", "Petra Treasury facade front", "Al-Khazneh Petra 2019"]},
+ {"qid": "Q220728", "aramalar": ["Flatiron Building from Madison Square", "Flatiron Building from 23rd Street north", "Flatiron Building Worth Square"]},
+ {"qid": "Q43332", "aramalar": ["Pompeii forum Temple of Jupiter Vesuvius", "Pompeii Forum looking north Vesuvius", "Foro di Pompei Vesuvio"]}
 ]}
