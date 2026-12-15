@@ -16,7 +16,7 @@ console.log('Model:', model);
 fs.mkdirSync('klip', { recursive: true });
 async function omni(it) {
   const body = { model, input: [{ type: 'image', data: fs.readFileSync(it.image).toString('base64'), mime_type: 'image/png' }, { type: 'text', text: it.prompt }],
-    response_format: { type: 'klip', aspect_ratio: spec.aspect || '9:16' } };
+    response_format: { type: 'video', aspect_ratio: spec.aspect || '9:16' } };
   let r = await fetch(`${API}/interactions`, { method: 'POST', headers: H, body: JSON.stringify(body), signal: AbortSignal.timeout(900000) });
   let j = await r.json().catch(() => ({}));
   if (!r.ok) throw new Error(`${r.status} ${JSON.stringify(j).slice(0, 500)}`);
@@ -25,8 +25,8 @@ async function omni(it) {
   }
   console.log('  durum', j.status, JSON.stringify(j.usage || {}).slice(0, 300));
   for (const st of (j.steps || []).slice().reverse()) for (const c of (st.content || [])) {
-    if (c.type === 'klip' && c.data) return Buffer.from(c.data, 'base64');
-    if (c.type === 'klip' && c.uri) return Buffer.from(await (await fetch(c.uri, { headers: { 'x-goog-api-key': KEY } })).arrayBuffer());
+    if (c.type === 'video' && c.data) return Buffer.from(c.data, 'base64');
+    if (c.type === 'video' && c.uri) return Buffer.from(await (await fetch(c.uri, { headers: { 'x-goog-api-key': KEY } })).arrayBuffer());
   }
   throw new Error('video yok: ' + JSON.stringify(j).slice(0, 500));
 }
