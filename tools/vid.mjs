@@ -14,8 +14,27 @@ const spec = JSON.parse(fs.readFileSync(process.env.TANIM, 'utf8'));
 const model = process.env.MODEL || spec.model || ms.find(n => /3\.1.*lite/.test(n)) || ms.find(n => /lite/.test(n)) || ms.find(n => /fast/.test(n)) || ms[0];
 console.log('Model:', model);
 fs.mkdirSync('video', { recursive: true });
+async function omni(it) {
+  const parts = [{ inlineData: { mimeType: 'image/png', data: fs.readFileSync(it.image).toString('base64') } }, { text: it.prompt + ` Output: a ${spec.sure || 6} second vertical 9:16 video.` }];
+  const bodies = [
+    { contents: [{ role: 'user', parts }], generationConfig: { responseModalities: ['VIDEO'] } },
+    { contents: [{ role: 'user', parts }], generationConfig: { responseModalities: ['TEXT', 'VIDEO'] } },
+    { contents: [{ role: 'user', parts }] }];
+  for (const b of bodies) {
+    const r = await fetch(`${API}/models/${model}:generateContent`, { method: 'POST', headers: H, body: JSON.stringify(b), signal: AbortSignal.timeout(600000) });
+    const j = await r.json().catch(() => ({}));
+    const ps = j.candidates?.[0]?.content?.parts || [];
+    console.log('  yanıt', r.status, JSON.stringify(ps.map(p => p.inlineData ? { mime: p.inlineData.mimeType, len: p.inlineData.data.length } : p.fileData ? p.fileData : (p.text || '').slice(0, 120))).slice(0, 500), r.ok ? '' : JSON.stringify(j).slice(0, 400));
+    const v = ps.find(p => p.inlineData && /video/.test(p.inlineData.mimeType));
+    if (v) return Buffer.from(v.inlineData.data, 'base64');
+    const f = ps.find(p => p.fileData?.fileUri);
+    if (f) return Buffer.from(await (await fetch(f.fileData.fileUri, { headers: { 'x-goog-api-key': KEY } })).arrayBuffer());
+  }
+  throw new Error('omni video dönmedi');
+}
 for (const it of spec.items) {
   try {
+    if (/omni/.test(model)) { fs.writeFileSync(`video/${it.name}.mp4`, await omni(it)); console.log('✓', it.name); continue; }
     const img = fs.readFileSync(it.image).toString('base64');
     const body = { instances: [{ prompt: it.prompt, image: { bytesBase64Encoded: img, mimeType: it.image.endsWith('.png') ? 'image/png' : 'image/jpeg' } }],
       parameters: { aspectRatio: spec.aspect || '9:16', durationSeconds: spec.sure || 6, ...(spec.resolution ? { resolution: spec.resolution } : {}) } };
