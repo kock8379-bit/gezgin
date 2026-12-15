@@ -1,0 +1,34 @@
+{
+ "id": "dogubayazit-ishakpasa",
+ "sehir": "Doğubayazıt",
+ "rehber": "agri",
+ "ust": "DOĞUBAYAZIT · 3 DURAK",
+ "baslik": "Doğubayazıt’ta İshak Paşa Sarayı ve eski Bayezid",
+ "kisa": "İshak Paşa Sarayı çevresi",
+ "giris": "Ağrı Dağı’na bakan yamaçta, İshak Paşa Sarayı’ndan eski Bayezid camisine ve Ahmed-i Hani’nin türbesine kısa bir yürüyüş.",
+ "aciklama": "Doğubayazıt yürüyüş rotası: İshak Paşa Sarayı, Eski Bayezid Camii ve Ahmed-i Hani Türbesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "İshak Paşa Sarayı",
+   "lat": 39.520383,
+   "lon": 44.129685,
+   "wiki": "tr:İshak Paşa Sarayı",
+   "metin": "Yapımı 1685’te başlayıp onlarca yıl süren saray, 18. yüzyıl sonunda tamamlandı ve adını İshak Paşa’dan aldı. Cami, türbe, hamam ve aşevini bir arada barındırır."
+  },
+  {
+   "ad": "Eski Bayezid Camii",
+   "lat": 39.521208,
+   "lon": 44.132321,
+   "wiki": "en:Doğubayazıt",
+   "metin": "Sarayın hemen doğusunda, eski Bayezid şehrinden kalan tek kubbeli, tek minareli taş cami."
+  },
+  {
+   "ad": "Ahmed-i Hani Türbesi",
+   "lat": 39.520241,
+   "lon": 44.134665,
+   "wiki": "en:Ehmedê Xanî",
+   "metin": "Mem û Zîn mesnevisinin şairi Ahmed-i Hani’nin (1651–1707) türbesi. Hani, Bayezid beylerinin yanında kâtiplik yapmıştı."
+  }
+ ]
+}

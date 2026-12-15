@@ -1,0 +1,41 @@
+{
+ "id": "anadoluhisari-kanlica",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "BEYKOZ · 4 DURAK",
+ "baslik": "Anadoluhisarı’ndan Kanlıca’ya: Boğaz’ın en eskileri",
+ "kisa": "Anadoluhisarı ve Kanlıca",
+ "giris": "Küçüksu Kasrı’ndan İstanbul’un en eski Türk yapısı sayılan Anadoluhisarı’na, oradan en eski yalının önünden Kanlıca’ya.",
+ "aciklama": "Beykoz yürüyüş rotası: Küçüksu Kasrı, Anadoluhisarı, Amcazade Hüseyin Paşa Yalısı ve Kanlıca İskender Paşa Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Küçüksu Kasrı",
+   "lat": 41.078407,
+   "lon": 29.064856,
+   "wiki": "en:Küçüksu Pavilion",
+   "metin": "Sultan Abdülmecid için Garabet ve Nigoğayos Balyan’ın tasarladığı neobarok kasır; 1857’de tamamlandı."
+  },
+  {
+   "ad": "Anadoluhisarı",
+   "lat": 41.082091,
+   "lon": 29.067049,
+   "wiki": "en:Anadoluhisarı",
+   "metin": "Yıldırım Bayezid’in 1393–1394’te yaptırdığı hisar, İstanbul’da ayakta kalan en eski Türk yapısı sayılır. 1453’te karşısındaki Rumelihisarı ile birlikte Boğaz’ı denetledi."
+  },
+  {
+   "ad": "Amcazade Hüseyin Paşa Yalısı",
+   "lat": 41.089616,
+   "lon": 29.066156,
+   "wiki": "tr:Amcazâde Yalısı",
+   "metin": "Sadrazam Amcazade Hüseyin Paşa’nın 17. yüzyıl sonunda yaptırdığı yalıdan bugün yalnız denize uzanan divanhanesi ayakta; Boğaz’ın ayakta kalan en eski yalısı sayılır."
+  },
+  {
+   "ad": "Kanlıca İskender Paşa Camii",
+   "lat": 41.1,
+   "lon": 29.065833,
+   "wiki": "en:İskender Pasha Mosque, Kanlıca",
+   "metin": "Gazi İskender Paşa’nın yaptırdığı, Mimar Sinan’ın tasarladığı cami (1559–60); paşanın türbesi avlusundadır."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "cizre-kirmizimedrese",
+ "sehir": "Cizre",
+ "rehber": "sirnak",
+ "ust": "CİZRE · 3 DURAK",
+ "baslik": "Cizre’de Dicle kıyısında medrese, cami ve kale",
+ "kisa": "Cizre’nin tarihi çekirdeği",
+ "giris": "Kırmızı Medrese’den Ulu Camii’ye, oradan Dicle kıyısındaki Cizre Kalesi’ne; restore edilen tarihi Cizre’de kısa bir yürüyüş.",
+ "aciklama": "Cizre yürüyüş rotası: Kırmızı Medrese, Cizre Ulu Camii ve Dicle kıyısındaki Cizre Kalesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Kırmızı Medrese",
+   "lat": 37.325146,
+   "lon": 42.188152,
+   "wiki": "tr:Kırmızı Medrese",
+   "metin": "Molla Ahmed Cizirî’nin ders verdiği medrese olarak bilinir. Restorasyonu tamamlanıp ziyarete açıldı."
+  },
+  {
+   "ad": "Cizre Ulu Camii",
+   "lat": 37.321527,
+   "lon": 42.19092,
+   "wiki": "tr:Cizre Ulu Camii",
+   "metin": "Figürlü kapı tokmaklarıyla ünlü tarihi cami; restorasyon çalışmaları tamamlandı."
+  },
+  {
+   "ad": "Cizre Kalesi",
+   "lat": 37.329354,
+   "lon": 42.193175,
+   "wiki": "tr:Cizre Kalesi",
+   "metin": "Dicle kıyısındaki tarihi kale; yerel adı Birca Belek’tir."
+  }
+ ]
+}

@@ -2198,5 +2198,49 @@
   "lon": 35.82821,
   "foto": "",
   "wiki": "en:Amasya"
+ },
+ {
+  "id": "dogubayazit-ishakpasa",
+  "url": "/rota/dogubayazit-ishakpasa/",
+  "ad": "İshak Paşa Sarayı çevresi",
+  "sehir": "Doğubayazıt",
+  "alt": "3 durak · 0,8 km · ~1 saat",
+  "lat": 39.52061,
+  "lon": 44.13222,
+  "foto": "",
+  "wiki": "tr:İshak Paşa Sarayı"
+ },
+ {
+  "id": "cizre-kirmizimedrese",
+  "url": "/rota/cizre-kirmizimedrese/",
+  "ad": "Cizre’nin tarihi çekirdeği",
+  "sehir": "Cizre",
+  "alt": "3 durak · 1,6 km · ~45 dakika",
+  "lat": 37.32534,
+  "lon": 42.19075,
+  "foto": "",
+  "wiki": "tr:Kırmızı Medrese"
+ },
+ {
+  "id": "kahramanmaras-kale",
+  "url": "/rota/kahramanmaras-kale/",
+  "ad": "Maraş Kalesi ve Ulu Camii",
+  "sehir": "Kahramanmaraş",
+  "alt": "3 durak · 1,3 km · ~45 dakika",
+  "lat": 37.5856,
+  "lon": 36.9263,
+  "foto": "",
+  "wiki": "tr:Kahramanmaraş Kalesi"
+ },
+ {
+  "id": "anadoluhisari-kanlica",
+  "url": "/rota/anadoluhisari-kanlica/",
+  "ad": "Anadoluhisarı ve Kanlıca",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 3,3 km · ~1 saat",
+  "lat": 41.08753,
+  "lon": 29.06597,
+  "foto": "",
+  "wiki": "en:Küçüksu Pavilion"
  }
 ]

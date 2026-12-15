@@ -1,0 +1,34 @@
+{
+ "id": "kahramanmaras-kale",
+ "sehir": "Kahramanmaraş",
+ "rehber": "kmaras",
+ "ust": "KAHRAMANMARAŞ · 3 DURAK",
+ "baslik": "Maraş Kalesi’nden Ulu Camii’ye: Dulkadiroğulları’nın izinde",
+ "kisa": "Maraş Kalesi ve Ulu Camii",
+ "giris": "Depremden sonra yeniden açılan Maraş Kalesi’nden Dulkadiroğulları’nın medrese ve camisine kısa bir yürüyüş.",
+ "aciklama": "Kahramanmaraş yürüyüş rotası: Kahramanmaraş Kalesi, Taş Medrese ve Ulu Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Kahramanmaraş Kalesi",
+   "lat": 37.587176,
+   "lon": 36.925388,
+   "wiki": "tr:Kahramanmaraş Kalesi",
+   "metin": "Şehrin ortasındaki tepede yükselen kale. 2023 depremlerinde hasar gördü; restorasyonu tamamlanıp Eylül 2026’da yeniden ziyarete açıldı."
+  },
+  {
+   "ad": "Taş Medrese",
+   "lat": 37.585118,
+   "lon": 36.926477,
+   "wiki": "en:Kahramanmaraş",
+   "metin": "Dulkadiroğlu Beyi Alaüddevle Bey’in yaptırdığı, medrese, mescit ve türbeden oluşan küçük külliye; Ulu Camii’nin yanında."
+  },
+  {
+   "ad": "Kahramanmaraş Ulu Camii",
+   "lat": 37.58452,
+   "lon": 36.927049,
+   "wiki": "tr:Kahramanmaraş Ulu Camii",
+   "metin": "Dulkadiroğlu Beyi Süleyman Bey 1442–1454 yıllarında yaptırdı. 2023 depremlerinde ağır hasar gördü; restorasyonun ardından Mart 2026’da yeniden ibadete açıldı."
+  }
+ ]
+}
