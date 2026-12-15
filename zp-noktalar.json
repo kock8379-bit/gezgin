@@ -459,5 +459,145 @@
    "kay": "Fotokrom, ~1895 · Library of Congress / trialsanderrors (Flickr) · CC BY 2.0 · Nokta: Commons dosyasındaki kamera konumu",
    "dogruluk": "dogrulandi"
   }
+ ],
+ "Q125006": [
+  {
+   "f": "Brooklyn Bridge New York det.4a18745u.jpg",
+   "yil": "~1910",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Brooklyn_Bridge_New_York_det.4a18745u.jpg/1280px-Brooklyn_Bridge_New_York_det.4a18745u.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Brooklyn_Bridge_New_York_det.4a18745u.jpg/500px-Brooklyn_Bridge_New_York_det.4a18745u.jpg",
+   "lat": 40.70731,
+   "lon": -73.99839,
+   "bl": [
+    40.70895,
+    -74.00045
+   ],
+   "not": [
+    "Köprünün yaya yolunda, Manhattan tarafındaki kulenin yanında dur; Manhattan'a doğru bak.",
+    "Stand on the bridge's walkway next to the Manhattan-side tower and look toward Manhattan."
+   ],
+   "kay": "Fotoğraf, 1905–1920 · Detroit Publishing Co. / Library of Congress · kamu malı · Nokta: dosyadaki kamera koordinatı (Commons)",
+   "dogruluk": "dogrulandi"
+  }
+ ],
+ "Q99309": [
+  {
+   "f": "Pantheon met ervoor de Pantheonfontein en kiosken op de Piazza della Rotonda in Rome Pantheon Roma (titel op object), RP-F-F01184-O.jpg",
+   "yil": "~1880",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Pantheon_met_ervoor_de_Pantheonfontein_en_kiosken_op_de_Piazza_della_Rotonda_in_Rome_Pantheon_Roma_%28titel_op_object%29%2C_RP-F-F01184-O.jpg/1280px-Pantheon_met_ervoor_de_Pantheonfontein_en_kiosken_op_de_Piazza_della_Rotonda_in_Rome_Pantheon_Roma_%28titel_op_object%29%2C_RP-F-F01184-O.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Pantheon_met_ervoor_de_Pantheonfontein_en_kiosken_op_de_Piazza_della_Rotonda_in_Rome_Pantheon_Roma_%28titel_op_object%29%2C_RP-F-F01184-O.jpg/500px-Pantheon_met_ervoor_de_Pantheonfontein_en_kiosken_op_de_Piazza_della_Rotonda_in_Rome_Pantheon_Roma_%28titel_op_object%29%2C_RP-F-F01184-O.jpg",
+   "lat": 41.899528,
+   "lon": 12.476732,
+   "bl": [
+    41.89861,
+    12.47694
+   ],
+   "not": [
+    "Rotonda Meydanı'nın kuzey ucunda dur; dikilitaşlı çeşme ve Pantheon'un girişi tam karşında olsun.",
+    "Stand at the north end of Piazza della Rotonda, with the obelisk fountain and the Pantheon's portico straight ahead."
+   ],
+   "kay": "Fotoğraf, ~1865–1890 · Rijksmuseum · CC0 · Nokta: aynı açıdan çekilmiş, konum etiketli güncel fotoğrafla karşılaştırıldı",
+   "dogruluk": "dogrulandi"
+  }
+ ],
+ "Q173882": [
+  {
+   "f": "St. Paul's Cathedral, West Front, London, England-LCCN2002696932.jpg",
+   "yil": "1890’lar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/St._Paul%27s_Cathedral%2C_West_Front%2C_London%2C_England-LCCN2002696932.jpg/1280px-St._Paul%27s_Cathedral%2C_West_Front%2C_London%2C_England-LCCN2002696932.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/St._Paul%27s_Cathedral%2C_West_Front%2C_London%2C_England-LCCN2002696932.jpg/500px-St._Paul%27s_Cathedral%2C_West_Front%2C_London%2C_England-LCCN2002696932.jpg",
+   "lat": 51.51385,
+   "lon": -0.1,
+   "bl": [
+    51.513778,
+    -0.098306
+   ],
+   "not": [
+    "Ludgate Hill'in katedrale ulaştığı yerde, Kraliçe Anne heykelinin arkasında dur; batı cephesi tam karşında olsun. Eski fotoğraf biraz yüksekten çekildi.",
+    "Stand where Ludgate Hill reaches the cathedral, behind the Queen Anne statue, facing the west front. The old photo was taken from slightly higher up."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı · Nokta: katedralin ekseninden, konum etiketli güncel fotoğraflarla kontrol edildi",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q220728": [
+  {
+   "f": "Flatiron Building 1910.jpg",
+   "yil": "1910",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Flatiron_Building_1910.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Flatiron_Building_1910.jpg/500px-Flatiron_Building_1910.jpg",
+   "lat": 40.7418,
+   "lon": -73.98915,
+   "bl": [
+    40.741059,
+    -73.989642
+   ],
+   "not": [
+    "23. Sokak'ın kuzey tarafında, Beşinci Cadde ile Broadway'in birleştiği yerde dur; binanın sivri ucu tam karşında, Broadway solunda olsun. Eski fotoğraf yüksekten çekildi.",
+    "Stand on the north side of 23rd Street where Fifth Avenue meets Broadway, with the building's narrow tip ahead and Broadway on your left. The old photo was taken from higher up."
+   ],
+   "kay": "Fotoğraf, 1910 · Irving Underhill / Library of Congress · kamu malı · Nokta: binanın ucuna bakan açıdan, yakındaki konum etiketli güncel fotoğraflarla kontrol edildi",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q43332": [
+  {
+   "f": "The Forum, Pompeii, Italy-LCCN2001700922.jpg",
+   "yil": "1890’lar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Forum%2C_Pompeii%2C_Italy-LCCN2001700922.jpg/1280px-The_Forum%2C_Pompeii%2C_Italy-LCCN2001700922.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Forum%2C_Pompeii%2C_Italy-LCCN2001700922.jpg/500px-The_Forum%2C_Pompeii%2C_Italy-LCCN2001700922.jpg",
+   "lat": 40.74865,
+   "lon": 14.48485,
+   "bl": [
+    40.74999,
+    14.48448
+   ],
+   "not": [
+    "Forum'un güney ucundaki sütunların arasında dur; kuzeye, uzaktaki Jüpiter Tapınağı'na ve arkasındaki Vezüv'e bak.",
+    "Stand between the columns at the south end of the Forum and look north to the Temple of Jupiter with Vesuvius behind it."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı · Nokta: tapınak ve Vezüv'ün fotoğraftaki konumundan, konum etiketli güncel fotoğraflarla kontrol edildi",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q5788": [
+  {
+   "f": "Petra. Front view of Temple of el-Khazneh LOC matpc.06878.jpg",
+   "yil": "~1905",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Petra._Front_view_of_Temple_of_el-Khazneh_LOC_matpc.06878.jpg/1280px-Petra._Front_view_of_Temple_of_el-Khazneh_LOC_matpc.06878.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Petra._Front_view_of_Temple_of_el-Khazneh_LOC_matpc.06878.jpg/500px-Petra._Front_view_of_Temple_of_el-Khazneh_LOC_matpc.06878.jpg",
+   "lat": 30.32222,
+   "lon": 35.45205,
+   "bl": [
+    30.32208,
+    35.45153
+   ],
+   "not": [
+    "Siq vadisinden çıkınca Hazine'nin (el-Hazne) önündeki meydanda, cephenin tam karşısında dur.",
+    "After leaving the Siq, stand in the square in front of the Treasury (Al-Khazneh), facing the facade."
+   ],
+   "kay": "Fotoğraf, 1898–1914 · Matson Collection / Library of Congress · kamu malı · Nokta: Hazine'nin önündeki meydan, harita ile yaklaşık belirlendi",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q47476": [
+  {
+   "f": "Granada. Vista general de la Alhambra y Grandada desde la Silla del Moro LCCN2017660752.jpg",
+   "yil": "1899",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Granada._Vista_general_de_la_Alhambra_y_Grandada_desde_la_Silla_del_Moro_LCCN2017660752.jpg/1280px-Granada._Vista_general_de_la_Alhambra_y_Grandada_desde_la_Silla_del_Moro_LCCN2017660752.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Granada._Vista_general_de_la_Alhambra_y_Grandada_desde_la_Silla_del_Moro_LCCN2017660752.jpg/500px-Granada._Vista_general_de_la_Alhambra_y_Grandada_desde_la_Silla_del_Moro_LCCN2017660752.jpg",
+   "lat": 37.17836,
+   "lon": -3.58385,
+   "bl": [
+    37.17634,
+    -3.58821
+   ],
+   "not": [
+    "Elhamra'nın üstündeki tepede, Silla del Moro seyir noktasında dur; batıya, Elhamra'ya ve arkasındaki Granada'ya bak.",
+    "Stand at the Silla del Moro viewpoint on the hill above the Alhambra and look west over the Alhambra to Granada."
+   ],
+   "kay": "Fotoğraf, 1899 · Library of Congress · kamu malı · Nokta: fotoğrafın adındaki Silla del Moro seyir noktası (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
  ]
 }
