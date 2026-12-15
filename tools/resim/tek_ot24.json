@@ -1,0 +1,17 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/tek_ot2_base.png",
+  "tools/resim/ref/tek_ot4.png"
+ ],
+ "items": [
+  {
+   "name": "ot2",
+   "prompt": "Edit the first reference image (night bus interior, camera at the front looking down the aisle). Keep the bus, seats, lights, rain and camera the same. Move the lone hooded passenger: he now sits in the LAST ROW at the RIGHT WINDOW SEAT, back turned to the camera, his hooded head turned toward the right side window. We see only the back of his dark hood and shoulders. No face. Nobody else on the bus."
+  },
+  {
+   "name": "ot4",
+   "prompt": "Same night bus interior and same dark hooded passenger as the references. Camera close behind his right shoulder, over-the-shoulder view: he sits at the right side window seat looking at the rainy window glass. We see the back of his dark hood. In the window glass his reflection is clearly visible: the hood and shoulders, but INSIDE THE HOOD THERE IS NOTHING, completely empty pitch-black void, no face, no eyes, no features at all. Creepy, cinematic, same 3D animated style."
+  }
+ ]
+}
