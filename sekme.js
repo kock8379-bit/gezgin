@@ -17,8 +17,7 @@ const TABS=[
  {id:'listem',sel:'#listem,body>footer',ad:ad('navList','Listem','My list'),alt:TR?'Kaydettiğin yerler ve gezgin pasaportun':'Your saved places and travel passport',bg:'linear-gradient(150deg,#b23a4e,#5e1424)'}];
 const OZ=[
  {id:'zaman',e:'⏳',ad:['Gezgin Zaman','Gezgin Time'],alt:['Yerlerin 100 yıl önceki fotoğrafları, dün–bugün ve aynı noktadan çek','Old photos of places, then vs now'],bg:'linear-gradient(150deg,#8a5a2b,#4a2e14)'},
- {id:'eski',e:'📜',ad:['Eski adlar','Old names'],alt:['Şehirlerin tarihteki adları haritada','Historic city names on the map'],bg:'linear-gradient(150deg,#6b4f2a,#3a2a14)'},
- {id:'ad',e:'🏷️',ad:['Adın hikâyesi',''],alt:['Memleketinin adı nereden geliyor?',''],bg:'linear-gradient(150deg,#2f5d7a,#173447)',tr:1},
+ {id:'ad',e:'🏷️',ad:['Adın hikâyesi',''],alt:['Memleketinin adı nereden geliyor? Şehirlerin eski adları da burada',''],bg:'linear-gradient(150deg,#2f5d7a,#173447)',tr:1},
  {id:'tarih',e:'📅',ad:['Tarihte bugün',''],alt:['Bugün tarihte ne oldu, kimler doğdu?',''],bg:'linear-gradient(150deg,#7a2e1d,#3e150c)',tr:1},
  {id:'rota',e:'🚶',ad:['Yürüyüş rotaları','Walking routes'],alt:['Haritası ve yol tarifi hazır tarihi yürüyüşler','Ready-made historic walks with maps'],bg:'linear-gradient(150deg,#2f6b5e,#173c35)'},
  {id:'gizli',e:'💎',ad:['Gizli cennetler','Hidden gems'],alt:['Kalabalıktan uzak, az bilinen yerler','Lesser-known places away from crowds'],bg:'linear-gradient(150deg,#1f6f8b,#0e3a4a)'},
@@ -166,5 +165,6 @@ izle();if(!po){const t0=setInterval(()=>{izle();if(po)clearInterval(t0)},400);se
 let ilk=null;const h0=location.hash.slice(1),e0=h0&&document.getElementById(h0);if(e0)ilk=tabOf(e0);
 if(!ilk)try{ilk=sessionStorage.getItem('gz-sekme')}catch(e){}
 git(ilk||'ana');
+try{if(new URLSearchParams(location.search).has('eski')){history.replaceState(null,'',location.pathname+location.hash);git('harita',{ust:1});const t1=Date.now(),iv1=setInterval(()=>{const b=document.querySelector('.eaBtn');if(b){clearInterval(iv1);if(b.getAttribute('aria-pressed')!=='true')b.click()}else if(Date.now()-t1>8000)clearInterval(iv1)},150)}}catch(e){}
 window.addEventListener('hashchange',()=>{const e=document.getElementById(location.hash.slice(1));const t=e&&tabOf(e);if(t){git(t,{ust:1});sIV.call(e,{block:'start'})}});
 })();

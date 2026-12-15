@@ -14,6 +14,7 @@ h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.15}h1{font-size:
 .es{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}.es li{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 14px}.es i{font-family:Georgia,serif;font-weight:700;color:var(--br)}.es small{color:var(--mute)}
 .riv{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:4px 18px}.riv p:before{content:"“";font:800 26px Georgia;color:var(--br);margin-right:4px}
 .cta{display:inline-flex;align-items:center;gap:6px;min-height:46px;padding:0 18px;border-radius:23px;background:#7a2e1d;color:#fff;text-decoration:none;font-weight:700;margin:6px 8px 6px 0;border:0;font-size:16px;cursor:pointer}.cta.s{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+.eak{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center;background:linear-gradient(150deg,#6b4f2a,#3a2a14);color:#fbeee0;text-decoration:none;border-radius:16px;padding:14px 18px;margin:6px 0 18px}.eak span{grid-row:span 2;font-size:30px}.eak b{font:700 18px Georgia,serif}.eak i{font-style:normal;font-size:14px;opacity:.85}
 .ara{width:100%;min-height:52px;border-radius:26px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:0 20px;font-size:18px}
 .lst{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}.lst a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;color:inherit;text-decoration:none;height:100%}.lst b{display:block;font-size:19px}.lst span{color:var(--mute);font-size:14px;line-height:1.35;display:block}
 footer{margin-top:40px;padding:24px 0;font-size:14px;color:var(--mute)}footer a{color:inherit}.not{font-size:14px;color:var(--mute)}</style>'''
@@ -55,6 +56,7 @@ liste.sort(key=lambda x: x['ad'].replace('İ', 'I').replace('Ç', 'C').replace('
 json.dump(liste, open(f'{K}/ad/liste.json', 'w', encoding='utf-8'), ensure_ascii=False)
 ix = bas(f'Memleketinin adı nereden geliyor? {len(liste)} şehrin adının hikâyesi | Gezgin', 'İstanbul, Ankara, İzmir ve daha fazlası: şehir adlarının anlamı, eski adları ve anlatılan hikâyeler. Memleketini ara.', '/ad/') + f'''<main class="wrap">
 <h1>Memleketinin adı nereden geliyor?</h1><p>Şehrinin adını yaz; anlamını, eski adlarını ve anlatılan hikâyeleri gör.</p>
+<a class="eak" href="/?eski=1"><span>📜</span><b>Eski adlar haritası</b><i>Konstantinopolis, Ankyra, Smyrna… Şehirlerin tarihteki adlarını haritada gör →</i></a>
 <input class="ara" id="q" type="search" placeholder="Şehir ya da ilçe ara (ör. Trabzon)" autocomplete="off" aria-label="Şehir ara">
 <ul class="lst" id="l">{''.join(f'<li data-a="{E(x["ad"].lower())}"><a href="/ad/{x["id"]}/"><b>{E(x["ad"])}</b><span>{E(x["kisa"])}</span></a></li>' for x in liste)}</ul>
 <p class="not" id="yok" hidden>Bu yer henüz eklenmedi. Her gün yeni şehir ve ilçeler ekleniyor.</p>
