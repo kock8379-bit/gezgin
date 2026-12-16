@@ -71,6 +71,7 @@ tr:{
  sunny:'Hava güzel; açık hava yerlerini de ekledik.',planThese:'Bunlarla yarım günlük plan yap',open:'Aç',
  planTag:'Gezi planı',aiTag:'Gezgin AI',walkMin:m=>`Yürüyerek ~${m} dk`,carMin:m=>`Araç ya da toplu taşımayla ~${m} dk`,mins:m=>`~${m} dk`,
  lunch:'Öğle arası (yakında bir yerde)',route:'Rotayı Google Haritalar’da aç',addAll:'Hepsini listeme ekle',added:n=>`${n} yer listene eklendi`,close:'Kapat',
+ days:n=>`${n} gün`,dayH:(n,d)=>`${n}. gün · ${d}`,walkRoute:'Yürüyüş rotası',dayMap:'Bu günü haritada aç',daysShort:n=>`Bu şehirdeki yerler ${n} günü dolduruyor; planı ${n} güne göre yaptık.`,
  planNote:'Plan, Gezgin’deki yer verilerinden otomatik oluşturuldu. Süreler tahminidir; müze saatlerini ve girişleri gitmeden kontrol et.',
  skipped:n=>`${n} yer o saatte kapalı görünüyor, plana alınmadı.`,few:'Bu şehir için plan yapacak kadar yer bulamadık.',tips:'İpuçları',
  pass:'Gezgin pasaportum',passSub:'“Gezdim” dediğin her yer pasaportuna işlenir.',pPlaces:'yer',pCities:'şehir',pCountries:'ülke',pMus:'müze',
@@ -98,6 +99,7 @@ en:{
  sunny:'Nice weather today, so outdoor sites are included.',planThese:'Make a half-day plan with these',open:'Open',
  planTag:'Trip plan',aiTag:'Gezgin AI',walkMin:m=>`~${m} min walk`,carMin:m=>`~${m} min by car or transit`,mins:m=>`~${m} min`,
  lunch:'Lunch break (somewhere nearby)',route:'Open route in Google Maps',addAll:'Add all to my list',added:n=>`${n} places added to your list`,close:'Close',
+ days:n=>`${n} days`,dayH:(n,d)=>`Day ${n} · ${d}`,walkRoute:'Walking route',dayMap:'Open this day on the map',daysShort:n=>`This city's places fill ${n} days, so the plan covers ${n} days.`,
  planNote:'This plan was made automatically from Gezgin’s place data. Times are estimates; check museum hours and tickets before you go.',
  skipped:n=>`${n} places look closed at that time and were left out.`,few:'We couldn’t find enough places in this city for a plan.',tips:'Tips',
  pass:'My Gezgin passport',passSub:'Every place you mark as “Visited” is stamped in your passport.',pPlaces:'places',pCities:'cities',pCountries:'countries',pMus:'museums',
@@ -181,7 +183,7 @@ function renderSec(){
       <button class="pl-go" type="button" id="plAiGo">${esc(T('aiGo'))}</button><p class="pl-err" id="plAiErr" hidden></p><p class="pl-note">${esc(T('aiNote'))}</p></div>`,
     quick:`<div class="pl-box" role="tabpanel">${citySel('plCityQ')}
       <div class="pl-row"><label>${esc(T('date'))}<input type="date" id="plDate" value="${today()}"></label><label>${esc(T('start'))}<input type="time" id="plStart" value="09:30"></label>
-      <label>${esc(T('len'))}<select id="plLen"><option value="4">${esc(T('half'))}</option><option value="8" selected>${esc(T('full'))}</option></select></label></div>
+      <label>${esc(T('len'))}<select id="plLen"><option value="4">${esc(T('half'))}</option><option value="8" selected>${esc(T('full'))}</option>${[2,3,4].map(n=>`<option value="d${n}">${esc(T('days',n))}</option>`).join('')}</select></label></div>
       <div class="pl-row"><label>${esc(T('interest'))}<select id="plInt"><option value="all">${esc(T('all'))}</option><option value="hist">${esc(T('hist'))}</option><option value="museum">${esc(T('mus'))}</option></select></label>
       <label>${esc(T('pace'))}<select id="plPace"><option value="slow">${esc(T('slow'))}</option><option value="normal" selected>${esc(T('normal'))}</option><option value="fast">${esc(T('fast'))}</option></select></label></div>
       <label class="ck"><input type="checkbox" id="plWalk"> ${esc(T('walk'))}</label>
@@ -279,15 +281,16 @@ function quickPlan(items,o){
 
 /* ---------- plan görünümü ---------- */
 let lastStops=[];
-function showPlan({tag,title,meta,stops,skipped,ozet,tips,ai}){
+function showPlan({tag,title,meta,stops,skipped,ozet,tips,ai,cokGun}){
   lastStops=stops.filter(s=>s.i).map(s=>s.i);
   const rows=stops.map(s=>{
     const lg=s.leg&&s.leg.min?`<li class="legrow"><span></span><div class="leg">${esc(s.leg.mode==='walk'?T('walkMin',s.leg.min):T('carMin',s.leg.min))} · ${s.leg.km.toFixed(1).replace('.',G.lang()==='tr'?',':'.')} km</div></li>`:'';
+    if(s.gun)return `<li class="gunh"><div class="tm"></div><div><b class="nm" style="font-size:17px">${esc(s.gun)}</b>${s.rota?`<div class="sm">🚶 ${esc(T('walkRoute'))}: <a style="color:var(--brand);font-weight:700" href="${esc(s.rota.url)}">${esc(s.rota.ad)}</a> · ${esc(s.rota.alt||'')}</div>`:''}${s.harita?`<div class="sm"><a style="color:var(--brand)" href="${esc(s.harita)}" target="_blank" rel="noopener">${esc(T('dayMap'))}</a></div>`:''}</div></li>`;
     if(s.brk)return `<li class="brk"><div class="tm">${fmtT(s.t)}</div><div><span class="nm">${esc(s.brk)}</span><div class="sm">${esc(T('mins',s.dur))}</div></div></li>`;
     return lg+`<li><div class="tm">${fmtT(s.t)}</div><div><button class="nm" data-id="${esc(s.i.id)}">${esc(G.nameOf(s.i))}</button><div class="sm">${esc(G.kindOf(s.i))} · ${esc(T('mins',s.dur))}</div>${s.why?`<div class="why">${esc(s.why)}</div>`:''}</div></li>`}).join('');
   const pts=lastStops.slice(0,10).map(i=>`${i.lat},${i.lon}`);
   const walk=stops.every(s=>!s.leg||s.leg.mode==='walk');
-  const url=pts.length>1?`https://www.google.com/maps/dir/?api=1&origin=${pts[0]}&destination=${pts[pts.length-1]}${pts.length>2?`&waypoints=${encodeURIComponent(pts.slice(1,-1).join('|'))}`:''}&travelmode=${walk?'walking':'driving'}`:'';
+  const url=!cokGun&&pts.length>1?`https://www.google.com/maps/dir/?api=1&origin=${pts[0]}&destination=${pts[pts.length-1]}${pts.length>2?`&waypoints=${encodeURIComponent(pts.slice(1,-1).join('|'))}`:''}&travelmode=${walk?'walking':'driving'}`:'';
   $('#sheetBody').innerHTML=`<div class="sb"><span class="tag" style="background:var(--brand)">${esc(tag)}</span><h2>${esc(title)}</h2><div class="meta">${esc(meta)}</div>
     ${ozet?`<p>${esc(ozet)}</p>`:''}
     <ol class="tl">${rows}</ol>
@@ -308,10 +311,39 @@ async function runQuick(){
   if(!gid){err.textContent=T('needCity');err.hidden=false;return}
   store.set('gz-pl-city',gid);
   const it=await pool(gid,$('#plInt').value);
-  const [hh,mm]=($('#plStart').value||'09:30').split(':').map(Number),o={start:hh*60+(mm||0),hours:+$('#plLen').value,pace:$('#plPace').value,walk:$('#plWalk').checked,date:$('#plDate').value||today()};
+  const lenV=$('#plLen').value;
+  if(/^d\d$/.test(lenV))return runDays(gid,it,+lenV[1],err);
+  const [hh,mm]=($('#plStart').value||'09:30').split(':').map(Number),o={start:hh*60+(mm||0),hours:+lenV,pace:$('#plPace').value,walk:$('#plWalk').checked,date:$('#plDate').value||today()};
   const p=quickPlan(it,o);
   if(p.stops.filter(s=>s.i).length<2){err.textContent=T('few');err.hidden=false;return}
   showPlan({tag:T('planTag'),title:`${cityName(gid)} · ${o.hours>=6?T('full'):T('half')}`,meta:`${dateLabel(o.date)} · ${fmtT(o.start)}–${fmtT(p.end)}`,stops:p.stops,skipped:p.skipped});
+}
+
+/* ---------- çok günlü plan (2–4 gün) ---------- */
+let ROTA_L=null;
+const rotalar=async()=>{if(!ROTA_L){try{ROTA_L=await fetch('/rota/rotalar.json').then(r=>r.json())}catch{ROTA_L=[]}}return Array.isArray(ROTA_L)?ROTA_L:[]};
+const gunEkle=(ds,n)=>{const [y,m,d]=ds.split('-').map(Number),t=new Date(y,m-1,d+n);return `${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`};
+const haritaLink=st=>{const p=st.map(i=>`${i.lat},${i.lon}`).slice(0,10);if(p.length<2)return '';const walk=true;
+  return `https://www.google.com/maps/dir/?api=1&origin=${p[0]}&destination=${p[p.length-1]}${p.length>2?`&waypoints=${encodeURIComponent(p.slice(1,-1).join('|'))}`:''}&travelmode=driving`};
+async function runDays(gid,it,n,err){
+  const [hh,mm]=($('#plStart').value||'09:30').split(':').map(Number),bas=hh*60+(mm||0),d0=$('#plDate').value||today();
+  const pace=$('#plPace').value,walk=$('#plWalk').checked;
+  let left=it.slice();const all=[];let skipped=0,gun=0,son=bas;
+  const R=(await rotalar());const kul=new Set();
+  for(let d=0;d<n&&left.length>=2;d++){
+    const o={start:bas,hours:8,pace,walk,date:gunEkle(d0,d)};
+    const p=quickPlan(left,o),st=p.stops.filter(x=>x.i);
+    if(st.length<2)break;
+    const used=new Set(st.map(x=>x.i.id));left=left.filter(i=>!used.has(i.id));skipped+=p.skipped;gun++;son=p.end;
+    // günün merkezine en yakın, henüz önerilmemiş yürüyüş rotası (≤6 km)
+    const mc={lat:st.reduce((a,x)=>a+x.i.lat,0)/st.length,lon:st.reduce((a,x)=>a+x.i.lon,0)/st.length};
+    let rota=null,rb=6;for(const r of R){if(kul.has(r.id)||r.lat==null)continue;const k=km(mc,r);if(k<rb){rb=k;rota=r}}
+    if(rota)kul.add(rota.id);
+    all.push({gun:T('dayH',d+1,dateLabel(o.date)),rota,harita:haritaLink(st.map(x=>x.i))},...p.stops);
+  }
+  if(gun<1){err.textContent=T('few');err.hidden=false;return}
+  showPlan({tag:T('planTag'),title:`${cityName(gid)} · ${T('days',gun)}`,meta:`${dateLabel(d0)} → ${dateLabel(gunEkle(d0,gun-1))}`,stops:all,skipped,cokGun:true,
+    ozet:gun<n?T('daysShort',gun):''});
 }
 
 /* ---------- Gezgin AI ---------- */
