@@ -1,15 +1,11 @@
 {"yerler": [
- {"ara": "Kız Kulesi", "aramalar": ["Maiden's Tower Istanbul 1890", "Maiden's Tower Leander photochrom", "Kiz Kulesi Sébah", "Leander's Tower Scutari old photograph"]},
- {"qid": "Q3187042", "aramalar": ["Van Fortress 1890", "Van castle rock old photograph", "Van Kalesi eski fotoğraf", "Van citadel 1910"]},
- {"qid": "Q652024", "aramalar": ["Myra rock tombs 1890", "Myra Lycia old photograph", "Myra theatre tombs Demre", "Myra rock-cut tombs 1900"]},
- {"qid": "Q805908", "aramalar": ["Urfa fish pool old photograph", "Balıklıgöl Urfa 1910", "Halil-ur-Rahman mosque Urfa old", "Edessa pool of Abraham photograph"]},
- {"qid": "Q199547", "aramalar": ["Harran beehive houses old photograph", "Harran 1911", "Harran Gertrude Bell", "Harran citadel old photograph"]},
- {"qid": "Q23402", "aramalar": ["Gare d'Orsay 1900", "Gare d'Orsay photochrom", "Gare d'Orsay quai old photograph", "Musée d'Orsay Seine quai"]},
- {"qid": "Q6373", "aramalar": ["British Museum Great Russell Street 1890", "British Museum photochrom", "British Museum facade old photograph", "British Museum front Great Russell Street"]},
- {"ara": "Trevi Çeşmesi", "aramalar": ["Trevi Fountain photochrom", "Fontana di Trevi 1890", "Trevi Fountain old photograph", "Fontana di Trevi Rome"]},
- {"ara": "Rialto Köprüsü", "aramalar": ["Rialto Bridge photochrom", "Ponte di Rialto 1890", "Rialto Bridge old photograph", "Ponte di Rialto Riva del Vin"]},
- {"ara": "Mont Saint-Michel", "aramalar": ["Mont Saint-Michel photochrom", "Mont-Saint-Michel 1900", "Mont Saint-Michel old photograph causeway", "Mont-Saint-Michel from the causeway"]},
- {"ara": "Edinburgh Kalesi", "aramalar": ["Edinburgh Castle photochrom", "Edinburgh Castle from Princes Street 1890", "Edinburgh Castle old photograph", "Edinburgh Castle from Princes Street Gardens"]},
- {"ara": "Doçlar Sarayı", "aramalar": ["Doge's Palace photochrom", "Palazzo Ducale Venice 1890", "Doge's Palace from San Giorgio old photograph", "Palazzo Ducale Molo Venezia"]},
- {"ara": "Floransa Katedrali", "aramalar": ["Florence Cathedral photochrom", "Duomo Firenze 1890", "Santa Maria del Fiore old photograph", "Florence Duomo from Piazza San Giovanni"]}
+ {"qid": "Q52505", "aramalar": ["Rialto Bridge Venice photochrom", "Rialto Venice LCCN", "Ponte di Rialto Naya", "Rialto bridge 1890 photograph"]},
+ {"ara": "Doge's Palace", "aramalar": ["Doge's Palace Venice photochrom", "Palazzo Ducale Venezia Naya", "Doge's Palace LCCN Venice", "Palazzo Ducale Piazzetta 1890"]},
+ {"ara": "Sacré-Cœur", "aramalar": ["Sacré-Coeur Montmartre 1900", "Sacre Coeur photochrom", "Sacré-Cœur construction photograph", "Sacré-Cœur from square Louise Michel"]},
+ {"ara": "Giralda", "aramalar": ["Giralda Seville photochrom", "Giralda Sevilla 1890", "Giralda LCCN", "Giralda from Plaza Virgen de los Reyes"]},
+ {"ara": "Stephansdom", "aramalar": ["Stephansdom Wien photochrom", "St. Stephen's Cathedral Vienna 1890", "Stephansdom LCCN", "Stephansplatz Wien Stephansdom"]},
+ {"ara": "Tower of London", "aramalar": ["Tower of London photochrom", "Tower of London 1890 LCCN", "Tower of London from Tower Hill old photograph", "Tower of London from Tower Hill"]},
+ {"ara": "Büyük Giza Sfenksi", "aramalar": ["Sphinx Giza photochrom", "Great Sphinx 1890 photograph", "Sphinx Bonfils", "Great Sphinx front view pyramid Khafre"]},
+ {"ara": "Kışlık Saray", "aramalar": ["Winter Palace St Petersburg photochrom", "Winter Palace 1890 LCCN", "Winter Palace Palace Square old photograph", "Winter Palace from Palace Square"]},
+ {"qid": "Q20892", "aramalar": ["Mont-Saint-Michel from the footbridge", "Mont-Saint-Michel passerelle", "Mont-Saint-Michel causeway south view 2015", "Mont-Saint-Michel from the south road"]}
 ]}
