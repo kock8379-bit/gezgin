@@ -60,5 +60,15 @@
   "oto": false,
   "reklam": true,
   "tur": "ozellik"
+ },
+ {
+  "f": "reklam-kadir-galata",
+  "ad": "Kadir: Galata Kulesi",
+  "tarih": "2026-12-16",
+  "link": "",
+  "oto": false,
+  "reklam": true,
+  "tur": "rota",
+  "tiktok": true
  }
 ]
