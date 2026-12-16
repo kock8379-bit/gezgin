@@ -1,6 +1,6 @@
 """Maskot Kadir'i hazır bir dikey videonun sağ altına anlatıcı olarak ekler — render BEKLEMEDEN.
 
-Kadir'in hareketleri bir kez çizilip "kütüphane" olarak GitHub sürümüne (release `kadir-kutuphane-v1`) kondu
+Kadir'in hareketleri bir kez çizilip "kütüphane" olarak paylasim-videolari dalına (kadir-kutuphane-v1.zip) kondu
 (tools/3d/kadir_kutuphane.py). Bu betik kütüphaneyi indirir, videonun sesine göre kareleri seçip bindirir:
   python3 tools/video/kadir_ekle.py <video.mp4> <çıktı.mp4> [--rota /home/claude/v/<id> | --bolum 0.4,7.9,…] [--haritasiz]
 - Ağız: videonun konuşma sesinden (ağız 3 durum).
@@ -56,22 +56,22 @@ def rota_bolum(klasor):
 
 
 KUTUPHANE = os.environ.get('KADIR_KUTUPHANE', '/home/claude/kadir-kutuphane')
-SURUM = 'kadir-kutuphane-v1'
+ZIP_URL = 'https://raw.githubusercontent.com/kock8379-bit/gezgin/paylasim-videolari/kadir-kutuphane-v1.zip'
 
 
 def kutuphane():
-    if os.path.exists(os.path.join(KUTUPHANE, 'bos_0_000.png')):
+    """Kütüphane: paylasim-videolari dalındaki kadir-kutuphane-v1.zip (1260 WebP). İlk kullanımda indirilip PNG'ye açılır."""
+    if os.path.exists(os.path.join(KUTUPHANE, 'harita_2_059.png')):
         return KUTUPHANE
     os.makedirs(KUTUPHANE, exist_ok=True)
-    js = json.loads(subprocess.run(['gh', 'api', f'repos/kock8379-bit/gezgin/releases/tags/{SURUM}'],
-                                   capture_output=True, text=True, check=True).stdout)
-    aid = next(x['id'] for x in js['assets'] if x['name'].endswith('.zip'))
-    tok = subprocess.run(['gh', 'auth', 'token'], capture_output=True, text=True).stdout.strip()
     z = os.path.join(KUTUPHANE, 'k.zip')
-    subprocess.run(['curl', '-sL', '-H', f'Authorization: Bearer {tok}', '-H', 'Accept: application/octet-stream',
-                    f'https://api.github.com/repos/kock8379-bit/gezgin/releases/assets/{aid}', '-o', z], check=True)
+    subprocess.run(['curl', '-sfL', ZIP_URL, '-o', z], check=True)
     subprocess.run(['unzip', '-q', '-o', '-j', z, '-d', KUTUPHANE], check=True)
     os.remove(z)
+    from PIL import Image
+    for f in glob.glob(os.path.join(KUTUPHANE, '*.webp')):
+        Image.open(f).convert('RGBA').save(f[:-5] + '.png', compress_level=1)
+        os.remove(f)
     return KUTUPHANE
 
 

@@ -38,7 +38,7 @@ gh GraphQL kapalı: `gh release download`, `gh run view` yerine REST (`gh api �
   Bölüm adları `# kadir-<kısa-ad>-<n>`. Metin Kadir'in ağzından, birinci tekil şahıs ve samimi: "Merhaba, ben Kadir! Bugün seni …'e götürüyorum."
   Kapanış: "Haritası ve yol tarifi gezginharita nokta kom'da. Hadi, birlikte yürüyelim!" Örnek: `tools/ses/kadir-rota-sultanahmet.txt`.
 - Önce videoyu normal yöntemle (rota3d / zaman / özellik betiği) Kadir'in sesiyle üret; sonra Kadir'i sağ alta ekle (render beklemez,
-  hazır hareket kütüphanesini GitHub sürümü `kadir-kutuphane-v1`'den indirir):
+  hazır hareket kütüphanesini paylasim-videolari dalındaki `kadir-kutuphane-v1.zip`'ten indirir):
   rota: `python3 tools/video/kadir_ekle.py <video.mp4> <çıktı.mp4> --rota /home/claude/v/<id>`
   zaman/özellik: `python3 tools/video/kadir_ekle.py <video.mp4> <çıktı.mp4> --haritasiz`
   Kadir yürüyerek gelir, el sallar, her durakta zıplayıp fotoğrafı gösterir, sonda haritayı açar; ağzı sese göre oynar.
