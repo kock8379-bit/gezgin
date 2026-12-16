@@ -197,6 +197,12 @@ function renderSec(){
     ${panes[tab]}</div>`;
 }
 renderSec();
+/* ?plan=<şehir>-<gün>: paylaşılabilir hazır plan linki (ör. /?plan=istanbul-3, /?plan=kapadokya-2) */
+try{const q=new URLSearchParams(location.search).get('plan');if(q){const m=/^([a-z0-9-]+?)(?:-(\d))?$/.exec(q);
+  const u=new URL(location.href);u.searchParams.delete('plan');history.replaceState(history.state,'',u.pathname+u.search+u.hash);
+  if(m){tab='quick';store.set('gz-pl-tab','quick');renderSec();const gun=Math.min(4,Math.max(1,+(m[2]||3)));
+    const t0=Date.now(),iv=setInterval(()=>{const c=$('#plCityQ');if(c&&[...c.options].some(o=>o.value===m[1])){clearInterval(iv);c.value=m[1];$('#plLen').value=gun===1?'8':'d'+gun;runQuick()}
+      else if(Date.now()-t0>8000){clearInterval(iv)}},200)}}}catch{}
 /* ---------- gizli cennet önerileri ---------- */
 let SUGL=null;
 async function loadSug(){const box=$('#plSugList');if(!box)return;

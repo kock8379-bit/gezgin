@@ -13,7 +13,7 @@ const TABS=[
  {id:'ana',sel:'header.hero,#anasayfa'},
  {id:'harita',sel:'#kesfet',ad:ad('navExplore','Keşfet','Explore'),alt:TR?'Haritada yakınındaki tarihi yerler, müzeler ve konserler':'Historic places, museums and concerts near you',bg:'linear-gradient(150deg,#2f6b5e,#173c35)'},
  {id:'rehber',sel:'#vitrin,#dunya,#kategoriler,#rehberler',ad:ad('navGuides','Rehberler','Guides'),alt:TR?'81 il ve dünya ülkeleri, kısa hikâyeleriyle':'81 Turkish provinces and countries worldwide',bg:'linear-gradient(150deg,#c46a43,#7a2e1d)'},
- {id:'planla',sel:'#planla',ad:TR?'Planla':'Plan',alt:TR?'Gezgin AI, hızlı plan ve gizli cennetler':'Gezgin AI, quick plans and hidden gems',bg:'linear-gradient(150deg,#4a3a78,#241c45)'},
+ {id:'planla',sel:'#planla',ad:TR?'Planla':'Plan',alt:TR?'1–4 günlük plan, Gezgin AI ve gizli cennetler':'1–4 day plans, Gezgin AI and hidden gems',bg:'linear-gradient(150deg,#4a3a78,#241c45)'},
  {id:'listem',sel:'#listem,body>footer',ad:ad('navList','Listem','My list'),alt:TR?'Kaydettiğin yerler ve gezgin pasaportun':'Your saved places and travel passport',bg:'linear-gradient(150deg,#b23a4e,#5e1424)'}];
 const OZ=[
  {id:'zaman',e:'⏳',ad:['Gezgin Zaman','Gezgin Time'],alt:['Yerlerin 100 yıl önceki fotoğrafları, dün–bugün ve aynı noktadan çek','Old photos of places, then vs now'],bg:'linear-gradient(150deg,#8a5a2b,#4a2e14)'},
@@ -98,6 +98,7 @@ const svg=(d,c)=>`<svg class="${c||''}" viewBox="0 0 24 24" aria-hidden="true">$
 /* ana sayfa kartları */
 const ana=document.createElement('section');ana.id='anasayfa';
 ana.innerHTML=`<div class="wrap"><div class="sk-kartlar">${KART.map(t=>`<button type="button" class="sk-k" data-sk="${t.id}" style="background:${t.bg}">${svg(IC[t.id],'bg')}<span class="i">${svg(IC[t.id])}</span><b>${t.ad}</b><small>${t.alt}</small>${t.id==='listem'?'<i class="n" data-z></i>':''}</button>`).join('')}</div>
+ <a class="sk-dg" href="/?plan=istanbul-3" style="background:linear-gradient(150deg,#2f6b5e,#173c35)"><span>🗓️</span><span><b>${TR?'Gezini planla: 1–4 gün':'Plan your trip: 1–4 days'}</b><small>${TR?'Şehrini seç, gün gün saatli plan ve yürüyüş rotaları hazır':'Pick a city, get a day-by-day plan with walking routes'}</small></span><i>→</i></a>
  ${TR?`<a class="sk-dg" href="/dogdugun-gun/"><span>🎂</span><span><b>Doğduğun gün ne oldu?</b><small>O gece gökyüzü, Ay ve dünyada olanlar · kartını paylaş</small></span><i>→</i></a>`:''}<h3 class="sk-oh">${TR?'Özellikler':'Features'}</h3><div class="sk-oz">${OZ.filter(o=>TR||!o.tr).map(o=>`<button type="button" class="sk-o" data-oz="${o.id}" style="background:${o.bg}"><span class="e">${o.e}</span><b>${TR?o.ad[0]:o.ad[1]}</b><small>${TR?o.alt[0]:o.alt[1]}</small></button>`).join('')}</div>
  ${[['inci',TR?'Türkiye’nin incileri':'Gems of Türkiye','rehber','#vitrin'],['rota',TR?'Yürüyüş rotaları':'Walking routes','url','/rota/'],...(TR?[['ad','Memleketinin adı nereden geliyor?','url','/ad/']]:[]),['kat',TR?'Ne görmek istersin?':'What do you want to see?','rehber','#kategoriler'],['dunya',TR?'Dünyanın harikaları':'Wonders of the world','rehber','#dunya']]
    .map(([k,b,h,y])=>`<section class="sk-s" data-s="${k}" hidden><div class="sk-sh"><h3>${b}</h3><button type="button" data-tum="${y}">${TR?'Tümü':'See all'} →</button></div><div class="sk-tr"></div></section>`).join('')}</div>`;
@@ -165,6 +166,7 @@ izle();if(!po){const t0=setInterval(()=>{izle();if(po)clearInterval(t0)},400);se
 let ilk=null;const h0=location.hash.slice(1),e0=h0&&document.getElementById(h0);if(e0)ilk=tabOf(e0);
 if(!ilk)try{ilk=sessionStorage.getItem('gz-sekme')}catch(e){}
 git(ilk||'ana');
+try{if(new URLSearchParams(location.search).has('plan'))git('planla',{ust:1})}catch(e){}
 try{if(new URLSearchParams(location.search).has('eski')){history.replaceState(null,'',location.pathname+location.hash);git('harita',{ust:1});const t1=Date.now(),iv1=setInterval(()=>{const b=document.querySelector('.eaBtn');if(b){clearInterval(iv1);if(b.getAttribute('aria-pressed')!=='true')b.click()}else if(Date.now()-t1>8000)clearInterval(iv1)},150)}}catch(e){}
 window.addEventListener('hashchange',()=>{const e=document.getElementById(location.hash.slice(1));const t=e&&tabOf(e);if(t){git(t,{ust:1});sIV.call(e,{block:'start'})}});
 })();
