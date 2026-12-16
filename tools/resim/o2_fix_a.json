@@ -1,0 +1,12 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/o2_k1.png"
+ ],
+ "items": [
+  {
+   "name": "o2_k2a",
+   "prompt": "Same 3D animated style, same girl Elif and same city bus as the reference (dark ponytail, hood down, grey hoodie, DARK BLUE JEANS, grey sneakers; grey-white city bus with warm interior light, headlights OFF, empty driver's seat). Night, heavy rain, a wet sidewalk along a residential street with apartment buildings, NO bus stop, NO bus stop sign anywhere. Elif has STOPPED walking: she stands completely still on the sidewalk, frozen, her body facing the camera and her head turned back over her shoulder, staring in fear at the bus. The bus has stopped at the curb about three meters behind her. The bus's front folding glass door is CLOSED. Through the windshield the driver's seat is clearly empty."
+  }
+ ]
+}
