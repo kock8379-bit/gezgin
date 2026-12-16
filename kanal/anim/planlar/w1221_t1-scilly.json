@@ -1,0 +1,89 @@
+{
+ "audio": "mix.wav",
+ "dur": 62.43,
+ "brand": "TARİHİN DİPNOTU",
+ "accent": [
+  236,
+  182,
+  84
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_tarih_a.png",
+ "teaser": "Orduda onbaşı olan hayvan hangisi?",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_a.png",
+   "t0": 0.0,
+   "text": "Tarihin en uzun savaşı tam 335 yıl sürdü. Ve bu savaşta tek bir kurşun bile atılmadı.",
+   "speech": [
+    0.0,
+    6.56
+   ],
+   "hook": "335 yıl süren savaş"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_b.png",
+   "t0": 7.545,
+   "text": "1651'de İngiltere iç savaştaydı. Kralcı donanma, güneybatıdaki küçük Scilly Adaları'na sığınmıştı.",
+   "speech": [
+    7.665,
+    13.925
+   ],
+   "chip": "SCILLY ADALARI · 1651"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_b.png",
+   "t0": 14.555,
+   "text": "Oradaki gemiler, Hollanda'nın ticaret gemilerine saldırıp ağır kayıplar verdiriyordu.",
+   "speech": [
+    14.795,
+    18.975
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_a.png",
+   "t0": 19.375,
+   "text": "Hollandalı amiral Maarten Tromp tazminat istemek için adalara geldi. Kayıtlara göre de Scilly'ye savaş ilan etti.",
+   "speech": [
+    19.815,
+    26.335
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_c.png",
+   "t0": 26.46,
+   "text": "Ama birkaç ay sonra kralcılar teslim oldu ve Hollanda donanması tek bir atış yapmadan geri döndü.",
+   "speech": [
+    26.46,
+    32.84
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_c.png",
+   "t0": 33.375,
+   "text": "Sorun şu ki kimse barış imzalamayı hatırlamadı. Savaş, kâğıt üzerinde yüzyıllarca sürdü.",
+   "speech": [
+    33.695,
+    39.495
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_d.png",
+   "t0": 40.545,
+   "text": "1986'da ada meclisinin başkanı Roy Duncan durumu araştırdı. Aynı yıl 17 Nisan'da Hollanda büyükelçisi adaya gelip barışı imzaladı.",
+   "speech": [
+    40.745,
+    49.945
+   ],
+   "chip": "1986"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_d.png",
+   "t0": 50.695,
+   "text": "Bazı tarihçiler bu savaşın hukuken hiç başlamadığını söylüyor. Sence sayılır mı? Yorumlara yaz. Çünkü kâğıt üzerinde bu, tarihin en uzun savaşıydı.",
+   "speech": [
+    50.895,
+    60.595
+   ]
+  }
+ ]
+}

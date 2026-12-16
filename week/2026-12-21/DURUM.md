@@ -68,3 +68,8 @@ Teaser (YARIN kutusu) önerileri: her video bir sonrakinin hook cümlesini kulla
 - https://en.wikipedia.org/wiki/Yuba_County_Five
 - https://en.wikipedia.org/wiki/Ricky_McCormick%27s_encrypted_notes
 - https://www.npr.org/2026/03/09/g-s1-112960/12-years-missing-flight-mh370
+
+## 16 Ara akşam ek: İLK VİDEO RENDER EDİLDİ (kullanıcı istedi)
+- Pzt 21 Ara Tarihin Dipnotu — 335 Yıl Savaşı: 62,4 sn, render_anim.py, Whisper eşleşme 0.90, burst_check temiz. Kullanıcıya gönderildi.
+- Üretim betiği: kanal/anim/build_w1221.py (sesleri cut/ dizininden birleştirir, müzik+dalga, loudnorm -15, plan.json yazar). Plan: kanal/anim/planlar/w1221_t1-scilly.json.
+- Not: yer haritası animasyonu render_anim.py'de yok; şimdilik yer/yıl çipi kullanıldı.
