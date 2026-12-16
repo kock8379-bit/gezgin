@@ -599,5 +599,145 @@
    "kay": "Fotoğraf, 1899 · Library of Congress · kamu malı · Nokta: fotoğrafın adındaki Silla del Moro seyir noktası (OpenStreetMap)",
    "dogruluk": "yaklasik"
   }
+ ],
+ "Q212065": [
+  {
+   "f": "Princess Street (i.e. Princes Street) and castle from Scott's Monument, Edinburgh, Scotland-LCCN2001705993.jpg",
+   "yil": "1890’lar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Princess_Street_%28i.e._Princes_Street%29_and_castle_from_Scott%27s_Monument%2C_Edinburgh%2C_Scotland-LCCN2001705993.jpg/1280px-Princess_Street_%28i.e._Princes_Street%29_and_castle_from_Scott%27s_Monument%2C_Edinburgh%2C_Scotland-LCCN2001705993.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Princess_Street_%28i.e._Princes_Street%29_and_castle_from_Scott%27s_Monument%2C_Edinburgh%2C_Scotland-LCCN2001705993.jpg/500px-Princess_Street_%28i.e._Princes_Street%29_and_castle_from_Scott%27s_Monument%2C_Edinburgh%2C_Scotland-LCCN2001705993.jpg",
+   "lat": 55.95236,
+   "lon": -3.19326,
+   "bl": [
+    55.9487,
+    -3.20073
+   ],
+   "not": [
+    "Scott Anıtı'nın seyir galerisine çık (merdivenle); batıya, Princes Street Bahçeleri'nin ardındaki kaleye bak.",
+    "Climb to the viewing gallery of the Scott Monument and look west over Princes Street Gardens to the castle."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı · Nokta: fotoğrafın adındaki Scott Anıtı (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q191739": [
+  {
+   "f": "Fotografi av Santa Maria del Fiore i Florens - Hallwylska museet - 102998.tif",
+   "yil": "~1880",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Fotografi_av_Santa_Maria_del_Fiore_i_Florens_-_Hallwylska_museet_-_102998.tif/lossy-page1-1280px-Fotografi_av_Santa_Maria_del_Fiore_i_Florens_-_Hallwylska_museet_-_102998.tif.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Fotografi_av_Santa_Maria_del_Fiore_i_Florens_-_Hallwylska_museet_-_102998.tif/lossy-page1-500px-Fotografi_av_Santa_Maria_del_Fiore_i_Florens_-_Hallwylska_museet_-_102998.tif.jpg",
+   "lat": 43.77085,
+   "lon": 11.25459,
+   "bl": [
+    43.77306,
+    11.25694
+   ],
+   "not": [
+    "Orsanmichele'nin üst katındaki seyir terasına çık; kuzeydoğuya, çan kulesi ve kubbeye bak.",
+    "Go up to the top-floor terrace of Orsanmichele and look north-east to the bell tower and the dome."
+   ],
+   "kay": "Fotoğraf, ~1880 · Hallwylska museet · kamu malı · Nokta: fotoğrafın üzerindeki 'da Or S. Michele' yazısı (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q6373": [
+  {
+   "f": "British Museum, London, England-LCCN2002696924.jpg",
+   "yil": "1890’lar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/British_Museum%2C_London%2C_England-LCCN2002696924.jpg/1280px-British_Museum%2C_London%2C_England-LCCN2002696924.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/British_Museum%2C_London%2C_England-LCCN2002696924.jpg/500px-British_Museum%2C_London%2C_England-LCCN2002696924.jpg",
+   "lat": 51.51838,
+   "lon": -0.1253,
+   "bl": [
+    51.51944,
+    -0.12694
+   ],
+   "not": [
+    "Great Russell Street'in güney kaldırımında, müze avlusunun doğu ucunun karşısında dur; batıya, sütunlu cepheye bak.",
+    "Stand on the south pavement of Great Russell Street, opposite the east end of the forecourt, and look west at the colonnade."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı · Nokta: parmaklık ve cephenin fotoğraftaki açısından (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q189883": [
+  {
+   "f": "Doge's Palace and piazzetta, Venice, Italy, 1890s.jpg",
+   "yil": "1890’lar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Doge%27s_Palace_and_piazzetta%2C_Venice%2C_Italy%2C_1890s.jpg/1280px-Doge%27s_Palace_and_piazzetta%2C_Venice%2C_Italy%2C_1890s.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Doge%27s_Palace_and_piazzetta%2C_Venice%2C_Italy%2C_1890s.jpg/500px-Doge%27s_Palace_and_piazzetta%2C_Venice%2C_Italy%2C_1890s.jpg",
+   "lat": 45.433936,
+   "lon": 12.339835,
+   "bl": [
+    45.43367,
+    12.34042
+   ],
+   "not": [
+    "Piazzetta'nın kuzey ucunda, çan kulesinin önünde dur; güneye, solda Doçlar Sarayı ve ilerideki iki sütuna bak.",
+    "Stand at the north end of the Piazzetta by the bell tower and look south: the Doge's Palace on the left, the two columns ahead."
+   ],
+   "kay": "Fotokrom, 1890'lar · Detroit Publishing Co. / Library of Congress · kamu malı · Nokta: Commons dosyasındaki konum ve fotoğrafın açısı",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q52505": [
+  {
+   "f": "The Rialto Bridge, Venice, Italy-LCCN2001701017.jpg",
+   "yil": "1890’lar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/The_Rialto_Bridge%2C_Venice%2C_Italy-LCCN2001701017.jpg/1280px-The_Rialto_Bridge%2C_Venice%2C_Italy-LCCN2001701017.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/The_Rialto_Bridge%2C_Venice%2C_Italy-LCCN2001701017.jpg/500px-The_Rialto_Bridge%2C_Venice%2C_Italy-LCCN2001701017.jpg",
+   "lat": 45.43745,
+   "lon": 12.3346,
+   "bl": [
+    45.43801,
+    12.33564
+   ],
+   "not": [
+    "Riva del Vin rıhtımında, köprünün güneyinde dur; kuzeye, Büyük Kanal boyunca köprüye bak.",
+    "Stand on the Riva del Vin quay south of the bridge and look north along the Grand Canal to the bridge."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı · Nokta: rıhtım ve San Bartolomeo çan kulesinin fotoğraftaki konumundan (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q5943": [
+  {
+   "f": "Wien. Stephansdom LCCN2017659113.jpg",
+   "yil": "~1890",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Wien._Stephansdom_LCCN2017659113.jpg/1280px-Wien._Stephansdom_LCCN2017659113.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Wien._Stephansdom_LCCN2017659113.jpg/500px-Wien._Stephansdom_LCCN2017659113.jpg",
+   "lat": 48.208333,
+   "lon": 16.372172,
+   "bl": [
+    48.20843,
+    16.37326
+   ],
+   "not": [
+    "Stephansplatz'ın batı tarafında, Graben'e yakın dur; doğuya, solda batı cephesi ve sağda güney kulesine bak.",
+    "Stand on the west side of Stephansplatz near the Graben and look east: the west front on the left, the south tower on the right."
+   ],
+   "kay": "Fotokrom, ~1890 · Photoglob / Library of Congress · kamu malı · Nokta: aynı açıdan çekilmiş, konum etiketli 2010 fotoğrafıyla eşleşme",
+   "dogruluk": "dogrulandi"
+  }
+ ],
+ "Q62378": [
+  {
+   "f": "The Tower, London, England-LCCN2002696927.jpg",
+   "yil": "1890’lar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/The_Tower%2C_London%2C_England-LCCN2002696927.jpg/1280px-The_Tower%2C_London%2C_England-LCCN2002696927.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/The_Tower%2C_London%2C_England-LCCN2002696927.jpg/500px-The_Tower%2C_London%2C_England-LCCN2002696927.jpg",
+   "lat": 51.50945,
+   "lon": -0.0774,
+   "bl": [
+    51.5082,
+    -0.0762
+   ],
+   "not": [
+    "Tower Hill'de, kalenin kuzeybatısındaki terasta dur; güneydoğuya, hendeğin ardındaki Beyaz Kule'ye bak.",
+    "Stand on the Tower Hill terrace north-west of the castle and look south-east past the moat to the White Tower."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı · Nokta: Beyaz Kule ve yolun fotoğraftaki konumundan (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
  ]
 }
