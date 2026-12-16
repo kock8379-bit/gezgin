@@ -1,0 +1,13 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b.png",
+  "tools/resim/ref/oda_ep2_k01.png"
+ ],
+ "items": [
+  {
+   "name": "ep5_k04",
+   "prompt": "Same 3D animated style. Same girl Elif as reference 1 (same face, dark ponytail, navy pajamas with small white dots, barefoot). Same bedroom as reference 2. Night, dim blue moonlight. Point-of-view close-up: Elif's two hands (navy dotted pajama sleeves) hold a smartphone in front of the camera, slightly trembling. The phone screen shows a live recording with a red REC dot: on the screen we see Elif from the front, standing in the middle of this same dark bedroom, holding a phone in BOTH hands at chest height and looking down at it with a scared face, exactly the same pose as the real Elif. Behind her on the screen: the bed and the window. NO clock visible anywhere, nobody else on the screen. Background around the phone: the dark real bedroom, blurred."
+  }
+ ]
+}
