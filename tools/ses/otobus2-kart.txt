@@ -1,0 +1,2 @@
+# otobus2-kart
+Sen olsan ne yapardın? <short pause> A: otobüse binerdin. <short pause> B: bir komşunun kapısını çalardın. <short pause> Yorumlara A ya da B yaz. <long pause> Görüşmek üzere.
