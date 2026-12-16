@@ -1,0 +1,25 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/tek_ot1_final.png",
+  "tools/resim/ref/tek_ot5_final.png"
+ ],
+ "items": [
+  {
+   "name": "o2_k1",
+   "prompt": "Same 3D animated style as the references. Same girl Elif (dark ponytail, hood DOWN, grey hoodie, dark jeans, grey sneakers, same face as reference 2) and the same city bus as reference 1 (grey-white city bus, no driver, warm interior light). Night, rain, wet reflective streets, cold blue light. Elif walks alone on a wet sidewalk toward the camera, worried, hands in hoodie pocket. Behind her, a few meters back on the road, the same bus slowly follows her with its headlights OFF, only dim interior light. Through its windshield the driver's seat is empty."
+  },
+  {
+   "name": "o2_k2",
+   "prompt": "Same 3D animated style as the references. Same girl Elif (dark ponytail, hood DOWN, grey hoodie, dark jeans, grey sneakers, same face as reference 2) and the same city bus as reference 1 (grey-white city bus, no driver, warm interior light). Night, rain, wet reflective streets, cold blue light. Elif has stopped on the sidewalk and looks back over her shoulder, frozen. The same bus has stopped right next to her at the curb, its front glass door is OPEN, warm light spills onto the wet pavement. The driver's seat is empty. Nobody visible inside."
+  },
+  {
+   "name": "o2_k3",
+   "prompt": "Same 3D animated style as the references. Same girl Elif (dark ponytail, hood DOWN, grey hoodie, dark jeans, grey sneakers, same face as reference 2) and the same city bus as reference 1 (grey-white city bus, no driver, warm interior light). Night, rain, wet reflective streets, cold blue light. Elif running fast down a narrow residential street of old apartment buildings at night in the rain, splashing through puddles, scared, seen from the front. No bus in this shot."
+  },
+  {
+   "name": "o2_k4",
+   "prompt": "Same 3D animated style as the references. Same girl Elif (dark ponytail, hood DOWN, grey hoodie, dark jeans, grey sneakers, same face as reference 2) and the same city bus as reference 1 (grey-white city bus, no driver, warm interior light). Night, rain, wet reflective streets, cold blue light. End of the residential street: an apartment building entrance. Parked right in front of it is the same bus, front door open, empty driver's seat, headlights off. On the LED destination sign above its windshield, glowing orange letters spell exactly: ELİF. Elif stands small in the foreground, seen from behind, stopped in the rain."
+  }
+ ]
+}
