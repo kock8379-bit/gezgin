@@ -1,0 +1,12 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/o2_k2a.png"
+ ],
+ "items": [
+  {
+   "name": "o2_k2c",
+   "prompt": "Same scene, same night rain, same girl Elif (same face, dark ponytail, hood down, grey hoodie, dark blue jeans, grey sneakers) and the same grey-white city bus as the reference, on the same residential street with no bus stop. New camera angle: three-quarter view from the sidewalk toward the front of the bus. The bus's front folding glass door is wide OPEN, warm yellow light pours out onto the wet sidewalk, the steps inside are empty and the driver's seat is clearly empty. Elif stands frozen on the sidewalk two meters from the open door, staring at it in fear, not moving toward it."
+  }
+ ]
+}
