@@ -1,0 +1,25 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b.png",
+  "tools/resim/ref/oda_ep2_k01.png"
+ ],
+ "items": [
+  {
+   "name": "ep5_k02",
+   "prompt": "Same 3D animated style. Same girl Elif as reference 1 (same face, dark ponytail, navy pajamas with small dots, barefoot). Same bedroom as reference 2 (bed with wooden headboard, nightstand with lamp and digital clock, window with blue moonlight). Night, dim blue moonlight only. Close-up of the nightstand: the small digital clock clearly shows 03:17 in glowing red digits, lamp off, empty dark room softly blurred behind. No people."
+  },
+  {
+   "name": "ep5_k03",
+   "prompt": "Same 3D animated style. Same girl Elif as reference 1 (same face, dark ponytail, navy pajamas with small dots, barefoot). Same bedroom as reference 2 (bed with wooden headboard, nightstand with lamp and digital clock, window with blue moonlight). Night, dim blue moonlight only. The bed seen from the doorway: on top of the blanket lies a single smartphone, screen ON glowing in the dark, camera app open with a red recording dot. Nobody on the bed. The room is empty."
+  },
+  {
+   "name": "ep5_k04",
+   "prompt": "Same 3D animated style. Same girl Elif as reference 1 (same face, dark ponytail, navy pajamas with small dots, barefoot). Same bedroom as reference 2 (bed with wooden headboard, nightstand with lamp and digital clock, window with blue moonlight). Night, dim blue moonlight only. Over-the-shoulder close-up: Elif holds the smartphone in both hands in the middle of the room. On the phone screen: a live camera recording (red REC dot) showing Elif herself from the front, standing in the middle of this same bedroom. Her real face is not visible, only her shoulder and hands."
+  },
+  {
+   "name": "ep5_k05",
+   "prompt": "Same 3D animated style. Same girl Elif as reference 1 (same face, dark ponytail, navy pajamas with small dots, barefoot). Same bedroom as reference 2 (bed with wooden headboard, nightstand with lamp and digital clock, window with blue moonlight). Night, dim blue moonlight only. Extreme close-up of the smartphone screen held in Elif's trembling hands: the live camera image shows Elif standing in the middle of the dark bedroom, and right behind her, half hidden in shadow, a tall dark silhouette with no visible face. Red REC dot. Creepy but not gory."
+  }
+ ]
+}
