@@ -2242,5 +2242,49 @@
   "lon": 29.06597,
   "foto": "",
   "wiki": "en:Küçüksu Pavilion"
+ },
+ {
+  "id": "silifke-merkez",
+  "url": "/rota/silifke-merkez/",
+  "ad": "Silifke: köprüden kaleye",
+  "sehir": "Silifke",
+  "alt": "5 durak · 4,8 km · ~1,5 saat",
+  "lat": 36.3764,
+  "lon": 33.92827,
+  "foto": "",
+  "wiki": "en:Silifke Museum"
+ },
+ {
+  "id": "heybeliada",
+  "url": "/rota/heybeliada/",
+  "ad": "Heybeliada yürüyüşü",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,5 km · ~1 saat",
+  "lat": 40.87943,
+  "lon": 29.09642,
+  "foto": "",
+  "wiki": "en:Naval High School (Turkey)"
+ },
+ {
+  "id": "assos-behramkale",
+  "url": "/rota/assos-behramkale/",
+  "ad": "Assos ve Behramkale",
+  "sehir": "Ayvacık",
+  "alt": "5 durak · 3,0 km · ~1,5 saat",
+  "lat": 39.48957,
+  "lon": 26.33755,
+  "foto": "",
+  "wiki": "en:Behramkale"
+ },
+ {
+  "id": "topkapi-surlar",
+  "url": "/rota/topkapi-surlar/",
+  "ad": "Topkapı ve kara surları",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 1,8 km · ~1 saat",
+  "lat": 41.01879,
+  "lon": 28.92435,
+  "foto": "",
+  "wiki": "en:Kara Ahmed Pasha Mosque"
  }
 ]

@@ -1,0 +1,48 @@
+{
+ "id": "assos-behramkale",
+ "sehir": "Ayvacık",
+ "rehber": "canakkale",
+ "ust": "ASSOS · 5 DURAK",
+ "baslik": "Assos: Athena Tapınağı’ndan antik limana",
+ "kisa": "Assos ve Behramkale",
+ "giris": "Behramkale köyünden akropoldeki Athena Tapınağı’na çıkıp antik kentin kapısı ve tiyatrosundan denize, iskeleye iniyoruz.",
+ "aciklama": "Assos yürüyüş rotası: Behramkale Hüdavendigar Camii, Athena Tapınağı, Batı Kapısı, antik tiyatro ve Assos iskelesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Hüdavendigar Camii",
+   "lat": 39.491999,
+   "lon": 26.336864,
+   "wiki": "en:Behramkale",
+   "metin": "14. yüzyılın ikinci yarısına tarihlenen cami, antik kentin kalıntıları üzerinde, Athena Tapınağı’nın hemen yakınında durur; kapı söveleri devşirme taştandır."
+  },
+  {
+   "ad": "Athena Tapınağı",
+   "lat": 39.490745,
+   "lon": 26.336848,
+   "wiki": "en:Assos",
+   "metin": "MÖ 6. yüzyılda akropole yapılan Dor düzenindeki tapınağın 38 sütunundan altısı bugün ayakta; kabartmaları Louvre, Boston ve İstanbul Arkeoloji müzelerindedir. Aristoteles MÖ 348’de Assos’a gelip bir süre burada yaşadı."
+  },
+  {
+   "ad": "Batı Kapısı",
+   "lat": 39.489705,
+   "lon": 26.334027,
+   "wiki": "en:Assos",
+   "metin": "MÖ 4. yüzyıl surlarının ana kapısı; kuleleri 14 metreye ulaşır. Plinius, önündeki nekropolün lahit taşı için “et yiyen” der; sarkofag sözcüğü buradan gelir."
+  },
+  {
+   "ad": "Antik Tiyatro",
+   "lat": 39.488302,
+   "lon": 26.33787,
+   "wiki": "en:Assos",
+   "metin": "MÖ 3. yüzyıla tarihlenen, yaklaşık 5.000 kişilik tiyatro yamaca denize bakacak biçimde yerleştirilmiştir."
+  },
+  {
+   "ad": "Assos İskelesi",
+   "lat": 39.487119,
+   "lon": 26.342133,
+   "wiki": "en:Assos",
+   "metin": "Antik Assos, çevresindeki uzun kıyı şeridinin tek iyi limanına sahipti. Bugünkü iskele eski balıkçı limanıdır ve oraya dik, dar bir yolla inilir."
+  }
+ ]
+}

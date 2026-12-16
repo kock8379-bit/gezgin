@@ -1,0 +1,34 @@
+{
+ "id": "heybeliada",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "HEYBELİADA · 3 DURAK",
+ "baslik": "Heybeliada: iskeleden Ümit Tepesi’ne",
+ "kisa": "Heybeliada yürüyüşü",
+ "giris": "Vapurdan inip İsmet İnönü’nün yazlık köşküne, oradan çam ağaçları arasında Ümit Tepesi’ndeki Aya Triada Manastırı’na.",
+ "aciklama": "Heybeliada yürüyüş rotası: iskele ve Deniz Lisesi, İsmet İnönü Evi Müzesi, Ümit Tepesi’ndeki Ruhban Okulu ve Aya Triada. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "İskele ve Deniz Lisesi",
+   "lat": 40.877846,
+   "lon": 29.100868,
+   "wiki": "en:Naval High School (Turkey)",
+   "metin": "İskelenin güneyindeki kıyı yerleşkesi askerî okul alanıdır. 1773’te kurulan, Türkiye’nin en eski liselerinden Deniz Lisesi 1946’dan 2016’da kapatılışına kadar Heybeliada’daydı."
+  },
+  {
+   "ad": "İsmet İnönü Evi Müzesi",
+   "lat": 40.878156,
+   "lon": 29.093536,
+   "wiki": "en:İsmet İnönü House Museum",
+   "metin": "Mavromatis Köşkü olarak bilinen evi İsmet Paşa 1924’te kiraladı, 1934’te satın aldı ve yazlık olarak kullandı; bugün özgün eşyalarıyla ev müzesidir."
+  },
+  {
+   "ad": "Ruhban Okulu ve Aya Triada Manastırı",
+   "lat": 40.882289,
+   "lon": 29.094867,
+   "wiki": "en:Halki seminary",
+   "metin": "Ümit Tepesi’ndeki Aya Triada Manastırı’nın yerinde 1844’te okul kuruldu. 1894 depreminde yıkılan binaları mimar Periklis Fotiadis yeniden yaptı; yeni yapılar 1896’da açıldı."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "topkapi-surlar",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "TOPKAPI · 4 DURAK",
+ "baslik": "Topkapı: 1453’ün surlarında yürüyüş",
+ "kisa": "Topkapı ve kara surları",
+ "giris": "Mimar Sinan’ın Kara Ahmed Paşa Camii’nden Theodosius surlarına, fetih panoramasına ve surların en iyi korunmuş kapısına.",
+ "aciklama": "Topkapı yürüyüş rotası: Kara Ahmed Paşa Camii, Topkapı (Romanos Kapısı), Panorama 1453 Tarih Müzesi ve Mevlevihane Kapısı. Harita ve tarif.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Kara Ahmed Paşa Camii",
+   "lat": 41.021239,
+   "lon": 28.928791,
+   "wiki": "en:Kara Ahmed Pasha Mosque",
+   "metin": "Kanuni Sultan Süleyman’ın sadrazamı Kara Ahmed Paşa adına Mimar Sinan’ın yaptığı cami 1565–1572 arasında inşa edildi."
+  },
+  {
+   "ad": "Topkapı (Romanos Kapısı)",
+   "lat": 41.021579,
+   "lon": 28.926226,
+   "wiki": "en:Walls of Constantinople",
+   "metin": "İlk aşaması 413’te tamamlanan Theodosius surlarının kapılarından biri; Türkçe adını 1453 kuşatmasında karşısına yerleştirilen Osmanlı topundan alır."
+  },
+  {
+   "ad": "Panorama 1453 Tarih Müzesi",
+   "lat": 41.018126,
+   "lon": 28.920384,
+   "wiki": "en:Panorama 1453 History Museum",
+   "metin": "2009’da açılan müze, 29 Mayıs 1453’teki fethi 360 derecelik bir panorama resmiyle anlatır."
+  },
+  {
+   "ad": "Mevlevihane Kapısı",
+   "lat": 41.014196,
+   "lon": 28.922007,
+   "wiki": "en:Walls of Constantinople",
+   "metin": "Bizans kaynaklarında Rhegion ya da Rhesios Kapısı olarak geçen kapı, kara surlarının en iyi korunmuş kapısıdır ve 5. yüzyıldaki biçimini büyük ölçüde korur."
+  }
+ ]
+}

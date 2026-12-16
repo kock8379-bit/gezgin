@@ -1,0 +1,48 @@
+{
+ "id": "silifke-merkez",
+ "sehir": "Silifke",
+ "rehber": "mersin",
+ "ust": "SİLİFKE · 5 DURAK",
+ "baslik": "Silifke’de 2000 yıl: Roma köprüsünden Haçlı kalesine",
+ "kisa": "Silifke: köprüden kaleye",
+ "giris": "Göksu’nun iki yakasında Roma köprüsü, tek sütunuyla Jüpiter Tapınağı, Atatürk’ün konakladığı ev ve şehre tepeden bakan kale.",
+ "aciklama": "Silifke yürüyüş rotası: Silifke Müzesi, Taşköprü, Jüpiter Tapınağı, Atatürk Evi ve Silifke Kalesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Silifke Müzesi",
+   "lat": 36.37361,
+   "lon": 33.94222,
+   "wiki": "en:Silifke Museum",
+   "metin": "Taşucu yolu üzerindeki müze 1973’te açıldı; Neolitik çağdan Osmanlı’ya uzanan arkeolojik eserlerin yanında üst katta Yörük yaşamına ait etnografik eserler sergilenir."
+  },
+  {
+   "ad": "Jüpiter Tapınağı",
+   "lat": 36.37583,
+   "lon": 33.93028,
+   "wiki": "en:Temple of Jupiter (Silifke)",
+   "metin": "MS 2. yüzyılda Korint sütunlarıyla çevrili olarak yapılan Roma tapınağı Bizans döneminde kiliseye çevrildi; bugün yalnız bir sütunu ayakta."
+  },
+  {
+   "ad": "Taşköprü",
+   "lat": 36.379243,
+   "lon": 33.925247,
+   "wiki": "en:Stone Bridge (Silifke)",
+   "metin": "Göksu (antik Kalykadnos) üzerindeki köprü MS 77–78’de İmparator Vespasianus döneminde yapıldı, 1870’te onarıldı; yedi kemerinden üçü özgündür."
+  },
+  {
+   "ad": "Silifke Atatürk Evi",
+   "lat": 36.37694,
+   "lon": 33.92806,
+   "wiki": "en:Silifke Atatürk Museum",
+   "metin": "Atatürk 1925’teki Silifke ziyaretinde belediye başkanı Hacı Hulusi’nin konuğu olarak bu evde kaldı; ev 1987’de müze olarak açıldı."
+  },
+  {
+   "ad": "Silifke Kalesi",
+   "lat": 36.37639,
+   "lon": 33.91556,
+   "wiki": "en:Silifke Castle",
+   "metin": "Akropol 7. yüzyıl sonunda Bizanslılarca tahkim edildi; bugünkü yapının büyük kısmı Haçlı dönemindendir. 1210’da Kilikya Ermeni Kralı II. Leon kaleyi Hospitalier Şövalyeleri’ne verdi."
+  }
+ ]
+}
