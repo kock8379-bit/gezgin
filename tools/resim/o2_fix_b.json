@@ -1,0 +1,12 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/o2_k2a.png"
+ ],
+ "items": [
+  {
+   "name": "o2_k2b",
+   "prompt": "Edit the reference image. Keep EVERYTHING exactly the same: Elif's pose, face, frozen stance and clothes, the bus position, the empty driver's seat, the rain, the street and the camera. Change ONLY this: the bus's front passenger door, on the side of the bus facing the sidewalk (the left side of the bus in the image, right next to Elif), is now OPEN, and warm yellow interior light spills out of the open doorway onto the wet sidewalk near her feet. Nobody is visible inside."
+  }
+ ]
+}
