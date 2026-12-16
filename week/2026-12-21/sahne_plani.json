@@ -1,0 +1,122 @@
+{
+ "t1-scilly": {
+  "1": "w1221_t1-scilly_a",
+  "4": "w1221_t1-scilly_a",
+  "2": "w1221_t1-scilly_b",
+  "3": "w1221_t1-scilly_b",
+  "5": "w1221_t1-scilly_c",
+  "6": "w1221_t1-scilly_c",
+  "7": "w1221_t1-scilly_d",
+  "8": "w1221_t1-scilly_d"
+ },
+ "t2-wojtek": {
+  "1": "w1221_t2-wojtek_a",
+  "6": "w1221_t2-wojtek_a",
+  "2": "w1221_t2-wojtek_b",
+  "3": "w1221_t2-wojtek_b",
+  "4": "w1221_t2-wojtek_c",
+  "5": "w1221_t2-wojtek_c",
+  "7": "w1221_t2-wojtek_d",
+  "8": "w1221_t2-wojtek_d"
+ },
+ "t3-mariner": {
+  "1": "w1221_t3-mariner_a",
+  "2": "w1221_t3-mariner_a",
+  "3": "w1221_t3-mariner_b",
+  "4": "w1221_t3-mariner_b",
+  "5": "w1221_t3-mariner_c",
+  "6": "w1221_t3-mariner_d",
+  "7": "w1221_t3-mariner_d",
+  "8": "w1221_t3-mariner_d"
+ },
+ "t4-yavuz": {
+  "1": "w1221_t4-yavuz_a",
+  "5": "w1221_t4-yavuz_a",
+  "2": "w1221_t4-yavuz_b",
+  "3": "w1221_t4-yavuz_b",
+  "4": "w1221_t4-yavuz_c",
+  "6": "w1221_t4-yavuz_d",
+  "7": "w1221_t4-yavuz_d",
+  "8": "w1221_t4-yavuz_d"
+ },
+ "t5-onoda": {
+  "1": "w1221_t5-onoda_a",
+  "2": "w1221_t5-onoda_a",
+  "5": "w1221_t5-onoda_a",
+  "3": "w1221_t5-onoda_b",
+  "4": "w1221_t5-onoda_c",
+  "6": "w1221_t5-onoda_d",
+  "7": "w1221_t5-onoda_d",
+  "8": "w1221_t5-onoda_d"
+ },
+ "t6-louis": {
+  "1": "w1221_t6-louis_a",
+  "4": "w1221_t6-louis_a",
+  "2": "w1221_t6-louis_b",
+  "3": "w1221_t6-louis_c",
+  "5": "w1221_t6-louis_c",
+  "7": "w1221_t6-louis_c",
+  "6": "w1221_t6-louis_d",
+  "8": "w1221_t6-louis_d"
+ },
+ "c1-maryceleste": {
+  "1": "w1221_c1-maryceleste_a",
+  "4": "w1221_c1-maryceleste_a",
+  "2": "w1221_c1-maryceleste_b",
+  "3": "w1221_c1-maryceleste_b",
+  "5": "w1221_c1-maryceleste_c",
+  "6": "w1221_c1-maryceleste_c",
+  "7": "w1221_c1-maryceleste_d",
+  "8": "w1221_c1-maryceleste_d"
+ },
+ "c2-alcatraz": {
+  "1": "w1221_c2-alcatraz_a",
+  "6": "w1221_c2-alcatraz_a",
+  "2": "w1221_c2-alcatraz_b",
+  "8": "w1221_c2-alcatraz_b",
+  "3": "w1221_c2-alcatraz_c",
+  "4": "w1221_c2-alcatraz_c",
+  "5": "w1221_c2-alcatraz_d",
+  "7": "w1221_c2-alcatraz_d"
+ },
+ "c3-kehribar": {
+  "1": "w1221_c3-kehribar_a",
+  "2": "w1221_c3-kehribar_a",
+  "3": "w1221_c3-kehribar_a",
+  "4": "w1221_c3-kehribar_b",
+  "5": "w1221_c3-kehribar_c",
+  "6": "w1221_c3-kehribar_c",
+  "7": "w1221_c3-kehribar_d",
+  "8": "w1221_c3-kehribar_d"
+ },
+ "c4-watcher": {
+  "1": "w1221_c4-watcher_a",
+  "2": "w1221_c4-watcher_a",
+  "3": "w1221_c4-watcher_b",
+  "4": "w1221_c4-watcher_b",
+  "5": "w1221_c4-watcher_c",
+  "8": "w1221_c4-watcher_c",
+  "6": "w1221_c4-watcher_d",
+  "7": "w1221_c4-watcher_d"
+ },
+ "c5-yuba": {
+  "1": "w1221_c5-yuba_a",
+  "4": "w1221_c5-yuba_a",
+  "5": "w1221_c5-yuba_a",
+  "2": "w1221_c5-yuba_b",
+  "3": "w1221_c5-yuba_c",
+  "8": "w1221_c5-yuba_c",
+  "6": "w1221_c5-yuba_d",
+  "7": "w1221_c5-yuba_d"
+ },
+ "c6-mccormick": {
+  "1": "w1221_c6-mccormick_a",
+  "3": "w1221_c6-mccormick_a",
+  "2": "w1221_c6-mccormick_b",
+  "5": "w1221_c6-mccormick_b",
+  "4": "w1221_c6-mccormick_c",
+  "7": "w1221_c6-mccormick_c",
+  "6": "w1221_c6-mccormick_d",
+  "8": "w1221_c6-mccormick_d"
+ }
+}
