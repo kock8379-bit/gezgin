@@ -1,8 +1,8 @@
 # Haftalık paylaşım videoları
 
-Instagram'a her akşam 19:30'da `tools/ig_paylas.py` otomatik paylaşır. Haftalık plan:
-Pzt–Per tanıtım (gece videoları), **Cuma `rota`**, **Cumartesi `zaman`**, **Pazar `ozellik`**.
-Cuma/Cmt/Pzr videoları `video/reklamlar.json`'dan gelir (`tur` alanı); son 28 günde paylaşılan tekrar seçilmez.
+**16 Aralık 2026'dan itibaren bütün paylaşım videoları KADİR'Lİ olur** (maskot Kadir anlatır; aşağıdaki "Kadir" bölümü).
+Instagram otomatik paylaşımı DURDURULDU (Meta kısıtlaması); kullanıcı elle paylaşır. Her gün öğlen "Günlük paylaşım videosu"
+görevi `video/reklamlar.json`'daki sıradaki `"kadir": true` videoyu kullanıcıya gönderir.
 
 ## Bir videonun yayına girmesi
 1. `paylasim-videolari` dalına `gezgin-<f>.mp4` olarak ekle (dal ayrı; main'e video koyma).
@@ -27,10 +27,23 @@ Cuma/Cmt/Pzr videoları `video/reklamlar.json`'dan gelir (`tur` alanı); son 28 
    (tanitim.yml'de concurrency var: aynı anda tek çalışma; biri bitmeden yenisini başlatma.)
    "Sosyal medya paketi" adımının failure vermesi normaldir (mp4 yok); artifact yine yüklenir.
 4. `gh run download <run-id> -R kock8379-bit/gezgin` → `cekim-ses/*.wav`, `cekim-veri/*.jpg|json`, `cekim-veri/bina-*.json`.
-5. TTS sonundaki patlamayı kes (her wav):
-   `ffmpeg -ss 0.02 -to <süre-0.168> -i in.wav -af "afade=t=in:d=0.01,areverse,afade=t=in:d=0.03,areverse,aformat=sample_rates=48000:channel_layouts=mono" out.wav`
-   Sonra `dinle.py` ile her parçayı dinle; yanlış okunan kelime varsa cümleyi değiştirip yeniden seslendir.
+5. TTS'in eklediği WAV başlığı ve sondaki ~0,16 sn cızırtı artık `tools/tts.mjs` içinde kesiliyor; ayrıca KESME (konuşma kırpılır).
+   Yine de her wav'ın son 0,3 sn'sine bak (10 ms RMS > 0,3 bir patlama varsa kes). Sonra `dinle.py` ile her parçayı dinle;
+   yanlış okunan kelime varsa cümleyi değiştirip yeniden seslendir.
 gh GraphQL kapalı: `gh release download`, `gh run view` yerine REST (`gh api …`) veya `gh run download` kullan.
+
+## KADİR (maskot anlatıcı) — bütün videolarda zorunlu
+- Ses: `inputs[ses]=Fenrir` ve metin dosyasının İLK satırı:
+  `!stil: On yaşında, meraklı ve neşeli bir erkek çocuk gibi oku; heyecanlı, gülümseyen, tatlı ve anlaşılır bir sesle, acele etmeden; bağırma`
+  Bölüm adları `# kadir-<kısa-ad>-<n>`. Metin Kadir'in ağzından, birinci tekil şahıs ve samimi: "Merhaba, ben Kadir! Bugün seni …'e götürüyorum."
+  Kapanış: "Haritası ve yol tarifi gezginharita nokta kom'da. Hadi, birlikte yürüyelim!" Örnek: `tools/ses/kadir-rota-sultanahmet.txt`.
+- Önce videoyu normal yöntemle (rota3d / zaman / özellik betiği) Kadir'in sesiyle üret; sonra Kadir'i sağ alta ekle:
+  `python3 tools/video/kadir_ekle.py veri <video.mp4> --rota /home/claude/v/<id>` (zaman/özellik: `--harita-kare yok`),
+  commit + push (tools/3d/kadir_rota.json + kadir_harita.jpg), render3d.yml'i `sahne=tools/3d/kadir_anlatici.py ornek=10` ile başlat
+  (~30–45 dk, aynı anda tek çalışma), `gh run download` ve `python3 tools/video/kadir_ekle.py bindir <video.mp4> <indirilen klasör> <çıktı.mp4>`.
+- Kadir sağ altta durur (x 588–1100, y 1062–1702); en alttaki lisans/kredi satırı açık kalır. Videonun alt-sağına önemli yazı koyma.
+- reklamlar.json kaydına `"kadir": true` ekle; dosya adı `gezgin-reklam-kadir-<id>.mp4`, `f`: `reklam-kadir-<id>`.
+- Özel 3B sahneler (tamamen Blender, ör. `tools/3d/galata_sahne.py` + `galata.py` Galata Kulesi modeli) elle yapılır; haftalık görev bunları üretmez.
 
 ## Rota videosu (3B harita + fotoğraf)
 1. Rota sitede olmalı (`rota/kaynak/<id>.json`). istek.json: `fotolar` = `{"ad": "<id>-<n>", "wiki": <duraktaki wiki>}` her durak için; `binalar` = `{"ad": "<id>", "bbox": "güney,batı,kuzey,doğu"}` (duraklar ±0.004 enlem / ±0.005 boylam).
