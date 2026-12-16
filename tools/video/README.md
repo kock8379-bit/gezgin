@@ -37,10 +37,11 @@ gh GraphQL kapalı: `gh release download`, `gh run view` yerine REST (`gh api �
   `!stil: On yaşında, meraklı ve neşeli bir erkek çocuk gibi oku; heyecanlı, gülümseyen, tatlı ve anlaşılır bir sesle, acele etmeden; bağırma`
   Bölüm adları `# kadir-<kısa-ad>-<n>`. Metin Kadir'in ağzından, birinci tekil şahıs ve samimi: "Merhaba, ben Kadir! Bugün seni …'e götürüyorum."
   Kapanış: "Haritası ve yol tarifi gezginharita nokta kom'da. Hadi, birlikte yürüyelim!" Örnek: `tools/ses/kadir-rota-sultanahmet.txt`.
-- Önce videoyu normal yöntemle (rota3d / zaman / özellik betiği) Kadir'in sesiyle üret; sonra Kadir'i sağ alta ekle:
-  `python3 tools/video/kadir_ekle.py veri <video.mp4> --rota /home/claude/v/<id>` (zaman/özellik: `--harita-kare yok`),
-  commit + push (tools/3d/kadir_rota.json + kadir_harita.jpg), render3d.yml'i `sahne=tools/3d/kadir_anlatici.py ornek=10` ile başlat
-  (~30–45 dk, aynı anda tek çalışma), `gh run download` ve `python3 tools/video/kadir_ekle.py bindir <video.mp4> <indirilen klasör> <çıktı.mp4>`.
+- Önce videoyu normal yöntemle (rota3d / zaman / özellik betiği) Kadir'in sesiyle üret; sonra Kadir'i sağ alta ekle (render beklemez,
+  hazır hareket kütüphanesini GitHub sürümü `kadir-kutuphane-v1`'den indirir):
+  rota: `python3 tools/video/kadir_ekle.py <video.mp4> <çıktı.mp4> --rota /home/claude/v/<id>`
+  zaman/özellik: `python3 tools/video/kadir_ekle.py <video.mp4> <çıktı.mp4> --haritasiz`
+  Kadir yürüyerek gelir, el sallar, her durakta zıplayıp fotoğrafı gösterir, sonda haritayı açar; ağzı sese göre oynar.
 - Kadir sağ altta durur (x 588–1100, y 1062–1702); en alttaki lisans/kredi satırı açık kalır. Videonun alt-sağına önemli yazı koyma.
 - reklamlar.json kaydına `"kadir": true` ekle; dosya adı `gezgin-reklam-kadir-<id>.mp4`, `f`: `reklam-kadir-<id>`.
 - Özel 3B sahneler (tamamen Blender, ör. `tools/3d/galata_sahne.py` + `galata.py` Galata Kulesi modeli) elle yapılır; haftalık görev bunları üretmez.
