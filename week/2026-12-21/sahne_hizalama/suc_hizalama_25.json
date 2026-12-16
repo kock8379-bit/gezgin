@@ -1,0 +1,203 @@
+[
+ {
+  "no": 25,
+  "metin": "2014'te bir aile hayallerindeki evi aldı. Birkaç gün sonra p",
+  "eslesme": 0.88,
+  "bas": 0,
+  "sure": 9.78,
+  "uyari": false
+ },
+ {
+  "no": 26,
+  "metin": "Derek ve Maria Broaddus, New Jersey'nin Westfield kasabasınd",
+  "eslesme": 0.76,
+  "bas": 9.78,
+  "sure": 9.0,
+  "uyari": false
+ },
+ {
+  "no": 27,
+  "metin": "Daha taşınmadan, daktiloyla yazılmış imzasız bir mektup geld",
+  "eslesme": 0.8,
+  "bas": 18.77,
+  "sure": 8.65,
+  "uyari": false
+ },
+ {
+  "no": 28,
+  "metin": "Mektuba göre yazarın ailesi bu evi kuşaklardır izliyordu. Ve",
+  "eslesme": 0.92,
+  "bas": 27.42,
+  "sure": 6.34,
+  "uyari": false
+ },
+ {
+  "no": 29,
+  "metin": "Sonraki mektuplar daha da ürkütücüydü. Yazar, evde olanları ",
+  "eslesme": 0.93,
+  "bas": 33.76,
+  "sure": 7.97,
+  "uyari": false
+ },
+ {
+  "no": 30,
+  "metin": "Aile eve hiç taşınmadı. Polis, özel dedektifler ve DNA incel",
+  "eslesme": 1.0,
+  "bas": 41.74,
+  "sure": 7.81,
+  "uyari": false
+ },
+ {
+  "no": 31,
+  "metin": "Ev 2019'da zararına satıldı. Gözcü'nün kim olduğu bugün hâlâ",
+  "eslesme": 1.0,
+  "bas": 49.54,
+  "sure": 6.36,
+  "uyari": false
+ },
+ {
+  "no": 32,
+  "metin": "Sence o mektupları kim yazdı? Yorumlara yaz. Çünkü belki de ",
+  "eslesme": 1.0,
+  "bas": 55.9,
+  "sure": 8.52,
+  "uyari": false
+ },
+ {
+  "no": 33,
+  "metin": "1978'de beş arkadaş bir basketbol maçından dönerken kayboldu",
+  "eslesme": 0.89,
+  "bas": 64.42,
+  "sure": 10.43,
+  "uyari": false
+ },
+ {
+  "no": 34,
+  "metin": "24 Şubat gecesi Kaliforniya'da beş arkadaş, Chico'da bir üni",
+  "eslesme": 0.83,
+  "bas": 74.86,
+  "sure": 6.18,
+  "uyari": false
+ },
+ {
+  "no": 35,
+  "metin": "Maçtan sonra Yuba City'deki evlerine doğru yola çıktılar. Am",
+  "eslesme": 1.0,
+  "bas": 81.04,
+  "sure": 6.05,
+  "uyari": false
+ },
+ {
+  "no": 36,
+  "metin": "Dört gün sonra arabaları, evlerinden çok uzakta, Plumas Ulus",
+  "eslesme": 0.87,
+  "bas": 87.08,
+  "sure": 6.4,
+  "uyari": false
+ },
+ {
+  "no": 37,
+  "metin": "Haziranda dördüne ulaşıldı; hiçbiri hayatta değildi. Bir orm",
+  "eslesme": 0.93,
+  "bas": 93.48,
+  "sure": 9.37,
+  "uyari": false,
+  "gecersiz": "Metin hatası: 38. satırın eski hâli okundu (kopya); yarın Araba çalışır... satırı seslendirilecek"
+ },
+ {
+  "no": 38,
+  "metin": "Haziranda dördüne ulaşıldı; hiçbiri hayatta değildi. Birinin",
+  "eslesme": 0.88,
+  "bas": 102.85,
+  "sure": 9.53,
+  "uyari": false
+ },
+ {
+  "no": 39,
+  "metin": "Beşinci arkadaş Gary Mathias ise hiç bulunamadı. Karavanda y",
+  "eslesme": 0.69,
+  "bas": 112.38,
+  "sure": 6.82,
+  "uyari": false
+ },
+ {
+  "no": 40,
+  "metin": "Sence o gece o dağ yoluna neden saptılar? Yorumlara yaz. Çün",
+  "eslesme": 0.94,
+  "bas": 119.2,
+  "sure": 8.23,
+  "uyari": false
+ },
+ {
+  "no": 41,
+  "metin": "1999'da bir adamın cebinden iki not çıktı. FBI'ın şifre uzma",
+  "eslesme": 0.88,
+  "bas": 127.44,
+  "sure": 7.99,
+  "uyari": false
+ },
+ {
+  "no": 42,
+  "metin": "30 Haziran 1999'da Missouri'de bir mısır tarlasında Ricky Mc",
+  "eslesme": 0.93,
+  "bas": 135.43,
+  "sure": 10.52,
+  "uyari": false
+ },
+ {
+  "no": 43,
+  "metin": "Cebinde el yazısıyla dolu iki kâğıt vardı. Harfler, sayılar ",
+  "eslesme": 0.94,
+  "bas": 145.94,
+  "sure": 12.2,
+  "uyari": false
+ },
+ {
+  "no": 44,
+  "metin": "Notlar FBI'ın şifre çözme birimine gönderildi. Uzmanlar yıll",
+  "eslesme": 0.92,
+  "bas": 158.14,
+  "sure": 10.04,
+  "uyari": false
+ },
+ {
+  "no": 45,
+  "metin": "Yetkililer ölümü olası bir cinayet olarak ele aldı. Ama ne b",
+  "eslesme": 1.0,
+  "bas": 168.18,
+  "sure": 8.65,
+  "uyari": false
+ },
+ {
+  "no": 46,
+  "metin": "2011'de FBI şaşırtıcı bir adım attı. Notları internette yayı",
+  "eslesme": 0.92,
+  "bas": 176.83,
+  "sure": 9.36,
+  "uyari": false
+ },
+ {
+  "no": 47,
+  "metin": "Binlerce kişi denedi. Bu notlar bugün hâlâ FBI'ın çözülemeye",
+  "eslesme": 0.91,
+  "bas": 186.2,
+  "sure": 8.46,
+  "uyari": false
+ },
+ {
+  "no": 48,
+  "metin": "Sence bu notlar bir şifre mi, yoksa anlamsız karalamalar mı?",
+  "eslesme": 0.95,
+  "bas": 194.66,
+  "sure": 11.37,
+  "uyari": false
+ },
+ {
+  "no": 49,
+  "metin": "Görüşmek üzere.",
+  "eslesme": 1.0,
+  "bas": 206.02,
+  "sure": 1.81,
+  "uyari": false
+ }
+]

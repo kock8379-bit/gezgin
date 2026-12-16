@@ -1,0 +1,203 @@
+[
+ {
+  "no": 1,
+  "metin": "1872'de Atlantik'in ortasında bir gemi bulundu. Yelkenleri a",
+  "eslesme": 0.79,
+  "bas": 0,
+  "sure": 9.18,
+  "uyari": false
+ },
+ {
+  "no": 2,
+  "metin": "Mary Celeste, 7 Kasım'da New York'tan İtalya'nın Cenova şehr",
+  "eslesme": 0.55,
+  "bas": 9.18,
+  "sure": 9.72,
+  "uyari": true
+ },
+ {
+  "no": 3,
+  "metin": "Gemide Kaptan Benjamin Briggs, eşi, küçük kızı ve yedi müret",
+  "eslesme": 0.93,
+  "bas": 18.9,
+  "sure": 7.73,
+  "uyari": false
+ },
+ {
+  "no": 4,
+  "metin": "4 Aralık'ta Dei Gratia adlı gemi, onu Azorlar ile Portekiz a",
+  "eslesme": 0.71,
+  "bas": 26.62,
+  "sure": 7.29,
+  "uyari": false
+ },
+ {
+  "no": 5,
+  "metin": "Gemi sağlamdı, yükü yerindeydi. Eksik olan tek şey küçük fil",
+  "eslesme": 0.86,
+  "bas": 33.92,
+  "sure": 6.66,
+  "uyari": false
+ },
+ {
+  "no": 6,
+  "metin": "Seyir defterindeki son kayıt 25 Kasım tarihliydi. Ondan sonr",
+  "eslesme": 0.92,
+  "bas": 40.58,
+  "sure": 7.48,
+  "uyari": false
+ },
+ {
+  "no": 7,
+  "metin": "Teoriler çok: alkol buharı, ani bir fırtına, hatta korsanlar",
+  "eslesme": 1.0,
+  "bas": 48.06,
+  "sure": 7.01,
+  "uyari": false
+ },
+ {
+  "no": 8,
+  "metin": "Sence on kişi neden sağlam bir gemiyi terk etti? Yorumlara y",
+  "eslesme": 0.94,
+  "bas": 55.06,
+  "sure": 9.53,
+  "uyari": false
+ },
+ {
+  "no": 9,
+  "metin": "1962'de üç adam, kaçılması imkânsız denen hapishaneden kaçtı",
+  "eslesme": 0.85,
+  "bas": 64.6,
+  "sure": 8.95,
+  "uyari": false
+ },
+ {
+  "no": 10,
+  "metin": "Alcatraz, San Francisco Körfezi'nin soğuk ve akıntılı suları",
+  "eslesme": 0.92,
+  "bas": 73.54,
+  "sure": 6.52,
+  "uyari": false
+ },
+ {
+  "no": 11,
+  "metin": "Frank Morris ile kardeşler John ve Clarence Anglin, aylarca ",
+  "eslesme": 0.79,
+  "bas": 80.06,
+  "sure": 7.01,
+  "uyari": false
+ },
+ {
+  "no": 12,
+  "metin": "Gardiyanları kandırmak için kâğıt hamurundan gerçeğe benzeye",
+  "eslesme": 1.0,
+  "bas": 87.08,
+  "sure": 6.07,
+  "uyari": false
+ },
+ {
+  "no": 13,
+  "metin": "11 Haziran gecesi, elli kadar yağmurluktan yaptıkları bir sa",
+  "eslesme": 0.92,
+  "bas": 93.14,
+  "sure": 6.05,
+  "uyari": false
+ },
+ {
+  "no": 14,
+  "metin": "Sabah sahte kafalar fark edildi. Ama üç adamdan bir daha hab",
+  "eslesme": 0.88,
+  "bas": 99.2,
+  "sure": 8.07,
+  "uyari": false
+ },
+ {
+  "no": 15,
+  "metin": "2013'te San Francisco polisine John Anglin imzalı bir mektup",
+  "eslesme": 0.88,
+  "bas": 107.26,
+  "sure": 9.77,
+  "uyari": false
+ },
+ {
+  "no": 16,
+  "metin": "Sence o gece körfezi geçebildiler mi? Yorumlara yaz. Çünkü o",
+  "eslesme": 0.95,
+  "bas": 117.04,
+  "sure": 9.14,
+  "uyari": false
+ },
+ {
+  "no": 17,
+  "metin": "Dünyanın sekizinci harikası denen bir oda, savaşın ortasında",
+  "eslesme": 0.91,
+  "bas": 126.18,
+  "sure": 6.07,
+  "uyari": false
+ },
+ {
+  "no": 18,
+  "metin": "Kehribar Oda, 1701'de Prusya'da yapılmaya başlandı. Duvarlar",
+  "eslesme": 0.8,
+  "bas": 132.24,
+  "sure": 9.72,
+  "uyari": false
+ },
+ {
+  "no": 19,
+  "metin": "1716'da Prusya kralı odayı Rus Çarı Büyük Petro'ya hediye et",
+  "eslesme": 0.53,
+  "bas": 141.96,
+  "sure": 10.04,
+  "uyari": true,
+  "gecersiz": "TTS yılı 1916 okudu; yarın yeniden seslendirilecek"
+ },
+ {
+  "no": 20,
+  "metin": "1941'de Alman ordusu sarayı ele geçirdi. Askerler odayı otuz",
+  "eslesme": 0.86,
+  "bas": 152.0,
+  "sure": 8.45,
+  "uyari": false
+ },
+ {
+  "no": 21,
+  "metin": "Sandıklar Königsberg Kalesi'ne götürüldü ve oda orada sergil",
+  "eslesme": 0.92,
+  "bas": 160.45,
+  "sure": 9.54,
+  "uyari": false
+ },
+ {
+  "no": 22,
+  "metin": "1945'te şehir bombalandı ve el değiştirdi. O andan sonra Keh",
+  "eslesme": 0.93,
+  "bas": 170.0,
+  "sure": 9.03,
+  "uyari": false
+ },
+ {
+  "no": 23,
+  "metin": "Yanıp yok olduğunu söyleyenler de var, bir yere gömüldüğünü ",
+  "eslesme": 0.89,
+  "bas": 179.02,
+  "sure": 10.07,
+  "uyari": false
+ },
+ {
+  "no": 24,
+  "metin": "Sence Kehribar Oda hâlâ bir yerde saklı mı? Yorumlara yaz. Ç",
+  "eslesme": 0.94,
+  "bas": 189.1,
+  "sure": 9.95,
+  "uyari": false
+ },
+ {
+  "no": 25,
+  "metin": "Görüşmek üzere.",
+  "eslesme": 1.0,
+  "bas": 199.04,
+  "sure": 1.6,
+  "uyari": false
+ }
+]
