@@ -1,0 +1,28 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b_kucuk.jpg"
+ ],
+ "items": [
+  {
+   "name": "w1221_c3-kehribar_c",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: 1944: a dark medieval castle silhouette on a hill above a city at night; in the foreground a vaulted stone cellar with plain unmarked wooden crates stacked, lit by one hanging lantern, fog. The crates are completely blank: no markings, no stencils, no numbers, no letters."
+  },
+  {
+   "name": "w1221_c6-mccormick_b",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: 1999 summer dusk: an empty cornfield beside a quiet rural dirt road, tall corn stalks swaying, a lone wooden fence post, distant blue and red flashing lights blurred in fog; no people, no tape, no signs, no writing anywhere."
+  },
+  {
+   "name": "w1221_t2-wojtek_a",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: 1944: a big friendly brown bear standing upright beside smiling Polish soldiers in WWII khaki uniforms, the bear proudly carrying a plain unmarked wooden crate in its arms, ruins of a hilltop monastery in the background. The crate is completely blank with no markings, no letters, no numbers."
+  },
+  {
+   "name": "w1221_c5-yuba_b",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: 1978: a lively college basketball arena seen from high in the bleachers, five adult men in their twenties and thirties wearing plain 1970s jackets seen from behind watching the game, warm arena lights, players far away on the court. All clothing is plain with no numbers, no letters, no logos."
+  },
+  {
+   "name": "w1221_c4-watcher_c",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: Night view through a dark hedge across a quiet street towards a large white suburban house with one lit upstairs window, as if someone unseen is watching; fog, cold streetlight; absolutely no people or figures in the frame."
+  }
+ ]
+}
