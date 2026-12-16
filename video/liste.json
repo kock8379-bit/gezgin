@@ -978,5 +978,121 @@
 "Pompeii"
 ]
 }
+},
+{
+"id": "Q196982",
+"f": "zeugma-mosaic-museum",
+"en": "zeugma-mosaic-museum-en",
+"t": [
+"Zeugma Mozaik Müzesi",
+"Zeugma Mosaic Museum"
+],
+"at": [
+37.07488,
+37.38616,
+150,
+[
+"Zeugma Mozaik Müzesi",
+"Zeugma Mosaic Museum"
+]
+],
+"tarih": "2026-12-16",
+"paket": "gece-2026-12-16-19",
+"kalite": "temiz",
+"paylas": {
+"tr": "Fırat'ın kıyısından kurtarılan iki bin yıllık mozaikler ve Çingene Kızı'nın büyüleyici bakışları seni bekliyor. Gaziantep'teki bu eşsiz sanat mabedini keşfetmeye hazır mısın? #zeugma #gaziantep #mozaik #arkeoloji #tarih #gezi #gezgin",
+"en": "Rescued from the waters of the Euphrates, two-thousand-year-old mosaics and the mysterious gaze of the Gypsy Girl await. Are you ready to explore this mesmerizing treasure in Gaziantep? #zeugma #gaziantep #mosaic #archeology #history #travel #gezgin",
+"konum": [
+"Zeugma Mozaik Müzesi",
+"Zeugma Mosaic Museum"
+]
+}
+},
+{
+"id": "Q805908",
+"f": "balikligol",
+"en": "balikligol-en",
+"t": [
+"Balıklıgöl",
+"Balıklıgöl"
+],
+"at": [
+37.14778,
+38.78444,
+150,
+[
+"Balıklıgöl",
+"Balıklıgöl"
+]
+],
+"tarih": "2026-12-16",
+"paket": "gece-2026-12-16-19",
+"kalite": "temiz",
+"paylas": {
+"tr": "Ateşin suya, odunların balığa dönüştüğü efsanevi vaha Balıklıgöl'ün binlerce yıllık gizemini keşfedin. #gezgin #balıklıgöl #şanlıurfa #tarih #efsane #seyahat",
+"en": "Discover the thousands-year-old mystery of Balıklıgöl, where flames miraculously transformed into water. #gezgin #sanliurfa #turkey #history #legend #travel",
+"konum": [
+"Balıklıgöl",
+"Balıklıgöl"
+]
+}
+},
+{
+"id": "Q581641",
+"f": "great-mosque-and-hospital-of-divrigi",
+"en": "great-mosque-and-hospital-of-divrigi-en",
+"t": [
+"Divriği Ulu Camii ve Darüşşifası",
+"Great Mosque and Hospital of Divriği"
+],
+"at": [
+39.37122,
+38.12158,
+150,
+[
+"Divriği Ulu Camii ve Darüşşifası",
+"Great Mosque and Hospital of Divriği"
+]
+],
+"tarih": "2026-12-16",
+"paket": "gece-2026-12-16-19",
+"kalite": "temiz",
+"paylas": {
+"tr": "Taşın dantel gibi işlendiği ve gölgelerin dile geldiği bir dünya mirası. Sivas'ın kalbindeki Divriği Ulu Camii ve Darüşşifası'nın sırlarını keşfedin! #gezgin #divrigi #sivas #unesco #tarih #mimari",
+"en": "A world heritage marvel where stone was carved like lace and shadows whisper ancient secrets. Discover the historic Divriği Great Mosque and Hospital! #gezgin #divrigi #sivas #unesco #history #architecture",
+"konum": [
+"Divriği Ulu Camii ve Darüşşifası",
+"Great Mosque and Hospital of Divriği"
+]
+}
+},
+{
+"id": "Q6373",
+"f": "british-museum",
+"en": "british-museum-en",
+"t": [
+"British Museum",
+"British Museum"
+],
+"at": [
+51.51944,
+-0.12694,
+150,
+[
+"British Museum",
+"British Museum"
+]
+],
+"tarih": "2026-12-16",
+"paket": "gece-2026-12-16-19",
+"kalite": "temiz",
+"paylas": {
+"tr": "Sekiz milyon esere ev sahipliği yapan dünyanın ilk halka açık millî müzesi British Museum'un büyüleyici geçmişine adım atın! #britishmuseum #londra #muze #tarih #gezgin",
+"en": "Step into the fascinating history of the British Museum, the world's first public national museum housing eight million artefacts! #britishmuseum #london #museum #history #travel",
+"konum": [
+"British Museum",
+"British Museum"
+]
+}
 }
 ]
