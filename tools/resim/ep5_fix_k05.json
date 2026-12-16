@@ -1,0 +1,12 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/ep5_k04_final.png"
+ ],
+ "items": [
+  {
+   "name": "ep5_k05",
+   "prompt": "Edit the reference image. Keep EVERYTHING exactly the same (the hands, the phone, the REC dot and timer, the blurred real bedroom, and on the phone screen Elif holding her phone in both hands with the same scared face and pose). Add ONLY one thing, ON THE PHONE SCREEN: a tall dark shadowy silhouette with no visible face standing right behind Elif, just over her shoulder, half in shadow. The real room around the phone stays empty."
+  }
+ ]
+}
