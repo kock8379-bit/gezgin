@@ -1,0 +1,11 @@
+!stil: On yaşında, meraklı ve neşeli bir erkek çocuk gibi oku; heyecanlı, gülümseyen, tatlı ve anlaşılır bir sesle, acele etmeden; bağırma
+# kadir-plan-0
+Bir şehre gidiyorsun ama nereden başlayacağını bilmiyor musun?
+# kadir-plan-1
+Gezgin'de şehrini seç, kaç gün kalacağını söyle.
+# kadir-plan-2
+Gün gün, saat saat planın hazır! Hangi sırayla gezeceğin, ne kadar yürüyeceğin, öğle arası bile!
+# kadir-plan-3
+Her güne bir de yürüyüş rotası var.
+# kadir-plan-4
+Planını gezginharita nokta kom'da yap. Kaydet, gezi arkadaşına gönder!
