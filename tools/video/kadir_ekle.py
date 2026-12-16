@@ -1,22 +1,17 @@
-"""Maskot Kadir'i hazır bir dikey videonun sağ altına anlatıcı olarak ekler.
+"""Maskot Kadir'i hazır bir dikey videonun sağ altına anlatıcı olarak ekler — render BEKLEMEDEN.
 
-1) Veri:   python3 tools/video/kadir_ekle.py veri <video.mp4> [--rota <klasör> | --bolum 0.4,7.9,…] [--harita-kare SN|yok]
-   Rota videolarında --rota /home/claude/v/<id> ver: bölüm başları rota3d'nin zamanlamasından kesin hesaplanır.
-   → tools/3d/kadir_rota.json (ağız hareketi, bölüm başları, harita anı) ve tools/3d/kadir_harita.jpg yazar.
-   --bolum verilmezse konuşma başları sesten bulunur (≥0,8 sn sessizlikten sonra başlayan konuşma).
-   Kadir ilk bölümde yürüyerek gelip el sallar, sonraki her bölümde zıplayıp fotoğrafı gösterir,
-   son bölümde (harita varsa) haritayı açıp tutar. --harita-kare: haritanın alınacağı an (varsayılan: sondan 4 sn
-   önce; rota videolarında bu rota haritasıdır). Harita olmayan videolarda (zaman/özellik) --harita-kare yok.
-2) Çizim:  commit + push, sonra
-   gh api -X POST repos/kock8379-bit/gezgin/actions/workflows/render3d.yml/dispatches -f ref=main \
-       -f "inputs[sahne]=tools/3d/kadir_anlatici.py" -f "inputs[ornek]=10"
-   (~30–45 dk; 7 parça). Bitince: gh run download <id> -R kock8379-bit/gezgin → kare-*/ altında PNG'ler.
-   Aynı anda tek render3d çalıştır; kadir_rota.json her video için yeniden yazılır.
-3) Bindir:  python3 tools/video/kadir_ekle.py bindir <video.mp4> <kare_kökü> <çıktı.mp4>
-   (kare_kökü altındaki tüm PNG'leri bulur; kare sayısı videoyla aynı olmalı.)
+Kadir'in hareketleri bir kez çizilip "kütüphane" olarak GitHub sürümüne (release `kadir-kutuphane-v1`) kondu
+(tools/3d/kadir_kutuphane.py). Bu betik kütüphaneyi indirir, videonun sesine göre kareleri seçip bindirir:
+  python3 tools/video/kadir_ekle.py <video.mp4> <çıktı.mp4> [--rota /home/claude/v/<id> | --bolum 0.4,7.9,…] [--haritasiz]
+- Ağız: videonun konuşma sesinden (ağız 3 durum).
+- Kadir başta yürüyerek gelip el sallar; her yeni bölümde (rota videosunda her durakta) zıplayıp fotoğrafı gösterir;
+  son bölümde haritayı açıp tutar (--haritasiz: harita yok, konuşmaya devam eder; zaman/özellik videoları için).
+- Rota videolarında --rota ver: bölüm başları rota3d'nin zamanlamasından kesin hesaplanır.
+  Diğerlerinde ≥0,8 sn sessizlikten sonra başlayan konuşmalar bölüm sayılır (ya da --bolum ile ver).
 Sonra README'deki kalite kontrolleri (kalite.py, dinle.py, kare tablosu) zorunlu.
 """
 import glob
+import math
 import json
 import os
 import shutil
@@ -60,7 +55,27 @@ def rota_bolum(klasor):
     return [round(float(B[i] + OF[i]), 2) for i in range(N + 2)]
 
 
-def veri(video, bolum=None, harita_kare=None):
+KUTUPHANE = os.environ.get('KADIR_KUTUPHANE', '/home/claude/kadir-kutuphane')
+SURUM = 'kadir-kutuphane-v1'
+
+
+def kutuphane():
+    if os.path.exists(os.path.join(KUTUPHANE, 'bos_0_000.png')):
+        return KUTUPHANE
+    os.makedirs(KUTUPHANE, exist_ok=True)
+    js = json.loads(subprocess.run(['gh', 'api', f'repos/kock8379-bit/gezgin/releases/tags/{SURUM}'],
+                                   capture_output=True, text=True, check=True).stdout)
+    aid = next(x['id'] for x in js['assets'] if x['name'].endswith('.zip'))
+    tok = subprocess.run(['gh', 'auth', 'token'], capture_output=True, text=True).stdout.strip()
+    z = os.path.join(KUTUPHANE, 'k.zip')
+    subprocess.run(['curl', '-sL', '-H', f'Authorization: Bearer {tok}', '-H', 'Accept: application/octet-stream',
+                    f'https://api.github.com/repos/kock8379-bit/gezgin/releases/assets/{aid}', '-o', z], check=True)
+    subprocess.run(['unzip', '-q', '-o', '-j', z, '-d', KUTUPHANE], check=True)
+    os.remove(z)
+    return KUTUPHANE
+
+
+def agiz_ve_bolum(video, bolum=None):
     n = int(round(sure(video) * FPS))
     x, sr = ses_oku(video)
     h = sr // FPS
@@ -77,56 +92,77 @@ def veri(video, bolum=None, harita_kare=None):
             if v and sessiz >= int(0.8 * FPS):
                 bolum.append(round(k / FPS, 2))
             sessiz = 0 if v else sessiz + 1
-        # çok sık başlangıçları birleştir (en az 2,5 sn ara)
         b2 = []
         for t in bolum:
             if not b2 or t - b2[-1] >= 2.5:
                 b2.append(t)
         bolum = b2 or [0.4]
-    d = {'fps': FPS, 'w': W, 'h': H, 'agiz': [round(float(v), 3) for v in agiz], 'bolum': bolum,
-         'harita': 'tools/3d/kadir_harita.jpg'}
-    if harita_kare != 'yok':
-        t = float(harita_kare) if harita_kare else max(0, n / FPS - 4)
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(t), '-i', video, '-frames:v', '1', '-vf',
-                        'crop=1080:777:0:560,scale=640:460', os.path.join(KOK, 'tools/3d/kadir_harita.jpg')], check=True)
-        d['harita_t'] = round(bolum[-1] - 0.3, 2)
-    else:
-        d['harita_t'] = 1e9
-    json.dump(d, open(os.path.join(KOK, 'tools/3d/kadir_rota.json'), 'w'))
-    print(f'kare {n}, bölüm başları {bolum}, harita {d["harita_t"]}')
+    return n, agiz, bolum
 
 
-def bindir(video, kare_koku, cikti):
-    kareler = sorted(glob.glob(os.path.join(kare_koku, '**', '*.png'), recursive=True), key=os.path.basename)
-    n = int(round(sure(video) * FPS))
-    if abs(len(kareler) - n) > 1:
-        sys.exit(f'Kare sayısı tutmuyor: {len(kareler)} PNG, video {n} kare')
+def plan(n, bolum, haritali=True):
+    """Her kare için (klip, klip içi kare). 2 sn'lik (60 kare) yuvalar."""
+    Y = 60
+    yuva = {}
+    yuva[0] = 'gir'; yuva[1] = 'gir'
+    son_yuva = (n - 1) // Y
+    ht = bolum[-1] - 0.3 if haritali and len(bolum) > 1 else None
+    hy = None
+    if ht is not None:
+        hy = max(2, math.ceil((ht * FPS - 15) / Y))
+        if hy > son_yuva:
+            hy = None
+    for b in bolum[1:]:
+        if ht is not None and b >= ht - 0.2:
+            continue
+        y = max(2, math.ceil((b * FPS - 15) / Y))
+        while y in yuva:
+            y += 1
+        if (hy is None or y < hy) and y <= son_yuva:
+            yuva[y] = 'zipla'
+    bos_say = 0
+    for y in range(2, son_yuva + 1):
+        if hy is not None and y >= hy:
+            yuva[y] = 'harita_ac' if y == hy else 'harita'
+        elif y not in yuva:
+            yuva[y] = 'bos_kirp' if bos_say % 2 else 'bos'
+            bos_say += 1
+    out = []
+    for k in range(n):
+        y = k // Y
+        klip = yuva[y]
+        i = k % Y + (Y if (klip == 'gir' and y == 1) else 0)
+        out.append((klip, i))
+    return out
+
+
+def ekle(video, cikti, bolum=None, haritali=True):
+    kt = kutuphane()
+    n, agiz, bolum = agiz_ve_bolum(video, bolum)
+    P = plan(n, bolum, haritali)
     tmp = tempfile.mkdtemp()
-    for k, p in enumerate(kareler, 1):
-        os.symlink(os.path.abspath(p), os.path.join(tmp, f'{k:04d}.png'))
+    for k, (klip, i) in enumerate(P):
+        a = agiz[k]
+        d = 0 if a < 0.15 else (1 if a < 0.5 else 2)
+        os.symlink(os.path.join(kt, f'{klip}_{d}_{i:03d}.png'), os.path.join(tmp, f'{k:05d}.png'))
     ara = cikti + '.tmp.mp4'
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', video, '-framerate', str(FPS), '-i', os.path.join(tmp, '%04d.png'),
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', video, '-framerate', str(FPS), '-i', os.path.join(tmp, '%05d.png'),
                     '-filter_complex', f'[1:v]scale={W}:{H},format=rgba[k];[0:v][k]overlay={X}:{Y}:format=auto,format=yuv420p[v]',
                     '-map', '[v]', '-map', '0:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18',
                     '-af', 'alimiter=limit=0.8:level=false', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k',
                     '-movflags', '+faststart', ara], check=True)
     os.replace(ara, cikti)
     shutil.rmtree(tmp)
-    print('tamam', cikti)
+    print(f'tamam {cikti}  (bölüm başları {bolum})')
 
 
 if __name__ == '__main__':
     a = sys.argv[1:]
-    if a and a[0] == 'veri':
-        bol = har = None
-        if '--bolum' in a:
-            bol = [float(v) for v in a[a.index('--bolum') + 1].split(',')]
-        if '--rota' in a:
-            bol = rota_bolum(a[a.index('--rota') + 1])
-        if '--harita-kare' in a:
-            har = a[a.index('--harita-kare') + 1]
-        veri(a[1], bol, har)
-    elif a and a[0] == 'bindir':
-        bindir(a[1], a[2], a[3])
-    else:
+    if len(a) < 2:
         sys.exit(__doc__)
+    bol = None
+    if '--bolum' in a:
+        bol = [float(v) for v in a[a.index('--bolum') + 1].split(',')]
+    if '--rota' in a:
+        bol = rota_bolum(a[a.index('--rota') + 1])
+    ekle(a[0], a[1], bol, '--haritasiz' not in a)
