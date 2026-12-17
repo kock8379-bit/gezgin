@@ -1,0 +1,12 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/o3_k3_v.png"
+ ],
+ "items": [
+  {
+   "name": "o3_k3_agiz",
+   "prompt": "Edit the reference image. Keep EVERYTHING pixel-identical (all poses, heads, hair, clothes, hands, room, lighting, camera framing). Change ONLY the elderly woman's mouth: open as if speaking a word, lips parted showing a little teeth."
+  }
+ ]
+}

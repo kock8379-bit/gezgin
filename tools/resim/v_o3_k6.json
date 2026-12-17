@@ -1,0 +1,12 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/o3_k6_v.png"
+ ],
+ "items": [
+  {
+   "name": "o3_k6",
+   "prompt": "Edit the reference image. Keep EVERYTHING pixel-identical (all poses, heads, hair, clothes, hands, room, lighting, camera framing). Change ONLY remove the pair of slippers lying on the floor near the window; keep the small puddle of water. Nothing else changes."
+  }
+ ]
+}
