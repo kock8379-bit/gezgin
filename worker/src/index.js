@@ -17,6 +17,9 @@
 //   POST /oneri          Gizli cennet önerisi (yönetici onayından sonra yayınlanır); GET /oneri onaylananlar; GET /oneri/:id/foto
 //   GET  /yonetim/oneri, POST /yonetim/oneri/:id {durum}
 //   GET  /dinle?dil=&baslik=&ad=  Sesli rehber: Vikipedi özetini Gemini sesiyle okur (ilk istekte üretilir, sonra saklanır)
+//   POST /dilek          2027 Dilek Haritası: {ad, metin, il, renk, foto?} → Gemini ile otomatik denetlenir
+//   GET  /dilek          Yayındaki dilekler + il sayıları; GET /dilek/:id/foto; POST /dilek/:id/sikayet (2 bildirimde gizlenir)
+//   GET  /yonetim/dilek, POST /yonetim/dilek/:id {durum}
 //   GET  /saglik         Çalışıyor mu
 // Gizli anahtarlar (wrangler secret): GEMINI_API_KEY, ADMIN_KEY, TUZ
 
@@ -251,6 +254,87 @@ async function sikayetEt(req, env, h, id) {
   await env.DB.prepare('UPDATE paylasim SET sikayet=?, durum=CASE WHEN ?>=2 AND durum=1 THEN 0 ELSE durum END WHERE id=?').bind(n.n, n.n, +id || 0).run();
   return json({ tamam: true }, 200, h);
 }
+
+// ---------------- 2027 Dilek Haritası ----------------
+const ILLER = new Set(["adana", "adiyaman", "afyon", "agri", "aksaray", "amasya", "ankara", "antalya", "ardahan", "artvin", "aydin", "balikesir", "bartin", "batman", "bayburt", "bilecik", "bingol", "bitlis", "bolu", "burdur", "bursa", "canakkale", "cankiri", "corum", "pamukkale", "diyarbakir", "duzce", "edirne", "elazig", "erzincan", "erzurum", "eskisehir", "gaziantep", "giresun", "gumushane", "hakkari", "hatay", "igdir", "isparta", "istanbul", "efes", "kmaras", "safranbolu", "karaman", "kars", "kastamonu", "kayseri", "kirikkale", "kirklareli", "kirsehir", "kilis", "kocaeli", "konya", "kutahya", "malatya", "manisa", "mardin", "mersin", "bodrum", "mus", "kapadokya", "nigde", "ordu", "osmaniye", "rize", "sakarya", "samsun", "siirt", "sinop", "sivas", "sanliurfa", "sirnak", "tekirdag", "tokat", "trabzon", "tunceli", "usak", "van", "yalova", "yozgat", "zonguldak"]);
+const RENKLER = new Set(['kirmizi', 'sari', 'mavi', 'mor', 'pembe', 'beyaz']);
+let dilekTablo = false;
+async function dilekHazir(env) {
+  if (dilekTablo) return;
+  await env.DB.prepare('CREATE TABLE IF NOT EXISTS dilek (id INTEGER PRIMARY KEY AUTOINCREMENT, kim TEXT NOT NULL, ad TEXT, metin TEXT NOT NULL, il TEXT NOT NULL, renk TEXT, zaman INTEGER NOT NULL, durum INTEGER NOT NULL DEFAULT 0, neden TEXT, sikayet INTEGER NOT NULL DEFAULT 0, foto BLOB, fototur TEXT)').run();
+  await env.DB.prepare('CREATE INDEX IF NOT EXISTS dilek_durum ON dilek (durum, zaman)').run();
+  await env.DB.prepare('CREATE TABLE IF NOT EXISTS dilek_sikayet (dilek INTEGER NOT NULL, kim TEXT NOT NULL, PRIMARY KEY (dilek, kim))').run();
+  dilekTablo = true;
+}
+async function dilekDenetle(env, metin, ad, resim) {
+  const sistem = `Bir sitede herkesin görebileceği "2027 Dilek Haritası"na yazılan yeni yıl dileklerini denetliyorsun. Dilekler herkese açık yayınlanır, çocuklar da görebilir.
+REDDET: küfür, hakaret, aşağılama, nefret söylemi; cinsellik/çıplaklık; şiddet, kan, silah, tehdit; siyasi parti, siyasetçi, seçim, ideoloji propagandası veya siyasi slogan; dinî propaganda ya da başka inançları kötüleme; etnik/mezhepsel kışkırtma; yasa dışı içerik, uyuşturucu, kumar; reklam, spam, link, sosyal medya hesabı tanıtımı; telefon, adres, e-posta, TC no gibi kişisel bilgiler; başka birini adıyla hedef alan, alay eden ya da ifşa eden yazılar; kendine zarar verme ifadeleri; anlamsız karakter yığınları. Fotoğrafta: çıplaklık, şiddet, çocukların ön planda/tanınır olduğu görüntüler, kimlik/plaka/belge, ekran görüntüsü/meme/yazı resmi, siyasi/dini propaganda görseli.
+KABUL ET: sağlık, huzur, aile, aşk, iş, okul, sınav, gezi, barış, mutluluk gibi iyi dilekler; kısa kişisel umutlar; esprili ama saygılı dilekler. Fotoğrafta manzara, şehir, yer, hayvan, eşya, yemek, yılbaşı süsü, yetişkinlerin normal fotoğrafları.
+Emin değilsen "emin":false ver. Yalnızca JSON döndür: {"uygun":true|false,"emin":true|false,"neden":"reddedildiyse kullanıcıya gösterilecek kısa, nazik Türkçe açıklama"}`;
+  const parts = [{ text: `İsim: ${ad || '(yok)'}\nDilek: ${metin}\nFotoğraf: ${resim ? 'var' : 'yok'}` }];
+  if (resim) parts.push({ inline_data: { mime_type: resim.tur, data: resim.b64 } });
+  const txt = await gemini(env, { systemInstruction: { parts: [{ text: sistem }] }, contents: [{ role: 'user', parts }],
+    generationConfig: { responseMimeType: 'application/json', temperature: 0, maxOutputTokens: 200 } });
+  const j = JSON.parse(txt);
+  return { uygun: j.uygun === true, emin: j.emin !== false, neden: temiz(j.neden, 200) };
+}
+async function dilekEkle(req, env, h) {
+  const b = await req.json().catch(() => null);
+  if (!b) return json({ hata: 'istek okunamadı' }, 400, h);
+  await dilekHazir(env);
+  const ad = temiz(b.ad, 30), metin = temiz(b.metin, 220), il = temiz(b.il, 20), renk = RENKLER.has(b.renk) ? b.renk : 'sari';
+  if (metin.length < 3) return json({ hata: 'Dileğini yaz.' }, 400, h);
+  if (!ILLER.has(il)) return json({ hata: 'Şehrini seç.' }, 400, h);
+  if (/https?:|www\.|\.com\b|@[a-z0-9_]{3,}/i.test(metin + ' ' + ad)) return json({ hata: 'Dileğe link ya da hesap adı ekleyemezsin.' }, 422, h);
+  let resim = null;
+  if (b.foto) { resim = resimCoz(b.foto); if (!resim) return json({ hata: 'Fotoğraf okunamadı ya da çok büyük.' }, 400, h) }
+  const k = await kim(req, env), gun = new Date().toISOString().slice(0, 10);
+  if (!await sinir(env, `dilek:${k}:${gun}`, 3, 86400)) return json({ hata: 'Bugün 3 dilek astın, yarın yine gel 🌟' }, 429, h);
+  if (!await sinir(env, `dilek:toplam:${gun}`, 3000, 86400)) return json({ hata: 'Bugün çok yoğunuz, biraz sonra tekrar dene.' }, 429, h);
+  let durum = 0, neden = '';
+  try { const d = await dilekDenetle(env, metin, ad, resim); durum = d.uygun ? (d.emin ? 1 : 0) : -1; neden = d.neden } catch (e) { durum = 0; neden = 'otomatik denetim yapılamadı' }
+  const r = await env.DB.prepare('INSERT INTO dilek (kim,ad,metin,il,renk,zaman,durum,neden,foto,fototur) VALUES (?,?,?,?,?,?,?,?,?,?) RETURNING id')
+    .bind(k, ad, metin, il, renk, now(), durum, neden, resim ? resim.veri : null, resim ? resim.tur : null).first();
+  if (durum === -1) return json({ durum, hata: neden || 'Dileğin kurallara uymadığı için yayınlanmadı.' }, 422, h);
+  return json({ durum, id: r.id }, 200, h);
+}
+async function dilekListe(req, env, h) {
+  await dilekHazir(env);
+  const r = await env.DB.prepare('SELECT id, ad, metin, il, renk, zaman, CASE WHEN foto IS NULL THEN 0 ELSE 1 END f FROM dilek WHERE durum=1 ORDER BY zaman DESC LIMIT 600').all();
+  const s = await env.DB.prepare('SELECT il, COUNT(*) n FROM dilek WHERE durum=1 GROUP BY il').all();
+  const sayi = {}; for (const x of s.results) sayi[x.il] = x.n;
+  return json({ liste: r.results.map(x => ({ id: x.id, ad: x.ad, metin: x.metin, il: x.il, renk: x.renk, zaman: x.zaman, foto: !!x.f })), sayi }, 200, { ...h, 'cache-control': 'public, max-age=20' });
+}
+async function dilekFoto(req, env, h, id) {
+  await dilekHazir(env);
+  const r = await env.DB.prepare('SELECT foto, fototur, durum FROM dilek WHERE id=?').bind(+id || 0).first();
+  if (!r || !r.foto || (r.durum !== 1 && !yonetici(req, env))) return new Response('yok', { status: 404, headers: h });
+  return new Response(new Uint8Array(r.foto), { headers: { ...h, 'content-type': r.fototur, 'cache-control': r.durum === 1 ? 'public, max-age=86400' : 'no-store', 'x-content-type-options': 'nosniff' } });
+}
+async function dilekSikayet(req, env, h, id) {
+  await dilekHazir(env);
+  const k = await kim(req, env);
+  if (!await sinir(env, `dsik:${k}`, 30, 86400)) return json({ hata: 'çok fazla' }, 429, h);
+  await env.DB.prepare('INSERT OR IGNORE INTO dilek_sikayet (dilek,kim) VALUES (?,?)').bind(+id || 0, k).run();
+  const n = await env.DB.prepare('SELECT COUNT(*) n FROM dilek_sikayet WHERE dilek=?').bind(+id || 0).first();
+  await env.DB.prepare('UPDATE dilek SET sikayet=?, durum=CASE WHEN ?>=2 AND durum=1 THEN 0 ELSE durum END WHERE id=?').bind(n.n, n.n, +id || 0).run();
+  return json({ tamam: true }, 200, h);
+}
+async function yonetimDilek(req, env, h) {
+  if (!yonetici(req, env)) return json({ hata: 'yetki yok' }, 401, h);
+  await dilekHazir(env);
+  const r = await env.DB.prepare('SELECT id, ad, metin, il, zaman, durum, neden, sikayet, CASE WHEN foto IS NULL THEN 0 ELSE 1 END f FROM dilek WHERE durum<>1 OR sikayet>0 ORDER BY zaman DESC LIMIT 200').all();
+  const s = await env.DB.prepare('SELECT durum, COUNT(*) n FROM dilek GROUP BY durum').all();
+  return json({ liste: r.results, ozet: s.results }, 200, { ...h, 'cache-control': 'no-store' });
+}
+async function yonetimDilekDurum(req, env, h, id) {
+  if (!yonetici(req, env)) return json({ hata: 'yetki yok' }, 401, h);
+  const b = await req.json().catch(() => null), d = +b?.durum;
+  if (![1, 0, -1].includes(d)) return json({ hata: 'geçersiz' }, 400, h);
+  await dilekHazir(env);
+  await env.DB.prepare('UPDATE dilek SET durum=? WHERE id=?').bind(d, +id || 0).run();
+  return json({ tamam: true }, 200, h);
+}
 // ---------------- Tıklama sayacı (ör. otel bağlantısı) ----------------
 // Kişisel veri tutmaz: yalnızca bağlantı adı + gün + sayı.
 async function tikla(req, env, h) {
@@ -475,6 +559,13 @@ export default {
     const url = new URL(req.url), h = cors(req, env), p = url.pathname.replace(/\/+$/, '') || '/';
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: h });
     try {
+      if (p === '/dilek' && req.method === 'POST') return await dilekEkle(req, env, h);
+      if (p === '/dilek' && req.method === 'GET') return await dilekListe(req, env, h);
+      { const m = /^\/dilek\/(\d+)\/(foto|sikayet)$/.exec(p);
+        if (m && m[2] === 'foto' && req.method === 'GET') return await dilekFoto(req, env, h, m[1]);
+        if (m && m[2] === 'sikayet' && req.method === 'POST') return await dilekSikayet(req, env, h, m[1]); }
+      if (p === '/yonetim/dilek' && req.method === 'GET') return await yonetimDilek(req, env, h);
+      { const m = /^\/yonetim\/dilek\/(\d+)$/.exec(p); if (m && req.method === 'POST') return await yonetimDilekDurum(req, env, h, m[1]); }
       if (p === '/saglik') return json({ tamam: true, ai: !!env.GEMINI_API_KEY }, 200, h);
       if (p === '/ai/plan' && req.method === 'POST') return await aiPlan(req, env, h);
       if (p === '/ai/sohbet' && req.method === 'POST') return await aiSohbet(req, env, h);

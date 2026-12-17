@@ -1,0 +1,149 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1a2b"><title>2027 Dilek Haritası – Dileğini şehrine as | Gezgin</title>
+<meta name="description" content="2027 için dileğini haritada kendi şehrine as, Türkiye'nin dileklerini gör. Hangi şehir daha çok dilek asacak? Ücretsiz, üyeliksiz.">
+<link rel="canonical" href="https://gezginharita.com/dilek/"><link rel="icon" href="../icon.svg" type="image/svg+xml">
+<meta property="og:title" content="2027 Dilek Haritası 🌟 Dileğini şehrine as"><meta property="og:description" content="Türkiye'nin 2027 dilekleri haritada parlıyor. Senin şehrin kaçıncı?"><meta property="og:url" content="https://gezginharita.com/dilek/"><meta property="og:type" content="website">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{--bg:#0b1a2b;--card:#12263b;--ink:#f3f6fb;--mute:#9fb2c8;--line:#24405e;--gold:#ffd666}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+#harita{position:fixed;inset:0;background:#08131f}
+.leaflet-tile-pane{filter:invert(1) hue-rotate(200deg) brightness(.55) saturate(.6) contrast(1.1)}
+.leaflet-container{background:#08131f}
+.ust{position:fixed;left:0;right:0;top:0;z-index:500;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;background:linear-gradient(#0b1a2bee,#0b1a2b00);pointer-events:none}
+.ust>*{pointer-events:auto}
+.ust h1{margin:0;font:800 clamp(22px,5.5vw,30px)/1.1 Georgia,serif;text-shadow:0 2px 12px #000}
+.ust h1 a{color:inherit;text-decoration:none}
+.ust .alt{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;font-size:14px}
+.rozet{background:#12263bdd;border:1px solid var(--line);border-radius:999px;padding:5px 11px;backdrop-filter:blur(6px)}
+.rozet b{color:var(--gold)}
+#yaris{position:fixed;right:12px;top:calc(104px + env(safe-area-inset-top));z-index:500;width:190px;background:#12263bdd;border:1px solid var(--line);border-radius:16px;padding:10px 12px;font-size:14px;backdrop-filter:blur(6px)}
+#yaris h2{margin:0 0 6px;font-size:14px;color:var(--gold)}#yaris ol{margin:0;padding-left:20px}#yaris li{margin:2px 0;cursor:pointer}#yaris li span{float:right;color:var(--mute)}
+#yaris.kapali ol{display:none}
+.alt-cubuk{position:fixed;left:0;right:0;bottom:0;z-index:500;padding:12px 14px calc(14px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;gap:8px;background:linear-gradient(#0b1a2b00,#0b1a2bee 40%)}
+.as{border:0;border-radius:999px;padding:15px 34px;font:800 19px system-ui,sans-serif;color:#2a1c00;background:linear-gradient(180deg,#ffe28a,#ffc23a);box-shadow:0 0 30px #ffc23a88;cursor:pointer}
+.alt-cubuk a{color:var(--mute);font-size:13px}
+.isik{width:14px;height:14px;border-radius:50%;background:var(--r);box-shadow:0 0 6px 2px var(--r),0 0 18px 6px color-mix(in srgb,var(--r) 55%,transparent);animation:par 3s ease-in-out infinite;animation-delay:var(--d)}
+.isik.yeni{animation:dog 1.6s ease-out,par 3s 1.6s ease-in-out infinite}
+@keyframes par{0%,100%{opacity:.75;transform:scale(.85)}50%{opacity:1;transform:scale(1.15)}}
+@keyframes dog{0%{transform:scale(6);opacity:0}60%{transform:scale(.8);opacity:1}100%{transform:scale(1)}}
+.leaflet-popup-content-wrapper{background:var(--card);color:var(--ink);border-radius:16px}.leaflet-popup-tip{background:var(--card)}
+.leaflet-popup-content{margin:12px 14px;font-size:15px;max-width:240px}.pd p{margin:0 0 6px;font-size:16px}.pd small{color:var(--mute)}.pd img{width:100%;border-radius:10px;margin:6px 0}.pd button{background:none;border:0;color:var(--mute);font-size:12px;text-decoration:underline;padding:0;margin-top:4px;cursor:pointer}
+.perde{position:fixed;inset:0;z-index:900;background:#0008;display:none;align-items:flex-end;justify-content:center}
+.perde.acik{display:flex}
+.kart{width:min(560px,100%);max-height:92vh;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:24px 24px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom))}
+.kart h2{margin:0 0 4px;font:800 26px Georgia,serif}.kart>p{margin:0 0 14px;color:var(--mute)}
+label{display:block;font-weight:700;margin:14px 0 6px}
+input[type=text],select,textarea{width:100%;font:16px system-ui,sans-serif;color:var(--ink);background:#0e2033;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px}
+textarea{min-height:92px;resize:vertical}
+.renkler{display:flex;gap:10px;flex-wrap:wrap}.renkler button{width:40px;height:40px;border-radius:50%;border:3px solid transparent;cursor:pointer;background:var(--r);box-shadow:0 0 12px var(--r)}.renkler button[aria-pressed=true]{border-color:#fff}
+.foto{display:flex;gap:10px;align-items:center}.foto label{margin:0;font-weight:600;border:1.5px dashed var(--line);border-radius:14px;padding:10px 16px;cursor:pointer}.foto img{height:56px;border-radius:8px}
+.not{font-size:13px;color:var(--mute);margin:12px 0}
+.gonder{width:100%;border:0;border-radius:999px;padding:15px;font:800 18px system-ui,sans-serif;color:#2a1c00;background:linear-gradient(180deg,#ffe28a,#ffc23a);cursor:pointer;margin-top:6px}
+.gonder:disabled{opacity:.6}
+.iptal{width:100%;background:none;border:0;color:var(--mute);padding:12px;font-size:15px;cursor:pointer}
+.hata{color:#ff9a8a;margin:10px 0 0;font-weight:600}
+.sonuc{text-align:center}.sonuc .b{font-size:54px}.sonuc h2{margin:6px 0}.sonuc p{color:var(--mute)}
+.ikincil{display:block;width:100%;margin-top:10px;border:1.5px solid var(--line);border-radius:999px;padding:13px;background:none;color:var(--ink);font:700 16px system-ui,sans-serif;cursor:pointer;text-decoration:none;text-align:center}
+@media (max-width:560px){#yaris{width:160px;font-size:13px}}
+</style></head><body>
+<div id="harita" role="application" aria-label="Türkiye dilek haritası"></div>
+<div class="ust"><h1><a href="/">🌟 2027 Dilek Haritası</a></h1>
+<div class="alt"><span class="rozet"><b id="toplam">0</b> dilek</span><span class="rozet" id="geri"></span></div></div>
+<aside id="yaris"><h2>🏆 Şehir yarışı</h2><ol id="sira"><li>İlk dileği sen as!</li></ol></aside>
+<div class="alt-cubuk"><button class="as" id="asBtn" type="button">✨ Dileğini as</button>
+<a href="/?plan=istanbul-3">2027'de nereye gidiyorsun? Gezini planla →</a></div>
+
+<div class="perde" id="perde" role="dialog" aria-modal="true" aria-labelledby="fBaslik"><div class="kart" id="kart"></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const API='https://gezgin-api.gezginharita.workers.dev';
+const ILLER=[["adana", "Adana", 36.99, 35.432], ["adiyaman", "Adıyaman", 37.936, 38.651], ["afyon", "Afyonkarahisar", 38.807, 30.58], ["agri", "Ağrı", 39.522, 44.13], ["aksaray", "Aksaray", 38.286, 34.087], ["amasya", "Amasya", 40.652, 35.836], ["ankara", "Ankara", 39.933, 32.86], ["antalya", "Antalya", 36.885, 30.705], ["ardahan", "Ardahan", 41.072, 42.806], ["artvin", "Artvin", 41.05, 41.672], ["aydin", "Aydın", 37.636, 27.74], ["balikesir", "Balıkesir", 39.67, 27.279], ["bartin", "Bartın", 41.747, 32.386], ["batman", "Batman", 37.861, 41.347], ["bayburt", "Bayburt", 40.367, 40.218], ["bilecik", "Bilecik", 40.101, 30.046], ["bingol", "Bingöl", 39.097, 40.422], ["bitlis", "Bitlis", 38.575, 42.297], ["bolu", "Bolu", 40.583, 31.301], ["burdur", "Burdur", 37.521, 30.102], ["bursa", "Bursa", 40.183, 29.066], ["canakkale", "Çanakkale", 40.146, 26.406], ["cankiri", "Çankırı", 40.609, 33.639], ["corum", "Çorum", 40.208, 34.725], ["pamukkale", "Denizli", 37.924, 29.125], ["diyarbakir", "Diyarbakır", 37.855, 40.274], ["duzce", "Düzce", 40.904, 31.152], ["edirne", "Edirne", 41.677, 26.556], ["elazig", "Elazığ", 38.705, 39.249], ["erzincan", "Erzincan", 39.699, 39.695], ["erzurum", "Erzurum", 39.906, 41.277], ["eskisehir", "Eskişehir", 39.625, 30.569], ["gaziantep", "Gaziantep", 37.066, 37.383], ["giresun", "Giresun", 40.924, 38.413], ["gumushane", "Gümüşhane", 40.228, 39.621], ["hakkari", "Hakkari", 37.576, 43.739], ["hatay", "Hatay", 36.189, 36.109], ["igdir", "Iğdır", 39.924, 44.038], ["isparta", "Isparta", 38.014, 31.049], ["istanbul", "İstanbul", 41.011, 28.976], ["efes", "İzmir", 37.941, 27.342], ["kmaras", "Kahramanmaraş", 37.584, 36.93], ["safranbolu", "Karabük", 41.244, 32.692], ["karaman", "Karaman", 37.274, 33.223], ["kars", "Kars", 40.585, 43.217], ["kastamonu", "Kastamonu", 41.398, 33.779], ["kayseri", "Kayseri", 38.758, 35.612], ["kirikkale", "Kırıkkale", 39.883, 33.639], ["kirklareli", "Kırklareli", 41.681, 27.405], ["kirsehir", "Kırşehir", 39.218, 34.039], ["kilis", "Kilis", 36.748, 37.013], ["kocaeli", "Kocaeli", 40.763, 29.926], ["konya", "Konya", 37.872, 32.495], ["kutahya", "Kütahya", 39.346, 29.859], ["malatya", "Malatya", 38.398, 38.364], ["manisa", "Manisa", 38.571, 27.633], ["mardin", "Mardin", 37.313, 40.736], ["mersin", "Mersin", 36.502, 34.025], ["bodrum", "Muğla", 37.035, 27.429], ["mus", "Muş", 38.911, 42.012], ["kapadokya", "Nevşehir", 38.643, 34.829], ["nigde", "Niğde", 37.937, 34.673], ["ordu", "Ordu", 41.026, 37.809], ["osmaniye", "Osmaniye", 37.171, 36.207], ["rize", "Rize", 40.989, 40.674], ["sakarya", "Sakarya", 40.765, 30.422], ["samsun", "Samsun", 41.285, 36.338], ["siirt", "Siirt", 37.939, 41.977], ["sinop", "Sinop", 42.025, 35.152], ["sivas", "Sivas", 39.672, 37.237], ["sanliurfa", "Şanlıurfa", 37.149, 38.786], ["sirnak", "Şırnak", 37.327, 42.189], ["tekirdag", "Tekirdağ", 40.978, 27.513], ["tokat", "Tokat", 40.315, 36.554], ["trabzon", "Trabzon", 41.004, 39.72], ["tunceli", "Tunceli", 38.929, 39.474], ["usak", "Uşak", 38.636, 29.275], ["van", "Van", 38.503, 43.38], ["yalova", "Yalova", 40.636, 29.221], ["yozgat", "Yozgat", 39.721, 34.9], ["zonguldak", "Zonguldak", 41.428, 31.727]];
+const IL={};for(const [id,ad,lat,lon] of ILLER)IL[id]={ad,lat,lon};
+const RENK={kirmizi:'#ff5a4a',sari:'#ffd666',mavi:'#5ab0ff',mor:'#c77dff',pembe:'#ff8fc0',beyaz:'#ffffff'};
+const $=s=>document.querySelector(s);
+const es=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const say=n=>n.toLocaleString('tr-TR');
+let store={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}}};
+
+const map=L.map('harita',{zoomControl:false,attributionControl:true,minZoom:4.5,maxZoom:12,zoomSnap:0.1,maxBounds:[[30,18],[47,52]]}).fitBounds([[35.8,25.9],[42.1,44.8]],{padding:[4,4]});
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:12,attribution:'© OpenStreetMap'}).addTo(map);
+const katman=L.layerGroup().addTo(map);
+
+// her dilek il merkezinin çevresinde, kimliğinden türetilen sabit bir noktada parlar (kişinin konumu kullanılmaz)
+function nokta(d){let s=d.id*2654435761>>>0;const r=()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296};
+  const c=IL[d.il];const a=r()*Math.PI*2,u=Math.sqrt(r())*0.16;return [c.lat+u*Math.sin(a)*0.8,c.lon+u*Math.cos(a)]}
+function isik(d,yeni){const r=RENK[d.renk]||RENK.sari;
+  const ic=L.divIcon({className:'',html:`<div class="isik${yeni?' yeni':''}" style="--r:${r};--d:-${(d.id%30)/10}s"></div>`,iconSize:[14,14],iconAnchor:[7,7]});
+  const m=L.marker(nokta(d),{icon:ic,keyboard:true,title:'Dilek'}).addTo(katman);
+  m.bindPopup(()=>{const t=Math.max(1,Math.round((Date.now()/1000-d.zaman)/60));const once=t<60?`${t} dk önce`:t<1440?`${Math.round(t/60)} sa önce`:`${Math.round(t/1440)} gün önce`;
+    return `<div class="pd"><p>“${es(d.metin)}”</p>${d.foto?`<img src="${API}/dilek/${d.id}/foto" alt="" loading="lazy">`:''}<small>— ${es(d.ad||'Anonim')} · ${es(IL[d.il].ad)} · ${once}</small><br><button type="button" data-bildir="${d.id}">Uygunsuz mu? Bildir</button></div>`});
+  return m}
+let veri={liste:[],sayi:{}};
+function yarisCiz(){const L_=Object.entries(veri.sayi).sort((a,b)=>b[1]-a[1]);
+  $('#sira').innerHTML=L_.length?L_.slice(0,7).map(([il,n])=>`<li data-il="${il}">${es(IL[il]?.ad||il)} <span>${say(n)}</span></li>`).join(''):'<li>İlk dileği sen as!</li>';
+  $('#toplam').textContent=say(Object.values(veri.sayi).reduce((a,b)=>a+b,0))}
+async function yukle(){try{veri=await fetch(API+'/dilek').then(r=>r.json())}catch{veri={liste:[],sayi:{}}}
+  katman.clearLayers();for(const d of veri.liste.slice().reverse())if(IL[d.il])isik(d);yarisCiz()}
+$('#sira').addEventListener('click',e=>{const li=e.target.closest('[data-il]');if(li){const c=IL[li.dataset.il];map.flyTo([c.lat,c.lon],9,{duration:1.2})}});
+$('#yaris h2').addEventListener('click',()=>$('#yaris').classList.toggle('kapali'));
+if(innerWidth<560)$('#yaris').classList.add('kapali');
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-bildir]');if(!b)return;
+  if(!confirm('Bu dileği uygunsuz olarak bildirmek istiyor musun?'))return;
+  try{await fetch(`${API}/dilek/${b.dataset.bildir}/sikayet`,{method:'POST'});b.textContent='Bildirildi, teşekkürler'}catch{}});
+
+// yeni yıla geri sayım
+function sayac(){const h=new Date('2027-01-01T00:00:00+03:00')-Date.now();
+  if(h<=0){$('#geri').innerHTML='🎉 <b>Mutlu yıllar!</b>';return}
+  const g=Math.floor(h/864e5),s=Math.floor(h/36e5)%24,d=Math.floor(h/6e4)%60;
+  $('#geri').innerHTML=`Yeni yıla <b>${g?g+' gün ':''}${s} sa ${d} dk</b>`}
+sayac();setInterval(sayac,30000);
+
+// form
+let secRenk=store.get('dilek-renk')||'sari',foto=null;
+function form(){foto=null;const sonIl=store.get('dilek-il')||'';
+  $('#kart').innerHTML=`<h2 id="fBaslik">Dileğini as ✨</h2><p>2027 için bir dilek yaz, şehrinin üstünde parlasın. Herkes görecek.</p>
+  <label for="fIl">Şehrin</label><select id="fIl"><option value="">Seç…</option>${ILLER.map(([id,ad])=>`<option value="${id}"${id===sonIl?' selected':''}>${es(ad)}</option>`).join('')}</select>
+  <label for="fAd">Adın (isteğe bağlı)</label><input type="text" id="fAd" maxlength="30" placeholder="Boş bırakırsan anonim görünür" autocomplete="off">
+  <label for="fMetin">Dileğin</label><textarea id="fMetin" maxlength="220" placeholder="2027'de hepimize sağlık, huzur…"></textarea>
+  <label>Fotoğraf (isteğe bağlı)</label><div class="foto"><label for="fFoto">📷 Fotoğraf seç</label><input type="file" id="fFoto" accept="image/*" hidden><img id="fOn" alt="" hidden></div>
+  <label>Işığının rengi</label><div class="renkler">${Object.entries(RENK).map(([k,v])=>`<button type="button" data-renk="${k}" style="--r:${v}" aria-label="${k}" aria-pressed="${k===secRenk}"></button>`).join('')}</div>
+  <p class="not">Dilekler herkese açıktır ve otomatik denetimden geçer. Telefon, adres gibi kişisel bilgi yazma; küfür, siyaset ve reklam içeren dilekler yayınlanmaz. Kimsenin konumu tutulmaz, ışığın şehrinin üstünde rastgele bir yerde parlar.</p>
+  <button class="gonder" id="fGonder" type="button">Haritaya as 🌟</button><p class="hata" id="fHata" hidden></p>
+  <button class="iptal" type="button" data-kapat>Vazgeç</button>`;
+  $('#perde').classList.add('acik');setTimeout(()=>$('#fMetin').focus(),50)}
+function kapat(){$('#perde').classList.remove('acik')}
+$('#asBtn').onclick=form;
+$('#perde').addEventListener('click',e=>{if(e.target.id==='perde'||e.target.closest('[data-kapat]'))kapat();
+  const r=e.target.closest('[data-renk]');if(r){secRenk=r.dataset.renk;store.set('dilek-renk',secRenk);document.querySelectorAll('[data-renk]').forEach(b=>b.setAttribute('aria-pressed',b===r))}
+  if(e.target.id==='fGonder')gonder();if(e.target.id==='fPaylas')paylas(e.target.dataset.il)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')kapat()});
+$('#perde').addEventListener('change',async e=>{if(e.target.id!=='fFoto'||!e.target.files[0])return;
+  try{foto=await kucult(e.target.files[0]);const o=$('#fOn');o.src=foto;o.hidden=false}catch{foto=null;hata('Fotoğraf okunamadı.')}});
+function kucult(f){return new Promise((ok,no)=>{const u=URL.createObjectURL(f),im=new Image();im.onload=()=>{const k=Math.min(1,900/Math.max(im.width,im.height));
+  const c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);
+  let q=.82,d=c.toDataURL('image/jpeg',q);while(d.length>800000&&q>.4){q-=.12;d=c.toDataURL('image/jpeg',q)}ok(d)};im.onerror=no;im.src=u})}
+function hata(m){const h=$('#fHata');h.textContent=m;h.hidden=false}
+async function gonder(){const il=$('#fIl').value,metin=$('#fMetin').value.trim(),ad=$('#fAd').value.trim();
+  if(!il)return hata('Şehrini seç.');if(metin.length<3)return hata('Dileğini yaz.');
+  const b=$('#fGonder');b.disabled=true;b.textContent='Dileğin kontrol ediliyor…';
+  try{const r=await fetch(API+'/dilek',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({il,metin,ad,renk:secRenk,foto})});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok){b.disabled=false;b.textContent='Haritaya as 🌟';return hata(j.hata||'Bir sorun oldu, biraz sonra tekrar dene.')}
+    store.set('dilek-il',il);
+    if(j.durum===1){const d={id:j.id,il,metin,ad,renk:secRenk,zaman:Date.now()/1000,foto:!!foto};veri.liste.unshift(d);veri.sayi[il]=(veri.sayi[il]||0)+1;yarisCiz();
+      const c=IL[il];map.flyTo([c.lat,c.lon],8,{duration:1.4});setTimeout(()=>isik(d,true),900);
+      const sira=Object.entries(veri.sayi).sort((a,b)=>b[1]-a[1]).findIndex(x=>x[0]===il)+1;
+      $('#kart').innerHTML=`<div class="sonuc"><div class="b">🌟</div><h2>Dileğin ${es(c.ad)} üstünde parlıyor!</h2><p>${es(c.ad)} şu an <b>${sira}.</b> sırada, ${say(veri.sayi[il])} dilekle. Arkadaşlarını çağır, şehrin öne geçsin!</p>
+        <button class="gonder" id="fPaylas" data-il="${il}" type="button">Arkadaşlarına gönder</button><button class="ikincil" type="button" data-kapat>Haritaya bak</button></div>`}
+    else $('#kart').innerHTML=`<div class="sonuc"><div class="b">⏳</div><h2>Dileğin kontrol ediliyor</h2><p>Kısa sürede haritada parlayacak. Teşekkürler!</p><button class="gonder" id="fPaylas" data-il="${il}" type="button">Arkadaşlarına gönder</button><button class="ikincil" type="button" data-kapat>Haritaya bak</button></div>`;
+  }catch{b.disabled=false;b.textContent='Haritaya as 🌟';hata('Bağlantı kurulamadı, tekrar dene.')}}
+async function paylas(il){const ad=IL[il]?.ad||'';const url=`https://gezginharita.com/dilek/?il=${il}`;
+  const metin=`2027 dileğimi ${ad} üstüne astım 🌟 Senin şehrin kaçıncı? Sen de dileğini as:`;
+  try{if(navigator.share){await navigator.share({title:'2027 Dilek Haritası',text:metin,url});return}}catch{return}
+  try{await navigator.clipboard.writeText(metin+' '+url);alert('Bağlantı kopyalandı, arkadaşlarına yapıştırıp gönder!')}catch{prompt('Bu bağlantıyı kopyala:',url)}}
+
+yukle().then(()=>{const q=new URLSearchParams(location.search).get('il');if(q&&IL[q])map.flyTo([IL[q].lat,IL[q].lon],8,{duration:1.2})});
+setInterval(()=>{if(!document.hidden&&!$('#perde').classList.contains('acik'))yukle()},60000);
+</script></body></html>
