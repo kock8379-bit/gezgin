@@ -23,8 +23,8 @@ svg#tr{display:block;width:100%;height:auto;overflow:hidden}
 .isik.yeni{animation:dog 1.4s ease-out,par 3s 1.4s ease-in-out infinite}
 @keyframes par{0%,100%{opacity:.55;transform:scale(.8)}50%{opacity:1;transform:scale(1.25)}}
 @keyframes dog{0%{transform:scale(8);opacity:0}55%{transform:scale(.7);opacity:1}100%{transform:scale(1)}}
-.etiket{font-weight:700;font-family:system-ui,sans-serif;fill:#fff;paint-order:stroke;stroke:#060f1d;stroke-width:4px;pointer-events:none}
-.etiket tspan.n{fill:var(--gold)}
+.etiket{font-weight:600;font-family:system-ui,sans-serif;fill:#a9c3e0;paint-order:stroke;stroke:#060f1d;stroke-width:4px;pointer-events:none}
+.etiket.var{fill:#fff;font-weight:700}.etiket tspan.n{fill:var(--gold)}
 .geri{position:absolute;right:16px;top:8px;background:#11243aee;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 14px;font:600 14px system-ui;cursor:pointer;display:none}
 .kutu.yakin .geri{display:block}
 .ipucu{color:var(--mute);font-size:13px;text-align:center;margin:4px 0 0}
@@ -110,9 +110,11 @@ function nokta(d){const c=IL[d.il];let s=(d.id*2654435761)>>>0;const r=()=>{s=(s
 function isik(d,yeni){const [x,y]=nokta(d),r=RENK[d.renk]||RENK.sari;
   const g=document.createElementNS(NS,'g');g.setAttribute('class','isik'+(yeni?' yeni':''));g.style.color=r;g.style.setProperty('--d',`-${(d.id%37)/10}s`);g.style.setProperty('--t',`${2.4+(d.id%9)/5}s`);
   g.innerHTML=`<circle cx="${x}" cy="${y}" r="9" fill="${r}" fill-opacity=".22" data-k="7"/><circle cx="${x}" cy="${y}" r="4" fill="${r}" fill-opacity=".55" data-k="3.4"/><circle cx="${x}" cy="${y}" r="1.8" fill="#fff" data-k="1.5"/>`;g.dataset.id=d.id;gIs.appendChild(g);return [x,y]}
-function etiketler(){gEt.innerHTML='';const L_=Object.entries(veri.sayi).sort((a,b)=>b[1]-a[1]).slice(0,6);
-  for(const [il,n] of L_){const c=IL[il];if(!c)continue;const t=document.createElementNS(NS,'text');t.setAttribute('class','etiket');t.setAttribute('x',c.cx);t.dataset.y=c.cy;t.setAttribute('y',c.cy-14);t.setAttribute('text-anchor','middle');
-    t.innerHTML=`${es(c.ad)} <tspan class="n">${n}</tspan>`;gEt.appendChild(t)}
+// 81 ilin adı: ekranda sığdığı kadarı görünür (yakınlaştıkça hepsi); en çok dilek alan 6 il her zaman sayısıyla görünür
+function etiketler(){gEt.innerHTML='';const ust=new Set(Object.entries(veri.sayi).sort((a,b)=>b[1]-a[1]).slice(0,6).map(x=>x[0]));
+  for(const [il,c] of Object.entries(IL)){if(!c.rings)continue;const n=veri.sayi[il]||0,t=document.createElementNS(NS,'text');
+    t.setAttribute('class','etiket'+(n?' var':'')+(ust.has(il)?' ust':''));t.setAttribute('x',c.cx);t.dataset.y=c.cy;t.setAttribute('text-anchor','middle');t.dataset.il=il;
+    t.innerHTML=n?`${es(c.ad)} <tspan class="n">${n}</tspan>`:es(c.ad);gEt.appendChild(t)}
   for(const p of gIl.children)p.classList.toggle('dolu',!!veri.sayi[p.dataset.il]);vbAyarla(vb)}
 
 /* ---- yakınlaştırma (görünüm kutusu animasyonu) ---- */
@@ -120,7 +122,10 @@ const TAM=[-15,-12,1530,663];let vb=TAM.slice();
 function vbAyarla(v){vb=v;svg.setAttribute('viewBox',v.map(n=>n.toFixed(1)).join(' '));
   const k=v[2]/(svg.clientWidth||1000),z=1500/v[2],b=Math.min(1.6,Math.max(.75,Math.sqrt(z)/1.6));   // ekranda piksel cinsinden sabit boy
   gIs.querySelectorAll('circle[data-k]').forEach(c=>c.setAttribute('r',+c.dataset.k*k*b));
-  gEt.querySelectorAll('text').forEach(t=>{t.style.fontSize=(13*k)+'px';t.style.strokeWidth=(3.5*k)+'px';t.setAttribute('y',+t.dataset.y-12*k)});balonKapat()}
+  const fs=svg.clientWidth<600?10:12;
+  gEt.querySelectorAll('text').forEach(t=>{const c=IL[t.dataset.il],gen=(c.kutu[2]-c.kutu[0])/k,yaz=t.textContent.length*fs*.56+6,var_=t.classList.contains('var');
+    const goster=t.classList.contains('ust')||gen>yaz;t.style.display=goster?'':'none';
+    t.style.fontSize=((var_?fs+1:fs)*k)+'px';t.style.strokeWidth=(3*k)+'px';t.setAttribute('y',+t.dataset.y+(var_?-8:4)*k)});balonKapat()}
 function git(h,sure=900){const b=vb.slice(),t0=performance.now();if(AZ)return vbAyarla(h);
   const ad=t=>{const u=Math.min(1,(t-t0)/sure),e=u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;vbAyarla(b.map((v,i)=>v+(h[i]-v)*e));if(u<1)requestAnimationFrame(ad)};requestAnimationFrame(ad)}
 function odakla(il){const c=IL[il];if(!c)return;let [a,b,e,f]=c.kutu;const w=Math.max(e-a,f-b*1)*2.2,h=w*650/1500;const W=Math.max(w,180),H=W*TAM[3]/TAM[2];git([c.cx-W/2,c.cy-H/2,W,H]);$('#kutu').classList.add('yakin')}
