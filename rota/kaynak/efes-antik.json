@@ -1,0 +1,23 @@
+{
+ "id": "efes-antik",
+ "sehir": "Selçuk",
+ "rehber": "efes",
+ "ust": "EFES · 5 DURAK",
+ "baslik": "Efes’te Kuretler Caddesi’nden Büyük Tiyatro’ya",
+ "kisa": "Efes Antik Kenti",
+ "giris": "2015’te UNESCO Dünya Mirası listesine giren Efes’te, Odeon’dan mermer caddeler boyunca Celsus Kütüphanesi’ne ve Büyük Tiyatro’ya yokuş aşağı bir yürüyüş.",
+ "aciklama": "Efes yürüyüş rotası: Odeon, Yamaç Evler, Hadrian Tapınağı, Celsus Kütüphanesi ve Büyük Tiyatro. Harita, mesafe ve kısa tarih notları.",
+ "sure": "yaklaşık 1,5 saat (müzeye girmeden)",
+ "duraklar": [
+  {"ad": "Odeon", "lat": 37.936905, "lon": 27.344904, "wiki": "en:Ephesus",
+   "metin": "Devlet Agorası’nın yanındaki Odeon, kentin tiyatro biçimli küçük toplantı ve konser yapısıdır; rota buradan Kuretler Caddesi boyunca aşağı iner."},
+  {"ad": "Yamaç Evler", "lat": 37.937934, "lon": 27.341819, "wiki": "en:Ephesus",
+   "metin": "Bülbül Dağı’nın yamacında teraslara kurulmuş, mozaik ve fresklerle süslü Roma dönemi zengin konutlarıdır; bugün koruyucu bir çatının altındadır."},
+  {"ad": "Hadrian Tapınağı", "lat": 37.938506, "lon": 27.341937, "wiki": "en:Ephesus",
+   "metin": "Kuretler Caddesi üzerindeki bu küçük tapınağın 2. yüzyıldan kalma frizinde, efsanede kentin kurucusu sayılan Androklos ve köpeği görülür."},
+  {"ad": "Celsus Kütüphanesi", "lat": 37.939216, "lon": 27.340829, "wiki": "en:Library of Celsus",
+   "metin": "Konsül Tiberius Julius Aquila, babası Celsus için anıt mezar olarak yaptırdı; yaklaşık 12.000 kitap rulosu barındırdığı düşünülür. Cephesi 1970–1978’de yeniden ayağa kaldırıldı."},
+  {"ad": "Büyük Tiyatro", "lat": 37.941069, "lon": 27.342814, "wiki": "en:Ephesus",
+   "metin": "Yaklaşık 24.000 seyirci alabilen tiyatro, antik dünyanın en büyükleri arasında sayılır; Elçilerin İşleri’nde anlatılan gümüşçüler ayaklanmasında kalabalık buraya akın etmişti."}
+ ]
+}

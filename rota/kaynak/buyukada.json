@@ -1,0 +1,41 @@
+{
+ "id": "buyukada",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "BÜYÜKADA · 4 DURAK",
+ "baslik": "Büyükada: iskeleden Aya Yorgi’ye",
+ "kisa": "Büyükada’da tepeye yürüyüş",
+ "giris": "Adalar’ın en büyüğü Büyükada’da, tarihi iskeleden Avrupa’nın en büyük ahşap yapısına ve adanın en yüksek tepesindeki Aya Yorgi’ye yokuş yukarı bir yürüyüş.",
+ "aciklama": "Büyükada yürüyüş rotası: Büyükada İskelesi, Splendid Palas, Rum Yetimhanesi ve Yücetepe’deki Aya Yorgi Manastırı. Harita, mesafe ve tarih notları.",
+ "sure": "yaklaşık 2 saat (yokuşlu)",
+ "duraklar": [
+  {
+   "ad": "Büyükada İskelesi ve Saat Kulesi",
+   "lat": 40.874124,
+   "lon": 29.128602,
+   "wiki": "en:Prinkipo",
+   "metin": "İskele binasını 1899’da mimar Mihran Azaryan Birinci Ulusal Mimarlık üslubunda tasarladı; yanındaki saat kulesi Cumhuriyet’in ilan edildiği 1923’te dikildi."
+  },
+  {
+   "ad": "Splendid Palas",
+   "lat": 40.87273,
+   "lon": 29.126437,
+   "wiki": "tr:Splendid Palas Oteli",
+   "metin": "1911 tarihli otelin iki kubbesi bir zamanlar su sarnıçlarını örterdi; 23 Nisan Caddesi’nin simge yapılarındandır."
+  },
+  {
+   "ad": "Rum Yetimhanesi",
+   "lat": 40.860833,
+   "lon": 29.123333,
+   "wiki": "en:Prinkipo Greek Orthodox Orphanage",
+   "metin": "Alexandre Vallaury’nin 1898’de otel ve kumarhane olarak tasarladığı bina hiç otel olarak açılmadı; 1903–1964 arasında yetimhane oldu. Avrupa’nın en büyük ahşap yapısı sayılır; içine girilemez, dışarıdan görülür."
+  },
+  {
+   "ad": "Aya Yorgi Manastırı",
+   "lat": 40.848585,
+   "lon": 29.119007,
+   "wiki": "tr:Büyükada Aya Yorgi Manastırı",
+   "metin": "Adanın en yüksek noktası Yücetepe’deki (202 m) manastırın muhtemelen 10. yüzyılda kurulduğu düşünülür; bugünkü yapılar 18.–19. yüzyıldan kalmadır."
+  }
+ ]
+}

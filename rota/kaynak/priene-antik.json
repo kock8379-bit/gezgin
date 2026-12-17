@@ -1,0 +1,41 @@
+{
+ "id": "priene-antik",
+ "sehir": "Söke",
+ "rehber": "aydin",
+ "ust": "PRİENE · 4 DURAK",
+ "baslik": "Priene: Büyük İskender’in adadığı tapınağa",
+ "kisa": "Priene Antik Kenti",
+ "giris": "Mykale Dağı eteğindeki Priene, dik bir yamaca dik açılı sokaklarla planlanmış bir antik kenttir. Tiyatrodan meclis binasına, agoradan Athena Tapınağı’na kısa bir tur.",
+ "aciklama": "Priene yürüyüş rotası (Söke, Güllübahçe): Tiyatro, Bouleuterion, Agora ve Athena Polias Tapınağı. Harita, mesafe ve kısa tarih notları.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Tiyatro",
+   "lat": 37.660001,
+   "lon": 27.297794,
+   "wiki": "en:Priene",
+   "metin": "Agoranın kuzeyindeki iyi korunmuş Helenistik tiyatro, Priene’nin en etkileyici yapılarından biridir."
+  },
+  {
+   "ad": "Bouleuterion (Meclis Binası)",
+   "lat": 37.65914,
+   "lon": 27.2981,
+   "wiki": "en:Bouleuterion",
+   "metin": "Kent meclisinin toplandığı yapı, ahşap çatılı küçük bir tiyatroyu andırır; hemen yanında prytaneion yer alır."
+  },
+  {
+   "ad": "Agora",
+   "lat": 37.658495,
+   "lon": 27.297534,
+   "wiki": "en:Priene",
+   "metin": "Ana caddenin kestiği kent meydanının çevresi sütunlu salonlarla çevriliydi; anıtsal bir merdiven agoradan kutsal stoaya çıkar."
+  },
+  {
+   "ad": "Athena Polias Tapınağı",
+   "lat": 37.659303,
+   "lon": 27.296488,
+   "wiki": "en:Temple of Athena Polias (Priene)",
+   "metin": "Halikarnas Mozolesi’nin mimarı Pytheos’un tasarladığı tapınak MÖ 4. yüzyılda yapıldı. “Kral İskender tapınağı Athena Polias’a adadı” yazıtı bugün British Museum’dadır."
+  }
+ ]
+}

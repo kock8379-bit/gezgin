@@ -1,0 +1,41 @@
+{
+ "id": "hattusa",
+ "sehir": "Boğazkale",
+ "rehber": "corum",
+ "ust": "HATTUŞA · 4 DURAK",
+ "baslik": "Hattuşa: Hitit başkentinin kapılarında",
+ "kisa": "Hattuşa Hitit Başkenti",
+ "giris": "MÖ 1650 dolaylarından MÖ 1190 civarındaki yıkılışına dek Hitit başkenti olan Hattuşa, 1986’dan beri UNESCO Dünya Mirası. Büyük Mabet’ten surların anıtsal kapılarına yokuş yukarı bir yürüyüş.",
+ "aciklama": "Hattuşa yürüyüş rotası (Boğazkale, Çorum): Büyük Mabet, Aslanlı Kapı, Yerkapı (Sfenksli Kapı) ve Kral Kapısı. Harita, mesafe ve tarih notları.",
+ "sure": "yaklaşık 1,5–2 saat",
+ "duraklar": [
+  {
+   "ad": "Büyük Mabet",
+   "lat": 40.019985,
+   "lon": 34.615488,
+   "wiki": "en:Hattusa",
+   "metin": "Aşağı Şehir’deki Büyük Mabet MÖ 13. yüzyıla tarihlenir ve kentin ana tapınağıdır."
+  },
+  {
+   "ad": "Aslanlı Kapı",
+   "lat": 40.010122,
+   "lon": 34.610104,
+   "wiki": "en:Hattusa",
+   "metin": "Yukarı Şehir surlarının güneybatısındaki kapı, adını kapı taşlarındaki aslan figürlerinden alır; Hattuşa’nın dış kapıları savaşçı, aslan ve sfenks kabartmalarıyla süslüydü."
+  },
+  {
+   "ad": "Yerkapı (Sfenksli Kapı)",
+   "lat": 40.005983,
+   "lon": 34.61661,
+   "wiki": "en:Hattusa",
+   "metin": "Güney kapısında bulunan iki sfenks 1917’de restorasyon için Almanya’ya götürüldü; biri 1924’te döndü, diğeri 2011’de Boğazköy Müzesi’ne getirilerek eşine kavuştu."
+  },
+  {
+   "ad": "Kral Kapısı",
+   "lat": 40.009161,
+   "lon": 34.622713,
+   "wiki": "en:Hattusa",
+   "metin": "Surların doğu yanındaki bu anıtsal kapı, üzerindeki savaşçı kabartmasıyla tanınır. Hattuşa’yı 6 km’yi aşan surlar çevreliyordu."
+  }
+ ]
+}

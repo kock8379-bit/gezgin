@@ -2286,5 +2286,49 @@
   "lon": 28.92435,
   "foto": "",
   "wiki": "en:Kara Ahmed Pasha Mosque"
+ },
+ {
+  "id": "efes-antik",
+  "url": "/rota/efes-antik/",
+  "ad": "Efes Antik Kenti",
+  "sehir": "Selçuk",
+  "alt": "5 durak · 1,0 km · ~1,5 saat (müzeye girmeden)",
+  "lat": 37.93873,
+  "lon": 27.34246,
+  "foto": "",
+  "wiki": "en:Ephesus"
+ },
+ {
+  "id": "priene-antik",
+  "url": "/rota/priene-antik/",
+  "ad": "Priene Antik Kenti",
+  "sehir": "Söke",
+  "alt": "4 durak · 0,6 km · ~1 saat",
+  "lat": 37.65923,
+  "lon": 27.29748,
+  "foto": "",
+  "wiki": "en:Priene"
+ },
+ {
+  "id": "hattusa",
+  "url": "/rota/hattusa/",
+  "ad": "Hattuşa Hitit Başkenti",
+  "sehir": "Boğazkale",
+  "alt": "4 durak · 3,2 km · ~1,5–2 saat",
+  "lat": 40.01131,
+  "lon": 34.61623,
+  "foto": "",
+  "wiki": "en:Hattusa"
+ },
+ {
+  "id": "buyukada",
+  "url": "/rota/buyukada/",
+  "ad": "Büyükada’da tepeye yürüyüş",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 3,4 km · ~2 saat (yokuşlu)",
+  "lat": 40.86407,
+  "lon": 29.12434,
+  "foto": "",
+  "wiki": "en:Prinkipo"
  }
 ]
