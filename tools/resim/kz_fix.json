@@ -1,0 +1,20 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/kz2_base.png"
+ ],
+ "items": [
+  {
+   "name": "kz2",
+   "prompt": "Same 3D animated style. Same girl Elif and the SAME front door as the reference (dark brown panelled apartment front door with a small round brass peephole at eye level and a brass door handle and lock; Elif with dark hair tied in a PONYTAIL, grey hoodie, blue jeans). Night, dark entrance hallway with a coat rack, cold blue light. Side view: Elif leans close to the door with both palms flat on it and presses ONE EYE right against the brass peephole, the other eye closed, looking THROUGH the peephole, tense and holding her breath."
+  },
+  {
+   "name": "kz4",
+   "prompt": "Same 3D animated style. Same girl Elif and the SAME front door as the reference (dark brown panelled apartment front door with a small round brass peephole at eye level and a brass door handle and lock; Elif with dark hair tied in a PONYTAIL, grey hoodie, blue jeans). Night, dark entrance hallway with a coat rack, cold blue light. Close side view of the same dark brown door: Elif's hand is on the brass lock, about to turn it, her face close to the door, hesitant. In her other hand at her hip, her phone screen has just lit up and is vibrating (small vibration lines). Same ponytail."
+  },
+  {
+   "name": "kz5",
+   "prompt": "Same 3D animated style. Same girl Elif and the SAME front door as the reference (dark brown panelled apartment front door with a small round brass peephole at eye level and a brass door handle and lock; Elif with dark hair tied in a PONYTAIL, grey hoodie, blue jeans). Night, dark entrance hallway with a coat rack, cold blue light. Close-up of Elif standing in the same dark hallway right next to the same front door, her face lit by her phone screen, staring at it in horror, eyes wide. Dark hair tied in a PONYTAIL (not loose). The phone screen faces her."
+  }
+ ]
+}
