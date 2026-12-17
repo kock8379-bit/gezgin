@@ -200,6 +200,8 @@ function resimCoz(d) {
   if (!(jpeg || webp)) return null;
   return { tur: jpeg ? 'image/jpeg' : 'image/webp', veri: u, b64: m[2] };
 }
+// model yanıtından JSON nesnesini çıkar (```json çiti ya da öncesinde metin olsa da)
+function jsonAyikla(t) { const m = /\{[\s\S]*\}/.exec(String(t || '')); if (!m) throw new Error('json yok'); return JSON.parse(m[0]) }
 async function denetle(env, yerad, metin, resimler) {
   const sistem = `Bir gezi sitesinde ziyaretçilerin bir yer hakkında paylaştığı yorum ve fotoğrafları denetliyorsun. Yer: "${yerad}".
 REDDET: çıplaklık/cinsellik, şiddet/kan, nefret söylemi, hakaret/küfür, yasa dışı içerik, reklam/spam/link, telefon numarası/adres/e-posta gibi kişisel bilgi, çocukların ön planda olduğu fotoğraflar, kimlik/plaka/belge fotoğrafları, gezi ve mekânla ilgisi olmayan içerik (meme, ekran görüntüsü, yazı resmi).
@@ -207,8 +209,8 @@ KABUL ET: mekânın, manzaranın, yapının, sergilerin, yemeğin fotoğrafları
 Yalnızca JSON döndür: {"uygun":true|false,"neden":"reddedildiyse kullanıcıya gösterilecek kısa Türkçe açıklama"}`;
   const parts = [{ text: `Yorum: ${metin || '(yok)'}\nFotoğraf sayısı: ${resimler.length}` }, ...resimler.map(r => ({ inline_data: { mime_type: r.tur, data: r.b64 } }))];
   const txt = await gemini(env, { systemInstruction: { parts: [{ text: sistem }] }, contents: [{ role: 'user', parts }],
-    generationConfig: { responseMimeType: 'application/json', temperature: 0, maxOutputTokens: 200 } });
-  const j = JSON.parse(txt); return { uygun: j.uygun === true, neden: temiz(j.neden, 200) };
+    generationConfig: { responseMimeType: 'application/json', temperature: 0, maxOutputTokens: 2048 } });
+  const j = jsonAyikla(txt); return { uygun: j.uygun === true, neden: temiz(j.neden, 200) };
 }
 async function paylasimEkle(req, env, h) {
   const b = await req.json().catch(() => null);
@@ -274,8 +276,8 @@ Emin değilsen "emin":false ver. Yalnızca JSON döndür: {"uygun":true|false,"e
   const parts = [{ text: `İsim: ${ad || '(yok)'}\nDilek: ${metin}\nFotoğraf: ${resim ? 'var' : 'yok'}` }];
   if (resim) parts.push({ inline_data: { mime_type: resim.tur, data: resim.b64 } });
   const txt = await gemini(env, { systemInstruction: { parts: [{ text: sistem }] }, contents: [{ role: 'user', parts }],
-    generationConfig: { responseMimeType: 'application/json', temperature: 0, maxOutputTokens: 200 } });
-  const j = JSON.parse(txt);
+    generationConfig: { responseMimeType: 'application/json', temperature: 0, maxOutputTokens: 2048 } });
+  const j = jsonAyikla(txt);
   return { uygun: j.uygun === true, emin: j.emin !== false, neden: temiz(j.neden, 200) };
 }
 async function dilekEkle(req, env, h) {
@@ -292,11 +294,11 @@ async function dilekEkle(req, env, h) {
   if (!await sinir(env, `dilek:${k}:${gun}`, 3, 86400)) return json({ hata: 'Bugün 3 dilek astın, yarın yine gel 🌟' }, 429, h);
   if (!await sinir(env, `dilek:toplam:${gun}`, 3000, 86400)) return json({ hata: 'Bugün çok yoğunuz, biraz sonra tekrar dene.' }, 429, h);
   let durum = 0, neden = '';
-  try { const d = await dilekDenetle(env, metin, ad, resim); durum = d.uygun ? (d.emin ? 1 : 0) : -1; neden = d.neden } catch (e) { durum = 0; neden = 'otomatik denetim yapılamadı' }
+  try { const d = await dilekDenetle(env, metin, ad, resim); durum = d.uygun ? (d.emin ? 1 : 0) : -1; neden = d.neden } catch (e) { durum = 0; neden = 'otomatik denetim yapılamadı: ' + temiz(e.message, 120) }
   const r = await env.DB.prepare('INSERT INTO dilek (kim,ad,metin,il,renk,zaman,durum,neden,foto,fototur) VALUES (?,?,?,?,?,?,?,?,?,?) RETURNING id')
     .bind(k, ad, metin, il, renk, now(), durum, neden, resim ? resim.veri : null, resim ? resim.tur : null).first();
   if (durum === -1) return json({ durum, hata: neden || 'Dileğin kurallara uymadığı için yayınlanmadı.' }, 422, h);
-  return json({ durum, id: r.id }, 200, h);
+  return json(durum === 0 ? { durum, id: r.id, tani: neden } : { durum, id: r.id }, 200, h);
 }
 async function dilekListe(req, env, h) {
   await dilekHazir(env);
