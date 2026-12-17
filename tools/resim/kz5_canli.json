@@ -1,0 +1,16 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/kz5_canli.png"
+ ],
+ "items": [
+  {
+   "name": "kz5_goz",
+   "prompt": "Edit the reference image. Keep EVERYTHING pixel-identical (pose, head position, hair, hoodie, hands, phone, door, background, lighting, camera framing). Change ONLY her eyes: both eyes fully CLOSED (mid-blink), relaxed eyelids. Nothing else changes."
+  },
+  {
+   "name": "kz5_agiz",
+   "prompt": "Edit the reference image. Keep EVERYTHING pixel-identical (pose, head position, hair, hoodie, hands, phone, door, background, lighting, camera framing). Change ONLY her mouth: slightly more open in a frightened gasp. Eyes stay exactly as they are. Nothing else changes."
+  }
+ ]
+}
