@@ -1,14 +1,10 @@
 {"yerler": [
- {"ara": "Palais Garnier", "aramalar": ["Opera Paris LCCN2001698"], "dosyalar": ["File:The Opera House, Paris, France ca. 1890-1900.jpg"]},
- {"ara": "Sacré-Cœur Bazilikası", "aramalar": ["Sacré-Cœur funiculaire Montmartre", "Sacre Coeur 2019 funicular square Louise Michel"], "dosyalar": ["File:Funiculaire de Montmartre et le Sacré-Coeur.jpg"]},
- {"qid": "Q188977", "aramalar": ["Dôme des Invalides Place Vauban", "Invalides from Avenue de Tourville", "Dome des Invalides south facade"], "dosyalar": ["File:The Dome des Invalides, Paris, France-LCCN2001698519.jpg"]},
- {"qid": "Q208633", "aramalar": ["The Ponte Vecchio, Florence, Italy LCCN", "Ponte Vecchio Florence photochrom 1890", "Firenze Ponte Vecchio Lungarno 1900"]},
- {"qid": "Q842089", "aramalar": ["Trafalgar Square, London, England LCCN", "Trafalgar Square photochrom", "Nelson's Column 1895 photograph"]},
- {"ara": "Madeleine Kilisesi", "aramalar": ["The Madeleine, Paris, France LCCN", "La Madeleine Paris photochrom", "Église de la Madeleine Rue Royale"]},
- {"ara": "İspanyol Merdivenleri", "aramalar": ["Spanish Steps Rome LCCN", "Trinità dei Monti photochrom", "Piazza di Spagna 1890 photograph"]},
- {"ara": "Castel Sant'Angelo", "aramalar": ["Castle of St. Angelo Rome LCCN", "Castel Sant'Angelo photochrom", "Castel Sant'Angelo 1890 Ponte Sant'Angelo"]},
- {"ara": "Reichstag", "aramalar": ["Berlin Reichstag LCCN", "Reichstagsgebäude photochrom", "Reichstag Berlin 1900 Königsplatz"]},
- {"ara": "Kubbetü's-Sahre", "aramalar": ["Mosque of Omar, Jerusalem photochrom LCCN", "Jerusalem Mosque of Omar 1890", "Dome of the Rock from the northwest Bonfils"]},
- {"ara": "Büyük Giza Sfenksi", "aramalar": ["Sphinx LCCN photochrom Egypt"]},
- {"ara": "Bursa Yeşil Cami", "aramalar": ["Mosquée verte Brousse", "Yeşil Camii Bursa Sébah Joaillier", "Green Mosque Brusa 1890"]}
+ {"qid": "Q842089", "aramalar": ["Trafalgar Square London England", "Trafalgar Square photochrom", "Trafalgar Square National Gallery 1890"]},
+ {"qid": "Q848072", "aramalar": ["Spanish Steps Rome Italy", "Piazza di Spagna photochrom", "Trinita de Monti Rome 1890"]},
+ {"qid": "Q172077", "aramalar": ["Mosque of Omar Jerusalem photochrom", "Mosque of Omar Jerusalem Holy Land", "Dome of the Rock exterior 1890"]},
+ {"ara": "Schönbrunn Sarayı", "aramalar": ["Schönbrunn photochrom", "Wien Schönbrunn LCCN", "Schloss Schönbrunn 1890"]},
+ {"ara": "Moskova Kremlini", "aramalar": ["Kremlin Moscow photochrom", "Kremlin Moscow LCCN", "Moscow Kremlin from Moskva river 1890"]},
+ {"qid": "Q223509", "aramalar": ["Castel Sant'Angelo from Ponte Sant'Angelo", "Ponte Sant'Angelo Castel Sant'Angelo view"]},
+ {"qid": "Q28785", "aramalar": ["Funiculaire de Montmartre Sacré-Cœur", "Montmartre funicular lower station Sacre Coeur"]},
+ {"qid": "Q188977", "aramalar": ["Église du Dôme Invalides place Vauban", "Dome des Invalides south view"]}
 ]}
