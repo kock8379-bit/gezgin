@@ -1,0 +1,27 @@
+name: Sen Olsan Instagram (okuma)
+
+# SADECE OKUR: son Reels'lerin izlenme/beğeni/yorum sayıları ve yorum metinleri. Hiçbir şey paylaşmaz, yazmaz.
+on:
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: "yorumlar (sadece okur)"
+        required: true
+        default: yorumlar
+        type: choice
+        options: [yorumlar]
+
+permissions:
+  contents: read
+
+jobs:
+  oku:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Oku
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN_SENOLSAN || secrets.IG_TOKEN }}
+          IG_ID: "17841479889367109"
+        run: python3 tools/ig_oku.py
