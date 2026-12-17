@@ -1,0 +1,12 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/kz5_orig.png"
+ ],
+ "items": [
+  {
+   "name": "kz5",
+   "prompt": "Edit the reference image. Keep EVERYTHING exactly the same (Elif, her pose, face, hands, fingers, ponytail, clothes, the door, lighting, camera). Change ONLY the phone screen: it is now completely blank, an even soft glowing light, with ABSOLUTELY NO text, no letters, no icons, no pictures on it."
+  }
+ ]
+}
