@@ -1,0 +1,13 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/kz3_anne.png",
+  "tools/resim/ref/kz2_yeni.png"
+ ],
+ "items": [
+  {
+   "name": "kz3",
+   "prompt": "Same 3D animated style. Point of view THROUGH a small brass door peephole of the dark brown apartment door from reference 2, at night: the whole frame is black except a small round fisheye image in the center (about 60 percent of the frame width) with strong barrel distortion and dark blurry vignette edges, like a real door viewer. Inside the circle: the same middle-aged mother as reference 1 (same face, short dark hair, beige coat) standing close outside the door on the dim apartment stair landing, smiling a little too wide, head slightly tilted, her face bulging toward the lens from the fisheye effect. Cold dim stairwell light behind her. No text."
+  }
+ ]
+}
