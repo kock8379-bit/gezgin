@@ -70,5 +70,15 @@
   "reklam": true,
   "tur": "rota",
   "tiktok": true
+ },
+ {
+  "f": "reklam-kadir-sultanahmet",
+  "ad": "Kadir: Sultanahmet rotası",
+  "tarih": "2026-12-17",
+  "link": "",
+  "oto": false,
+  "reklam": true,
+  "tur": "rota",
+  "tiktok": true
  }
 ]
