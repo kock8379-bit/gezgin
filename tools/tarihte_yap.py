@@ -28,7 +28,10 @@ OLUM = re.compile(r'ölü|öldü|ölüm|hayatını kaybet|yaşamını (yitir|kay
 # 14 Ara kullanıcı kararı: siyaset, din, hanedan, savaş/ittifak ve ölümlü olaylar da girer (doğru olanlar).
 # Bu tür satırlar yalnız kendi Vikipedi maddesine bağlıysa girer. Hiç girmeyenler: etnik gerilim (Kürt/Ermeni/PKK/Dersim),
 # soykırım iddiaları, cinsel suç, uyuşturucu/aşırı doz, intihar, magazin skandalı.
-SERT = re.compile(r'kürt|ermeni|pkk|öcalan|dersim|tunceli|soykırım|tecavüz|taciz|istismar|uyuşturucu|aşırı doz|intihar|lewinsky|skandal|mafya|gangster|kovalamaca|zina', re.I)
+# 17 Ara denetimi: katliam/pogrom (etnik gerilim), kendini yakma (intihar), yolsuzluk/rüşvet (skandal),
+# cinsel suç ve yetişkin içerik, derin devlet/kontrgerilla da kesin dışarıda.
+SERT = re.compile(r'kürt|ermeni|pkk|öcalan|dersim|tunceli|soykırım|tecavüz|taciz|istismar|uyuşturucu|aşırı doz|intihar|lewinsky|skandal|mafya|gangster|kovalamaca|zina'
+                  r'|katliam|katled|pogrom|kendini yak|yakarak intihar|yolsuzluk|rüşvet|zimmet|derin devlet|kontrgerilla|cinsel (ilişki|içerik|saldırı|suç|yaşam)|okul saldırısı|sabra|şatilla', re.I)
 EK = re.compile(r'aziz|azize|şehit|bayram|kandil|oruç|noel|paskalya|ramazan|kurban|hicri|ulusal gün|zafer|kurtuluş|anma|işgal|bağımsızlık', re.I)
 
 def slug(a, g): return f'{g}-{AYS[a]}'
