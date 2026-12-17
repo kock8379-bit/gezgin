@@ -739,5 +739,105 @@
    "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı · Nokta: Beyaz Kule ve yolun fotoğraftaki konumundan (OpenStreetMap)",
    "dogruluk": "yaklasik"
   }
+ ],
+ "Q187840": [
+  {
+   "f": "The Opera House, Paris, France ca. 1890-1900.jpg",
+   "yil": "1890’lar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/The_Opera_House%2C_Paris%2C_France_ca._1890-1900.jpg/1280px-The_Opera_House%2C_Paris%2C_France_ca._1890-1900.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/The_Opera_House%2C_Paris%2C_France_ca._1890-1900.jpg/500px-The_Opera_House%2C_Paris%2C_France_ca._1890-1900.jpg",
+   "lat": 48.870509,
+   "lon": 2.332342,
+   "bl": [
+    48.87143,
+    2.33197
+   ],
+   "not": [
+    "Opera Meydanı'nın güney ucunda, Opera Caddesi'nin (Avenue de l'Opéra) başında dur; kuzeye, Opera binasının ön cephesine bak.",
+    "Stand at the south end of Place de l'Opéra, where Avenue de l'Opéra begins, and look north at the opera house's main front."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı · Nokta: Commons dosyasındaki kamera konumu",
+   "dogruluk": "dogrulandi"
+  }
+ ],
+ "Q223509": [
+  {
+   "f": "Castle and bridge of St. Angelo, Rome, Italy-LCCN2001700934.jpg",
+   "yil": "1890’lar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Castle_and_bridge_of_St._Angelo%2C_Rome%2C_Italy-LCCN2001700934.jpg/1280px-Castle_and_bridge_of_St._Angelo%2C_Rome%2C_Italy-LCCN2001700934.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Castle_and_bridge_of_St._Angelo%2C_Rome%2C_Italy-LCCN2001700934.jpg/500px-Castle_and_bridge_of_St._Angelo%2C_Rome%2C_Italy-LCCN2001700934.jpg",
+   "lat": 41.90135,
+   "lon": 12.46648,
+   "bl": [
+    41.90312,
+    12.46634
+   ],
+   "not": [
+    "Sant'Angelo Köprüsü'nün güney (şehir) ucunda, köprü başındaki Petrus ve Pavlus heykellerinin arasında dur; kuzeye, köprü boyunca kaleye bak.",
+    "Stand at the south (city) end of Ponte Sant'Angelo, between the statues of Peter and Paul, and look north along the bridge to the castle."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı · Nokta: aynı açıdan çekilmiş, konum etiketli 2004 fotoğrafıyla eşleşme",
+   "dogruluk": "dogrulandi"
+  }
+ ],
+ "Q188977": [
+  {
+   "f": "The Dome des Invalides, Paris, France-LCCN2001698519.jpg",
+   "yil": "1890’lar",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/The_Dome_des_Invalides%2C_Paris%2C_France-LCCN2001698519.jpg/1280px-The_Dome_des_Invalides%2C_Paris%2C_France-LCCN2001698519.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/The_Dome_des_Invalides%2C_Paris%2C_France-LCCN2001698519.jpg/500px-The_Dome_des_Invalides%2C_Paris%2C_France-LCCN2001698519.jpg",
+   "lat": 48.85375,
+   "lon": 2.31254,
+   "bl": [
+    48.85506,
+    2.31254
+   ],
+   "not": [
+    "Tourville Caddesi'nin güney kaldırımında, Kubbe Kilisesi'nin (Dôme) demir parmaklıklı kapısının tam karşısında dur; kuzeye, kubbeye bak.",
+    "Stand on the south pavement of Avenue de Tourville, right opposite the iron gate of the Dôme church, and look north at the dome."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı · Nokta: kapı, parmaklık ve caddenin fotoğraftaki konumundan (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q28785": [
+  {
+   "f": "Funiculaire de Montmartre et le Sacré-Coeur.jpg",
+   "yil": "~1905",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Funiculaire_de_Montmartre_et_le_Sacr%C3%A9-Coeur.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Funiculaire_de_Montmartre_et_le_Sacr%C3%A9-Coeur.jpg",
+   "lat": 48.88459,
+   "lon": 2.34259,
+   "bl": [
+    48.88665,
+    2.34295
+   ],
+   "not": [
+    "Suzanne Valadon Meydanı'nda, füniküler alt istasyonunun önünde dur; kuzeye, raylar boyunca yukarıdaki bazilikaya bak (kartpostal biraz yüksekten çekilmiş).",
+    "Stand on Place Suzanne Valadon in front of the funicular's lower station and look north up the tracks to the basilica (the postcard was taken from slightly higher up)."
+   ],
+   "kay": "Kartpostal, ~1905 · Imp. Lévy · kamu malı · Nokta: füniküler hattının fotoğraftaki konumundan (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q842089": [
+  {
+   "f": "London. Trafalgar Square LCCN2017650164.jpg",
+   "yil": "1890",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/London._Trafalgar_Square_LCCN2017650164.jpg/1280px-London._Trafalgar_Square_LCCN2017650164.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/London._Trafalgar_Square_LCCN2017650164.jpg/500px-London._Trafalgar_Square_LCCN2017650164.jpg",
+   "lat": 51.5083,
+   "lon": -0.1285,
+   "bl": [
+    51.50775,
+    -0.12794
+   ],
+   "not": [
+    "Trafalgar Meydanı'nın kuzeyinde, Ulusal Galeri tarafında, batıdaki havuzun hemen kuzeyinde dur; güneye, Nelson Sütunu'na bak (solda Northumberland Caddesi köşesi).",
+    "Stand on the north side of Trafalgar Square, just north of the western fountain, and look south at Nelson's Column (the Northumberland Avenue corner on the left)."
+   ],
+   "kay": "Fotokrom, 1890 · Library of Congress · kamu malı · Nokta: havuz, sütun ve binaların fotoğraftaki konumundan (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
  ]
 }
