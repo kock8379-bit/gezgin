@@ -1,0 +1,17 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/o3_k2.png",
+  "tools/resim/ref/o3_k5.png"
+ ],
+ "items": [
+  {
+   "name": "o3_k3",
+   "prompt": "Same 3D animated style. The SAME dim ground-floor hallway and the SAME dark green door as reference 1 (same dirty concrete floor with wet footprints, same walls, same ceiling lamp). The green door is now wide open: the elderly neighbor Nermin Teyze from reference 2 (same face, small glasses, grey hair bun, long beige knitted cardigan, dark dress, slippers) stands in the doorway smiling warmly, warm yellow lamp light from her apartment spilling into the dim hallway. Elif from reference 1 (same clothes, wet) stands in front of her, seen from a three-quarter back angle."
+  },
+  {
+   "name": "o3_k6",
+   "prompt": "Same 3D animated style, the SAME living room and the SAME elderly woman as reference 2. Close-up from behind and slightly to the side of Nermin Teyze standing at the rainy window: her grey hair bun is soaking WET, rain water drips from her hair onto the shoulders of her beige cardigan, which is darkened with water; a small puddle on the wooden floor at her slippers. Outside the window only the empty rainy street. NO other person anywhere in the frame, nobody outside the window."
+  }
+ ]
+}
