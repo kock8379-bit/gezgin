@@ -56,11 +56,13 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+          DILEK_SIFRE: ${{ secrets.DILEK_SIFRE }}
         run: |
           have=$(npx wrangler secret list --format json 2>/dev/null | jq -r '.[].name' | tr '\n' ' ')
           echo "Mevcut: $have"
           if [ -n "$GEMINI_API_KEY" ]; then printf '%s' "$GEMINI_API_KEY" | npx wrangler secret put GEMINI_API_KEY > /dev/null && echo "GEMINI_API_KEY ayarlandı"; fi
           if [ -n "$ADMIN_KEY" ]; then printf '%s' "$ADMIN_KEY" | npx wrangler secret put ADMIN_KEY > /dev/null && echo "ADMIN_KEY ayarlandı"; fi
+          if [ -n "$DILEK_SIFRE" ]; then printf '%s' "$DILEK_SIFRE" | npx wrangler secret put DILEK_SIFRE > /dev/null && echo "DILEK_SIFRE ayarlandı"; fi
           case " $have " in *" TUZ "*) ;; *) openssl rand -hex 24 | tr -d '\n' | npx wrangler secret put TUZ > /dev/null && echo "TUZ ayarlandı";; esac
       - name: Sağlık kontrolü
         run: |

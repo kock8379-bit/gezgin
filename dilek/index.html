@@ -45,6 +45,8 @@ svg#tr{display:block;width:100%;height:auto;overflow:hidden}
 .kaynak{color:#5d7896;font-size:11px;text-align:center;margin-top:14px}.kaynak a{color:inherit}
 .balon{position:absolute;z-index:20;width:min(280px,80vw);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;box-shadow:0 10px 30px #0009;transform:translate(-50%,calc(-100% - 14px));font-size:15px}
 .balon p{margin:0 0 6px;font-size:16px}.balon small{color:var(--mute)}.balon img{width:100%;border-radius:10px;margin:6px 0}.balon button{background:none;border:0;color:var(--mute);font-size:12px;text-decoration:underline;padding:0;margin-top:6px;cursor:pointer}
+.fk{position:relative;margin:6px 0;border-radius:10px;overflow:hidden}.fk img{display:block;width:100%;margin:0;filter:blur(22px) saturate(.6);transform:scale(1.1);transition:filter .3s}
+.fk.acik img{filter:none;transform:none}.fk .goster{position:absolute;inset:0;margin:auto;width:max-content;height:max-content;background:#000a;color:#fff;border:1px solid #fff6;border-radius:999px;padding:8px 14px;font:600 14px system-ui;text-decoration:none}.fk.acik .goster{display:none}
 .balon .x{position:absolute;right:10px;top:6px;text-decoration:none;font-size:18px;margin:0}
 .perde{position:fixed;inset:0;z-index:900;background:#0008;display:none;align-items:flex-end;justify-content:center}
 .perde.acik{display:flex}
@@ -150,8 +152,9 @@ let balonEl=null;function balonKapat(){balonEl?.remove();balonEl=null}
 function balon(id,g){balonKapat();const d=veri.liste.find(x=>x.id===id);if(!d)return;const r=g.getBoundingClientRect(),k=$('#kutu').getBoundingClientRect();
   const t=Math.max(1,Math.round((Date.now()/1000-d.zaman)/60)),once=t<60?`${t} dk önce`:t<1440?`${Math.round(t/60)} sa önce`:`${Math.round(t/1440)} gün önce`;
   balonEl=document.createElement('div');balonEl.className='balon';balonEl.style.left=Math.min(k.width-150,Math.max(150,r.left-k.left+r.width/2))+'px';balonEl.style.top=Math.min(k.height-10,Math.max(150,r.top-k.top+r.height/2))+'px';
-  balonEl.innerHTML=`<button class="x" type="button" aria-label="Kapat">×</button><p>“${es(d.metin)}”</p>${d.foto?`<img src="${API}/dilek/${d.id}/foto" alt="" loading="lazy">`:''}<small>— ${es(d.ad||'Anonim')} · ${es(IL[d.il].ad)} · ${once}</small><br><button type="button" data-bildir="${d.id}">Uygunsuz mu? Bildir</button>`;
-  $('#kutu').appendChild(balonEl);balonEl.querySelector('.x').onclick=balonKapat}
+  balonEl.innerHTML=`<button class="x" type="button" aria-label="Kapat">×</button><p>“${es(d.metin)}”</p>${d.foto?`<div class="fk"><img src="${API}/dilek/${d.id}/foto" alt="Dileğe eklenen fotoğraf" loading="lazy"><button type="button" class="goster">👁 Fotoğrafı göster</button></div>`:''}<small>— ${es(d.ad||'Anonim')} · ${es(IL[d.il].ad)} · ${once}</small><br><button type="button" data-bildir="${d.id}">Uygunsuz mu? Bildir</button>`;
+  $('#kutu').appendChild(balonEl);balonEl.querySelector('.x').onclick=balonKapat;
+  const gb=balonEl.querySelector('.goster');if(gb)gb.onclick=()=>gb.parentElement.classList.add('acik')}
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-bildir]');if(!b)return;if(!confirm('Bu dileği uygunsuz olarak bildirmek istiyor musun?'))return;
   try{await fetch(`${API}/dilek/${b.dataset.bildir}/sikayet`,{method:'POST'});b.textContent='Bildirildi, teşekkürler'}catch{}});
 

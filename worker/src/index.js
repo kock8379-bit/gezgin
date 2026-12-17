@@ -19,9 +19,9 @@
 //   GET  /dinle?dil=&baslik=&ad=  Sesli rehber: Vikipedi özetini Gemini sesiyle okur (ilk istekte üretilir, sonra saklanır)
 //   POST /dilek          2027 Dilek Haritası: {ad, metin, il, renk, foto?} → Gemini ile otomatik denetlenir
 //   GET  /dilek          Yayındaki dilekler + il sayıları; GET /dilek/:id/foto; POST /dilek/:id/sikayet (2 bildirimde gizlenir)
-//   GET  /yonetim/dilek, POST /yonetim/dilek/:id {durum}
+//   GET  /yonetim/dilek[?hepsi=1], POST /yonetim/dilek/:id {durum: 1 yayın, 0 gizle, -1 reddet, -2 sil} (ADMIN_KEY ya da DILEK_SIFRE)
 //   GET  /saglik         Çalışıyor mu
-// Gizli anahtarlar (wrangler secret): GEMINI_API_KEY, ADMIN_KEY, TUZ
+// Gizli anahtarlar (wrangler secret): GEMINI_API_KEY, ADMIN_KEY, TUZ, DILEK_SIFRE (isteğe bağlı)
 
 const json = (o, s = 200, h = {}) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', ...h } });
 const now = () => Math.floor(Date.now() / 1000);
@@ -310,8 +310,8 @@ async function dilekListe(req, env, h) {
 async function dilekFoto(req, env, h, id) {
   await dilekHazir(env);
   const r = await env.DB.prepare('SELECT foto, fototur, durum FROM dilek WHERE id=?').bind(+id || 0).first();
-  if (!r || !r.foto || (r.durum !== 1 && !yonetici(req, env))) return new Response('yok', { status: 404, headers: h });
-  return new Response(new Uint8Array(r.foto), { headers: { ...h, 'content-type': r.fototur, 'cache-control': r.durum === 1 ? 'public, max-age=86400' : 'no-store', 'x-content-type-options': 'nosniff' } });
+  if (!r || !r.foto || (r.durum !== 1 && !dilekYonetici(req, env))) return new Response('yok', { status: 404, headers: h });
+  return new Response(new Uint8Array(r.foto), { headers: { ...h, 'content-type': r.fototur, 'cache-control': r.durum === 1 ? 'public, max-age=3600' : 'no-store', 'x-content-type-options': 'nosniff' } });
 }
 async function dilekSikayet(req, env, h, id) {
   await dilekHazir(env);
@@ -319,21 +319,34 @@ async function dilekSikayet(req, env, h, id) {
   if (!await sinir(env, `dsik:${k}`, 30, 86400)) return json({ hata: 'çok fazla' }, 429, h);
   await env.DB.prepare('INSERT OR IGNORE INTO dilek_sikayet (dilek,kim) VALUES (?,?)').bind(+id || 0, k).run();
   const n = await env.DB.prepare('SELECT COUNT(*) n FROM dilek_sikayet WHERE dilek=?').bind(+id || 0).first();
-  await env.DB.prepare('UPDATE dilek SET sikayet=?, durum=CASE WHEN ?>=2 AND durum=1 THEN 0 ELSE durum END WHERE id=?').bind(n.n, n.n, +id || 0).run();
+  // fotoğraflı dilek tek bildirimde, yazılı dilek iki bildirimde gizlenir
+  await env.DB.prepare('UPDATE dilek SET sikayet=?, durum=CASE WHEN durum=1 AND (?>=2 OR (?>=1 AND foto IS NOT NULL)) THEN 0 ELSE durum END WHERE id=?').bind(n.n, n.n, n.n, +id || 0).run();
   return json({ tamam: true }, 200, h);
 }
-async function yonetimDilek(req, env, h) {
-  if (!yonetici(req, env)) return json({ hata: 'yetki yok' }, 401, h);
+// Dilek yöneticisi: ADMIN_KEY ya da kullanıcının kendi belirlediği DILEK_SIFRE (GitHub Secrets → sunucu.yml)
+const dilekYonetici = (req, env) => { const a = (req.headers.get('authorization') || '').replace(/^Bearer\s+/i, ''); return !!a && ((!!env.ADMIN_KEY && a === env.ADMIN_KEY) || (!!env.DILEK_SIFRE && a === env.DILEK_SIFRE)) };
+async function yetkiDene(req, env, h) {   // yanlış şifre denemelerine günlük sınır (kaba kuvvete karşı)
+  const k = await kim(req, env), an = `ydene:${k}`;
+  const r = await env.DB.prepare('SELECT sayi, bitis FROM sayac WHERE anahtar=?').bind(an).first();
+  if (r && r.bitis > now() && r.sayi >= 15) return json({ hata: 'Çok fazla yanlış deneme, yarın tekrar dene.' }, 429, h);
+  if (dilekYonetici(req, env)) return null;
+  await sinir(env, an, 1000, 86400);
+  return json({ hata: 'Şifre yanlış.' }, 401, h);
+}
+async function yonetimDilek(req, env, h, url) {
+  { const e = await yetkiDene(req, env, h); if (e) return e }
   await dilekHazir(env);
-  const r = await env.DB.prepare('SELECT id, ad, metin, il, zaman, durum, neden, sikayet, CASE WHEN foto IS NULL THEN 0 ELSE 1 END f FROM dilek WHERE durum<>1 OR sikayet>0 ORDER BY zaman DESC LIMIT 200').all();
+  const hepsi = url && url.searchParams.get('hepsi') === '1';
+  const r = await env.DB.prepare(`SELECT id, ad, metin, il, zaman, durum, neden, sikayet, CASE WHEN foto IS NULL THEN 0 ELSE 1 END f FROM dilek ${hepsi ? '' : 'WHERE durum<>1 OR sikayet>0'} ORDER BY zaman DESC LIMIT 400`).all();
   const s = await env.DB.prepare('SELECT durum, COUNT(*) n FROM dilek GROUP BY durum').all();
   return json({ liste: r.results, ozet: s.results }, 200, { ...h, 'cache-control': 'no-store' });
 }
 async function yonetimDilekDurum(req, env, h, id) {
-  if (!yonetici(req, env)) return json({ hata: 'yetki yok' }, 401, h);
+  { const e = await yetkiDene(req, env, h); if (e) return e }
   const b = await req.json().catch(() => null), d = +b?.durum;
-  if (![1, 0, -1].includes(d)) return json({ hata: 'geçersiz' }, 400, h);
+  if (![1, 0, -1, -2].includes(d)) return json({ hata: 'geçersiz' }, 400, h);
   await dilekHazir(env);
+  if (d === -2) { await env.DB.prepare('DELETE FROM dilek WHERE id=?').bind(+id || 0).run(); await env.DB.prepare('DELETE FROM dilek_sikayet WHERE dilek=?').bind(+id || 0).run(); return json({ tamam: true, silindi: true }, 200, h) }
   await env.DB.prepare('UPDATE dilek SET durum=? WHERE id=?').bind(d, +id || 0).run();
   return json({ tamam: true }, 200, h);
 }
@@ -566,7 +579,7 @@ export default {
       { const m = /^\/dilek\/(\d+)\/(foto|sikayet)$/.exec(p);
         if (m && m[2] === 'foto' && req.method === 'GET') return await dilekFoto(req, env, h, m[1]);
         if (m && m[2] === 'sikayet' && req.method === 'POST') return await dilekSikayet(req, env, h, m[1]); }
-      if (p === '/yonetim/dilek' && req.method === 'GET') return await yonetimDilek(req, env, h);
+      if (p === '/yonetim/dilek' && req.method === 'GET') return await yonetimDilek(req, env, h, url);
       { const m = /^\/yonetim\/dilek\/(\d+)$/.exec(p); if (m && req.method === 'POST') return await yonetimDilekDurum(req, env, h, m[1]); }
       if (p === '/saglik') return json({ tamam: true, ai: !!env.GEMINI_API_KEY }, 200, h);
       if (p === '/ai/plan' && req.method === 'POST') return await aiPlan(req, env, h);

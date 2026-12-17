@@ -1,0 +1,54 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Dilekleri yönet</title>
+<style>
+:root{--bg:#0b1a2b;--card:#12263b;--ink:#f3f6fb;--mute:#9fb2c8;--line:#24405e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,sans-serif}
+.w{max-width:720px;margin:0 auto;padding:18px 14px 60px}h1{font:800 26px Georgia,serif;margin:0 0 4px}p.m{color:var(--mute);margin:0 0 14px;font-size:14px}
+input{width:100%;font:16px system-ui;padding:13px 14px;border-radius:14px;border:1.5px solid var(--line);background:#0e2033;color:var(--ink)}
+button{font:700 15px system-ui;border:0;border-radius:999px;padding:10px 16px;cursor:pointer}
+.ana{background:#ffc23a;color:#2a1c00;width:100%;margin-top:10px;padding:14px}
+.sekme{display:flex;gap:8px;margin:14px 0;flex-wrap:wrap}.sekme button{background:#12263b;color:var(--ink);border:1px solid var(--line)}.sekme button[aria-pressed=true]{background:#ffc23a;color:#2a1c00}
+.d{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:10px 0}
+.d .ust{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mute)}.d p{margin:6px 0 8px;font-size:17px}
+.d img{width:100%;max-height:340px;object-fit:contain;background:#000;border-radius:10px;margin:4px 0 8px}
+.etk{display:inline-block;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700}
+.e1{background:#1f6b3a}.e0{background:#7a5a12}.e-1{background:#7a2020}
+.b{display:flex;gap:8px;flex-wrap:wrap}.sil{background:#c0392b;color:#fff}.giz{background:#33465f;color:#fff}.yay{background:#1f8a4c;color:#fff}
+.neden{color:#ffb4a8;font-size:13px}.bos{color:var(--mute);text-align:center;margin:30px 0}
+#hata{color:#ff9a8a;font-weight:600}
+</style></head><body><div class="w">
+<h1>🌟 Dilekleri yönet</h1><p class="m">Yalnızca senin için. Şifren bu telefonda saklanır; çıkış yapınca silinir.</p>
+<div id="giris"><input id="sifre" type="password" autocomplete="current-password" placeholder="Yönetici şifren"><button class="ana" id="gir" type="button">Giriş</button><p id="hata"></p></div>
+<div id="panel" hidden>
+<div class="sekme"><button type="button" data-f="bekleyen" aria-pressed="true">Bekleyen / bildirilen</button><button type="button" data-f="hepsi" aria-pressed="false">Hepsi</button><button type="button" id="cik">Çıkış</button></div>
+<p class="m" id="ozet"></p><div id="liste"></div></div>
+</div>
+<script>
+const API='https://gezgin-api.gezginharita.workers.dev';
+const $=s=>document.querySelector(s);const es=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const IL={};
+let sifre='';try{sifre=localStorage.getItem('dilek-yonet')||''}catch{}
+let filtre='bekleyen',fotoUrl=[];
+async function istek(yol,ops={}){const r=await fetch(API+yol,{...ops,headers:{...(ops.headers||{}),authorization:'Bearer '+sifre,'content-type':'application/json'}});
+  if(r.status===401||r.status===429){const j=await r.json().catch(()=>({}));throw new Error(j.hata||'Şifre yanlış.')}return r}
+async function yukle(){try{const r=await istek('/yonetim/dilek'+(filtre==='hepsi'?'?hepsi=1':''));const j=await r.json();
+    $('#giris').hidden=true;$('#panel').hidden=false;try{localStorage.setItem('dilek-yonet',sifre)}catch{}
+    const oz={};for(const x of j.ozet||[])oz[x.durum]=x.n;$('#ozet').textContent=`Yayında: ${oz[1]||0} · Bekleyen/gizli: ${oz[0]||0} · Reddedilen: ${oz[-1]||0}`;
+    fotoUrl.forEach(u=>URL.revokeObjectURL(u));fotoUrl=[];
+    const L=j.liste||[];$('#liste').innerHTML=L.length?L.map(d=>{const t=new Date(d.zaman*1000).toLocaleString('tr-TR');
+      const etk=d.durum===1?'<span class="etk e1">Yayında</span>':d.durum===0?'<span class="etk e0">Bekliyor / gizli</span>':'<span class="etk e-1">Reddedildi</span>';
+      return `<div class="d" id="d${d.id}"><div class="ust"><span>${etk} ${d.sikayet?`· ⚠️ ${d.sikayet} bildirim`:''}</span><span>${es(d.il)} · ${t}</span></div>
+      <p>“${es(d.metin)}”</p><div class="m">— ${es(d.ad||'Anonim')}</div>${d.neden?`<div class="neden">Yapay zekâ: ${es(d.neden)}</div>`:''}${d.f?`<img data-foto="${d.id}" alt="">`:''}
+      <div class="b">${d.durum!==1?`<button class="yay" data-id="${d.id}" data-d="1">Yayınla</button>`:''}${d.durum===1?`<button class="giz" data-id="${d.id}" data-d="0">Gizle</button>`:''}<button class="sil" data-id="${d.id}" data-d="-2">Sil</button></div></div>`}).join(''):'<p class="bos">Burada bekleyen bir şey yok 🎉</p>';
+    for(const im of document.querySelectorAll('img[data-foto]')){istek('/dilek/'+im.dataset.foto+'/foto').then(r=>r.ok?r.blob():null).then(b=>{if(b){const u=URL.createObjectURL(b);fotoUrl.push(u);im.src=u}}).catch(()=>{})}
+  }catch(e){$('#giris').hidden=false;$('#panel').hidden=true;$('#hata').textContent=e.message||'Bağlanılamadı.'}}
+$('#gir').onclick=()=>{sifre=$('#sifre').value.trim();if(sifre)yukle()};
+$('#sifre').addEventListener('keydown',e=>{if(e.key==='Enter')$('#gir').click()});
+$('#cik').onclick=()=>{sifre='';try{localStorage.removeItem('dilek-yonet')}catch{}location.reload()};
+document.querySelector('.sekme').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;filtre=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));yukle()});
+$('#liste').addEventListener('click',async e=>{const b=e.target.closest('[data-id]');if(!b)return;const d=+b.dataset.d;
+  if(d===-2&&!confirm('Bu dilek kalıcı olarak silinsin mi? Geri alınamaz.'))return;
+  b.disabled=true;try{await istek('/yonetim/dilek/'+b.dataset.id,{method:'POST',body:JSON.stringify({durum:d})});
+    if(d===-2)document.getElementById('d'+b.dataset.id).remove();else yukle()}catch(err){alert(err.message);b.disabled=false}});
+if(sifre)yukle();
+</script></body></html>
