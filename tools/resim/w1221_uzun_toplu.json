@@ -1,0 +1,48 @@
+{
+ "aspect": "16:9",
+ "refs": [
+  "tools/resim/ref/elif_b_kucuk.jpg"
+ ],
+ "items": [
+  {
+   "name": "w1221_mh_a",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: 2014, night: a large wide-body twin-engine airliner in plain white livery with no logos taking off from a long runway, runway lights and distant city glow, calm clear night sky."
+  },
+  {
+   "name": "w1221_mh_b",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: night cockpit of an airliner seen from behind the two seats, two pilot silhouettes from behind only, glowing instrument panel, dials and screens without numbers, dark sky through the windshield."
+  },
+  {
+   "name": "w1221_mh_c",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: dark air traffic control room at night, a round green radar screen with a single fading blip and no numbers, one controller seen only as a silhouette from behind."
+  },
+  {
+   "name": "w1221_mh_d",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: a lone airliner silhouette flying low over a moonlit dark sea at night, making a wide turn, a faint curved trail behind it, mysterious mood."
+  },
+  {
+   "name": "w1221_mh_e",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: a communications satellite in orbit above the dark night side of Earth, faint glowing signal rings pulsing down toward a vast ocean."
+  },
+  {
+   "name": "w1221_mh_f",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: a search ship and a patrol aircraft over a vast grey stormy ocean, huge waves, overcast sky, sense of an endless empty search area."
+  },
+  {
+   "name": "w1221_mh_g",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: deep sea: a yellow autonomous underwater vehicle gliding above a dark rugged ocean floor, sweeping a fan-shaped sonar beam of soft light, deep blue darkness."
+  },
+  {
+   "name": "w1221_mh_h",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: a single white piece of an aircraft wing flap lying on a black volcanic tropical beach, gentle waves, palm trees, overcast morning, nobody around."
+  },
+  {
+   "name": "w1221_tu_a",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: an old wooden study desk with open antique books, folded old maps, a brass globe and a burning candle, warm inviting storybook mood, nobody in the room."
+  },
+  {
+   "name": "w1221_tu_b",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: the same kind of old wooden study desk at night, closed antique books stacked, the candle burned low, moonlight through a window, a small toy sailing ship and a brass telescope on the desk, nobody in the room."
+  }
+ ]
+}
