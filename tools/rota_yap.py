@@ -104,7 +104,24 @@ def sayfa(s, R, uz):
     for k, val in v.items():
         out = out.replace('{{' + k + '}}', val)
     assert '{{' not in out, 'şablonda doldurulmamış alan var'
-    return out
+    return ld_ekle(out, s, uz)
+
+
+def ld_ekle(out, s, uz):
+    """Google için yapılandırılmış veri: TouristTrip (duraklar sırayla) + BreadcrumbList."""
+    url = f'https://gezginharita.com/rota/{s["id"]}/'
+    trip = {'@context': 'https://schema.org', '@type': 'TouristTrip', 'name': s['baslik'], 'description': s['aciklama'],
+            'url': url, 'inLanguage': 'tr', 'touristType': ['Tarih meraklıları', 'Yürüyüş severler'],
+            'provider': {'@type': 'Organization', 'name': 'Gezgin Harita', 'url': 'https://gezginharita.com/'},
+            'itinerary': {'@type': 'ItemList', 'numberOfItems': len(s['duraklar']), 'itemListElement': [
+                {'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'TouristAttraction', 'name': p['ad'], 'description': p['metin'],
+                 'geo': {'@type': 'GeoCoordinates', 'latitude': p['lat'], 'longitude': p['lon']}}} for i, p in enumerate(s['duraklar'])]}}
+    bc = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': 1, 'name': 'Gezgin', 'item': 'https://gezginharita.com/'},
+        {'@type': 'ListItem', 'position': 2, 'name': 'Yürüyüş rotaları', 'item': 'https://gezginharita.com/rota/'},
+        {'@type': 'ListItem', 'position': 3, 'name': s['baslik'], 'item': url}]}
+    js = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False).replace("</", "<\\/")}</script>' for x in (trip, bc))
+    return out.replace('</head>', js + '</head>', 1) if 'application/ld+json' not in out else out
 
 
 def ek(ad):
