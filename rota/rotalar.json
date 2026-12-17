@@ -33,17 +33,6 @@
   "wiki": "en:Museum of Anatolian Civilizations"
  },
  {
-  "id": "edirne-merkez",
-  "url": "/rota/edirne-merkez/",
-  "ad": "Edirne’de dört başyapıt",
-  "sehir": "Edirne",
-  "alt": "4 durak · 1,7 km · ~1,5 saat (içeri girmeden)",
-  "lat": 41.67709,
-  "lon": 26.55594,
-  "foto": "",
-  "wiki": "en:Selimiye Mosque, Edirne"
- },
- {
   "id": "sivas-medreseler",
   "url": "/rota/sivas-medreseler/",
   "ad": "Sivas’ta 800 yıllık medreseler",
@@ -66,17 +55,6 @@
   "wiki": "en:Yakutiye Madrasa"
  },
  {
-  "id": "amasya-pontus",
-  "url": "/rota/amasya-pontus/",
-  "ad": "Amasya’da Pontus kralları",
-  "sehir": "Amasya",
-  "alt": "3 durak · 1,2 km · ~1,5 saat (içeri girmeden)",
-  "lat": 40.6509,
-  "lon": 35.82691,
-  "foto": "",
-  "wiki": "en:Amasya Museum"
- },
- {
   "id": "safranbolu-carsi",
   "url": "/rota/safranbolu-carsi/",
   "ad": "Safranbolu’da Osmanlı çarşısı",
@@ -97,17 +75,6 @@
   "lon": 37.38568,
   "foto": "",
   "wiki": "en:Zeugma Mosaic Museum"
- },
- {
-  "id": "bursa-hanlar",
-  "url": "/rota/bursa-hanlar/",
-  "ad": "Bursa’da ilk başkentin izinde",
-  "sehir": "Bursa",
-  "alt": "5 durak · 2,2 km · ~2 saat (içeri girmeden)",
-  "lat": 40.18373,
-  "lon": 29.0664,
-  "foto": "",
-  "wiki": "tr:Osman Gazi Türbesi"
  },
  {
   "id": "konya-selcuklu",
@@ -141,17 +108,6 @@
   "lon": 28.97561,
   "foto": "",
   "wiki": "en:Galata Tower"
- },
- {
-  "id": "eminonu-suleymaniye",
-  "url": "/rota/eminonu-suleymaniye/",
-  "ad": "Eminönü’nden Süleymaniye’ye",
-  "sehir": "İstanbul",
-  "alt": "4 durak · 1,2 km · ~2 saat (içeri girmeden)",
-  "lat": 41.01683,
-  "lon": 28.96883,
-  "foto": "",
-  "wiki": "en:New Mosque, Istanbul"
  },
  {
   "id": "beyazit-kapalicarsi",
@@ -196,17 +152,6 @@
   "lon": 28.93437,
   "foto": "",
   "wiki": "en:Zal Mahmud Pasha Mosque"
- },
- {
-  "id": "dolmabahce-besiktas",
-  "url": "/rota/dolmabahce-besiktas/",
-  "ad": "Dolmabahçe’den Beşiktaş’a",
-  "sehir": "İstanbul",
-  "alt": "4 durak · 1,4 km · ~1,5 saat (içeri girmeden)",
-  "lat": 41.0399,
-  "lon": 29.00219,
-  "foto": "",
-  "wiki": "en:Dolmabahçe Clock Tower"
  },
  {
   "id": "istiklal-tunel",
@@ -405,17 +350,6 @@
   "lon": 36.55229,
   "foto": "",
   "wiki": "en:Gök Medrese, Tokat"
- },
- {
-  "id": "kars-kale",
-  "url": "/rota/kars-kale/",
-  "ad": "Kars’ta kale ve taş köprü",
-  "sehir": "Kars",
-  "alt": "3 durak · 0,8 km · ~1 saat",
-  "lat": 40.61216,
-  "lon": 43.09002,
-  "foto": "",
-  "wiki": "en:Castle of Kars"
  },
  {
   "id": "iznik-merkez",
@@ -2330,5 +2264,71 @@
   "lon": 29.12434,
   "foto": "",
   "wiki": "en:Prinkipo"
+ },
+ {
+  "id": "amasya-pontus",
+  "url": "/rota/amasya-pontus/",
+  "ad": "Amasya’da Pontus kralları",
+  "sehir": "Amasya",
+  "alt": "3 durak · 1,2 km · ~1,5 saat (içeri girmeden)",
+  "lat": 40.6509,
+  "lon": 35.82691,
+  "foto": "",
+  "wiki": "en:Amasya Museum"
+ },
+ {
+  "id": "bursa-hanlar",
+  "url": "/rota/bursa-hanlar/",
+  "ad": "Bursa’da ilk başkentin izinde",
+  "sehir": "Bursa",
+  "alt": "5 durak · 2,2 km · ~2 saat (içeri girmeden)",
+  "lat": 40.18373,
+  "lon": 29.0664,
+  "foto": "",
+  "wiki": "tr:Osman Gazi Türbesi"
+ },
+ {
+  "id": "dolmabahce-besiktas",
+  "url": "/rota/dolmabahce-besiktas/",
+  "ad": "Dolmabahçe’den Beşiktaş’a",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 1,4 km · ~1,5 saat (içeri girmeden)",
+  "lat": 41.0399,
+  "lon": 29.00219,
+  "foto": "",
+  "wiki": "en:Dolmabahçe Clock Tower"
+ },
+ {
+  "id": "edirne-merkez",
+  "url": "/rota/edirne-merkez/",
+  "ad": "Edirne’de dört başyapıt",
+  "sehir": "Edirne",
+  "alt": "4 durak · 1,7 km · ~1,5 saat (içeri girmeden)",
+  "lat": 41.67709,
+  "lon": 26.55594,
+  "foto": "",
+  "wiki": "en:Selimiye Mosque, Edirne"
+ },
+ {
+  "id": "eminonu-suleymaniye",
+  "url": "/rota/eminonu-suleymaniye/",
+  "ad": "Eminönü’nden Süleymaniye’ye",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 1,2 km · ~2 saat (içeri girmeden)",
+  "lat": 41.01683,
+  "lon": 28.96883,
+  "foto": "",
+  "wiki": "en:New Mosque, Istanbul"
+ },
+ {
+  "id": "kars-kale",
+  "url": "/rota/kars-kale/",
+  "ad": "Kars’ta kale ve taş köprü",
+  "sehir": "Kars",
+  "alt": "3 durak · 0,8 km · ~1 saat",
+  "lat": 40.61216,
+  "lon": 43.09002,
+  "foto": "",
+  "wiki": "en:Castle of Kars"
  }
 ]
