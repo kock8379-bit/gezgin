@@ -1,0 +1,88 @@
+{
+ "audio": "/home/claude/w/v/c5-yuba/mix.wav",
+ "dur": 61.02,
+ "brand": "KAPANMAYAN DOSYALAR",
+ "accent": [
+  222,
+  72,
+  64
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_suc_b.png",
+ "teaser": "FBI'ın bile çözemediği iki küçük not.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1221_c5-yuba_a.png",
+   "t0": 0.0,
+   "text": "1978'de beş arkadaş bir basketbol maçından dönerken kayboldu. Arabaları, gitmeleri için hiçbir sebep olmayan karlı bir dağda bulundu.",
+   "speech": [
+    0.1,
+    9.74
+   ],
+   "hook": "5 arkadaş iz bırakmadan"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c5-yuba_b.png",
+   "t0": 10.11,
+   "text": "24 Şubat gecesi Kaliforniya'da beş arkadaş, Chico'da bir üniversite basketbol maçını izledi.",
+   "speech": [
+    10.26,
+    15.8
+   ],
+   "chip": "KALİFORNİYA · 1978"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c5-yuba_c.png",
+   "t0": 16.17,
+   "text": "Maçtan sonra Yuba City'deki evlerine doğru yola çıktılar. Ama eve hiç varamadılar.",
+   "speech": [
+    16.32,
+    21.52
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c5-yuba_a.png",
+   "t0": 21.89,
+   "text": "Dört gün sonra arabaları, evlerinden çok uzakta, Plumas Ulusal Ormanı'nda karlı bir dağ yolunda bulundu.",
+   "speech": [
+    22.04,
+    27.84
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c5-yuba_a.png",
+   "t0": 28.16,
+   "text": "Araba çalışır durumdaydı ve deposunda benzin vardı. Neden orada bırakıldığını kimse açıklayamadı.",
+   "speech": [
+    28.16,
+    35.9
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c5-yuba_d.png",
+   "t0": 36.27,
+   "text": "Haziranda dördüne ulaşıldı; hiçbiri hayatta değildi. Birinin bulunduğu orman karavanında bir yıl yetecek kuru yiyecek açılmadan duruyordu.",
+   "speech": [
+    36.37,
+    45.39
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c5-yuba_d.png",
+   "t0": 45.76,
+   "text": "Beşinci arkadaş Gary Mathias ise hiç bulunamadı. Karavanda yalnızca onun spor ayakkabıları vardı.",
+   "speech": [
+    45.91,
+    51.75
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c5-yuba_c.png",
+   "t0": 52.12,
+   "text": "Sence o gece o dağ yoluna neden saptılar? Yorumlara yaz. Çünkü beş arkadaşın son yolculuğu hâlâ çözülemedi.",
+   "speech": [
+    52.27,
+    59.17
+   ]
+  }
+ ]
+}

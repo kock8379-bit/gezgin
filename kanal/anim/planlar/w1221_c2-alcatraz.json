@@ -1,0 +1,88 @@
+{
+ "audio": "/home/claude/w/v/c2-alcatraz/mix.wav",
+ "dur": 60.3,
+ "brand": "KAPANMAYAN DOSYALAR",
+ "accent": [
+  222,
+  72,
+  64
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_suc_b.png",
+ "teaser": "Dünyanın 8. harikası iz bırakmadan kayboldu.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1221_c2-alcatraz_a.png",
+   "t0": 0.0,
+   "text": "1962'de üç adam, kaçılması imkânsız denen hapishaneden kaçtı. Yataklarında uyuyan sahte kafalar bıraktılar.",
+   "speech": [
+    0.15,
+    7.53
+   ],
+   "hook": "Kaçılmaz denen yerden kaçış"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c2-alcatraz_b.png",
+   "t0": 7.9,
+   "text": "Alcatraz, San Francisco Körfezi'nin soğuk ve akıntılı sularıyla çevrili bir adadaki federal hapishaneydi.",
+   "speech": [
+    8.05,
+    13.73
+   ],
+   "chip": "ALCATRAZ · 1962"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c2-alcatraz_c.png",
+   "t0": 14.1,
+   "text": "Frank Morris ile kardeşler John ve Clarence Anglin, aylarca bilenmiş kaşıklarla hücrelerinin duvarını oydular.",
+   "speech": [
+    14.25,
+    20.71
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c2-alcatraz_c.png",
+   "t0": 21.08,
+   "text": "Gardiyanları kandırmak için kâğıt hamurundan gerçeğe benzeyen kafalar yaptılar ve yataklarına yerleştirdiler.",
+   "speech": [
+    21.23,
+    26.71
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c2-alcatraz_d.png",
+   "t0": 27.02,
+   "text": "11 Haziran gecesi, elli kadar yağmurluktan yaptıkları bir salla karanlık sulara açıldılar.",
+   "speech": [
+    27.17,
+    32.51
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c2-alcatraz_a.png",
+   "t0": 32.88,
+   "text": "Sabah sahte kafalar fark edildi. Ama üç adamdan bir daha haber alınamadı. FBI dosyayı 1979'da kapattı.",
+   "speech": [
+    33.03,
+    40.41
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c2-alcatraz_d.png",
+   "t0": 40.78,
+   "text": "2013'te San Francisco polisine John Anglin imzalı bir mektup geldi. Hayattayım ama hastayım, diyordu. İncelemeler sonuçsuz kaldı.",
+   "speech": [
+    40.93,
+    49.79
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c2-alcatraz_b.png",
+   "t0": 50.16,
+   "text": "Sence o gece körfezi geçebildiler mi? Yorumlara yaz. Çünkü o sahte kafalar, hâlâ cevabı olmayan bir sorunun ilk ipucu.",
+   "speech": [
+    50.31,
+    58.45
+   ]
+  }
+ ]
+}

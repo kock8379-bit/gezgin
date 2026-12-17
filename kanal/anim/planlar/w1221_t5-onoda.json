@@ -1,0 +1,89 @@
+{
+ "audio": "/home/claude/w/v/t5-onoda/mix.wav",
+ "dur": 61.11,
+ "brand": "TARİHİN DİPNOTU",
+ "accent": [
+  236,
+  182,
+  84
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_tarih_a.png",
+ "teaser": "Tarihin en kısa saltanatı: sadece 20 dakika.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1221_t5-onoda_a.png",
+   "t0": 0.0,
+   "text": "Bilmece: Savaş bittikten sonra bir asker ormanda kaç yıl daha bekledi? Beş mi, on beş mi, yirmi dokuz mu? Üç, iki, bir!",
+   "speech": [
+    0.15,
+    10.03
+   ],
+   "hook": "5 mi, 15 mi, 29 mu?"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t5-onoda_a.png",
+   "t0": 10.4,
+   "text": "Cevap: tam yirmi dokuz yıl! Japon asker Hiroo Onoda, İkinci Dünya Savaşı'nın bittiğine bir türlü inanmadı.",
+   "speech": [
+    10.55,
+    17.59
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t5-onoda_b.png",
+   "t0": 17.905,
+   "text": "Aralık 1944'te Filipinler'deki Lubang Adası'na gönderildi. Emri açıktı: asla teslim olma.",
+   "speech": [
+    18.055,
+    24.075
+   ],
+   "chip": "LUBANG ADASI · 1944"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t5-onoda_c.png",
+   "t0": 24.445,
+   "text": "1945'te savaş bitti. Ama Onoda, ormana atılan bildirilerin düşman hilesi olduğunu düşündü.",
+   "speech": [
+    24.595,
+    30.255
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t5-onoda_a.png",
+   "t0": 30.625,
+   "text": "Yıllar geçti, yanındaki askerler teker teker ayrıldı. O ise ormanda görevine devam etti.",
+   "speech": [
+    30.685,
+    36.245
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t5-onoda_d.png",
+   "t0": 36.615,
+   "text": "1974'te genç bir Japon gezgin, Norio Suzuki, onu buldu. Ama Onoda yine teslim olmadı. Emri ancak komutanından alabilirdi.",
+   "speech": [
+    36.675,
+    45.135
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t5-onoda_d.png",
+   "t0": 45.465,
+   "text": "Eski komutanı Binbaşı Yoshimi Taniguchi adaya geldi ve 9 Mart 1974'te onu görevinden resmen çözdü.",
+   "speech": [
+    45.615,
+    52.175
+   ],
+   "chip": "1974"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t5-onoda_d.png",
+   "t0": 52.545,
+   "text": "Doğru bildin mi? Yorumlara yaz. Ve unutma: savaş bittikten sonra ormanda yirmi dokuz yıl daha bekleyen bir asker vardı.",
+   "speech": [
+    52.695,
+    59.255
+   ]
+  }
+ ]
+}

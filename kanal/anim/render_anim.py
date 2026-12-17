@@ -13,6 +13,7 @@ def font(p,s,v=None):
 ANTON=G+"anton/Anton-Regular.ttf"; SANS=G+"montserrat/Montserrat[wght].ttf"
 plan=json.load(open(sys.argv[1])); out=sys.argv[2]
 AC=tuple(plan.get("accent",[232,180,80]))
+def TRU(x): return x.replace("i","İ").replace("ı","I").upper()  # Türkçe büyük harf
 FT=font(SANS,58,"ExtraBold"); FK=font(SANS,74,"Black"); FY=font(SANS,34,"Bold"); FYT=font(SANS,46,"ExtraBold"); FH=font(ANTON,118); FB=font(SANS,30,"Bold"); FC=font(SANS,38,"Bold")
 imgs={}
 MASK=None
@@ -48,7 +49,7 @@ def overlay(fr,s,ta,t):
     lay=Image.new("RGBA",(W,H)); d=ImageDraw.Draw(lay)
     d.text((70,90),plan["brand"],font=FB,fill=AC+(235,)); d.line((70,132,70+d.textlength(plan["brand"],font=FB),132),fill=AC+(180,),width=3)
     if s.get("hook"):
-        ls=wrap(d,s["hook"].upper(),FH,W-140); y=1180-len(ls)*130
+        ls=wrap(d,TRU(s["hook"]),FH,W-140); y=1180-len(ls)*130
         for i,l in enumerate(ls):
             sc=min(1,ta*1.6); d.text((W/2,y+i*130),l,font=FH,anchor="mm",fill=(AC if i==len(ls)-1 else (255,255,255))+(int(255*sc),),stroke_width=5,stroke_fill=(0,0,0,int(200*sc)))
     if s.get("text") and s.get("speech"):

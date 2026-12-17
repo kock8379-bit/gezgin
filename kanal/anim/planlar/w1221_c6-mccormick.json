@@ -1,0 +1,88 @@
+{
+ "audio": "/home/claude/w/v/c6-mccormick/mix.wav",
+ "dur": 76.29,
+ "brand": "KAPANMAYAN DOSYALAR",
+ "accent": [
+  222,
+  72,
+  64
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_suc_b.png",
+ "teaser": "Pazar 21:00 - MH370 uçağına ne oldu?",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1221_c6-mccormick_a.png",
+   "t0": 0.0,
+   "text": "1999'da bir adamın cebinden iki not çıktı. FBI'ın şifre uzmanları bile bu notları bugün hâlâ okuyamıyor.",
+   "speech": [
+    0.1,
+    7.72
+   ],
+   "hook": "FBI bile çözemedi"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c6-mccormick_a.png",
+   "t0": 8.09,
+   "text": "30 Haziran 1999'da Missouri'de bir mısır tarlasında Ricky McCormick adında bir adam ölü bulundu.",
+   "speech": [
+    8.24,
+    17.62
+   ],
+   "chip": "MISSOURI · 1999"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c6-mccormick_a.png",
+   "t0": 17.99,
+   "text": "Cebinde el yazısıyla dolu iki kâğıt vardı. Harfler, sayılar ve parantezler, anlamsız gibi görünen satırlar hâlinde dizilmişti.",
+   "speech": [
+    18.14,
+    29.22
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c6-mccormick_c.png",
+   "t0": 29.59,
+   "text": "Notlar FBI'ın şifre çözme birimine gönderildi. Uzmanlar yıllarca uğraştı ama anlamını çözemedi.",
+   "speech": [
+    29.74,
+    38.56
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c6-mccormick_c.png",
+   "t0": 38.93,
+   "text": "Yetkililer ölümü olası bir cinayet olarak ele aldı. Ama ne bir şüpheli bulundu ne de bir açıklama.",
+   "speech": [
+    39.08,
+    46.86
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c6-mccormick_d.png",
+   "t0": 47.13,
+   "text": "2011'de FBI şaşırtıcı bir adım attı. Notları internette yayımladı ve halktan yardım istedi.",
+   "speech": [
+    47.28,
+    55.6
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c6-mccormick_c.png",
+   "t0": 55.97,
+   "text": "Binlerce kişi denedi. Bu notlar bugün hâlâ FBI'ın çözülemeyen şifreleri arasında.",
+   "speech": [
+    56.12,
+    63.72
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c6-mccormick_d.png",
+   "t0": 64.09,
+   "text": "Sence bu notlar bir şifre mi, yoksa anlamsız karalamalar mı? Yorumlara yaz. Çünkü cevap, o iki küçük kâğıtta saklı.",
+   "speech": [
+    64.24,
+    74.44
+   ]
+  }
+ ]
+}

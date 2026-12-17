@@ -1,0 +1,89 @@
+{
+ "audio": "/home/claude/w/v/t4-yavuz/mix.wav",
+ "dur": 60.67,
+ "brand": "TARİHİN DİPNOTU",
+ "accent": [
+  236,
+  182,
+  84
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_tarih_a.png",
+ "teaser": "Savaş bitti. Ama bir asker ormanda kaç yıl bekledi?",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_a.png",
+   "t0": 0.0,
+   "text": "1914'te iki Alman savaş gemisi bir günde Osmanlı gemisi oldu. Alman denizciler de başlarına fes taktı.",
+   "speech": [
+    0.0,
+    6.9
+   ],
+   "hook": "Bir günde Osmanlı gemisi"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_b.png",
+   "t0": 7.18,
+   "text": "Ağustos 1914. Savaş yeni başlamıştı ve İngiliz donanması iki Alman gemisini kovalıyordu: Goeben ve Breslau.",
+   "speech": [
+    7.33,
+    14.63
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_b.png",
+   "t0": 14.92,
+   "text": "Gemiler 10 Ağustos'ta Çanakkale Boğazı'na ulaştı. Osmanlı ise o sırada henüz tarafsızdı.",
+   "speech": [
+    15.07,
+    20.29
+   ],
+   "chip": "ÇANAKKALE · 1914"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_c.png",
+   "t0": 20.59,
+   "text": "Bu arada İngiltere, Osmanlı'nın halk bağışlarıyla da ödediği iki zırhlıya el koymuştu: Sultan Osman ve Reşadiye.",
+   "speech": [
+    20.74,
+    27.54
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_a.png",
+   "t0": 27.91,
+   "text": "Öfke büyüktü. 16 Ağustos'ta Alman gemileri Osmanlı donanmasına katıldı ve adları değişti: Yavuz Sultan Selim ve Midilli.",
+   "speech": [
+    28.06,
+    36.02
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_d.png",
+   "t0": 36.39,
+   "text": "Ama gemilerde yine Alman denizciler vardı. Komutanları da Alman amiral Wilhelm Souchon'du.",
+   "speech": [
+    36.54,
+    41.66
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_d.png",
+   "t0": 42.03,
+   "text": "29 Ekim 1914'te bu gemiler Karadeniz'de Rus limanlarını bombaladı. Bu baskın, Osmanlı'yı savaşın içine çekti.",
+   "speech": [
+    42.18,
+    49.16
+   ],
+   "chip": "KARADENİZ · 1914"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_d.png",
+   "t0": 49.48,
+   "text": "Sence bu iki gemi olmasaydı tarih farklı mı yazılırdı? Yorumlara yaz. Her şey, bir günde Osmanlı gemisi olan o iki Alman gemisiyle başladı.",
+   "speech": [
+    49.63,
+    58.91
+   ]
+  }
+ ]
+}

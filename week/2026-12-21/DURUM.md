@@ -1,4 +1,6 @@
-# Hafta 2026-12-21 → 2026-12-27 — Durum (1. gün: 2026-12-16)
+# Hafta 2026-12-21 → 2026-12-27 — Durum (1. gün: 2026-12-16, 2. gün: 2026-12-17)
+
+**TÜM VİDEOLAR TESLİM EDİLDİ (17 Ara 2026)** — 6+1 Tarihin Dipnotu (Pzt videosu 16 Ara), 6+1 Kapanmayan Dosyalar, 7 Pop Physics, 2 kapak; yükleme listesi gönderildi (`yukleme_listesi.md`). Bu hafta için başka iş yok.
 
 BÜTÇE MODU geçerli (1 Ocak 2027'ye kadar): resimler yalnız `kontrol=toplu`, Short başına ≤4 kare, uzun başına ≤8 kare, video üretimi yok.
 OLD CASE FILES ARCHIVE durduruldu: İngilizce metin/ses/video yok.
@@ -35,13 +37,18 @@ Teaser (YARIN kutusu) önerileri: her video bir sonrakinin hook cümlesini kulla
   - **Bu hafta istenen kare: 53 (48 + 5). Kullanılan: 47.** Kareler yalnız run artifact'larında (`ses-<run_id>/resim/`, 14 gün). kanal/img'ye konmadı.
   - Sahne→kare eşlemesi: `sahne_plani.json` (anahtar = slug, sahne no → kare adı; düzeltilmiş kareler 49754602239'dan alınacak).
 
-## Kalan (yarın, 17 Ara)
-- [ ] Seslendirme (4 istek):
-  - `w1221_uzun_tr.txt` (1 istek, stil gizemli belgesel): önce 2 düzeltme cümlesi (suc_37, suc_19), sonra MH370 30 sahne. `split_bodi.py` metni: [suc 37 satırı, suc 19 satırı] + uzun_tr.txt.
-  - `w1221_tarih_uzun.txt` (3 bölüm = 3 istek, stil canlı tarih anlatıcısı). Bölüm 1–2 sonundaki "Devam edelim." ve 3 sonundaki "Görüşmek üzere." atılacak. Bölüm başlıkları (## satırları) okunmaz, ekranda kart olarak gösterilir.
-- [ ] Uzun videolar için kareler (16:9, ≤8 kare/uzun, toplu mod): tarih uzun derlemesi büyük ölçüde Short karelerini kullanabilir (9:16 kareleri bulanık arka planla 16:9'a yerleştir) + 2–4 yeni 16:9 kare; MH370 için ≤8 yeni 16:9 kare (uçak siluetleri, okyanus, radar ekranı; gerçek yüz yok, yolcu/aile görseli yok).
-- [ ] Render (render_anim.py, plan json'ları; kelime altyazısı, döngü sonu, teaser, maskot) + verify_audio.py + burst_check.py, teslim.
-- [ ] Kapaklar 1280x720 (iki uzun video).
+## Bitti (17 Ara, 2. gün)
+- [x] Seslendirme 4 istek (Bodi, gemini-3.8-flash-tts): run **50009738911** `w1221-uzun-tr` (suc_37 + suc_19 düzeltmeleri + MH370, 312 sn; sona atılacak "Görüşmek üzere." eklendi) · run **50009751646** `w1221-tarih-uzun-1/2/3` (184/138/136 sn).
+  - Bölme: tools/split_bodi.py, hizalama json'ları `sahne_hizalama/uzun/`. Whisper kontrolü: suc_19 artık "1716" okunuyor (doğru); düşük eşleşmeler sadece sayı yazımı farkı (elle dinlenip kontrol edildi).
+- [x] Kareler: `tools/resim/w1221_uzun_toplu.json` (16:9, 10 kare: MH370 8 + tarih derleme 2), toplu run **50009853515**, 10/10, hepsi iyi, yeniden üretim yok.
+  - **Bu hafta istenen toplam kare: 63 (53 + 10).** Uzun tarih derlemesi Short karelerini (bulanık arka planlı 9:16) tekrar kullandı.
+- [x] Render: 5 tarih + 6 suç Short (render_anim.py, kelime altyazısı, hook, çip, teaser, maskot, döngü sonu), 2 uzun (yeni `kanal/anim/render_anim16.py`: 16:9, bölüm kartları, 9:16 kareleri bulanık arka planla yerleştirir). Betikler: `kanal/anim/w1221/` (build_short.py, build_long.py, cut.py, verify_w1221.py, kapak.py). Planlar `kanal/anim/planlar/`.
+  - Düzeltmeler: render_anim'de hook büyük harfi Türkçe değildi ("GEMIDE") → TRU() eklendi, etkilenen videolar yeniden render edildi. Wojtek bilmecesinde ilk kare cevabı (ayıyı) gösteriyordu → 1. sahnede bulanık/karartılmış kare.
+  - verify (Whisper, eşleşme>0.75): 11 Short OK (0.78–0.93); burst_check: hepsi temiz.
+- [x] Kapaklar 1280x720 (MH370, tarih derleme).
+- [x] Pop Physics 7 video (crusher 23/31, grow 14/15, ringrace 28, colorwar 45, colorwar6 42) + baş/son soru bandı (`kanal/bounce/qtext.py`). volumedetect: ortalama −15…−17 dB, tepe ≤0 dB (normal).
+- [x] Teslim (SendUserFile, 20 video + 2 kapak, teslim_20261217) + yükleme listesi (SendUserMessage): `yukleme_listesi.md`.
+- Not: 25 Aralık civarı Tarihin Dipnotu tip karşılaştırma raporu (PIPELINE) hâlâ yapılacak.
 
 ## Doğruluk notları
 - 335 Yıl Savaşı: savaşın hukuki geçerliliği tartışmalı (Tromp'un yetkisi yoktu, 1654 Westminster) — metin bunu söylüyor. Barış: 17 Nisan 1986, büyükelçi Rein Huydecoper.

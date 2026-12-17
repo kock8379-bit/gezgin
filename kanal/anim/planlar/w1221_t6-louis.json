@@ -1,0 +1,88 @@
+{
+ "audio": "/home/claude/w/v/t6-louis/mix.wav",
+ "dur": 54.81,
+ "brand": "TARİHİN DİPNOTU",
+ "accent": [
+  236,
+  182,
+  84
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_tarih_a.png",
+ "teaser": "Pazar 21:00 - haftanın 6 hikâyesi tek videoda.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1221_t6-louis_a.png",
+   "t0": 0.0,
+   "text": "Tarihin en kısa saltanatı, anlatılana göre yalnızca yirmi dakika sürdü.",
+   "speech": [
+    0.15,
+    4.69
+   ],
+   "hook": "20 dakikalık kral"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t6-louis_b.png",
+   "t0": 4.99,
+   "text": "1830 yazı, Paris. Temmuz Devrimi patlamış, halk sokaklara dökülmüştü. Kral Onuncu Charles tahtını kaybetmek üzereydi.",
+   "speech": [
+    5.14,
+    13.48
+   ],
+   "chip": "PARİS · 1830"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t6-louis_c.png",
+   "t0": 13.85,
+   "text": "2 Ağustos'ta yaşlı kral tahttan çekilme belgesini imzaladı. Sıradaki varis, oğlu Louis Antoine'dı.",
+   "speech": [
+    13.97,
+    20.05
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t6-louis_a.png",
+   "t0": 20.42,
+   "text": "Kâğıt üzerinde, o anda Fransa'nın yeni kralı oydu: On Dokuzuncu Louis.",
+   "speech": [
+    20.57,
+    25.29
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t6-louis_c.png",
+   "t0": 25.66,
+   "text": "Ama Louis Antoine de aynı gün, isteksizce de olsa belgeyi imzaladı ve tahttan vazgeçti.",
+   "speech": [
+    25.81,
+    31.51
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t6-louis_d.png",
+   "t0": 31.87,
+   "text": "Tahtı küçük yeğeni Henri'ye bıraktılar. Ama meclis başka birini seçti ve Louis Philippe, Fransızların Kralı oldu.",
+   "speech": [
+    32.02,
+    38.78
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t6-louis_c.png",
+   "t0": 39.15,
+   "text": "Tarihçiler bu yirmi dakikayı tartışıyor. Louis Antoine kendini hiç kral saymadı.",
+   "speech": [
+    39.3,
+    43.68
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t6-louis_d.png",
+   "t0": 44.05,
+   "text": "Sence yirmi dakikalık bir kral, gerçekten kral sayılır mı? Yorumlara yaz. Çünkü bu sorunun cevabı, tarihin en kısa saltanatında saklı.",
+   "speech": [
+    44.2,
+    52.96
+   ]
+  }
+ ]
+}

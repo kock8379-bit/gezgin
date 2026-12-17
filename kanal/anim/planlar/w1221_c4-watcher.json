@@ -1,0 +1,88 @@
+{
+ "audio": "/home/claude/w/v/c4-watcher/mix.wav",
+ "dur": 61.97,
+ "brand": "KAPANMAYAN DOSYALAR",
+ "accent": [
+  222,
+  72,
+  64
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_suc_b.png",
+ "teaser": "Beş arkadaş maç dönüşü kayboldu.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1221_c4-watcher_a.png",
+   "t0": 0.0,
+   "text": "2014'te bir aile hayallerindeki evi aldı. Birkaç gün sonra posta kutusundan bir mektup çıktı. İmza: Gözcü.",
+   "speech": [
+    0.0,
+    8.66
+   ],
+   "hook": "İmza: Gözcü"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c4-watcher_a.png",
+   "t0": 9.03,
+   "text": "Derek ve Maria Broaddus, New Jersey'nin Westfield kasabasındaki 657 Boulevard adresli evi 1,3 milyon dolara satın aldı.",
+   "speech": [
+    9.17,
+    17.47
+   ],
+   "chip": "WESTFIELD · 2014"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c4-watcher_b.png",
+   "t0": 17.84,
+   "text": "Daha taşınmadan, daktiloyla yazılmış imzasız bir mektup geldi. Yazar, evin yeni sahiplerine hoş geldiniz diyordu.",
+   "speech": [
+    17.99,
+    25.37
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c4-watcher_b.png",
+   "t0": 25.74,
+   "text": "Mektuba göre yazarın ailesi bu evi kuşaklardır izliyordu. Ve izlemeye devam edecekti.",
+   "speech": [
+    25.89,
+    31.47
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c4-watcher_c.png",
+   "t0": 31.84,
+   "text": "Sonraki mektuplar daha da ürkütücüydü. Yazar, evde olanları biliyor, aileyi yakından tanıyormuş gibi yazıyordu.",
+   "speech": [
+    31.99,
+    39.13
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c4-watcher_d.png",
+   "t0": 39.5,
+   "text": "Aile eve hiç taşınmadı. Polis, özel dedektifler ve DNA incelemeleri mektupların yazarını bulamadı.",
+   "speech": [
+    39.65,
+    46.79
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c4-watcher_d.png",
+   "t0": 47.16,
+   "text": "Ev 2019'da zararına satıldı. Gözcü'nün kim olduğu bugün hâlâ bilinmiyor.",
+   "speech": [
+    47.31,
+    52.93
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c4-watcher_c.png",
+   "t0": 53.27,
+   "text": "Sence o mektupları kim yazdı? Yorumlara yaz. Çünkü belki de o evi hâlâ izleyen biri var: Gözcü.",
+   "speech": [
+    53.42,
+    60.12
+   ]
+  }
+ ]
+}

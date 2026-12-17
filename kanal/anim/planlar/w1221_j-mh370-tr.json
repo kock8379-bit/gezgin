@@ -1,0 +1,313 @@
+{
+ "audio": "/home/claude/w/v/j-mh370-tr/mix.wav",
+ "dur": 295.36,
+ "brand": "KAPANMAYAN DOSYALAR",
+ "accent": [
+  222,
+  72,
+  64
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_suc_b.png",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_a.png",
+   "t0": 0.3,
+   "text": "8 Mart 2014. Gece yarısını kırk bir dakika geçiyor. Kuala Lumpur Havalimanı'ndan bir Boeing 777 havalanıyor.",
+   "speech": [
+    0.45,
+    9.73
+   ],
+   "chip": "KUALA LUMPUR · 8 MART 2014",
+   "hook": "239 kişi. Tek bir iz yok."
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_a.png",
+   "t0": 10.23,
+   "text": "Malaysia Airlines'ın MH370 sefer sayılı uçağı Pekin'e gidiyor. Uçakta iki yüz yirmi yedi yolcu ve on iki mürettebat var. Toplam iki yüz otuz dokuz kişi.",
+   "speech": [
+    10.35,
+    22.59
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_b.png",
+   "t0": 23.04,
+   "text": "Yolcuların çoğu Çinli. Aralarında iş insanları, tatilden dönen aileler, sanatçılar ve mühendisler var.",
+   "speech": [
+    23.19,
+    30.93
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_d.png",
+   "t0": 31.43,
+   "text": "Uçuş sakin başlıyor. Hava açık, uçak normal irtifasına çıkıyor ve Güney Çin Denizi'ne doğru ilerliyor.",
+   "speech": [
+    31.58,
+    39.06
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_b.png",
+   "t0": 39.56,
+   "text": "Saat biri on dokuz geçe, kokpitten Malezya hava trafik kontrolüne son bir cümle geliyor: İyi geceler, Malaysian üç yedi sıfır.",
+   "speech": [
+    39.71,
+    48.43
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_c.png",
+   "t0": 48.93,
+   "text": "Uçak birkaç dakika sonra Vietnam hava sahasına geçecek. Ama Vietnam kontrolüne hiç bağlanmıyor.",
+   "speech": [
+    50.48,
+    57.24
+   ],
+   "bolum": {
+    "no": "BÖLÜM 2",
+    "ad": "Radardan kayboluş"
+   }
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_c.png",
+   "t0": 57.65,
+   "text": "Saat biri yirmi bir geçe uçağın transponderi, yani yerdeki ekranlara kimliğini bildiren cihaz, susuyor. MH370 sivil radarlardan kayboluyor.",
+   "speech": [
+    57.8,
+    68.68
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_d.png",
+   "t0": 69.18,
+   "text": "Ama asıl gizem bundan sonra başlıyor. Malezya'nın askerî radarı, kimliği belirsiz bir hedefin geri döndüğünü kaydediyor.",
+   "speech": [
+    69.33,
+    77.49
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_d.png",
+   "t0": 77.99,
+   "text": "Uçak sola dönerek Malezya yarımadasının üzerinden batıya uçuyor, sonra Malakka Boğazı'na doğru ilerliyor.",
+   "speech": [
+    78.14,
+    84.62
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_c.png",
+   "t0": 85.12,
+   "text": "Askerî radar onu son kez saat ikiyi yirmi iki geçe, Penang Adası'nın kuzeybatısında, Andaman Denizi üzerinde görüyor.",
+   "speech": [
+    85.27,
+    92.51
+   ],
+   "chip": "ANDAMAN DENİZİ"
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_c.png",
+   "t0": 92.97,
+   "text": "O sırada kimse alarm vermiyor. Uçağın kaybolduğu, saatler sonra, Pekin'e inmesi gereken saatte anlaşılıyor.",
+   "speech": [
+    93.12,
+    100.46
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_f.png",
+   "t0": 100.96,
+   "text": "Dünyanın gözü Güney Çin Denizi'nde. Gemiler ve uçaklar günlerce yanlış yerde arama yapıyor.",
+   "speech": [
+    102.51,
+    108.25
+   ],
+   "bolum": {
+    "no": "BÖLÜM 3",
+    "ad": "Uydudan gelen ipucu"
+   }
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_e.png",
+   "t0": 108.75,
+   "text": "Sonra beklenmedik bir ipucu geliyor. İngiliz uydu şirketi Inmarsat, uçağın sistemlerinin yedi saate yakın bir süre boyunca uyduyla otomatik sinyal alışverişi yaptığını fark ediyor.",
+   "speech": [
+    108.9,
+    120.98
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_e.png",
+   "t0": 121.48,
+   "text": "Bu sinyaller bir mesaj içermiyor. Sadece uçağın hâlâ havada olduğunu ve uyduya olan uzaklığını gösteriyor.",
+   "speech": [
+    121.63,
+    129.01
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_e.png",
+   "t0": 129.51,
+   "text": "Uzmanlar bu kısa sinyallerden yola çıkarak hesap yapıyor. Sonuç şaşırtıcı: uçak kuzeye değil, güneye uçmuş.",
+   "speech": [
+    129.63,
+    137.61
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_f.png",
+   "t0": 138.11,
+   "text": "24 Mart'ta Malezya Başbakanı açıklamayı yapıyor: MH370'in uçuşu, Güney Hint Okyanusu'nun ıssız bir bölgesinde sona erdi.",
+   "speech": [
+    139.66,
+    148.86
+   ],
+   "bolum": {
+    "no": "BÖLÜM 4",
+    "ad": "Okyanusta arama"
+   },
+   "chip": "GÜNEY HİNT OKYANUSU"
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_f.png",
+   "t0": 149.26,
+   "text": "Bu, dünyanın en uzak ve en derin sularından biri. Karaya binlerce kilometre uzakta, dibi kilometrelerce aşağıda.",
+   "speech": [
+    149.41,
+    158.25
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_g.png",
+   "t0": 158.75,
+   "text": "Avustralya, Malezya ve Çin, tarihin en büyük deniz altı aramalarından birini başlatıyor. Okyanus tabanı sonar cihazlarıyla metre metre taranıyor.",
+   "speech": [
+    158.9,
+    169.08
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_g.png",
+   "t0": 169.58,
+   "text": "Arama yaklaşık üç yıl sürüyor. Yüz yirmi bin kilometrekareden geniş bir alan taranıyor. Ama uçak bulunamıyor. Ocak 2017'de arama askıya alınıyor.",
+   "speech": [
+    169.73,
+    180.87
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_h.png",
+   "t0": 181.37,
+   "text": "Bu arada, Temmuz 2015'te, okyanusun öbür ucunda bir parça karaya vuruyor. Fransa'ya bağlı Réunion Adası'nda bir kanat parçası bulunuyor.",
+   "speech": [
+    182.92,
+    192.76
+   ],
+   "bolum": {
+    "no": "BÖLÜM 5",
+    "ad": "Kıyıya vuran parça"
+   },
+   "chip": "RÉUNION ADASI · 2015"
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_h.png",
+   "t0": 193.26,
+   "text": "İncelemeler parçanın MH370'e ait olduğunu doğruluyor. Sonraki yıllarda Doğu Afrika kıyılarında ve adalarda başka parçalar da ortaya çıkıyor.",
+   "speech": [
+    193.32,
+    203.06
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_g.png",
+   "t0": 203.56,
+   "text": "Yani uçak gerçekten Hint Okyanusu'na düşmüştü. Ama gövdesi ve kara kutuları hâlâ kayıp.",
+   "speech": [
+    203.64,
+    210.94
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_b.png",
+   "t0": 211.44,
+   "text": "2018'de Malezya son raporunu yayımlıyor. Rapora göre uçağın geri dönüşü büyük ihtimalle elle yapılmıştı. Ama neden ve kimin yaptığı belirlenemedi.",
+   "speech": [
+    212.88,
+    223.48
+   ],
+   "bolum": {
+    "no": "BÖLÜM 6",
+    "ad": "Teoriler"
+   }
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_d.png",
+   "t0": 223.98,
+   "text": "Teoriler sayısız. Kokpitte bir arıza ya da yangın, bilinçli bir eylem, oksijen kaybı... Hiçbiri kanıtlanamadı.",
+   "speech": [
+    224.13,
+    232.21
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_f.png",
+   "t0": 232.71,
+   "text": "Bu belirsizlik, en çok da yolcuların ailelerini yaralıyor. Aileler yıllardır tek bir şey istiyor: cevap.",
+   "speech": [
+    232.86,
+    240.18
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_g.png",
+   "t0": 240.63,
+   "text": "2025'te Malezya hükümeti, Ocean Infinity şirketiyle yeni bir anlaşma yapıyor. Kural basit: uçak bulunursa ödeme yapılacak, bulunmazsa yapılmayacak.",
+   "speech": [
+    242.18,
+    255.22
+   ],
+   "bolum": {
+    "no": "BÖLÜM 7",
+    "ad": "Yeni arama"
+   },
+   "chip": "2025 - 2026"
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_g.png",
+   "t0": 255.72,
+   "text": "Yeni arama iki aşamada yapılıyor ve yaklaşık yedi bin beş yüz kilometrekarelik alan taranıyor.",
+   "speech": [
+    255.87,
+    262.47
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_f.png",
+   "t0": 262.97,
+   "text": "Mart 2026'da sonuç açıklanıyor: doğrulanmış hiçbir iz bulunamadı.",
+   "speech": [
+    263.12,
+    269.26
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_d.png",
+   "t0": 269.76,
+   "text": "On yılı aşkın süre geçti. Modern çağın en büyük havacılık gizemi hâlâ çözülemedi. İki yüz otuz dokuz kişinin hikâyesi, okyanusun derinliklerinde bekliyor.",
+   "speech": [
+    269.91,
+    281.97
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_mh_d.png",
+   "t0": 282.47,
+   "text": "Sizce o gece MH370'in kokpitinde neler oldu? Yorumlara yazın. Kapanmayan Dosyalar'da bir sonraki vakada görüşmek üzere.",
+   "speech": [
+    282.62,
+    292.86
+   ]
+  }
+ ]
+}

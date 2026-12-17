@@ -1,0 +1,266 @@
+[
+ {
+  "no": 1,
+  "metin": "Araba çalışır durumdaydı ve deposunda benzin vardı. Neden or",
+  "eslesme": 0.92,
+  "bas": 0,
+  "sure": 8.96,
+  "uyari": false
+ },
+ {
+  "no": 2,
+  "metin": "Bin yedi yüz on altıda Prusya kralı odayı Rus Çarı Büyük Pet",
+  "eslesme": 0.63,
+  "bas": 8.96,
+  "sure": 9.05,
+  "uyari": false
+ },
+ {
+  "no": 3,
+  "metin": "8 Mart 2014. Gece yarısını kırk bir dakika geçiyor. Kuala Lu",
+  "eslesme": 0.81,
+  "bas": 18.02,
+  "sure": 11.02,
+  "uyari": false
+ },
+ {
+  "no": 4,
+  "metin": "Malaysia Airlines'ın MH370 sefer sayılı uçağı Pekin'e gidiyo",
+  "eslesme": 0.52,
+  "bas": 29.04,
+  "sure": 12.56,
+  "uyari": true
+ },
+ {
+  "no": 5,
+  "metin": "Yolcuların çoğu Çinli. Aralarında iş insanları, tatilden dön",
+  "eslesme": 1.0,
+  "bas": 41.6,
+  "sure": 9.22,
+  "uyari": false
+ },
+ {
+  "no": 6,
+  "metin": "Uçuş sakin başlıyor. Hava açık, uçak normal irtifasına çıkıy",
+  "eslesme": 1.0,
+  "bas": 50.82,
+  "sure": 8.42,
+  "uyari": false
+ },
+ {
+  "no": 7,
+  "metin": "Saat biri on dokuz geçe, kokpitten Malezya hava trafik kontr",
+  "eslesme": 0.65,
+  "bas": 59.24,
+  "sure": 9.51,
+  "uyari": false
+ },
+ {
+  "no": 8,
+  "metin": "Uçak birkaç dakika sonra Vietnam hava sahasına geçecek. Ama ",
+  "eslesme": 0.85,
+  "bas": 68.74,
+  "sure": 7.4,
+  "uyari": false
+ },
+ {
+  "no": 9,
+  "metin": "Saat biri yirmi bir geçe uçağın transponderi, yani yerdeki e",
+  "eslesme": 0.78,
+  "bas": 76.15,
+  "sure": 12.39,
+  "uyari": false
+ },
+ {
+  "no": 10,
+  "metin": "Ama asıl gizem bundan sonra başlıyor. Malezya'nın askerî rad",
+  "eslesme": 0.94,
+  "bas": 88.54,
+  "sure": 8.97,
+  "uyari": false
+ },
+ {
+  "no": 11,
+  "metin": "Uçak sola dönerek Malezya yarımadasının üzerinden batıya uçu",
+  "eslesme": 0.92,
+  "bas": 97.5,
+  "sure": 7.12,
+  "uyari": false
+ },
+ {
+  "no": 12,
+  "metin": "Askerî radar onu son kez saat ikiyi yirmi iki geçe, Penang A",
+  "eslesme": 0.65,
+  "bas": 104.62,
+  "sure": 8.15,
+  "uyari": false
+ },
+ {
+  "no": 13,
+  "metin": "O sırada kimse alarm vermiyor. Uçağın kaybolduğu, saatler so",
+  "eslesme": 1.0,
+  "bas": 112.78,
+  "sure": 8.86,
+  "uyari": false
+ },
+ {
+  "no": 14,
+  "metin": "Dünyanın gözü Güney Çin Denizi'nde. Gemiler ve uçaklar günle",
+  "eslesme": 0.77,
+  "bas": 121.64,
+  "sure": 6.68,
+  "uyari": false
+ },
+ {
+  "no": 15,
+  "metin": "Sonra beklenmedik bir ipucu geliyor. İngiliz uydu şirketi In",
+  "eslesme": 0.92,
+  "bas": 128.32,
+  "sure": 12.75,
+  "uyari": false
+ },
+ {
+  "no": 16,
+  "metin": "Bu sinyaller bir mesaj içermiyor. Sadece uçağın hâlâ havada ",
+  "eslesme": 0.93,
+  "bas": 141.06,
+  "sure": 8.55,
+  "uyari": false
+ },
+ {
+  "no": 17,
+  "metin": "Uzmanlar bu kısa sinyallerden yola çıkarak hesap yapıyor. So",
+  "eslesme": 1.0,
+  "bas": 149.61,
+  "sure": 8.35,
+  "uyari": false
+ },
+ {
+  "no": 18,
+  "metin": "24 Mart'ta Malezya Başbakanı açıklamayı yapıyor: MH370'in uç",
+  "eslesme": 0.81,
+  "bas": 157.96,
+  "sure": 9.93,
+  "uyari": false
+ },
+ {
+  "no": 19,
+  "metin": "Bu, dünyanın en uzak ve en derin sularından biri. Karaya bin",
+  "eslesme": 1.0,
+  "bas": 167.9,
+  "sure": 9.76,
+  "uyari": false
+ },
+ {
+  "no": 20,
+  "metin": "Avustralya, Malezya ve Çin, tarihin en büyük deniz altı aram",
+  "eslesme": 0.95,
+  "bas": 177.66,
+  "sure": 11.07,
+  "uyari": false
+ },
+ {
+  "no": 21,
+  "metin": "Arama yaklaşık üç yıl sürüyor. Yüz yirmi bin kilometrekarede",
+  "eslesme": 0.76,
+  "bas": 188.72,
+  "sure": 11.71,
+  "uyari": false
+ },
+ {
+  "no": 22,
+  "metin": "Bu arada, Temmuz 2015'te, okyanusun öbür ucunda bir parça ka",
+  "eslesme": 0.84,
+  "bas": 200.44,
+  "sure": 10.96,
+  "uyari": false
+ },
+ {
+  "no": 23,
+  "metin": "İncelemeler parçanın MH370'e ait olduğunu doğruluyor. Sonrak",
+  "eslesme": 0.83,
+  "bas": 211.4,
+  "sure": 10.58,
+  "uyari": false
+ },
+ {
+  "no": 24,
+  "metin": "Yani uçak gerçekten Hint Okyanusu'na düşmüştü. Ama gövdesi v",
+  "eslesme": 0.92,
+  "bas": 221.98,
+  "sure": 7.92,
+  "uyari": false
+ },
+ {
+  "no": 25,
+  "metin": "2018'de Malezya son raporunu yayımlıyor. Rapora göre uçağın ",
+  "eslesme": 0.85,
+  "bas": 229.9,
+  "sure": 11.13,
+  "uyari": false
+ },
+ {
+  "no": 26,
+  "metin": "Teoriler sayısız. Kokpitte bir arıza ya da yangın, bilinçli ",
+  "eslesme": 0.93,
+  "bas": 241.02,
+  "sure": 8.73,
+  "uyari": false
+ },
+ {
+  "no": 27,
+  "metin": "Bu belirsizlik, en çok da yolcuların ailelerini yaralıyor. A",
+  "eslesme": 0.87,
+  "bas": 249.76,
+  "sure": 8.0,
+  "uyari": false
+ },
+ {
+  "no": 28,
+  "metin": "2025'te Malezya hükümeti, Ocean Infinity şirketiyle yeni bir",
+  "eslesme": 0.94,
+  "bas": 257.76,
+  "sure": 14.1,
+  "uyari": false
+ },
+ {
+  "no": 29,
+  "metin": "Yeni arama iki aşamada yapılıyor ve yaklaşık yedi bin beş yü",
+  "eslesme": 0.5,
+  "bas": 271.86,
+  "sure": 7.62,
+  "uyari": true
+ },
+ {
+  "no": 30,
+  "metin": "Mart 2026'da sonuç açıklanıyor: doğrulanmış hiçbir iz buluna",
+  "eslesme": 0.75,
+  "bas": 279.47,
+  "sure": 7.15,
+  "uyari": false
+ },
+ {
+  "no": 31,
+  "metin": "On yılı aşkın süre geçti. Modern çağın en büyük havacılık gi",
+  "eslesme": 0.68,
+  "bas": 286.62,
+  "sure": 13.03,
+  "uyari": false
+ },
+ {
+  "no": 32,
+  "metin": "Sizce o gece MH370'in kokpitinde neler oldu? Yorumlara yazın",
+  "eslesme": 0.88,
+  "bas": 299.66,
+  "sure": 10.92,
+  "uyari": false
+ },
+ {
+  "no": 33,
+  "metin": "Görüşmek üzere.",
+  "eslesme": 1.0,
+  "bas": 310.58,
+  "sure": 1.2,
+  "uyari": false
+ }
+]

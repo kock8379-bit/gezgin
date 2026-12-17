@@ -1,0 +1,88 @@
+{
+ "audio": "/home/claude/w/v/t3-mariner/mix.wav",
+ "dur": 57.45,
+ "brand": "TARİHİN DİPNOTU",
+ "accent": [
+  236,
+  182,
+  84
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_tarih_a.png",
+ "teaser": "İki Alman gemisi bir günde Osmanlı gemisi oldu.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_a.png",
+   "t0": 0.0,
+   "text": "Tarihin en pahalı yazım hatası tek bir küçük çizgiydi. Bedeli: on sekiz buçuk milyon dolar.",
+   "speech": [
+    0.15,
+    6.79
+   ],
+   "hook": "18,5 milyon dolarlık çizgi"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_a.png",
+   "t0": 7.16,
+   "text": "22 Temmuz 1962. NASA, Venüs'e gönderilecek ilk sondalardan Mariner 1'i Florida'dan fırlattı.",
+   "speech": [
+    7.31,
+    14.91
+   ],
+   "chip": "FLORIDA · 1962"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_b.png",
+   "t0": 15.06,
+   "text": "Roket kalkıştan kısa süre sonra rotasından sapmaya başladı ve yön değiştirmeye devam etti.",
+   "speech": [
+    15.21,
+    20.29
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_b.png",
+   "t0": 20.66,
+   "text": "Kontrolden çıkan roket, gemi yollarına ya da yerleşim yerlerine düşebilirdi.",
+   "speech": [
+    20.8,
+    24.88
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_c.png",
+   "t0": 25.25,
+   "text": "Güvenlik görevlisi kararı verdi: kalkıştan 293 saniye sonra roket havada imha edildi.",
+   "speech": [
+    25.4,
+    31.84
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_d.png",
+   "t0": 32.21,
+   "text": "Suçlu, yönlendirme yazılımına aktarılan bir formülde eksik kalan küçük bir üst çizgiydi. Gazeteler buna tire dedi.",
+   "speech": [
+    32.36,
+    40.1
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_d.png",
+   "t0": 40.47,
+   "text": "Bilim kurgu yazarı Arthur C. Clarke olayı tek cümleyle özetledi: Tarihin en pahalı tiresi.",
+   "speech": [
+    40.62,
+    46.84
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_d.png",
+   "t0": 47.21,
+   "text": "Sen hiç küçük bir hatanın büyük bedelini ödedin mi? Yorumlara yaz. Çünkü bazen tek bir çizgi, tarihin en pahalı hatası olur.",
+   "speech": [
+    47.36,
+    55.6
+   ]
+  }
+ ]
+}

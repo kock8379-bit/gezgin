@@ -1,0 +1,89 @@
+{
+ "audio": "/home/claude/w/v/c1-maryceleste/mix.wav",
+ "dur": 63.3,
+ "brand": "KAPANMAYAN DOSYALAR",
+ "accent": [
+  222,
+  72,
+  64
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_suc_b.png",
+ "teaser": "Kaçılmaz denen hapishaneden kaçan 3 adam.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1221_c1-maryceleste_a.png",
+   "t0": 0.0,
+   "text": "1872'de Atlantik'in ortasında bir gemi bulundu. Yelkenleri açıktı. Ama gemide tek bir insan yoktu.",
+   "speech": [
+    0.0,
+    8.62
+   ],
+   "hook": "Gemide tek bir insan yoktu"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c1-maryceleste_b.png",
+   "t0": 8.99,
+   "text": "Mary Celeste, 7 Kasım'da New York'tan İtalya'nın Cenova şehrine doğru yola çıktı. Ambarında bin yedi yüz bir fıçı alkol vardı.",
+   "speech": [
+    9.14,
+    17.54
+   ],
+   "chip": "NEW YORK · 1872"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c1-maryceleste_b.png",
+   "t0": 17.91,
+   "text": "Gemide Kaptan Benjamin Briggs, eşi, küçük kızı ve yedi mürettebat, toplam on kişi bulunuyordu.",
+   "speech": [
+    18.06,
+    24.78
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c1-maryceleste_a.png",
+   "t0": 25.15,
+   "text": "4 Aralık'ta Dei Gratia adlı gemi, onu Azorlar ile Portekiz arasında başıboş sürüklenirken buldu.",
+   "speech": [
+    25.27,
+    31.81
+   ],
+   "chip": "AZORLAR · 1872"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c1-maryceleste_c.png",
+   "t0": 32.18,
+   "text": "Gemi sağlamdı, yükü yerindeydi. Eksik olan tek şey küçük filika ve kaptanın seyir aletleriydi.",
+   "speech": [
+    32.2,
+    38.54
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c1-maryceleste_c.png",
+   "t0": 38.91,
+   "text": "Seyir defterindeki son kayıt 25 Kasım tarihliydi. Ondan sonra ne olduğunu kimse bilmiyor.",
+   "speech": [
+    39.06,
+    45.04
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c1-maryceleste_d.png",
+   "t0": 45.41,
+   "text": "Teoriler çok: alkol buharı, ani bir fırtına, hatta korsanlar. Hiçbiri kanıtlanamadı.",
+   "speech": [
+    45.49,
+    52.15
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c1-maryceleste_d.png",
+   "t0": 52.52,
+   "text": "Sence on kişi neden sağlam bir gemiyi terk etti? Yorumlara yaz. Çünkü o gemi, hikâyesinde hâlâ bomboş sürükleniyor.",
+   "speech": [
+    52.67,
+    61.49
+   ]
+  }
+ ]
+}

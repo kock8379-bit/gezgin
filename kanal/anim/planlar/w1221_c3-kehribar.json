@@ -1,0 +1,89 @@
+{
+ "audio": "/home/claude/w/v/c3-kehribar/mix.wav",
+ "dur": 70.36,
+ "brand": "KAPANMAYAN DOSYALAR",
+ "accent": [
+  222,
+  72,
+  64
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_suc_b.png",
+ "teaser": "Yeni evlerine imzasız mektuplar geldi: Gözcü.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1221_c3-kehribar_a.png",
+   "t0": 0.0,
+   "text": "Dünyanın sekizinci harikası denen bir oda, savaşın ortasında iz bırakmadan kayboldu.",
+   "speech": [
+    0.15,
+    5.51
+   ],
+   "hook": "Kaybolan kehribar oda"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c3-kehribar_a.png",
+   "t0": 5.88,
+   "text": "Kehribar Oda, 1701'de Prusya'da yapılmaya başlandı. Duvarları altı tondan fazla kehribar ve altın varakla kaplandı.",
+   "speech": [
+    6.03,
+    14.75
+   ],
+   "chip": "PRUSYA · 1701"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c3-kehribar_a.png",
+   "t0": 15.12,
+   "text": "Bin yedi yüz on altıda Prusya kralı odayı Rus Çarı Büyük Petro'ya hediye etti. Oda sonra Katerina Sarayı'na taşındı.",
+   "speech": [
+    15.27,
+    23.67
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c3-kehribar_b.png",
+   "t0": 24.04,
+   "text": "1941'de Alman ordusu sarayı ele geçirdi. Askerler odayı otuz altı saatte söküp sandıklara koydu.",
+   "speech": [
+    24.19,
+    31.79
+   ],
+   "chip": "1941"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c3-kehribar_c.png",
+   "t0": 32.16,
+   "text": "Sandıklar Königsberg Kalesi'ne götürüldü ve oda orada sergilendi. 1944'te ise yeniden sandıklara kaldırıldı.",
+   "speech": [
+    32.31,
+    40.43
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c3-kehribar_c.png",
+   "t0": 40.8,
+   "text": "1945'te şehir bombalandı ve el değiştirdi. O andan sonra Kehribar Oda'yı bir daha gören olmadı.",
+   "speech": [
+    40.95,
+    49.07
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c3-kehribar_d.png",
+   "t0": 49.44,
+   "text": "Yanıp yok olduğunu söyleyenler de var, bir yere gömüldüğünü düşünenler de. 1997'de Almanya'da sadece tek bir parçası ortaya çıktı.",
+   "speech": [
+    49.59,
+    58.71
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_c3-kehribar_d.png",
+   "t0": 59.08,
+   "text": "Sence Kehribar Oda hâlâ bir yerde saklı mı? Yorumlara yaz. Çünkü dünyanın sekizinci harikası hâlâ kayıp.",
+   "speech": [
+    59.23,
+    68.51
+   ]
+  }
+ ]
+}

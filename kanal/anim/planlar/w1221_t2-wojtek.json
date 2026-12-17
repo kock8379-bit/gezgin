@@ -1,0 +1,89 @@
+{
+ "audio": "/home/claude/w/v/t2-wojtek/mix.wav",
+ "dur": 58.14,
+ "brand": "TARİHİN DİPNOTU",
+ "accent": [
+  236,
+  182,
+  84
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_tarih_a.png",
+ "teaser": "Tek bir çizgi 18,5 milyon dolara mal oldu.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_a_gizli.png",
+   "t0": 0.0,
+   "text": "Bilmece: İkinci Dünya Savaşı'nda hangi hayvan orduda onbaşı oldu? Köpek mi, at mı, yoksa ayı mı? Üç, iki, bir!",
+   "speech": [
+    0.15,
+    9.33
+   ],
+   "hook": "Köpek? At? Ayı?"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_b.png",
+   "t0": 9.7,
+   "text": "Cevap: bir ayı! Adı Wojtek'ti ve Polonya ordusunda resmen asker olarak kayıtlıydı.",
+   "speech": [
+    9.72,
+    15.78
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_b.png",
+   "t0": 16.15,
+   "text": "1942'de İran'da Polonyalı askerler, öksüz bir boz ayı yavrusunu bir çocuktan satın aldı.",
+   "speech": [
+    16.3,
+    21.84
+   ],
+   "chip": "İRAN · 1942"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_c.png",
+   "t0": 22.21,
+   "text": "Ona Wojtek adını verdiler. Şişeyle beslenen yavru büyüdü, sabahları kahve, en çok da bira sever oldu.",
+   "speech": [
+    22.36,
+    28.62
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_c.png",
+   "t0": 28.99,
+   "text": "Gemilere hayvan almak yasaktı. Çözüm basitti: Wojtek'i er olarak orduya kaydettiler.",
+   "speech": [
+    29.14,
+    34.46
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_a.png",
+   "t0": 34.8,
+   "text": "Anlatılanlara göre 1944'te Monte Cassino'da top mermisi sandıklarını taşıyıp arkadaşlarına yardım etti ve onbaşılığa terfi etti.",
+   "speech": [
+    34.95,
+    42.21
+   ],
+   "chip": "MONTE CASSINO · 1944"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_d.png",
+   "t0": 42.47,
+   "text": "Birliğin amblemi bile mermi taşıyan bir ayı oldu. Wojtek ömrünü Edinburgh Hayvanat Bahçesi'nde tamamladı.",
+   "speech": [
+    42.47,
+    48.95
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_d.png",
+   "t0": 49.32,
+   "text": "Doğru bildin mi? Yorumlara yaz. Çünkü bu sorunun cevabı hep aynı: orduda onbaşı olan o hayvan bir ayıydı.",
+   "speech": [
+    49.47,
+    56.29
+   ]
+  }
+ ]
+}

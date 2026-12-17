@@ -1,0 +1,507 @@
+{
+ "audio": "/home/claude/w/v/j-tarih-derleme-tr/mix.wav",
+ "dur": 460.9,
+ "brand": "TARİHİN DİPNOTU",
+ "accent": [
+  236,
+  182,
+  84
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_tarih_a.png",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare16/w1221_tu_a.png",
+   "t0": 0.3,
+   "text": "Bir domuz yüzünden savaşa giren ülkeleri, roketle uçan Osmanlı mucidini, gülme salgınını konuştuk. Bu hafta ise tarihin kenarında kalmış altı yeni hikâye var.",
+   "speech": [
+    0.3,
+    10.04
+   ],
+   "hook": "Tarihin dipnotlarından 6 hikâye"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_a.png",
+   "t0": 10.54,
+   "text": "Üç yüz otuz beş yıl süren ama tek kurşun atılmayan bir savaş. Orduda onbaşı olan bir ayı. Bir çizgi yüzünden patlayan bir roket.",
+   "speech": [
+    10.69,
+    18.91
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_a.png",
+   "t0": 19.41,
+   "text": "Bir günde bayrak değiştiren iki savaş gemisi, ormanda yirmi dokuz yıl bekleyen bir asker ve yirmi dakikalık bir kral.",
+   "speech": [
+    19.56,
+    26.94
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_tu_a.png",
+   "t0": 27.44,
+   "text": "Hazırsan başlayalım. Burası Tarihin Dipnotu.",
+   "speech": [
+    27.59,
+    30.45
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_a.png",
+   "t0": 30.95,
+   "text": "1651 yılı. İngiltere, kral ile parlamento arasındaki iç savaşla parçalanmış durumda.",
+   "speech": [
+    32.5,
+    38.18
+   ],
+   "bolum": {
+    "no": "BÖLÜM 1",
+    "ad": "Tarihin en uzun savaşı: 335 yıl"
+   },
+   "chip": "SCILLY ADALARI · 1651"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_b.png",
+   "t0": 38.68,
+   "text": "Kralcıların donanması, İngiltere'nin güneybatı ucundaki küçük Scilly Adaları'na sığınıyor ve buradan geçen Hollanda ticaret gemilerine saldırıyor.",
+   "speech": [
+    38.76,
+    46.18
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_b.png",
+   "t0": 46.68,
+   "text": "Hollandalılar zararlarını ödetmek istiyor. Amiral Maarten Tromp bir filoyla adalara geliyor ve kayıtlara göre Scilly'ye savaş ilan ediyor.",
+   "speech": [
+    46.83,
+    54.37
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_a.png",
+   "t0": 54.87,
+   "text": "Ama birkaç ay sonra parlamento donanması kralcıları teslim almaya zorluyor. Hollanda filosu tek bir top atışı yapmadan çekilip gidiyor.",
+   "speech": [
+    55.02,
+    62.1
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_c.png",
+   "t0": 62.57,
+   "text": "Kimse dönüp de barış imzalamayı düşünmüyor. Ve bu unutulmuş savaş, kâğıt üzerinde yüzyıllarca sürüyor.",
+   "speech": [
+    62.72,
+    68.74
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_c.png",
+   "t0": 69.24,
+   "text": "1986'da ada meclisi başkanı Roy Duncan bu eski hikâyeyi araştırıyor ve Hollanda büyükelçiliğine yazıyor. Büyükelçilik çalışanları gerçekten de imzalanmış bir barış bulamıyor.",
+   "speech": [
+    69.39,
+    80.79
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_d.png",
+   "t0": 81.29,
+   "text": "17 Nisan 1986'da Hollanda büyükelçisi Rein Huydecoper adaya geliyor ve barışı resmen ilan ediyor. Şakayla karışık, adalıların her an saldırıya uğrayabileceklerini bilerek yaşamalarının korkunç olmuş olması gerektiğini söylüyor.",
+   "speech": [
+    81.44,
+    95.56
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t1-scilly_d.png",
+   "t0": 96.06,
+   "text": "Elbette bazı tarihçiler itiraz ediyor: bir amiralin tek başına savaş ilan etme yetkisi yoktu, diyorlar. Ama hikâye, tarihin en uzun ve en kansız savaşı olarak hafızalara kazındı.",
+   "speech": [
+    96.21,
+    106.91
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_a.png",
+   "t0": 107.41,
+   "text": "1942 baharı. Sovyet esir kamplarından kurtulan Polonyalı askerler İran'dan geçiyor.",
+   "speech": [
+    108.96,
+    115.36
+   ],
+   "bolum": {
+    "no": "BÖLÜM 2",
+    "ad": "Orduda onbaşı olan ayı"
+   },
+   "chip": "İRAN · 1942"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_b.png",
+   "t0": 115.86,
+   "text": "Yolda, annesini kaybetmiş küçük bir boz ayı yavrusu taşıyan bir çocukla karşılaşıyorlar ve yavruyu satın alıyorlar.",
+   "speech": [
+    116.0,
+    122.6
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_b.png",
+   "t0": 123.1,
+   "text": "Ona Wojtek adını veriyorlar. Adı, neşeli savaşçı anlamına geliyor. Yavru, yoğunlaştırılmış süt dolu bir şişeyle besleniyor ve kısa sürede birliğin neşesi oluyor.",
+   "speech": [
+    123.25,
+    134.25
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_c.png",
+   "t0": 134.74,
+   "text": "Wojtek askerlerle güreşiyor, sabahları kahve içiyor. En sevdiği şey ise bira.",
+   "speech": [
+    134.89,
+    140.09
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_c.png",
+   "t0": 140.59,
+   "text": "Birlik İtalya'ya gönderileceği zaman bir sorun çıkıyor: gemiye hayvan almak yasak. Askerler de Wojtek'i er olarak orduya kaydediyor. Artık resmen bir asker.",
+   "speech": [
+    140.74,
+    150.86
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_a.png",
+   "t0": 151.3,
+   "text": "Anlatılanlara göre 1944'teki Monte Cassino Muharebesi'nde Wojtek ağır top mermisi sandıklarını taşıyarak arkadaşlarına yardım ediyor.",
+   "speech": [
+    151.45,
+    160.03
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_d.png",
+   "t0": 160.53,
+   "text": "Bu hikâyenin ayrıntıları tartışmalı olsa da birlik bir karar alıyor: Wojtek onbaşılığa terfi ediyor ve birliğin amblemi, mermi taşıyan bir ayı oluyor.",
+   "speech": [
+    160.65,
+    169.81
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t2-wojtek_d.png",
+   "t0": 170.28,
+   "text": "Savaştan sonra Wojtek İskoçya'ya gidiyor ve ömrünü Edinburgh Hayvanat Bahçesi'nde tamamlıyor. Anlatılana göre eski silah arkadaşları onu ziyarete geldiğinde ona Lehçe sesleniyor, o da kulaklarını dikiyor.",
+   "speech": [
+    170.43,
+    182.89
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_a.png",
+   "t0": 183.39,
+   "text": "22 Temmuz 1962. Uzay yarışı tüm hızıyla sürüyor ve NASA, Venüs'e bir sonda göndermeye hazırlanıyor.",
+   "speech": [
+    184.79,
+    191.59
+   ],
+   "bolum": {
+    "no": "BÖLÜM 3",
+    "ad": "Tarihin en pahalı çizgisi"
+   },
+   "chip": "FLORIDA · 1962"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_a.png",
+   "t0": 192.09,
+   "text": "Mariner 1, Florida'daki Cape Canaveral'dan havalanıyor. Ama roket kısa süre sonra garip hareketler yapmaya başlıyor.",
+   "speech": [
+    192.19,
+    198.41
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_b.png",
+   "t0": 198.91,
+   "text": "Rotasından sapıyor ve kontrol ekiplerinin komutlarına doğru tepki vermiyor. Böyle giderse gemi yollarına ya da yerleşim yerlerine düşebilir.",
+   "speech": [
+    199.06,
+    206.96
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_b.png",
+   "t0": 207.46,
+   "text": "Menzil güvenlik görevlisi zor kararı veriyor. Kalkıştan 293 saniye sonra roket havada imha ediliyor.",
+   "speech": [
+    207.61,
+    214.01
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_c.png",
+   "t0": 214.51,
+   "text": "Soruşturma, kusurun yönlendirme sistemindeki bir hesapta olduğunu gösteriyor. Elle yazılmış bir formül yazılıma aktarılırken, bir sembolün üzerindeki küçük çizgi atlanmış.",
+   "speech": [
+    214.66,
+    223.9
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_d.png",
+   "t0": 224.4,
+   "text": "Bu küçük eksiklik, roketin hızındaki doğal dalgalanmaları büyük hatalar gibi algılamasına yol açıyor.",
+   "speech": [
+    224.5,
+    229.66
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_d.png",
+   "t0": 230.14,
+   "text": "Gazeteler olayı eksik bir tire olarak yazıyor. Bilim kurgu yazarı Arthur C. Clarke da onu tarihin en pahalı tiresi diye anıyor. Bedeli o günün parasıyla on sekiz buçuk milyon dolar.",
+   "speech": [
+    230.29,
+    241.55
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t3-mariner_d.png",
+   "t0": 242.05,
+   "text": "Ama hikâye mutlu bitiyor: Yedek sonda Mariner 2, birkaç hafta sonra fırlatılıyor ve başka bir gezegenin yanından geçen ilk başarılı uzay aracı oluyor.",
+   "speech": [
+    242.2,
+    250.48
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_a.png",
+   "t0": 250.98,
+   "text": "Ağustos 1914. Birinci Dünya Savaşı yeni başlamış. Akdeniz'de İngiliz donanması iki Alman savaş gemisini kovalıyor: Goeben ve Breslau.",
+   "speech": [
+    252.53,
+    261.11
+   ],
+   "bolum": {
+    "no": "BÖLÜM 4",
+    "ad": "Bir günde Osmanlı gemisi olan iki Alman gemisi"
+   },
+   "chip": "ÇANAKKALE · 1914"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_b.png",
+   "t0": 261.61,
+   "text": "Alman gemileri kaçarak 10 Ağustos'ta Çanakkale Boğazı'nın girişine varıyor ve içeri girmek için izin bekliyor. Osmanlı Devleti ise henüz tarafsız.",
+   "speech": [
+    261.76,
+    269.32
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_b.png",
+   "t0": 269.82,
+   "text": "Bu sırada İstanbul'da büyük bir öfke var. İngiltere, Osmanlı'nın sipariş edip parasını ödediği iki zırhlıya, Sultan Osman ve Reşadiye'ye, el koymuş.",
+   "speech": [
+    269.97,
+    278.39
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_c.png",
+   "t0": 278.87,
+   "text": "Bu gemilerin parasının bir kısmı halktan toplanan bağışlarla ödenmişti. Halk, gemilerin gelişini heyecanla bekliyordu.",
+   "speech": [
+    279.02,
+    285.04
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_a.png",
+   "t0": 285.54,
+   "text": "16 Ağustos'ta çarpıcı bir karar açıklanıyor: Goeben ve Breslau Osmanlı donanmasına katılıyor. Adları Yavuz Sultan Selim ve Midilli oluyor.",
+   "speech": [
+    285.64,
+    294.0
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_d.png",
+   "t0": 294.5,
+   "text": "Gemilerin direklerine Osmanlı sancağı çekiliyor. Ama mürettebat aynı Alman denizciler. Başlarına fes takıyorlar ve komutanları Amiral Wilhelm Souchon görevinin başında kalıyor.",
+   "speech": [
+    294.65,
+    304.35
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_d.png",
+   "t0": 304.75,
+   "text": "Souchon kısa süre sonra Osmanlı donanmasının komutanı oluyor. 29 Ekim 1914'te Yavuz ve Midilli, Karadeniz'de Rus limanlarını bombalıyor.",
+   "speech": [
+    304.9,
+    313.96
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t4-yavuz_d.png",
+   "t0": 314.46,
+   "text": "Bu baskının ardından gelen kriz Osmanlı'yı savaşa sokuyor. Yavuz ise yıllarca Türk donanmasının sancak gemisi olarak kalıyor.",
+   "speech": [
+    314.61,
+    322.03
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t5-onoda_a.png",
+   "t0": 322.5,
+   "text": "Aralık 1944. Japon istihbarat subayı Hiroo Onoda, Filipinler'deki Lubang Adası'na gönderiliyor. Aldığı emir açık: asla teslim olma.",
+   "speech": [
+    323.9,
+    333.7
+   ],
+   "bolum": {
+    "no": "BÖLÜM 5",
+    "ad": "Savaştan sonra 29 yıl: Hiroo Onoda"
+   },
+   "chip": "LUBANG ADASI · 1944"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t5-onoda_a.png",
+   "t0": 334.2,
+   "text": "1945'te İkinci Dünya Savaşı bitiyor. Ama Onoda'ya göre bu bir tuzak. Ormana atılan bildirileri, gazeteleri, aile mektuplarını bile düşman hilesi sayıyor.",
+   "speech": [
+    334.35,
+    344.13
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t5-onoda_b.png",
+   "t0": 344.63,
+   "text": "Yıllar geçiyor. Yanındaki askerler teker teker ayrılıyor. Onoda ormanda saklanmaya ve kendi savaşını sürdürmeye devam ediyor.",
+   "speech": [
+    344.78,
+    352.88
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t5-onoda_c.png",
+   "t0": 353.38,
+   "text": "1974'te Norio Suzuki adında genç bir Japon gezgin, onu bulmak için adaya geliyor. Ve gerçekten de buluyor.",
+   "speech": [
+    353.53,
+    360.29
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t5-onoda_a.png",
+   "t0": 360.79,
+   "text": "Onoda, Suzuki ile konuşuyor ama teslim olmuyor. Emri ancak kendi komutanından alabileceğini söylüyor.",
+   "speech": [
+    360.94,
+    366.82
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t5-onoda_d.png",
+   "t0": 367.32,
+   "text": "Bunun üzerine eski komutanı Binbaşı Yoshimi Taniguchi adaya getiriliyor. 9 Mart 1974'te Taniguchi, Onoda'yı görevinden resmen çözüyor.",
+   "speech": [
+    367.47,
+    376.79
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t5-onoda_d.png",
+   "t0": 377.29,
+   "text": "Onoda ertesi gün silahlarını teslim ediyor ve kılıcını Filipinler Devlet Başkanı'na veriyor. Japonya'ya döndüğünde, otuz yıl önce bıraktığı ülke tanınmayacak kadar değişmişti.",
+   "speech": [
+    377.44,
+    387.42
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t6-louis_a.png",
+   "t0": 387.92,
+   "text": "Temmuz 1830. Paris'te devrim patlıyor. Halk barikatlar kuruyor ve Kral Onuncu Charles'ın yönetimi çöküyor.",
+   "speech": [
+    389.47,
+    396.87
+   ],
+   "bolum": {
+    "no": "BÖLÜM 6",
+    "ad": "Tarihin en kısa saltanatı"
+   },
+   "chip": "PARİS · 1830"
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t6-louis_b.png",
+   "t0": 397.37,
+   "text": "2 Ağustos'ta yaşlı kral tahttan çekilme belgesini imzalıyor. Tahtın sıradaki sahibi, oğlu Louis Antoine.",
+   "speech": [
+    397.52,
+    404.04
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t6-louis_c.png",
+   "t0": 404.54,
+   "text": "Anlatılana göre Louis Antoine, belgeyi imzalamadan önce yaklaşık yirmi dakika boyunca, kâğıt üzerinde Fransa'nın kralı oluyor: On Dokuzuncu Louis.",
+   "speech": [
+    404.69,
+    413.27
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t6-louis_c.png",
+   "t0": 413.69,
+   "text": "Ama o da isteksizce imzasını atıyor ve hakkından vazgeçiyor. Tahtı küçük yeğeni Henri'ye bırakıyorlar.",
+   "speech": [
+    413.84,
+    420.08
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t6-louis_d.png",
+   "t0": 420.58,
+   "text": "Ne var ki meclis başka bir yol seçiyor. Louis Philippe, Fransa'nın değil, Fransızların Kralı unvanıyla tahta çıkıyor.",
+   "speech": [
+    420.66,
+    427.54
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1221_t6-louis_c.png",
+   "t0": 428.04,
+   "text": "Tarihçiler bu yirmi dakikayı hâlâ tartışıyor. Louis Antoine kendini hiçbir zaman kral saymadı. Ama hikâye, tarihin en kısa saltanatı olarak kitaplara girdi.",
+   "speech": [
+    428.19,
+    437.49
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_tu_b.png",
+   "t0": 437.99,
+   "text": "Bir savaş unutuldu, bir ayı asker oldu, bir çizgi roketi düşürdü. İki gemi bayrak değiştirdi, bir asker savaşı bırakmadı, bir kral yirmi dakika sürdü.",
+   "speech": [
+    439.54,
+    450.94
+   ],
+   "bolum": {
+    "no": "",
+    "ad": "Kapanış"
+   }
+  },
+  {
+   "img": "/home/claude/w/kare16/w1221_tu_b.png",
+   "t0": 451.44,
+   "text": "Peki sence bu haftanın en şaşırtıcı hikâyesi hangisiydi? Yorumlara yaz. Bir sonraki dipnotta görüşmek üzere.",
+   "speech": [
+    451.54,
+    458.4
+   ]
+  }
+ ]
+}
