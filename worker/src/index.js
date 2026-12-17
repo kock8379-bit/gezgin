@@ -258,7 +258,7 @@ async function sikayetEt(req, env, h, id) {
 }
 
 // ---------------- 2027 Dilek Haritası ----------------
-const ILLER = new Set(["adana", "adiyaman", "afyon", "agri", "aksaray", "amasya", "ankara", "antalya", "ardahan", "artvin", "aydin", "balikesir", "bartin", "batman", "bayburt", "bilecik", "bingol", "bitlis", "bolu", "burdur", "bursa", "canakkale", "cankiri", "corum", "pamukkale", "diyarbakir", "duzce", "edirne", "elazig", "erzincan", "erzurum", "eskisehir", "gaziantep", "giresun", "gumushane", "hakkari", "hatay", "igdir", "isparta", "istanbul", "efes", "kmaras", "safranbolu", "karaman", "kars", "kastamonu", "kayseri", "kirikkale", "kirklareli", "kirsehir", "kilis", "kocaeli", "konya", "kutahya", "malatya", "manisa", "mardin", "mersin", "bodrum", "mus", "kapadokya", "nigde", "ordu", "osmaniye", "rize", "sakarya", "samsun", "siirt", "sinop", "sivas", "sanliurfa", "sirnak", "tekirdag", "tokat", "trabzon", "tunceli", "usak", "van", "yalova", "yozgat", "zonguldak"]);
+const ILLER = new Set(["adana", "adiyaman", "afyon", "agri", "aksaray", "amasya", "ankara", "antalya", "ardahan", "artvin", "aydin", "balikesir", "bartin", "batman", "bayburt", "bilecik", "bingol", "bitlis", "bolu", "burdur", "bursa", "canakkale", "cankiri", "corum", "denizli", "diyarbakir", "duzce", "edirne", "elazig", "erzincan", "erzurum", "eskisehir", "gaziantep", "giresun", "gumushane", "hakkari", "hatay", "igdir", "isparta", "istanbul", "izmir", "kmaras", "karabuk", "karaman", "kars", "kastamonu", "kayseri", "kirikkale", "kirklareli", "kirsehir", "kilis", "kocaeli", "konya", "kutahya", "malatya", "manisa", "mardin", "mersin", "mugla", "mus", "nevsehir", "nigde", "ordu", "osmaniye", "rize", "sakarya", "samsun", "siirt", "sinop", "sivas", "sanliurfa", "sirnak", "tekirdag", "tokat", "trabzon", "tunceli", "usak", "van", "yalova", "yozgat", "zonguldak"]);
 const RENKLER = new Set(['kirmizi', 'sari', 'mavi', 'mor', 'pembe', 'beyaz']);
 let dilekTablo = false;
 async function dilekHazir(env) {
@@ -298,7 +298,7 @@ async function dilekEkle(req, env, h) {
   const r = await env.DB.prepare('INSERT INTO dilek (kim,ad,metin,il,renk,zaman,durum,neden,foto,fototur) VALUES (?,?,?,?,?,?,?,?,?,?) RETURNING id')
     .bind(k, ad, metin, il, renk, now(), durum, neden, resim ? resim.veri : null, resim ? resim.tur : null).first();
   if (durum === -1) return json({ durum, hata: neden || 'Dileğin kurallara uymadığı için yayınlanmadı.' }, 422, h);
-  return json(durum === 0 ? { durum, id: r.id, tani: neden } : { durum, id: r.id }, 200, h);
+  return json({ durum, id: r.id }, 200, h);
 }
 async function dilekListe(req, env, h) {
   await dilekHazir(env);
