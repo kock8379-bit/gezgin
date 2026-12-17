@@ -1,0 +1,29 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/o2_k2a.png",
+  "tools/resim/ref/o2_k4.png"
+ ],
+ "items": [
+  {
+   "name": "o3_k2",
+   "prompt": "Same 3D animated style as the references. Same girl Elif (same face, dark ponytail, hood down, grey hoodie, dark blue jeans, grey sneakers, wet from rain). Night, rain. Inside the same old apartment building's dim ground-floor hallway (entrance of reference 2), Elif stands at a dark green apartment door with a small brass nameplate, knocking on it with her fist, looking back nervously over her shoulder toward the building entrance. Wet footprints behind her."
+  },
+  {
+   "name": "o3_k3",
+   "prompt": "Same 3D animated style as the references. Same girl Elif (same face, dark ponytail, hood down, grey hoodie, dark blue jeans, grey sneakers, wet from rain). Night, rain. Nermin Teyze: a kind-looking elderly Turkish woman in her seventies, round face, small glasses, grey hair in a neat bun, a long beige knitted cardigan over a dark dress, house slippers. The same dark green door is wide open: Nermin Teyze stands in the doorway smiling warmly at Elif, warm yellow lamp light from her apartment behind her. Elif stands in front of her on the hallway side, seen from a three-quarter back angle, dripping wet. Nermin's hair and cardigan look dry and neat in the warm light."
+  },
+  {
+   "name": "o3_k4",
+   "prompt": "Same 3D animated style as the references. Same girl Elif (same face, dark ponytail, hood down, grey hoodie, dark blue jeans, grey sneakers, wet from rain). Night, rain. Nermin Teyze: a kind-looking elderly Turkish woman in her seventies, round face, small glasses, grey hair in a neat bun, a long beige knitted cardigan over a dark dress, house slippers. Inside Nermin Teyze's old-fashioned living room (lace doilies, old armchair, warm lamp, framed photos). Elif stands just inside, uneasy. Behind Elif, Nermin Teyze turns the key in the dark green door, locking it, her back to the camera."
+  },
+  {
+   "name": "o3_k5",
+   "prompt": "Same 3D animated style as the references. Same girl Elif (same face, dark ponytail, hood down, grey hoodie, dark blue jeans, grey sneakers, wet from rain). Night, rain. Nermin Teyze: a kind-looking elderly Turkish woman in her seventies, round face, small glasses, grey hair in a neat bun, a long beige knitted cardigan over a dark dress, house slippers. Same living room. Nermin Teyze stands at the rainy window pulling the lace curtain aside, looking out, her face in profile. Through the window outside in the street: the same empty grey-white bus waiting, its orange LED sign glowing ELİF. Elif stands a few steps behind her in the room, scared."
+  },
+  {
+   "name": "o3_k6",
+   "prompt": "Same 3D animated style as the references. Same girl Elif (same face, dark ponytail, hood down, grey hoodie, dark blue jeans, grey sneakers, wet from rain). Night, rain. Nermin Teyze: a kind-looking elderly Turkish woman in her seventies, round face, small glasses, grey hair in a neat bun, a long beige knitted cardigan over a dark dress, house slippers. Close-up from behind and slightly to the side of Nermin Teyze's head at the window: her grey hair bun is soaking WET, drops of rain water dripping from her hair onto the shoulders of her beige cardigan, which is dark with water. A small puddle forms on the wooden floor at her slippers. Elif, small in the background, stares at it in horror."
+  }
+ ]
+}
