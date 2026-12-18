@@ -2330,5 +2330,49 @@
   "lon": 43.09002,
   "foto": "",
   "wiki": "en:Castle of Kars"
+ },
+ {
+  "id": "ani-orenyeri",
+  "url": "/rota/ani-orenyeri/",
+  "ad": "Ani Örenyeri",
+  "sehir": "Kars",
+  "alt": "4 durak · 1,3 km · ~1,5 saat",
+  "lat": 40.50665,
+  "lon": 43.57307,
+  "foto": "",
+  "wiki": "en:Church of the Holy Apostles (Ani)"
+ },
+ {
+  "id": "sardes-antik",
+  "url": "/rota/sardes-antik/",
+  "ad": "Sardes Antik Kenti",
+  "sehir": "Salihli",
+  "alt": "3 durak · 1,7 km · ~1,5 saat",
+  "lat": 38.48552,
+  "lon": 28.03698,
+  "foto": "",
+  "wiki": "en:Sardis"
+ },
+ {
+  "id": "harran-kumbet",
+  "url": "/rota/harran-kumbet/",
+  "ad": "Harran’da kümbet evler",
+  "sehir": "Harran",
+  "alt": "3 durak · 1,0 km · ~1 saat",
+  "lat": 36.86217,
+  "lon": 39.03323,
+  "foto": "",
+  "wiki": "en:Harran"
+ },
+ {
+  "id": "gordion-frig",
+  "url": "/rota/gordion-frig/",
+  "ad": "Gordion Antik Kenti",
+  "sehir": "Polatlı",
+  "alt": "3 durak · 2,4 km · ~1,5 saat",
+  "lat": 39.65235,
+  "lon": 31.99189,
+  "foto": "",
+  "wiki": "en:Gordion Furniture and Wooden Artifacts"
  }
 ]

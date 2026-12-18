@@ -1,0 +1,19 @@
+{
+ "id": "harran-kumbet",
+ "sehir": "Harran",
+ "rehber": "sanliurfa",
+ "ust": "HARRAN · 3 DURAK",
+ "baslik": "Harran’da kümbet evler, ulu cami ve kale",
+ "kisa": "Harran’da kümbet evler",
+ "giris": "Ay tanrısı Sin’in kenti, Tevrat’ta Hz. İbrahim’in ailesiyle konakladığı yer olarak geçen Harran’da ulu cami kalıntılarından konik kubbeli evlere ve kaleye.",
+ "aciklama": "Harran yürüyüş rotası (Şanlıurfa): Harran Ulu Camii, konik kubbeli kümbet evler ve Harran Kalesi. Harita, mesafe ve kısa tarih notları.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {"ad": "Harran Ulu Camii", "lat": 36.865086, "lon": 39.032168, "wiki": "en:Harran",
+   "metin": "Türkiye’nin en eski camisi olarak anılan yapının kalıntıları. Emevi halifesi II. Mervan 744–750 arasında başkenti Harran’a taşımıştı; 717’de burada ilk İslam üniversitesinin kurulduğu kabul edilir."},
+  {"ad": "Kümbet Evler", "lat": 36.861705, "lon": 39.032149, "wiki": "en:Beehive house",
+   "metin": "Harran’ın konik kubbeli, penceresiz evleri; ahşap kullanmadan çatı yapmanın yolu olarak böyle inşa edildikleri söylenir. Biçimleri eski Mezopotamya yapılarını hatırlatır."},
+  {"ad": "Harran Kalesi", "lat": 36.859712, "lon": 39.035375, "wiki": "en:Harran Castle",
+   "metin": "Kökeni Bizans dönemine uzanan kalenin bugünkü yapısının çoğu Eyyubiler dönemine, 1200 dolaylarına aittir. Kentin güneydoğusunda, surlara bağlıdır; köşelerinde on iki köşeli kuleler vardır."}
+ ]
+}

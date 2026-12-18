@@ -1,0 +1,19 @@
+{
+ "id": "gordion-frig",
+ "sehir": "Polatlı",
+ "rehber": "ankara",
+ "ust": "GORDİON · 3 DURAK",
+ "baslik": "Gordion’da Frig başkentinin izinde",
+ "kisa": "Gordion Antik Kenti",
+ "giris": "Frigya’nın başkenti, 2023’te UNESCO Dünya Mirası olan Gordion’da dev Midas Tümülüsü’nden müzeye ve Büyük İskender’in efsanevi düğümü kestiği kentin höyüğüne.",
+ "aciklama": "Gordion yürüyüş rotası (Yassıhöyük, Polatlı): Midas Tümülüsü, Gordion Müzesi ve Frig kent höyüğü. Harita, mesafe ve kısa tarih notları.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {"ad": "Midas Tümülüsü (MM)", "lat": 39.654008, "lon": 31.99796, "wiki": "en:Gordion Furniture and Wooden Artifacts",
+   "metin": "50 metreyi aşan yüksekliği ve yaklaşık 300 m çapıyla Gordion’un en büyük tümülüsü; yaklaşık MÖ 740’ta yapıldı. 1957’de Rodney Young’ın ekibi açtı; içinden 15 parça ahşap mobilya çıktı."},
+  {"ad": "Gordion Müzesi", "lat": 39.652544, "lon": 31.996703, "wiki": "en:Gordion Museum",
+   "metin": "Yassıhöyük köyündeki müzede Frig dönemi buluntuları, Helenistik ve Roma eserleri ile bir sikke bölümü sergilenir."},
+  {"ad": "Gordion Kent Höyüğü", "lat": 39.6505, "lon": 31.981, "wiki": "en:Gordion",
+   "metin": "Frigya’nın başkentinin kale höyüğü. Antik geleneğe göre Büyük İskender MÖ 333’te ünlü Gordion düğümünü burada kesti ya da çözdü."}
+ ]
+}

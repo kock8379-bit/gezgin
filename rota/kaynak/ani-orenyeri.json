@@ -1,0 +1,21 @@
+{
+ "id": "ani-orenyeri",
+ "sehir": "Kars",
+ "rehber": "kars",
+ "ust": "ANİ · 4 DURAK",
+ "baslik": "Ani’de “bin bir kilise”nin izinde",
+ "kisa": "Ani Örenyeri",
+ "giris": "“Bin bir kilise kenti” diye anılan ve 2016’da UNESCO Dünya Mirası listesine giren Ani’de, Havariler Kilisesi’nden Menüçehr Camii’ne, Katedral’e ve freskli Tigran Honents Kilisesi’ne bir yürüyüş.",
+ "aciklama": "Ani yürüyüş rotası (Kars): Havariler Kilisesi, Ebul Menüçehr Camii, Ani Katedrali ve Tigran Honents Kilisesi. Harita, mesafe ve kısa tarih notları.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {"ad": "Havariler Kilisesi", "lat": 40.508791, "lon": 43.570705, "wiki": "en:Church of the Holy Apostles (Ani)",
+   "metin": "Kitabesine göre 1031’den önce Vahram oğlu Abughamir tarafından yaptırıldı. Kilise bugün büyük ölçüde yıkıktır; sonradan eklenen, Selçuklu etkili giriş yapısının bir bölümü ayaktadır."},
+  {"ad": "Ebul Menüçehr Camii", "lat": 40.505399, "lon": 43.569958, "wiki": "en:Menucihr Mosque",
+   "metin": "Şeddadi hükümdarı Menüçehr bin Şavur’un 1072–1086 arasında yaptırdığı cami, Anadolu’da yapılan ilk cami olarak anılır; minaresi bugün de ayaktadır."},
+  {"ad": "Ani Katedrali", "lat": 40.506454, "lon": 43.572906, "wiki": "en:Cathedral of Ani",
+   "metin": "Kral II. Sembat döneminde 989’da başlanan, mimar Trdat’ın eseri katedral 1001 ya da 1010’da tamamlandı. Kubbesi 1319’da çöktü; 1064’teki Selçuklu fethinden sonra Fethiye Camii olarak kullanıldı."},
+  {"ad": "Tigran Honents Kilisesi", "lat": 40.50597, "lon": 43.578707, "wiki": "en:St Gregory of Tigran Honents",
+   "metin": "Tüccar Tigran Honents’in yaptırdığı kilise, dış duvarındaki kitabeye göre 1215’te tamamlandı. İçindeki Bizans üslubundaki freskler çoğunlukla Aziz Aydınlatıcı Grigor’un hayatını anlatır."}
+ ]
+}

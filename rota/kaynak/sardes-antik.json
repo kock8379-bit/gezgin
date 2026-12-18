@@ -1,0 +1,19 @@
+{
+ "id": "sardes-antik",
+ "sehir": "Salihli",
+ "rehber": "manisa",
+ "ust": "SARDES · 3 DURAK",
+ "baslik": "Sardes’te Lidya’nın altın başkenti",
+ "kisa": "Sardes Antik Kenti",
+ "giris": "Lidya Krallığı’nın başkenti, 2025’te “paranın doğduğu yer” olarak UNESCO listesine giren Sardes. Elektrum taşıyan Paktolos’un (Sart Çayı) aktığı kentte gymnasiumdan Artemis Tapınağı’na yürüyüş.",
+ "aciklama": "Sardes yürüyüş rotası (Sart, Salihli): Roma gymnasiumu, Sardes Sinagogu ve Artemis Tapınağı. Harita, mesafe ve kısa tarih notları.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {"ad": "Hamam-Gymnasium Yapısı", "lat": 38.488491, "lon": 28.039993, "wiki": "en:Sardis",
+   "metin": "Kentin büyük Roma hamam-gymnasium yapısı; 1958’de başlayan Harvard–Cornell kazıları (Sardes Arkeolojik Araştırmaları) sırasında ortaya çıkarılıp restore edildi."},
+  {"ad": "Sardes Sinagogu", "lat": 38.48815, "lon": 28.0402, "wiki": "en:Sardis Synagogue",
+   "metin": "1962’deki kazılarda bulunan sinagogun toplantı salonu bin kişiye yakın insanı alacak büyüklükteydi; antik çağdan bilinen en büyük Yahudi yapıları arasında sayılır."},
+  {"ad": "Artemis Tapınağı", "lat": 38.479911, "lon": 28.03076, "wiki": "en:Sardis",
+   "metin": "Helenistik dönemden kalan dev Artemis Tapınağı’nın sütunları bugün de ayaktadır. Tapınak, 1910–1914’teki Princeton kazılarında gün ışığına çıkarıldı."}
+ ]
+}
