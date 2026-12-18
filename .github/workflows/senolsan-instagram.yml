@@ -1,4 +1,4 @@
-name: Sen Olsan Instagram (okuma)
+name: Sen Olsan Instagram (okuma ve onayli paylasim)
 
 # SADECE OKUR: son Reels'lerin izlenme/beğeni/yorum sayıları ve yorum metinleri. Hiçbir şey paylaşmaz, yazmaz.
 on:
@@ -9,7 +9,16 @@ on:
         required: true
         default: yorumlar
         type: choice
-        options: [yorumlar]
+        options: [yorumlar, paylas]
+      video_url:
+        required: false
+        default: ""
+      kapak_url:
+        required: false
+        default: ""
+      aciklama:
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -24,4 +33,8 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN_SENOLSAN || secrets.IG_TOKEN }}
           IG_ID: "17841479889367109"
-        run: python3 tools/ig_oku.py
+          VIDEO_URL: ${{ inputs.video_url }}
+          KAPAK_URL: ${{ inputs.kapak_url }}
+          ACIKLAMA: ${{ inputs.aciklama }}
+        run: |
+          if [ "${{ inputs.mod }}" = "paylas" ]; then python3 tools/ig_reels_paylas.py; else python3 tools/ig_oku.py; fi

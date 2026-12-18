@@ -14,8 +14,12 @@ m = get(f"{IG}/media", fields="id,caption,timestamp,permalink,comments_count,lik
 if "_hata" in m: sys.exit(f"Medya okunamadi: {m}")
 for it in m.get("data", []):
     ad = (it.get("caption") or "").split("\n")[0][:50]
-    ins = get(f"{it['id']}/insights", metric="views,reach,saved,shares,total_interactions")
-    v = {d["name"]: (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value")) for d in ins.get("data", [])} if "_hata" not in ins else {"insights": ins.get("_govde","")[:120]}
+    v = {}
+    for met in ["views","plays","ig_reels_aggregated_all_plays_count","reach","saved","shares","total_interactions","ig_reels_avg_watch_time"]:
+        ins = get(f"{it['id']}/insights", metric=met)
+        if "_hata" in ins: v[met] = "x:" + ins.get("_govde", "")[60:150]; continue
+        for d in ins.get("data", []):
+            v[d["name"]] = (d.get("values") or [{}])[0].get("value", (d.get("total_value") or {}).get("value"))
     print(f"\n=== {it.get('timestamp','')[:10]} | {ad} | begeni {it.get('like_count')} | yorum {it.get('comments_count')} | {v}")
     c = get(f"{it['id']}/comments", fields="text,replies{text}", limit=100)
     a = b = 0
