@@ -60,6 +60,18 @@ for b in I.get('binalar', []):
             print('bina hata', ep, e); time.sleep(10 + 10 * i); d = None
     if d:
         json.dump(d, open(f"{O}/bina-{b['ad']}.json", 'w')); print('bina', b['ad'], len(d.get('elements', [])))
+    # kendi çizdiğimiz harita için zemin: yollar, su, yeşil alan, meydan, demiryolu (harita_ciz.py)
+    q = (f'[out:json][timeout:120];(way["highway"]({bb});way["railway"~"^(rail|tram|light_rail|subway)$"]({bb});'
+         f'way["natural"~"^(water|coastline|beach|sand)$"]({bb});relation["natural"="water"]({bb});way["waterway"]({bb});'
+         f'way["leisure"]({bb});relation["leisure"]({bb});way["landuse"]({bb});relation["landuse"]({bb});'
+         f'way["place"="square"]({bb});way["amenity"~"^(place_of_worship|parking)$"]({bb});way["man_made"="pier"]({bb}););out geom;')
+    for i, ep in enumerate(['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter'] * 2):
+        try:
+            d = json.load(urllib.request.urlopen(urllib.request.Request(ep, data=urllib.parse.urlencode({'data': q}).encode(), headers=UA), timeout=150)); break
+        except Exception as e:
+            print('zemin hata', ep, e); time.sleep(10 + 10 * i); d = None
+    if d:
+        json.dump(d, open(f"{O}/zemin-{b['ad']}.json", 'w')); print('zemin', b['ad'], len(d.get('elements', [])))
 # Aynı çalışmada seslendirilen reklam seslerini de indirilebilir yap (metin girdisindeki "# reklam-…" bölümleri)
 import glob, shutil
 os.makedirs('cikti/cekim-ses', exist_ok=True)
