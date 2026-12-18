@@ -181,9 +181,9 @@
  },
  "Q4176": {
   "ad": "Köln Katedrali",
-  "sayi": 1,
-  "son": "2026-12-15",
-  "neden": "arama sonuç vermedi"
+  "sayi": 2,
+  "son": "2026-12-19",
+  "neden": "uygun eski fotoğraf bulunamadı"
  },
  "Q763854": {
   "ad": "Dikilitaş (Hipodrom)",
@@ -346,5 +346,149 @@
   "sayi": 1,
   "son": "2026-12-18",
   "neden": "eski fotoğrafın çekim noktası belirlenemedi"
+ },
+ "Q640968": {
+  "ad": "Paris Belediye Sarayı",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "eski fotoğrafın çekim noktası belirlenemedi"
+ },
+ "Q189503": {
+  "ad": "Concorde Meydanı",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "kamera etiketi fotoğrafla uyuşmuyor, nokta belirsiz"
+ },
+ "Q215429": {
+  "ad": "Grand-Place",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "eski fotoğraflar yüksek bir binadan"
+ },
+ "Q178114": {
+  "ad": "Washington Anıtı",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "eski fotoğrafın çekim noktası belirlenemedi"
+ },
+ "Q745460": {
+  "ad": "Strazburg Katedrali",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "eski fotoğraf uzaktan, kamera etiketi yanlış"
+ },
+ "Q11819": {
+  "ad": "Macar Parlamento Binası",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "yalnız baskı ve iç mekân görüntüleri"
+ },
+ "Q32339": {
+  "ad": "Bursa Ulu Camii",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "yalnız iç mekân fotoğrafları"
+ },
+ "Q800973": {
+  "ad": "Haydarpaşa Garı",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "eski fotoğraf bugünkü binadan önceki istasyon"
+ },
+ "Q800974": {
+  "ad": "Sirkeci Garı",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "1930 öncesi fotoğraf bulunamadı"
+ },
+ "Q5949": {
+  "ad": "Aziz Vitus Katedrali",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "eski fotoğraflar yüksekten ve uzaktan"
+ },
+ "Q215423": {
+  "ad": "Aziz İshak Katedrali",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "arama sonuç vermedi"
+ },
+ "Q176380": {
+  "ad": "Ortaköy Camii",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "arama sonuç vermedi"
+ },
+ "Q1056152": {
+  "ad": "Amsterdam Kraliyet Sarayı",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "arama sonuç vermedi"
+ },
+ "Q190804": {
+  "ad": "Rijksmuseum",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "arama sonuç vermedi"
+ },
+ "Q686468": {
+  "ad": "Viyana Belediye Binası",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "arama sonuç vermedi"
+ },
+ "Q756189": {
+  "ad": "Fatih Camii",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "eski fotoğraflar uzaktan ve yüksekten"
+ },
+ "Q2565329": {
+  "ad": "Yavuz Selim Camii",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "yalnız gravür bulundu"
+ },
+ "Q614237": {
+  "ad": "Nusretiye Camii",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "eski fotoğraf küçük ve tarihi belirsiz"
+ },
+ "Q106934": {
+  "ad": "Amiens Katedrali",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "yalnız iç mekân fotoğrafı"
+ },
+ "Q180274": {
+  "ad": "Chartres Katedrali",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "uygun dış fotoğraf bulunamadı"
+ },
+ "Q282554": {
+  "ad": "Siena Katedrali",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "uygun eski dış fotoğraf bulunamadı"
+ },
+ "Q10924": {
+  "ad": "Orvieto Katedrali",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "uygun eski dış fotoğraf bulunamadı"
+ },
+ "Q408847": {
+  "ad": "Karlskirche",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "eski fotoğraf yüksekten ve uzaktan"
+ },
+ "Q8053362": {
+  "ad": "Yeşil Türbe",
+  "sayi": 1,
+  "son": "2026-12-19",
+  "neden": "eski fotoğraf çok küçük"
  }
 }

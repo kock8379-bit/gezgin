@@ -839,5 +839,105 @@
    "kay": "Fotokrom, 1890 · Library of Congress · kamu malı · Nokta: havuz, sütun ve binaların fotoğraftaki konumundan (OpenStreetMap)",
    "dogruluk": "yaklasik"
   }
+ ],
+ "Q1453427": [
+  {
+   "f": "Prag-Teynkirche (Kirche der Jungfrau Maria vor dem Teyn)-ZI-ohne InvNr Prag.jpg",
+   "yil": "1890’lar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Prag-Teynkirche_%28Kirche_der_Jungfrau_Maria_vor_dem_Teyn%29-ZI-ohne_InvNr_Prag.jpg/1280px-Prag-Teynkirche_%28Kirche_der_Jungfrau_Maria_vor_dem_Teyn%29-ZI-ohne_InvNr_Prag.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Prag-Teynkirche_%28Kirche_der_Jungfrau_Maria_vor_dem_Teyn%29-ZI-ohne_InvNr_Prag.jpg/500px-Prag-Teynkirche_%28Kirche_der_Jungfrau_Maria_vor_dem_Teyn%29-ZI-ohne_InvNr_Prag.jpg",
+   "lat": 50.08768,
+   "lon": 14.4204,
+   "bl": [
+    50.08766,
+    14.42205
+   ],
+   "not": [
+    "Eski Şehir Meydanı'nın batı ucunda, Eski Belediye Sarayı'nın kuzeyindeki küçük parkın köşesinde dur; doğuya, Týn Kilisesi'ne bak (sağda Meryem Sütunu; aradaki Jan Hus Anıtı fotoğraftan sonra yapıldı).",
+    "Stand at the west end of Old Town Square, at the corner of the small park north of the Old Town Hall, and look east at the Týn Church (Marian Column on the right; the Jan Hus Memorial in between was built later)."
+   ],
+   "kay": "Fotokrom, ~1895 · Photochrom Zürich / Zentralinstitut für Kunstgeschichte · kamu malı · Nokta: kilise, Meryem Sütunu ve meydanın fotoğraftaki konumundan (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q215003": [
+  {
+   "f": "Tour de Belém (W, clair).jpg",
+   "yil": "~1910",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Tour_de_Bel%C3%A9m_%28W%2C_clair%29.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Tour_de_Bel%C3%A9m_%28W%2C_clair%29.jpg",
+   "lat": 38.6924,
+   "lon": -9.217,
+   "bl": [
+    38.69171,
+    -9.21603
+   ],
+   "not": [
+    "Belém Kulesi'nin kuzeybatısındaki çimenlikte, kuleden yaklaşık 110 m uzakta dur; güneydoğuya, kuleye bak.",
+    "Stand on the lawn north-west of the Belém Tower, about 110 m away, and look south-east at the tower."
+   ],
+   "kay": "Fotoğraf, 1905–1915 · Charles Chusseau-Flaviens, George Eastman Museum · kamu malı · Nokta: dosyadaki kamera konumu",
+   "dogruluk": "dogrulandi"
+  }
+ ],
+ "Q206823": [
+  {
+   "f": "Westgevel van de kathedraal van Reims Reims. Cathédrale, façade principale ouest (titel op object), RP-F-F01210-AC.jpg",
+   "yil": "~1890",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Westgevel_van_de_kathedraal_van_Reims_Reims._Cath%C3%A9drale%2C_fa%C3%A7ade_principale_ouest_%28titel_op_object%29%2C_RP-F-F01210-AC.jpg/1280px-Westgevel_van_de_kathedraal_van_Reims_Reims._Cath%C3%A9drale%2C_fa%C3%A7ade_principale_ouest_%28titel_op_object%29%2C_RP-F-F01210-AC.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Westgevel_van_de_kathedraal_van_Reims_Reims._Cath%C3%A9drale%2C_fa%C3%A7ade_principale_ouest_%28titel_op_object%29%2C_RP-F-F01210-AC.jpg/500px-Westgevel_van_de_kathedraal_van_Reims_Reims._Cath%C3%A9drale%2C_fa%C3%A7ade_principale_ouest_%28titel_op_object%29%2C_RP-F-F01210-AC.jpg",
+   "lat": 49.25327,
+   "lon": 4.0322,
+   "bl": [
+    49.25357,
+    4.03305
+   ],
+   "not": [
+    "Place du Cardinal Luçon'da, katedralin batı cephesinin tam karşısında, cepheden yaklaşık 70 m uzakta dur; kuzeydoğuya, ana kapılara bak.",
+    "Stand in Place du Cardinal Luçon, straight in front of the cathedral's west front, about 70 m away, and look north-east at the main portals."
+   ],
+   "kay": "Fotoğraf, ~1880–1900 · Médéric Mieusement, Rijksmuseum · CC0 · Nokta: cephenin konumu ve meydanın planından (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q254476": [
+  {
+   "f": "Wien Votivkirche um 1900.jpg",
+   "yil": "1890’lar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Wien_Votivkirche_um_1900.jpg/1280px-Wien_Votivkirche_um_1900.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Wien_Votivkirche_um_1900.jpg/500px-Wien_Votivkirche_um_1900.jpg",
+   "lat": 48.21417,
+   "lon": 16.36081,
+   "bl": [
+    48.21536,
+    16.35924
+   ],
+   "not": [
+    "Schottentor'da, Universitätsstraße'nin park tarafında, Sigmund-Freud-Park'ın güneydoğu köşesinde dur; kuzeybatıya, parkın arkasındaki Votivkirche'ye bak (eski fotoğraf biraz yüksekten).",
+    "Stand at Schottentor, on the park side of Universitätsstraße at the south-east corner of Sigmund-Freud-Park, and look north-west at the Votivkirche (the old photo was taken from slightly higher up)."
+   ],
+   "kay": "Fotokrom, 1890–1905 · Library of Congress · kamu malı · Nokta: dosyadaki kamera konumu",
+   "dogruluk": "dogrulandi"
+  }
+ ],
+ "Q476516": [
+  {
+   "f": "Kathedraal van Rouen Portail de la Cathédrale (titel op object) Rouen (serietitel op object), RP-F-F19898.jpg",
+   "yil": "~1890",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Kathedraal_van_Rouen_Portail_de_la_Cath%C3%A9drale_%28titel_op_object%29_Rouen_%28serietitel_op_object%29%2C_RP-F-F19898.jpg/1280px-Kathedraal_van_Rouen_Portail_de_la_Cath%C3%A9drale_%28titel_op_object%29_Rouen_%28serietitel_op_object%29%2C_RP-F-F19898.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Kathedraal_van_Rouen_Portail_de_la_Cath%C3%A9drale_%28titel_op_object%29_Rouen_%28serietitel_op_object%29%2C_RP-F-F19898.jpg/500px-Kathedraal_van_Rouen_Portail_de_la_Cath%C3%A9drale_%28titel_op_object%29_Rouen_%28serietitel_op_object%29%2C_RP-F-F19898.jpg",
+   "lat": 49.44035,
+   "lon": 1.09345,
+   "bl": [
+    49.44037,
+    1.0941
+   ],
+   "not": [
+    "Katedral Meydanı'nın (Place de la Cathédrale) batı tarafında, Turizm Ofisi'nin önünde dur; doğuya, katedralin cephesine bak.",
+    "Stand on the west side of Place de la Cathédrale, in front of the Tourist Office, and look east at the cathedral's west front."
+   ],
+   "kay": "Kabinet fotoğrafı, ~1870–1900 · Étienne Neurdein (olası), Rijksmuseum · CC0 · Nokta: cephenin konumu ve meydanın planından (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
  ]
 }
