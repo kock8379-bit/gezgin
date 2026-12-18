@@ -1,14 +1,13 @@
 {"yerler": [
- {"ara": "Saint Isaac's Cathedral", "aramalar": ["St. Petersburg Isaac Cathedral photochrom", "Isaac's Cathedral St. Petersburg LCCN", "Isaakievsky Cathedral 1890 photograph"]},
- {"ara": "Hungarian Parliament Building", "aramalar": ["Budapest Parliament photochrom", "Budapest Országház 1905 photograph", "Budapest Parlament LCCN"]},
- {"ara": "Vienna City Hall", "aramalar": ["Wien Rathaus photochrom", "Vienna Rathaus LCCN", "Wiener Rathaus 1890"]},
- {"ara": "New Town Hall Munich", "aramalar": ["München Marienplatz photochrom", "Munich Marienplatz LCCN", "Munich Rathaus 1900 photograph"]},
- {"ara": "Reims Cathedral", "aramalar": ["Reims Cathedral photochrom", "Reims cathédrale LCCN", "Reims cathedral 1900 photograph"]},
- {"ara": "Rouen Cathedral", "aramalar": ["Rouen Cathedral photochrom", "Rouen cathédrale LCCN", "Rouen cathedral 1890 photograph"]},
- {"ara": "Royal Palace of Amsterdam", "aramalar": ["Amsterdam Dam palace photochrom", "Amsterdam Royal Palace LCCN", "Dam Amsterdam 1890 photograph"]},
- {"ara": "Rijksmuseum", "aramalar": ["Rijksmuseum Amsterdam photochrom", "Amsterdam Ryks Museum LCCN", "Rijksmuseum 1890 photograph exterior"]},
- {"qid": "Q32339", "aramalar": ["Brusa mosque photochrom", "Brousse Ulu Djami", "Bursa great mosque 1900", "Brussa Grand Mosque Sébah Joaillier"]},
- {"ara": "Ortaköy Camii", "aramalar": ["Ortakeui mosque photochrom", "Ortaköy Mosque Constantinople LCCN", "Ortaköy Camii 1900"]},
- {"ara": "Yavuz Selim Camii", "aramalar": ["Mosque of Sultan Selim Constantinople photochrom", "Sultan Selim mosque Constantinople LCCN", "Yavuz Selim Camii 1890"]},
- {"ara": "Nusretiye Camii", "aramalar": ["Mahmoudie mosque Tophane photochrom", "Tophane mosque Constantinople LCCN", "Nusretiye Camii 1890"]}
+ {"ara": "Strasbourg Cathedral", "aramalar": ["Strasbourg cathedral photochrom", "Strassburg Münster LCCN", "Strasbourg rue Mercière cathédrale 1900", "Strassburg Münster 1890 photograph"]},
+ {"ara": "Amiens Cathedral", "aramalar": ["Amiens cathedral photochrom", "Amiens cathédrale LCCN", "Amiens cathedral 1890 photograph"]},
+ {"ara": "Chartres Cathedral", "aramalar": ["Chartres cathedral photochrom", "Chartres cathédrale LCCN", "Chartres cathedral 1890 photograph"]},
+ {"ara": "Karlskirche", "aramalar": ["Wien Karlskirche photochrom", "Vienna Karlskirche LCCN", "Karlskirche Wien 1900 photograph"]},
+ {"ara": "Orvieto Cathedral", "aramalar": ["Orvieto cathedral photochrom", "Orvieto Duomo LCCN", "Orvieto cathedral 1890 photograph"]},
+ {"ara": "Siena Cathedral", "aramalar": ["Siena cathedral photochrom", "Siena Duomo LCCN", "Siena cathedral 1890 photograph"]},
+ {"ara": "Votivkirche", "aramalar": ["Wien Votivkirche photochrom", "Vienna Votive Church LCCN", "Votivkirche 1890 photograph"]},
+ {"ara": "Palais de Justice Brussels", "aramalar": ["Brussels Palais de Justice photochrom", "Bruxelles Palais de Justice LCCN", "Palais de Justice Bruxelles 1890"]},
+ {"ara": "Yeşil Türbe", "aramalar": ["Brusa green tomb photochrom", "Green Mausoleum Bursa 1900", "Brousse Turbé vert Sébah"]},
+ {"ara": "Fatih Camii", "aramalar": ["Mosque of Sultan Mehmed Constantinople photochrom", "Fatih mosque Constantinople LCCN", "Fatih Camii 1890 Sébah"]},
+ {"ara": "Rouen Cathedral", "aramalar": ["Rouen cathedral photochrom", "Rouen cathedral LCCN2001", "Rouen cathédrale façade 1900 photograph"]}
 ]}
