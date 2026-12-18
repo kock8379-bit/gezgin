@@ -60,8 +60,10 @@ def px(lat, lon):
 HM = cv2.imread(D + '/harita.png')
 g = cv2.cvtColor(HM, cv2.COLOR_BGR2GRAY).astype(np.float32)
 sep = np.dstack([g * .78, g * .88, g * 1.0])                     # sıcak, soluk kâğıt harita
-HM = np.clip(HM * .35 + sep * .65, 0, 255).astype(np.uint8)
-HM = cv2.convertScaleAbs(HM, alpha=1.25, beta=-60)
+OZEL = os.path.exists(D + '/harita.ozel')                        # harita_ciz.py ile kendi haritamız: renk oynamaz
+if not OZEL:
+    HM = np.clip(HM * .35 + sep * .65, 0, 255).astype(np.uint8)
+    HM = cv2.convertScaleAbs(HM, alpha=1.25, beta=-60)
 SP = [px(d[3], d[4]) for d in DUR]
 RP = np.array([px(la, lo) for lo, la in ROTA], np.float32)
 # rotada her durağın en yakın noktasının indeksi (çizgi o noktaya kadar çizilir)
@@ -72,8 +74,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import uc
 uc.merkez(float(np.mean([d[3] for d in DUR])), float(np.mean([d[4] for d in DUR])))
 HM3 = cv2.imread(D + '/harita.png')
 g3 = cv2.cvtColor(HM3, cv2.COLOR_BGR2GRAY).astype(np.float32)
-HM3 = np.clip(HM3 * .45 + np.dstack([g3 * .80, g3 * .88, g3 * .97]) * .55, 0, 255).astype(np.uint8)
-HM3 = cv2.convertScaleAbs(HM3, alpha=1.1, beta=-25)
+if not OZEL:
+    HM3 = np.clip(HM3 * .45 + np.dstack([g3 * .80, g3 * .88, g3 * .97]) * .55, 0, 255).astype(np.uint8)
+    HM3 = cv2.convertScaleAbs(HM3, alpha=1.1, beta=-25)
 DN = uc.Dunya(D, HM3, z, tx0, ty0, D + '/bina.json', ozel=V.get('ozel', {}))
 SW_ = [uc.wxy(d[3], d[4]) for d in DUR]
 RW = np.array([uc.wxy(la, lo) for lo, la in ROTA])
