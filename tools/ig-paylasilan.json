@@ -80,5 +80,15 @@
   "reklam": true,
   "tur": "rota",
   "tiktok": true
+ },
+ {
+  "f": "reklam-kadir-dilek",
+  "ad": "Kadir: 2027 Dilek Haritası",
+  "tarih": "2026-12-18",
+  "link": "https://www.instagram.com/reel/DhGRsBPy1XO/",
+  "oto": true,
+  "reklam": true,
+  "tur": "ozellik",
+  "tiktok": false
  }
 ]
