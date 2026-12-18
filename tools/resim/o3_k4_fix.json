@@ -1,0 +1,13 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/o3_k3_kapi.png",
+  "tools/resim/ref/o3_k4_oda.png"
+ ],
+ "items": [
+  {
+   "name": "o3_k4",
+   "prompt": "Same 3D animated style. Inside the elderly woman's old-fashioned living room (same room as reference 2: patterned wallpaper, lamp, lace doilies, framed photos). The apartment's front door seen from INSIDE: it is the SAME solid dark green panelled door as in reference 1, with NO glass and NO window in it, closed. The same elderly woman (grey bun, small glasses, long beige knitted cardigan, dark patterned dress, slippers) stands at the door with her back half turned to the camera, her hand turning a large old brass KEY that is clearly inserted in the door lock below the handle; a small brass door chain hangs beside it. The same girl Elif (dark ponytail, wet grey hoodie, dark blue jeans, grey sneakers) stands a few steps away inside the room, looking back at the door with a worried face. Warm lamp light, rain sound mood, slightly eerie."
+  }
+ ]
+}
