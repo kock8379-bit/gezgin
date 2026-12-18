@@ -1,0 +1,13 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/o3_k3_kapi.png",
+  "tools/resim/ref/o3_k4_v2.png"
+ ],
+ "items": [
+  {
+   "name": "o3_kilit",
+   "prompt": "Same 3D animated style. Extreme close-up, seen from inside the apartment: the closed solid dark green panelled wooden door (same green door and brass handle as the references, no glass). An old wrinkled hand with the sleeve of a beige knitted cardigan turns a large old brass key in the keyhole just below the brass handle; a short brass door chain is already hooked across. Warm dim lamp light from the side, deep shadows. Tense, eerie mood. No faces in frame, no text."
+  }
+ ]
+}
