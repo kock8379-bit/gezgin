@@ -1,0 +1,12 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/o3_k4_v2.png"
+ ],
+ "items": [
+  {
+   "name": "o3_k4",
+   "prompt": "Edit the reference image. Keep the room, the girl, the elderly woman, their poses, clothes and the lighting exactly the same. Fix ONLY the door: it must be ONE single solid dark green panelled door that is fully CLOSED, flush and shut inside its door frame in the wall (no gap, no open leaf, no second door, no dark opening behind it). The large brass key stays inserted in the lock under the handle, with the woman's hand turning it, and the brass chain hangs beside it."
+  }
+ ]
+}
