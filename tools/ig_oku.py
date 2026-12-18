@@ -8,12 +8,14 @@ def get(path, **p):
         with urllib.request.urlopen(u, timeout=60) as r: return json.load(r)
     except urllib.error.HTTPError as e:
         return {"_hata": e.code, "_govde": e.read().decode(errors="replace").replace(TOK, "***")[:300]}
+acc = get(IG, fields="followers_count,media_count")
+print("HESAP:", acc if "_hata" not in acc else acc.get("_govde","")[:200])
 m = get(f"{IG}/media", fields="id,caption,timestamp,permalink,comments_count,like_count", limit=8)
 if "_hata" in m: sys.exit(f"Medya okunamadi: {m}")
 for it in m.get("data", []):
     ad = (it.get("caption") or "").split("\n")[0][:50]
     ins = get(f"{it['id']}/insights", metric="views,reach,saved,shares,total_interactions")
-    v = {d["name"]: (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value")) for d in ins.get("data", [])} if "_hata" not in ins else {"insights": "yok"}
+    v = {d["name"]: (d.get("values") or [{}])[0].get("value", d.get("total_value", {}).get("value")) for d in ins.get("data", [])} if "_hata" not in ins else {"insights": ins.get("_govde","")[:120]}
     print(f"\n=== {it.get('timestamp','')[:10]} | {ad} | begeni {it.get('like_count')} | yorum {it.get('comments_count')} | {v}")
     c = get(f"{it['id']}/comments", fields="text,replies{text}", limit=100)
     a = b = 0
