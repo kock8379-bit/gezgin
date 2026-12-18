@@ -9,8 +9,11 @@ def call(path, params, post=False):
         with urllib.request.urlopen(req, timeout=120) as r: return json.load(r)
     except urllib.error.HTTPError as e:
         sys.exit("HATA "+str(e.code)+": "+e.read().decode(errors="replace").replace(TOK,"***")[:400])
-p={"media_type":"REELS","video_url":os.environ["VIDEO_URL"],"caption":os.environ["ACIKLAMA"],"share_to_feed":"true"}
-if os.environ.get("KAPAK_URL"): p["cover_url"]=os.environ["KAPAK_URL"]
+if os.environ.get("TUR")=="hikaye":
+    p={"media_type":"STORIES","video_url":os.environ["VIDEO_URL"]}
+else:
+    p={"media_type":"REELS","video_url":os.environ["VIDEO_URL"],"caption":os.environ["ACIKLAMA"],"share_to_feed":"true"}
+    if os.environ.get("KAPAK_URL"): p["cover_url"]=os.environ["KAPAK_URL"]
 c=call(f"{IG}/media",p,post=True); cid=c["id"]; print("Kapsayici hazirlaniyor")
 for _ in range(60):
     time.sleep(10); st=call(cid,{"fields":"status_code,status"})
@@ -18,5 +21,5 @@ for _ in range(60):
     if st.get("status_code")=="ERROR": sys.exit("Video islenemedi: "+str(st.get("status")))
 else: sys.exit("Zaman asimi")
 m=call(f"{IG}/media_publish",{"creation_id":cid},post=True)
-time.sleep(3); info=call(m["id"],{"fields":"permalink,timestamp"})
+time.sleep(3); info=call(m["id"],{"fields":"permalink,timestamp"}) if os.environ.get("TUR")!="hikaye" else {"permalink":"(hikaye) id "+m["id"],"timestamp":""}
 print("YAYINLANDI:",info.get("permalink"),info.get("timestamp"))
