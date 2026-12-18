@@ -1,15 +1,14 @@
 {"yerler": [
- {"ara": "Grand-Place", "aramalar": ["Brussels Grand Place photochrom", "Bruxelles Grand Place LCCN", "Grand Place Brussels 1890", "Brussels Hotel de Ville old photograph"]},
- {"ara": "Hôtel de Ville, Paris", "aramalar": ["Paris Hotel de Ville photochrom", "Hotel de Ville Paris LCCN", "Hôtel de Ville Paris 1890"]},
- {"ara": "Aziz İshak Katedrali", "aramalar": ["St. Isaac's Cathedral photochrom", "St. Petersburg Isaac Cathedral LCCN", "Isaakievsky Sobor 1890"]},
- {"ara": "Macaristan Parlamento Binası", "aramalar": ["Budapest Parliament photochrom", "Budapest Parliament LCCN", "Hungarian Parliament Building 1905 old photograph"]},
- {"ara": "Týn Kilisesi", "aramalar": ["Prague Teyn Church photochrom", "Prague Old Town Square LCCN", "Altstädter Ring Prag 1890"]},
- {"qid": "Q178114", "aramalar": ["Washington Monument photochrom", "Washington Monument Detroit Publishing", "Washington Monument 1900 old photograph"]},
- {"ara": "Belém Kulesi", "aramalar": ["Torre de Belem 1900", "Belem Tower Lisbon old photograph", "Torre de Belém fotografia antiga"]},
- {"ara": "Concorde Meydanı", "aramalar": ["Place de la Concorde photochrom", "Place de la Concorde LCCN", "Place de la Concorde 1890 obelisk"]},
- {"ara": "Bursa Ulu Camii", "aramalar": ["Brusa Great Mosque photochrom", "Bursa Ulu Cami Sébah", "Brousse Grande Mosquée", "Bursa Ulu Camii old photograph"]},
- {"ara": "Sirkeci Garı", "aramalar": ["Sirkeci station 1900", "Sirkeci Garı eski fotoğraf", "Constantinople gare Sirkedji"]},
- {"ara": "Haydarpaşa Garı", "aramalar": ["Haydarpaşa station 1910", "Haidar Pacha gare", "Haydarpaşa Garı eski fotoğraf"]},
- {"ara": "Kölner Dom", "aramalar": ["Cologne Cathedral photochrom", "Köln Dom LCCN", "Cologne cathedral 1890"]},
- {"ara": "Aziz Vitus Katedrali", "aramalar": ["Prague Hradschin photochrom", "Prague St. Vitus Cathedral LCCN", "Hradčany 1890"]}
+ {"ara": "Saint Isaac's Cathedral", "aramalar": ["St. Petersburg Isaac Cathedral photochrom", "Isaac's Cathedral St. Petersburg LCCN", "Isaakievsky Cathedral 1890 photograph"]},
+ {"ara": "Hungarian Parliament Building", "aramalar": ["Budapest Parliament photochrom", "Budapest Országház 1905 photograph", "Budapest Parlament LCCN"]},
+ {"ara": "Vienna City Hall", "aramalar": ["Wien Rathaus photochrom", "Vienna Rathaus LCCN", "Wiener Rathaus 1890"]},
+ {"ara": "New Town Hall Munich", "aramalar": ["München Marienplatz photochrom", "Munich Marienplatz LCCN", "Munich Rathaus 1900 photograph"]},
+ {"ara": "Reims Cathedral", "aramalar": ["Reims Cathedral photochrom", "Reims cathédrale LCCN", "Reims cathedral 1900 photograph"]},
+ {"ara": "Rouen Cathedral", "aramalar": ["Rouen Cathedral photochrom", "Rouen cathédrale LCCN", "Rouen cathedral 1890 photograph"]},
+ {"ara": "Royal Palace of Amsterdam", "aramalar": ["Amsterdam Dam palace photochrom", "Amsterdam Royal Palace LCCN", "Dam Amsterdam 1890 photograph"]},
+ {"ara": "Rijksmuseum", "aramalar": ["Rijksmuseum Amsterdam photochrom", "Amsterdam Ryks Museum LCCN", "Rijksmuseum 1890 photograph exterior"]},
+ {"qid": "Q32339", "aramalar": ["Brusa mosque photochrom", "Brousse Ulu Djami", "Bursa great mosque 1900", "Brussa Grand Mosque Sébah Joaillier"]},
+ {"ara": "Ortaköy Camii", "aramalar": ["Ortakeui mosque photochrom", "Ortaköy Mosque Constantinople LCCN", "Ortaköy Camii 1900"]},
+ {"ara": "Yavuz Selim Camii", "aramalar": ["Mosque of Sultan Selim Constantinople photochrom", "Sultan Selim mosque Constantinople LCCN", "Yavuz Selim Camii 1890"]},
+ {"ara": "Nusretiye Camii", "aramalar": ["Mahmoudie mosque Tophane photochrom", "Tophane mosque Constantinople LCCN", "Nusretiye Camii 1890"]}
 ]}
