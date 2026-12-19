@@ -70,6 +70,13 @@ textarea{min-height:92px;resize:vertical}
 .sonuc{text-align:center}.sonuc .b{font-size:54px}.sonuc h2{margin:6px 0}.sonuc p{color:var(--mute)}
 .ikincil{display:block;width:100%;margin-top:10px;border:1.5px solid var(--line);border-radius:999px;padding:13px;background:none;color:var(--ink);font:700 16px system-ui,sans-serif;cursor:pointer;text-align:center}
 @media (prefers-reduced-motion:reduce){.isik,.as{animation:none}}
+.ilara{position:relative}
+.illiste{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:30;background:#0e2033;border:1.5px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.45)}
+.illiste button{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid rgba(255,255,255,.06);color:var(--ink);font:16px system-ui,sans-serif;padding:12px 14px;cursor:pointer}
+.illiste button:first-child{border-top:0}
+.illiste button.aktif,.illiste button:hover{background:#1a3558}
+.illiste b{color:#ffd27a;font-weight:700}
+.illiste .bos{padding:12px 14px;color:#9fb3cc;font:15px system-ui,sans-serif}
 </style></head><body>
 <canvas id="gok" aria-hidden="true"></canvas>
 <div class="sayfa">
@@ -225,14 +232,14 @@ sayac();setInterval(sayac,30000);
 let secRenk=store.get('dilek-renk')||'sari',foto=null;
 function form(){foto=null;const sonIl=store.get('dilek-il')||'';
   $('#kart').innerHTML=`<h2 id="fBaslik">Dileğini as ✨</h2><p>2027 için bir dilek yaz, şehrinin üstünde parlasın. Herkes görecek.</p>
-  <label for="fIl">Şehrin</label><select id="fIl"><option value="">Seç…</option>${ILLER.map(([id,ad])=>`<option value="${id}"${id===sonIl?' selected':''}>${es(ad)}</option>`).join('')}</select>
+  <label for="fIlAra">Şehrin</label><div class="ilara"><input type="text" id="fIlAra" placeholder="Şehrini yaz… (ör. ist)" autocomplete="off" autocapitalize="words" spellcheck="false" role="combobox" aria-autocomplete="list" aria-controls="fIlListe" aria-expanded="false" value="${es((ILLER.find(x=>x[0]===sonIl)||[,''])[1])}"><input type="hidden" id="fIl" value="${sonIl&&ILLER.some(x=>x[0]===sonIl)?sonIl:''}"><div id="fIlListe" class="illiste" role="listbox" hidden></div></div>
   <label for="fAd">Adın (isteğe bağlı)</label><input type="text" id="fAd" maxlength="30" placeholder="Boş bırakırsan anonim görünür" autocomplete="off">
   <label for="fMetin">Dileğin</label><textarea id="fMetin" maxlength="220" placeholder="2027'de hepimize sağlık, huzur…"></textarea>
   <label>Fotoğraf (isteğe bağlı)</label><div class="foto"><label for="fFoto">📷 Fotoğraf seç</label><input type="file" id="fFoto" accept="image/*" hidden><img id="fOn" alt="" hidden></div>
   <label>Işığının rengi</label><div class="renkler">${Object.entries(RENK).map(([k,v])=>`<button type="button" data-renk="${k}" style="--r:${v}" aria-label="${k}" aria-pressed="${k===secRenk}"></button>`).join('')}</div>
   <p class="not">Dilekler herkese açıktır ve otomatik denetimden geçer. Telefon, adres gibi kişisel bilgi yazma; küfür, siyaset ve reklam içeren dilekler yayınlanmaz. Kimsenin konumu tutulmaz, ışığın şehrinin üstünde rastgele bir yerde parlar.</p>
   <button class="gonder" id="fGonder" type="button">Haritaya as 🌟</button><p class="hata" id="fHata" hidden></p>
-  <button class="iptal" type="button" data-kapat>Vazgeç</button>`;
+  <button class="iptal" type="button" data-kapat>Vazgeç</button>`;ilAramaKur();
   $('#perde').classList.add('acik');setTimeout(()=>$('#fMetin').focus(),50)}
 let bekleyen=null;
 function kapat(){$('#perde').classList.remove('acik');if(bekleyen){const d=bekleyen;bekleyen=null;$('#kutu').scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>{odakla(d.il);setTimeout(()=>kuyrukluYildiz(d),700)},300)}}
@@ -246,6 +253,27 @@ $('#perde').addEventListener('change',async e=>{if(e.target.id!=='fFoto'||!e.tar
 function kucult(f){return new Promise((ok,no)=>{const u=URL.createObjectURL(f),im=new Image();im.onload=()=>{const k=Math.min(1,900/Math.max(im.width,im.height));
   const c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);
   let q=.82,d=c.toDataURL('image/jpeg',q);while(d.length>800000&&q>.4){q-=.12;d=c.toDataURL('image/jpeg',q)}ok(d)};im.onerror=no;im.src=u})}
+const trn=x=>String(x).toLocaleLowerCase('tr').replace(/\u0307/g,'').replace(/ı/g,'i').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ü/g,'u').replace(/ö/g,'o').replace(/ç/g,'c').replace(/â/g,'a').trim();
+function ilAramaKur(){
+  const inp=$('#fIlAra'),gz=$('#fIl'),ls=$('#fIlListe');if(!inp)return;let sec=[],ak=0;
+  const kapat=()=>{ls.hidden=true;inp.setAttribute('aria-expanded','false')};
+  const sec_=x=>{gz.value=x[0];inp.value=x[1];kapat();try{store.set('dilek-il',x[0])}catch(e){}};
+  const ciz=()=>{const q=trn(inp.value);
+    if(!q){sec=ILLER.slice(0,0);kapat();return}
+    const ham=inp.value.toLocaleLowerCase('tr').trim(),BUYUK=['istanbul','ankara','izmir','bursa','antalya','konya','adana','gaziantep','kocaeli','mersin'];
+    const puan=x=>{const n=trn(x[1]),h=x[1].toLocaleLowerCase('tr');return (h.startsWith(ham)?0:n.startsWith(q)?1:2)*100+(BUYUK.includes(x[0])?BUYUK.indexOf(x[0]):50)};
+    sec=ILLER.filter(x=>trn(x[1]).includes(q)).sort((a,b)=>puan(a)-puan(b)||a[1].localeCompare(b[1],'tr')).slice(0,6);ak=0;
+    ls.innerHTML=sec.length?sec.map((x,i)=>{const n=trn(x[1]),p=n.indexOf(q);const ad=x[1];
+      return `<button type="button" role="option" data-i="${i}" class="${i===0?'aktif':''}">${es(ad.slice(0,p))}<b>${es(ad.slice(p,p+q.length))}</b>${es(ad.slice(p+q.length))}</button>`}).join(''):'<div class="bos">Şehir bulunamadı</div>';
+    ls.hidden=false;inp.setAttribute('aria-expanded','true')};
+  inp.addEventListener('input',()=>{gz.value='';ciz()});
+  inp.addEventListener('focus',()=>{if(!gz.value&&inp.value)ciz()});
+  inp.addEventListener('keydown',e=>{if(ls.hidden||!sec.length)return;
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();ak=(ak+(e.key==='ArrowDown'?1:sec.length-1))%sec.length;ls.querySelectorAll('button').forEach((b,i)=>b.classList.toggle('aktif',i===ak))}
+    else if(e.key==='Enter'){e.preventDefault();sec_(sec[ak])}else if(e.key==='Escape')kapat()});
+  ls.addEventListener('pointerdown',e=>{const b=e.target.closest('button');if(!b)return;e.preventDefault();sec_(sec[+b.dataset.i])});
+  inp.addEventListener('blur',()=>setTimeout(()=>{if(!gz.value){const q=trn(inp.value);const tam=ILLER.find(x=>trn(x[1])===q);if(tam)sec_(tam);else if(sec.length===1&&q)sec_(sec[0])}kapat()},150));
+}
 function hata(m){const h=$('#fHata');h.textContent=m;h.hidden=false}
 async function gonder(){const il=$('#fIl').value,metin=$('#fMetin').value.trim(),ad=$('#fAd').value.trim();
   if(!il)return hata('Şehrini seç.');if(metin.length<3)return hata('Dileğini yaz.');
