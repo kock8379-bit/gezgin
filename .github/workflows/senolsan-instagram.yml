@@ -9,11 +9,14 @@ on:
         required: true
         default: yorumlar
         type: choice
-        options: [yorumlar, paylas, hikaye]
+        options: [yorumlar, paylas, hikaye, sil]
       video_url:
         required: false
         default: ""
       kapak_url:
+        required: false
+        default: ""
+      sil_link:
         required: false
         default: ""
       aciklama:
@@ -36,5 +39,6 @@ jobs:
           VIDEO_URL: ${{ inputs.video_url }}
           KAPAK_URL: ${{ inputs.kapak_url }}
           ACIKLAMA: ${{ inputs.aciklama }}
+          SIL_LINK: ${{ inputs.sil_link }}
         run: |
-          if [ "${{ inputs.mod }}" = "paylas" ]; then python3 tools/ig_reels_paylas.py; elif [ "${{ inputs.mod }}" = "hikaye" ]; then TUR=hikaye python3 tools/ig_reels_paylas.py; else python3 tools/ig_oku.py; fi
+          if [ "${{ inputs.mod }}" = "paylas" ]; then python3 tools/ig_reels_paylas.py; elif [ "${{ inputs.mod }}" = "sil" ]; then python3 tools/ig_sil.py; elif [ "${{ inputs.mod }}" = "hikaye" ]; then TUR=hikaye python3 tools/ig_reels_paylas.py; else python3 tools/ig_oku.py; fi
