@@ -1,0 +1,34 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/o3_k2_kor.png",
+  "tools/resim/ref/o3_k3_ner.png",
+  "tools/resim/ref/o2_k4.png"
+ ],
+ "items": [
+  {
+   "name": "o4_k2",
+   "prompt": "Same 3D animated style as the references. Same girl Elif (same face, dark ponytail, hood down, wet grey hoodie, dark blue jeans, grey sneakers). The SAME dim ground-floor apartment hallway as reference 1 (same dirty concrete floor with wet footprints, same walls, same ceiling lamp, the SAME solid dark green door with a small brass nameplate, the glass building entrance door at the end of the hallway). Night. Elif bursts OUT of the dark green door into the hallway in a panic, mid-stride, the door swinging open behind her with warm lamp light from inside, a loose brass door chain dangling from the door."
+  },
+  {
+   "name": "o4_k3",
+   "prompt": "Same 3D animated style as the references. Same girl Elif (same face, dark ponytail, hood down, wet grey hoodie, dark blue jeans, grey sneakers). The SAME dim ground-floor apartment hallway as reference 1 (same dirty concrete floor with wet footprints, same walls, same ceiling lamp, the SAME solid dark green door with a small brass nameplate, the glass building entrance door at the end of the hallway). Night. The dark green door is now SHUT. Elif stands with her back pressed against the opposite hallway wall, breathing hard, staring at the closed green door in fear. Silence, flickering ceiling lamp."
+  },
+  {
+   "name": "o4_k5",
+   "prompt": "Same 3D animated style as the references. Same girl Elif (same face, dark ponytail, hood down, wet grey hoodie, dark blue jeans, grey sneakers). The SAME dim ground-floor apartment hallway as reference 1 (same dirty concrete floor with wet footprints, same walls, same ceiling lamp, the SAME solid dark green door with a small brass nameplate, the glass building entrance door at the end of the hallway). Night. The same dark green door slowly opens a crack from inside; dim light through the gap. Elif, against the opposite wall, freezes, eyes wide."
+  },
+  {
+   "name": "o4_k6",
+   "prompt": "Same 3D animated style. In the doorway of the same dark green door: the SAME elderly woman as reference 2 (same round face, small glasses), but now sleepy and completely DRY: grey hair LOOSE and messy from sleep (no bun), wearing a long pale-blue flannel nightgown and a knitted shawl, holding her glasses in one hand, squinting confused and kind, soft bedside light behind her. Seen from the hallway at Elif's eye level."
+  },
+  {
+   "name": "o4_k7",
+   "prompt": "Same 3D animated style as the references. Same girl Elif (same face, dark ponytail, hood down, wet grey hoodie, dark blue jeans, grey sneakers). The SAME dim ground-floor apartment hallway as reference 1 (same dirty concrete floor with wet footprints, same walls, same ceiling lamp, the SAME solid dark green door with a small brass nameplate, the glass building entrance door at the end of the hallway). Night. Close-up of Elif's face in the hallway, wet hair strands, eyes wide in shock and confusion, mouth slightly open, slowly turning her head toward the glass building entrance at the end of the hallway."
+  },
+  {
+   "name": "o4_k9",
+   "prompt": "Same 3D animated style. View through the rainy glass building entrance door at night: out on the street, the SAME grey-white bus as reference 3 is slowly driving away. In its big rear window, lit warm from inside, stands the SAME elderly woman as reference 2 (same round face, small glasses) exactly as earlier: grey hair bun SOAKING WET, beige knitted cardigan, waving slowly with a calm smile. Rain streaks on the glass. No sign text."
+  }
+ ]
+}
