@@ -1,14 +1,10 @@
 {"yerler": [
- {"qid": "Q756824", "aramalar": ["Athènes Théséion LCCN", "Theseion Athens 1890 photograph", "Temple of Theseus Athens LOC", "Theseum Athens photochrom"]},
- {"qid": "Q853029", "aramalar": ["Seraskierat Constantinople", "Serasker tower Constantinople", "Seraskeriat tower LOC", "Bayezid tower Constantinople 1890"]},
- {"qid": "Q632795", "aramalar": ["Yedikule Sébah", "Seven Towers Constantinople", "Yedi Koule Constantinople", "Yedikule 1890 photograph"]},
- {"ara": "St. Mary's Basilica, Kraków", "aramalar": ["Krakau Marienkirche photochrom", "Cracow St. Mary's church LCCN", "Kościół Mariacki 1900 fotografia"]},
- {"ara": "Matthias Church", "aramalar": ["Budapest Matthiaskirche photochrom", "Matthias church Budapest LCCN", "Mátyás-templom 1900 Fortepan"]},
- {"ara": "Spasskaya Tower", "aramalar": ["Moscow Kremlin Spassky gate photochrom", "Spasskaya tower 1900 photograph", "Moscow Saviour gate LCCN"]},
- {"ara": "Berlin Cathedral", "aramalar": ["Berlin Dom LCCN", "Berliner Dom 1910 photograph", "Berlin cathedral photochrom"]},
- {"ara": "Frauenkirche München", "aramalar": ["München Frauenkirche photochrom", "Munich Frauenkirche LCCN", "Frauenkirche München 1900"]},
- {"ara": "Aqueduct of Segovia", "aramalar": ["Segovia aqueduct photochrom", "Segovia acueducto LCCN", "Segovia aqueduct 1900 photograph"]},
- {"ara": "Belfry of Bruges", "aramalar": ["Bruges belfry photochrom", "Brugge Belfort LCCN", "Bruges beffroi 1900"]},
- {"ara": "Jaffa Gate", "aramalar": ["Jaffa Gate Jerusalem photochrom", "Jaffa Gate Jerusalem matpc", "Jaffa Gate 1900 photograph"]},
- {"ara": "Church of the Holy Sepulchre", "aramalar": ["Church of the Holy Sepulchre photochrom", "Holy Sepulchre Jerusalem LCCN", "Holy Sepulchre courtyard matpc"]}
+ {"qid": "Q853029", "aramalar": ["Istanbul University main gate Beyazıt Square", "Beyazıt Square university gate tower", "İstanbul Üniversitesi kapısı Beyazıt Kulesi"]},
+ {"qid": "Q2441211", "aramalar": ["Markt Brugge Belfort Provinciaal Hof", "Bruges Markt belfry Breydel statue", "Grote Markt Brugge belfort"]},
+ {"qid": "Q465534", "aramalar": ["Clark Ádám tér Lánchíd", "Chain Bridge from Clark Adam square", "Lánchíd budai hídfő"]},
+ {"qid": "Q947597", "aramalar": ["Damascus Gate plaza Jerusalem", "Damascus Gate from Sultan Suleiman street", "Damascus Gate front view"]},
+ {"qid": "Q493133", "aramalar": ["Fisherman's Bastion stairs Hunyadi János út", "Halászbástya Schulek lépcső", "Fisherman's Bastion staircase Matthias Church"]},
+ {"qid": "Q213559", "aramalar": ["Lincoln Memorial from Reflecting Pool", "Reflecting Pool Lincoln Memorial view west", "Lincoln Memorial Reflecting Pool"]},
+ {"ara": "Pertevniyal Valide Sultan Camii", "aramalar": ["Valide mosque Aksaray Constantinople LOC", "Pertevniyal Valide Sultan mosque Abdullah Frères", "Aksaray Valide Camii 1890"]},
+ {"ara": "Mihrimah Sultan Mosque Üsküdar", "aramalar": ["Mosque of Mihrimah Scutari LOC", "Iskele Camii Üsküdar 1890", "Scutari Constantinople photochrom mosque"]}
 ]}
