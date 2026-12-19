@@ -1,0 +1,41 @@
+{
+ "id": "aspendos-antik",
+ "sehir": "Serik",
+ "rehber": "antalya",
+ "ust": "ASPENDOS · 4 DURAK",
+ "baslik": "Aspendos’ta tiyatrodan su kemerlerine",
+ "kisa": "Aspendos Antik Kenti",
+ "giris": "Dünyanın en iyi korunmuş antik tiyatrolarından birinden akropole çık, agoradan geçip Roma su kemerlerine yürü.",
+ "aciklama": "Aspendos yürüyüş rotası (Serik, Antalya): Aspendos Tiyatrosu, agora ve bazilika, nymphaeum ve Roma su kemerleri. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Aspendos Tiyatrosu",
+   "lat": 36.9388,
+   "lon": 31.1712,
+   "wiki": "en:Aspendos",
+   "metin": "155 yılında, şehrin yerlisi mimar Zenon tarafından yapıldı. 96 metre çapındaki tiyatro, antik dünyadan en iyi korunarak gelen tiyatrolardan biri."
+  },
+  {
+   "ad": "Agora ve Bazilika",
+   "lat": 36.940397,
+   "lon": 31.169498,
+   "wiki": "en:Aspendos",
+   "metin": "Akropol tepesindeki agorada meclis binası (buleuterion), çarşı yapısı ve sütunlu galeri (stoa) kalıntıları var; hemen yanında bazilika yükselir."
+  },
+  {
+   "ad": "Nymphaeum",
+   "lat": 36.940141,
+   "lon": 31.168942,
+   "wiki": "en:Aspendos",
+   "metin": "Agoranın kenarındaki anıtsal çeşme yapısının (nymphaeum) kalıntıları; kentin suyla buluştuğu gösterişli yüzüydü."
+  },
+  {
+   "ad": "Roma Su Kemerleri",
+   "lat": 36.943879,
+   "lon": 31.168307,
+   "wiki": "en:Aspendos",
+   "metin": "Yaklaşık 19 km uzunluğundaki Roma su yolunun kemerleri; 2. yüzyıl ortası ile 3. yüzyıl sonu arasında yapıldı. Bir yazıta göre Tiberius Claudius Italicus bu iş için 2 milyon dinar harcadı."
+  }
+ ]
+}

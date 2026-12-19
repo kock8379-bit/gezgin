@@ -1,0 +1,41 @@
+{
+ "id": "gelibolu-merkez",
+ "sehir": "Gelibolu",
+ "rehber": "canakkale",
+ "ust": "GELİBOLU · 4 DURAK",
+ "baslik": "Gelibolu’da Bizans kulesinden fenere",
+ "kisa": "Gelibolu limanı ve kulesi",
+ "giris": "Osmanlı’nın ilk deniz üslerinden Gelibolu’da, limanın çevresinde müzeler, 600 yıllık bir türbe ve deniz feneri.",
+ "aciklama": "Gelibolu yürüyüş rotası: Gelibolu Savaş Müzesi, Piri Reis Müzesi, Hallac-ı Mansur Türbesi ve Gelibolu Feneri. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Gelibolu Savaş Müzesi",
+   "lat": 40.406583,
+   "lon": 26.667918,
+   "wiki": "en:Gelibolu",
+   "metin": "Kore Kahramanlar Caddesi’ndeki müze, iskele meydanına birkaç yüz metre mesafede. Rotaya buradan başla."
+  },
+  {
+   "ad": "Piri Reis Müzesi",
+   "lat": 40.405884,
+   "lon": 26.671442,
+   "wiki": "en:Gelibolu",
+   "metin": "Bizans kalesinden kalan taş kule; kale Osmanlı döneminde, 14. yüzyılda genişletildi. Kule 1991’den beri Piri Reis Müzesi olarak kullanılıyor."
+  },
+  {
+   "ad": "Hallac-ı Mansur Türbesi",
+   "lat": 40.409775,
+   "lon": 26.678069,
+   "wiki": "en:Gelibolu",
+   "metin": "1407’de İskender Bey tarafından yaptırılan türbe, Gelibolu’nun erken Osmanlı yapılarından."
+  },
+  {
+   "ad": "Gelibolu Feneri",
+   "lat": 40.409703,
+   "lon": 26.68169,
+   "wiki": "en:Gelibolu",
+   "metin": "Kırım Savaşı sırasında Fransızlar tarafından yapılan deniz feneri; rotayı sahilde bitirir."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "milas-mylasa",
+ "sehir": "Milas",
+ "rehber": "mugla",
+ "ust": "MİLAS · 4 DURAK",
+ "baslik": "Milas’ta Karya’dan Menteşe’ye",
+ "kisa": "Milas’ta antik Mylasa",
+ "giris": "Antik Mylasa’nın Roma mezarından Osmanlı camisine, oradan çift baltalı kapıya: şehrin içinde 2000 yılı aşan bir yürüyüş.",
+ "aciklama": "Milas yürüyüş rotası: Gümüşkesen, Firuz Bey Camii, Hekatomnos Anıt Mezarı ve Baltalı Kapı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {"ad": "Gümüşkesen", "lat": 37.317802, "lon": 27.772029, "wiki": "en:Milas",
+   "metin": "MS 2. yüzyıldan kalma iki katlı anıtsal Roma mezarı. Halikarnas Mozolesi’nin sadeleştirilmiş bir kopyası olduğu düşünülür; bulunduğu mahalle de adını buradan alır."},
+  {"ad": "Firuz Bey Camii", "lat": 37.317869, "lon": 27.7801, "wiki": "en:Milas",
+   "metin": "Milas Osmanlı topraklarına katıldıktan kısa süre sonra yapıldı ve adını şehrin ilk Osmanlı yöneticisinden alır. Kurşunlu Cami olarak da bilinir."},
+  {"ad": "Hekatomnos Anıt Mezarı ve Kutsal Alanı", "lat": 37.315031, "lon": 27.782864, "wiki": "en:Milas",
+   "metin": "Karya satrabı Hekatomnos’a ait anıt mezar ve çevresindeki kutsal alan. UNESCO Dünya Mirası Geçici Listesi’nde yer alıyor."},
+  {"ad": "Baltalı Kapı", "lat": 37.316257, "lon": 27.785419, "wiki": "en:Milas",
+   "metin": "İyi korunmuş bir Roma kapısı. Adını, kemerin kilit taşına oyulmuş çift ağızlı baltadan (labrys) alır."}
+ ]
+}

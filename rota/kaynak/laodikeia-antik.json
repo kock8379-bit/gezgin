@@ -1,0 +1,19 @@
+{
+ "id": "laodikeia-antik",
+ "sehir": "Denizli",
+ "rehber": "denizli",
+ "ust": "LAODİKEİA · 3 DURAK",
+ "baslik": "Laodikeia’da iki tiyatro, bir agora",
+ "kisa": "Laodikeia Antik Kenti",
+ "giris": "Seleukos kralı II. Antiokhos’un karısı Laodike’nin adını verdiği kent. Yeniden ayağa kaldırılan agoradan iki antik tiyatroya kısa bir yürüyüş.",
+ "aciklama": "Laodikeia yürüyüş rotası (Denizli): Merkezi Agora, Batı Tiyatrosu ve Kuzey Tiyatrosu. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {"ad": "Merkezi Agora", "lat": 37.835963, "lon": 29.108489, "wiki": "en:Laodicea on the Lycus",
+   "metin": "Yaklaşık 35.000 m²’lik merkezi agora. Sütunları yeniden ayağa kaldırıldı; arka duvarında fresk izleri görülür."},
+  {"ad": "Batı Tiyatrosu", "lat": 37.838763, "lon": 29.107873, "wiki": "en:Laodicea on the Lycus",
+   "metin": "MÖ 2. yüzyılda yapılan Helenistik tiyatro, depremlerle yıkılmıştı. 2019’da başlayan restorasyonla oturma basamakları yeniden yerine kondu."},
+  {"ad": "Kuzey Tiyatrosu", "lat": 37.837904, "lon": 29.111045, "wiki": "en:Laodicea on the Lycus",
+   "metin": "Kentin ikinci tiyatrosu; Roma döneminden kalma. İki tiyatro arası birkaç yüz metre."}
+ ]
+}

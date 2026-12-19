@@ -2374,5 +2374,49 @@
   "lon": 31.99189,
   "foto": "",
   "wiki": "en:Gordion Furniture and Wooden Artifacts"
+ },
+ {
+  "id": "milas-mylasa",
+  "url": "/rota/milas-mylasa/",
+  "ad": "Milas’ta antik Mylasa",
+  "sehir": "Milas",
+  "alt": "4 durak · 1,8 km · ~1,5 saat (içeri girmeden)",
+  "lat": 37.31674,
+  "lon": 27.7801,
+  "foto": "",
+  "wiki": "en:Milas"
+ },
+ {
+  "id": "aspendos-antik",
+  "url": "/rota/aspendos-antik/",
+  "ad": "Aspendos Antik Kenti",
+  "sehir": "Serik",
+  "alt": "4 durak · 1,5 km · ~1,5 saat",
+  "lat": 36.9408,
+  "lon": 31.16949,
+  "foto": "",
+  "wiki": "en:Aspendos"
+ },
+ {
+  "id": "laodikeia-antik",
+  "url": "/rota/laodikeia-antik/",
+  "ad": "Laodikeia Antik Kenti",
+  "sehir": "Denizli",
+  "alt": "3 durak · 0,7 km · ~1 saat",
+  "lat": 37.83754,
+  "lon": 29.10914,
+  "foto": "",
+  "wiki": "en:Laodicea on the Lycus"
+ },
+ {
+  "id": "gelibolu-merkez",
+  "url": "/rota/gelibolu-merkez/",
+  "ad": "Gelibolu limanı ve kulesi",
+  "sehir": "Gelibolu",
+  "alt": "4 durak · 1,6 km · ~1 saat (içeri girmeden)",
+  "lat": 40.40799,
+  "lon": 26.67478,
+  "foto": "",
+  "wiki": "en:Gelibolu"
  }
 ]
