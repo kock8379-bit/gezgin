@@ -1,13 +1,16 @@
 {"yerler": [
- {"ara": "Strasbourg Cathedral", "aramalar": ["Strasbourg cathedral photochrom", "Strassburg Münster LCCN", "Strasbourg rue Mercière cathédrale 1900", "Strassburg Münster 1890 photograph"]},
- {"ara": "Amiens Cathedral", "aramalar": ["Amiens cathedral photochrom", "Amiens cathédrale LCCN", "Amiens cathedral 1890 photograph"]},
- {"ara": "Chartres Cathedral", "aramalar": ["Chartres cathedral photochrom", "Chartres cathédrale LCCN", "Chartres cathedral 1890 photograph"]},
- {"ara": "Karlskirche", "aramalar": ["Wien Karlskirche photochrom", "Vienna Karlskirche LCCN", "Karlskirche Wien 1900 photograph"]},
- {"ara": "Orvieto Cathedral", "aramalar": ["Orvieto cathedral photochrom", "Orvieto Duomo LCCN", "Orvieto cathedral 1890 photograph"]},
- {"ara": "Siena Cathedral", "aramalar": ["Siena cathedral photochrom", "Siena Duomo LCCN", "Siena cathedral 1890 photograph"]},
- {"ara": "Votivkirche", "aramalar": ["Wien Votivkirche photochrom", "Vienna Votive Church LCCN", "Votivkirche 1890 photograph"]},
- {"ara": "Palais de Justice Brussels", "aramalar": ["Brussels Palais de Justice photochrom", "Bruxelles Palais de Justice LCCN", "Palais de Justice Bruxelles 1890"]},
- {"ara": "Yeşil Türbe", "aramalar": ["Brusa green tomb photochrom", "Green Mausoleum Bursa 1900", "Brousse Turbé vert Sébah"]},
- {"ara": "Fatih Camii", "aramalar": ["Mosque of Sultan Mehmed Constantinople photochrom", "Fatih mosque Constantinople LCCN", "Fatih Camii 1890 Sébah"]},
- {"ara": "Rouen Cathedral", "aramalar": ["Rouen cathedral photochrom", "Rouen cathedral LCCN2001", "Rouen cathédrale façade 1900 photograph"]}
+ {"ara": "Lincoln Memorial", "aramalar": ["Lincoln Memorial 1922 photograph", "Lincoln Memorial reflecting pool 1920s", "Lincoln Memorial LCCN npcc"]},
+ {"ara": "Grand Central Terminal", "aramalar": ["Grand Central Terminal 1913 photograph", "Grand Central Terminal Detroit Publishing", "Grand Central Station New York LCCN 1910s"]},
+ {"ara": "Arch of Constantine", "aramalar": ["Arch of Constantine photochrom", "Arch of Constantine Rome LCCN", "Arco di Costantino 1890 photograph"]},
+ {"ara": "Temple of Hephaestus", "aramalar": ["Theseion Athens photochrom", "Temple of Theseus Athens LCCN", "Theseum Athens 1890 photograph"]},
+ {"ara": "Mosque of Muhammad Ali", "aramalar": ["Cairo citadel mosque Mohammed Ali photochrom", "Mosque of Mohammed Ali Cairo LCCN", "Mosque Mehemet Ali Cairo 1890 photograph"]},
+ {"ara": "Damascus Gate", "aramalar": ["Damascus Gate Jerusalem matpc", "Damascus Gate Jerusalem photochrom", "Damascus Gate Jerusalem 1900 photograph"]},
+ {"ara": "Mihrimah Sultan Camii Üsküdar", "aramalar": ["Scutari mosque Constantinople photochrom", "Iskele mosque Scutari LOC", "Üsküdar Mihrimah mosque Abdullah Frères"]},
+ {"ara": "Yedikule Hisarı", "aramalar": ["Seven Towers Constantinople LOC", "Yedikule Constantinople photochrom", "Yedi Kule Abdullah Frères"]},
+ {"ara": "Aya İrini", "aramalar": ["Church of St. Irene Constantinople LOC", "St. Irene Constantinople Abdullah Frères", "Hagia Irene 1890 photograph"]},
+ {"ara": "Beyazıt Kulesi", "aramalar": ["Seraskerat tower Constantinople LOC", "Seraskier tower Constantinople photochrom", "Beyazit tower 1890 Abdullah Frères"]},
+ {"ara": "Nuruosmaniye Camii", "aramalar": ["Nouri Osmanie mosque Constantinople LOC", "Nuruosmaniye mosque Abdullah Frères", "Nuri Osmaniye Constantinople 1890"]},
+ {"ara": "Jerónimos Monastery", "aramalar": ["Belem monastery Lisbon photochrom", "Mosteiro dos Jeronimos 1900 photograph", "Jeronimos Lisbon LCCN"]},
+ {"ara": "Cloth Hall Kraków", "aramalar": ["Krakau Tuchhallen photochrom", "Cracow Cloth Hall LCCN", "Sukiennice Kraków 1900 fotografia"]},
+ {"ara": "Széchenyi Chain Bridge", "aramalar": ["Budapest Kettenbrücke photochrom", "Budapest chain bridge LCCN", "Lánchíd Budapest 1900 photograph"]}
 ]}
