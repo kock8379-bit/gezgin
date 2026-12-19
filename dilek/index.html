@@ -34,7 +34,12 @@ svg#tr{display:block;width:100%;height:auto;overflow:hidden}
 .panel h2{margin:0 0 10px;font-size:17px;color:var(--gold)}
 .yaris{margin:0;padding:0;list-style:none}.yaris li{display:grid;grid-template-columns:26px 1fr auto;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #1d3552;cursor:pointer}
 .yaris li:last-child{border:0}.yaris i{font-style:normal;color:var(--mute);font-weight:700}.yaris .bar{height:6px;border-radius:3px;background:linear-gradient(90deg,#ffc23a,#ff7a59);margin-top:4px}
-.akis{margin:0;padding:0;list-style:none;max-height:340px;overflow:hidden;mask-image:linear-gradient(#000 80%,transparent)}
+.akis{margin:0;padding:0;list-style:none}
+.akis li{font-size:16px;line-height:1.45}
+.dahabtn{display:block;width:100%;margin-top:10px;padding:12px;border-radius:12px;border:1px solid var(--line);background:#16304d;color:#fff;font:700 15px system-ui,sans-serif;cursor:pointer}
+.dahabtn[hidden]{display:none}
+.okubtn{display:block;margin:10px auto 0;padding:11px 22px;border-radius:999px;border:1px solid #ffc23a88;background:#ffc23a1f;color:var(--gold);font:700 15px system-ui,sans-serif;cursor:pointer}
+.ilfiltre{font-size:13px;color:var(--mute);margin:-4px 0 6px}.ilfiltre button{background:none;border:0;color:var(--gold);font:inherit;cursor:pointer;text-decoration:underline}
 .akis li{padding:9px 0;border-bottom:1px solid #1d3552;animation:gir .6s ease-out}.akis small{color:var(--mute)}
 @keyframes gir{from{opacity:0;transform:translateY(-8px)}}
 .bos{color:var(--mute)}
@@ -70,6 +75,7 @@ textarea{min-height:92px;resize:vertical}
 <h1><a href="/">🌟 2027 Dilek Haritası</a></h1>
 <div class="rozetler"><span class="rozet"><b id="toplam">0</b> dilek</span><span class="rozet" id="geri"></span><span class="rozet"><b id="ilsay">0</b> şehirden</span></div>
 <p class="alt-yazi">Dileğini yaz, şehrinin üstünde bir yıldız gibi parlasın. Hangi şehir daha çok dilek asacak?</p>
+<button class="okubtn" id="okuBtn" type="button">📜 Dilekleri oku</button>
 <div class="kutu" id="kutu"><button class="geri" id="geriBtn" type="button">← Türkiye</button>
 <svg id="tr" viewBox="-15 -12 1530 663" role="img" aria-label="Türkiye dilek haritası"><defs>
 <radialGradient id="sicak" cx="50%" cy="50%" r="70%"><stop offset="0" stop-color="#3a3156"/><stop offset="1" stop-color="#172b4a"/></radialGradient>
@@ -77,8 +83,8 @@ textarea{min-height:92px;resize:vertical}
 <radialGradient id="ig"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="currentColor"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></radialGradient>
 </defs><g id="kat"><path class="kenar" id="kenar"/><g id="iller"></g><g id="isiklar"></g><g id="etiketler"></g></g></svg>
 <p class="ipucu">Bir şehre dokun, yakınlaş · ışığa dokun, dileği oku</p></div>
-<div class="iki"><section class="panel"><h2>🏆 Şehir yarışı</h2><ol class="yaris" id="sira"></ol></section>
-<section class="panel"><h2>✨ Son dilekler</h2><ul class="akis" id="akis"><li class="bos">İlk dileği sen as!</li></ul></section></div>
+<div class="iki"><section class="panel" id="dileklerPanel"><h2>✨ Son dilekler</h2><p class="ilfiltre" id="ilfiltre" hidden></p><ul class="akis" id="akis"><li class="bos">İlk dileği sen as!</li></ul><button class="dahabtn" id="dahaBtn" type="button" hidden>Daha fazla dilek göster ↓</button></section>
+<section class="panel"><h2>🏆 Şehir yarışı</h2><ol class="yaris" id="sira"></ol></section></div>
 <p class="kaynak">Harita verisi © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a> katkıda bulunanlar (ODbL) · <a href="/gizlilik.html">Gizlilik</a> · <a href="/">Gezgin</a></p>
 </div>
 <div class="alt-cubuk"><button class="as" id="asBtn" type="button">✨ Dileğini as</button><a href="/?plan=istanbul-3">2027'de nereye gidiyorsun? Gezini planla →</a></div>
@@ -130,8 +136,8 @@ function vbAyarla(v){vb=v;svg.setAttribute('viewBox',v.map(n=>n.toFixed(1)).join
     t.style.fontSize=((var_?fs+1:fs)*k)+'px';t.style.strokeWidth=(3*k)+'px';t.setAttribute('y',+t.dataset.y+(var_?-8:4)*k)});balonKapat()}
 function git(h,sure=900){const b=vb.slice(),t0=performance.now();if(AZ)return vbAyarla(h);
   const ad=t=>{const u=Math.min(1,(t-t0)/sure),e=u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;vbAyarla(b.map((v,i)=>v+(h[i]-v)*e));if(u<1)requestAnimationFrame(ad)};requestAnimationFrame(ad)}
-function odakla(il){const c=IL[il];if(!c)return;let [a,b,e,f]=c.kutu;const w=Math.max(e-a,f-b*1)*2.2,h=w*650/1500;const W=Math.max(w,180),H=W*TAM[3]/TAM[2];git([c.cx-W/2,c.cy-H/2,W,H]);$('#kutu').classList.add('yakin')}
-$('#geriBtn').onclick=()=>{git(TAM);$('#kutu').classList.remove('yakin')};
+function odakla(il){const c=IL[il];if(!c)return;let [a,b,e,f]=c.kutu;const w=Math.max(e-a,f-b*1)*2.2,h=w*650/1500;const W=Math.max(w,180),H=W*TAM[3]/TAM[2];git([c.cx-W/2,c.cy-H/2,W,H]);$('#kutu').classList.add('yakin');akisIl=il;akisN=15;akisCiz()}
+$('#geriBtn').onclick=()=>{git(TAM);$('#kutu').classList.remove('yakin');akisIl=null;akisN=15;akisCiz()};
 // sürükleme ve iki parmakla yakınlaştırma
 const P=new Map();let son=null;
 svg.addEventListener('pointerdown',e=>{P.set(e.pointerId,{x:e.clientX,y:e.clientY});son=null;svg.setPointerCapture(e.pointerId)});
@@ -162,9 +168,18 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-bild
 let veri={liste:[],sayi:{}};
 function panelleri(){const L_=Object.entries(veri.sayi).sort((a,b)=>b[1]-a[1]),mx=L_[0]?.[1]||1;
   $('#sira').innerHTML=L_.length?L_.slice(0,10).map(([il,n],i)=>`<li data-il="${il}"><i>${i+1}</i><span>${es(IL[il]?.ad||il)}<div class="bar" style="width:${Math.max(6,n/mx*100)}%"></div></span><b>${say(n)}</b></li>`).join(''):'<li class="bos" style="display:block">Henüz dilek yok. İlk sen as, şehrin 1. olsun!</li>';
-  $('#akis').innerHTML=veri.liste.length?veri.liste.slice(0,12).map(d=>`<li>“${es(d.metin)}”<br><small>${es(d.ad||'Anonim')} · ${es(IL[d.il]?.ad||'')}</small></li>`).join(''):'<li class="bos">İlk dileği sen as!</li>';
+  akisCiz();
   $('#toplam').textContent=say(Object.values(veri.sayi).reduce((a,b)=>a+b,0));$('#ilsay').textContent=L_.length;etiketler()}
-$('#sira').addEventListener('click',e=>{const li=e.target.closest('[data-il]');if(li){odakla(li.dataset.il);$('#kutu').scrollIntoView({behavior:'smooth',block:'center'})}});
+let akisN=15,akisIl=null;
+function akisCiz(){const L=akisIl?veri.liste.filter(d=>d.il===akisIl):veri.liste;
+  $('#akis').innerHTML=L.length?L.slice(0,akisN).map(d=>`<li>“${es(d.metin)}”${(d.f||d.foto)?' 📷':''}<br><small>${es(d.ad||'Anonim')} · ${es(IL[d.il]?.ad||'')}</small></li>`).join(''):'<li class="bos">'+(akisIl?'Bu şehirden henüz dilek yok. İlk sen as!':'İlk dileği sen as!')+'</li>';
+  $('#dahaBtn').hidden=L.length<=akisN;
+  const f=$('#ilfiltre');if(akisIl){f.hidden=false;f.innerHTML=`${es(IL[akisIl]?.ad||akisIl)} dilekleri · <button type="button" id="filtreKaldir">tümünü göster</button>`}else f.hidden=true;
+  $('#okuBtn').textContent=`📜 Dilekleri oku (${say(veri.liste.length)})`}
+$('#dahaBtn').addEventListener('click',()=>{akisN+=15;akisCiz()});
+$('#ilfiltre').addEventListener('click',e=>{if(e.target.id==='filtreKaldir'){akisIl=null;akisN=15;akisCiz()}});
+$('#okuBtn').addEventListener('click',()=>$('#dileklerPanel').scrollIntoView({behavior:'smooth',block:'start'}));
+$('#sira').addEventListener('click',e=>{const li=e.target.closest('[data-il]');if(li){akisIl=li.dataset.il;akisN=15;akisCiz();$('#dileklerPanel').scrollIntoView({behavior:'smooth',block:'start'})}});
 const yeniKimlik=new Set();
 async function yukle(ilk){try{veri=await fetch(API+'/dilek').then(r=>r.json())}catch{veri={liste:[],sayi:{}}}
   const var_=new Set([...gIs.children].map(g=>+g.dataset.id));
