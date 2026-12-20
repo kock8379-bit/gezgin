@@ -1,10 +1,15 @@
 {"yerler": [
- {"qid": "Q853029", "aramalar": ["Istanbul University main gate Beyazıt Square", "Beyazıt Square university gate tower", "İstanbul Üniversitesi kapısı Beyazıt Kulesi"]},
- {"qid": "Q2441211", "aramalar": ["Markt Brugge Belfort Provinciaal Hof", "Bruges Markt belfry Breydel statue", "Grote Markt Brugge belfort"]},
- {"qid": "Q465534", "aramalar": ["Clark Ádám tér Lánchíd", "Chain Bridge from Clark Adam square", "Lánchíd budai hídfő"]},
- {"qid": "Q947597", "aramalar": ["Damascus Gate plaza Jerusalem", "Damascus Gate from Sultan Suleiman street", "Damascus Gate front view"]},
- {"qid": "Q493133", "aramalar": ["Fisherman's Bastion stairs Hunyadi János út", "Halászbástya Schulek lépcső", "Fisherman's Bastion staircase Matthias Church"]},
- {"qid": "Q213559", "aramalar": ["Lincoln Memorial from Reflecting Pool", "Reflecting Pool Lincoln Memorial view west", "Lincoln Memorial Reflecting Pool"]},
- {"ara": "Pertevniyal Valide Sultan Camii", "aramalar": ["Valide mosque Aksaray Constantinople LOC", "Pertevniyal Valide Sultan mosque Abdullah Frères", "Aksaray Valide Camii 1890"]},
- {"ara": "Mihrimah Sultan Mosque Üsküdar", "aramalar": ["Mosque of Mihrimah Scutari LOC", "Iskele Camii Üsküdar 1890", "Scutari Constantinople photochrom mosque"]}
+ {"qid": "Q188856", "aramalar": ["Pantheon Paris photochrom", "Panthéon Paris LCCN", "Le Panthéon Paris 1900", "Pantheon rue Soufflot old photograph"]},
+ {"qid": "Q2946", "aramalar": ["Versailles palace photochrom", "Château de Versailles LCCN", "Versailles Le Palais 1900", "Versailles cour de marbre old photograph"]},
+ {"ara": "Viyana Devlet Operası", "aramalar": ["Wien Oper photochrom", "Vienna Opera House LCCN", "Wien Hofoper 1900", "Vienna Imperial Opera old photograph"]},
+ {"ara": "Galleria Vittorio Emanuele II", "aramalar": ["Milan Galleria Vittorio Emanuele photochrom", "Milano Galleria LCCN", "Galleria Vittorio Emanuele 1900", "Milan arcade old photograph"]},
+ {"ara": "Sukiennice", "aramalar": ["Krakau Tuchhalle photochrom", "Cracow Cloth Hall LCCN", "Sukiennice 1900", "Kraków Rynek Sukiennice old photograph"]},
+ {"ara": "Dresden Frauenkirche", "aramalar": ["Dresden Frauenkirche photochrom", "Dresden Neumarkt Frauenkirche LCCN", "Frauenkirche Dresden 1900", "Dresden Frauenkirche old photograph"]},
+ {"ara": "Frederiks Kirke", "aramalar": ["Copenhagen Frederiks Church photochrom", "Marmorkirken LCCN", "Marmorkirken 1900", "Amalienborg Marble Church old photograph"]},
+ {"ara": "Madrid Kraliyet Sarayı", "aramalar": ["Madrid Royal Palace photochrom", "Palacio Real Madrid LCCN", "Palacio Real Madrid 1900", "Madrid palacio real old photograph"]},
+ {"ara": "Dolmabahçe Camii", "aramalar": ["Dolmabahçe mosque Constantinople LOC", "Dolma Bagtche mosque Abdullah Frères", "Dolmabahçe Camii 1890", "Dolmabahce mosque Sébah"]},
+ {"ara": "Şehzade Camii", "aramalar": ["Mosque of Shahzade Constantinople LOC", "Şehzade mosque Abdullah Frères", "Şehzade Camii 1890", "Shehzade mosque Sébah"]},
+ {"qid": "Q184534", "aramalar": ["Adrianople mosque Sultan Selim", "Selimiye Mosque Edirne 1910", "Edirne Selimiye old photograph", "Adrianople Selimie mosque"]},
+ {"ara": "Laleli Camii", "aramalar": ["Laleli mosque Constantinople LOC", "Laleli Camii 1890", "Laleli mosque Sébah", "Laleli mosque old photograph"]},
+ {"ara": "Kavalalı Mehmed Ali Paşa Camii", "aramalar": ["Cairo Mosque of Mohammed Ali photochrom", "Mosque of Muhammad Ali Cairo LCCN", "Cairo citadel mosque 1900", "Mosque of Mehemet Ali old photograph"]}
 ]}
