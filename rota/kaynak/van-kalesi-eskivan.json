@@ -1,0 +1,17 @@
+{
+ "id": "van-kalesi-eskivan", "sehir": "Van", "rehber": "van",
+ "ust": "VAN KALESİ – ESKİ VAN · 3 DURAK",
+ "baslik": "Van Kalesi’nde 2800 yıl",
+ "kisa": "Van Kalesi’nde 2800 yıl",
+ "giris": "Urartu eserleriyle dolu müzeden Tuşpa’nın kayalık kalesine, oradan kalenin dibindeki Eski Van harabelerine. Göl manzaralı kısa bir yürüyüş.",
+ "aciklama": "Van’da yürüyüş rotası: Van Müzesi, Urartu başkenti Tuşpa’nın Van Kalesi ve Eski Van’daki Hüsrev Paşa ile Kaya Çelebi camileri. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (kaleye çıkmadan)",
+ "duraklar": [
+  {"ad": "Van Müzesi", "lat": 38.503943, "lon": 43.343494, "wiki": "en:Van Museum",
+   "metin": "1945’te kurulan müze, 2011 depremlerinden sonra kalenin yanına yapılan yeni binasında 2019’da yeniden açıldı. Koleksiyonun ağırlığı Urartu eserlerinde."},
+  {"ad": "Van Kalesi (Tuşpa)", "lat": 38.503067, "lon": 43.3385, "wiki": "en:Van Fortress",
+   "metin": "Urartu Krallığı’nın başkenti Tuşpa’nın kalesi; şehrin MÖ 9. yüzyılda Kral I. Sarduri döneminde kurulduğu kabul edilir. Kayanın güney yüzünde Pers kralı Kserkses’in (MÖ 486–465) üç dilli yazıtı var."},
+  {"ad": "Eski Van: Hüsrev Paşa ve Kaya Çelebi camileri", "lat": 38.498148, "lon": 43.338692, "wiki": "en:Van, Turkey",
+   "metin": "Kalenin güneyindeki eski Van şehri Birinci Dünya Savaşı’nda yıkıldı. Harabeler arasında kitabesine göre 1567–68’de tamamlanan Hüsrev Paşa Camii ve 1660’ta yapımına başlanan Kaya Çelebi Camii duruyor."}
+ ]
+}

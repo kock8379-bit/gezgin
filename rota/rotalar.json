@@ -2418,5 +2418,27 @@
   "lon": 26.67478,
   "foto": "",
   "wiki": "en:Gelibolu"
+ },
+ {
+  "id": "samatya-imrahor",
+  "url": "/rota/samatya-imrahor/",
+  "ad": "Samatya’da 1500 yıl",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 2,7 km · ~1,5 saat (içeri girmeden)",
+  "lat": 41.00203,
+  "lon": 28.93148,
+  "foto": "",
+  "wiki": "en:Hekimoğlu Ali Pasha Mosque"
+ },
+ {
+  "id": "van-kalesi-eskivan",
+  "url": "/rota/van-kalesi-eskivan/",
+  "ad": "Van Kalesi’nde 2800 yıl",
+  "sehir": "Van",
+  "alt": "3 durak · 3,5 km · ~2 saat (kaleye çıkmadan)",
+  "lat": 38.50172,
+  "lon": 43.34023,
+  "foto": "",
+  "wiki": "en:Van Museum"
  }
 ]

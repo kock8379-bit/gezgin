@@ -1,0 +1,19 @@
+{
+ "id": "samatya-imrahor", "sehir": "İstanbul", "rehber": "istanbul",
+ "ust": "KOCAMUSTAFAPAŞA – SAMATYA · 4 DURAK",
+ "baslik": "Samatya’da 1500 yıllık kiliseden camiye",
+ "kisa": "Samatya’da 1500 yıl",
+ "giris": "Bizans manastırlarından Osmanlı camilerine, Kocamustafapaşa’dan Samatya’ya inen sakin bir mahalle yürüyüşü. Son durak, İstanbul’da ayakta kalan en eski kilise yapısı.",
+ "aciklama": "Samatya ve Kocamustafapaşa yürüyüş rotası: Hekimoğlu Ali Paşa, Koca Mustafa Paşa Camii, Sulu Manastır ve Stoudios (İmrahor). Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {"ad": "Hekimoğlu Ali Paşa Camii", "lat": 41.006847, "lon": 28.935623, "wiki": "en:Hekimoğlu Ali Pasha Mosque",
+   "metin": "Sadrazam Hekimoğlu Ali Paşa’nın yaptırdığı cami, kapı kitabesine göre 1734–35’te tamamlandı; mimarları Çuhadar Ömer Ağa ve Hacı Mustafa Ağa. İçindeki çinilerin çoğu Tekfur Sarayı atölyelerinde üretildi."},
+  {"ad": "Koca Mustafa Paşa (Sünbül Efendi) Camii", "lat": 41.003357, "lon": 28.928682, "wiki": "en:Koca Mustafa Pasha Mosque",
+   "metin": "Temeli 6. yüzyıla uzanan Aziz Andreas Kilisesi’nin yerinde duruyor; yapı 1284 civarında yenilendi. 1486–1491 arasında Koca Mustafa Paşa tarafından camiye çevrildi."},
+  {"ad": "Sulu Manastır (Surp Kevork Kilisesi)", "lat": 41.00179, "lon": 28.932931, "wiki": "en:Church of St. George of Samatya",
+   "metin": "Bizans İmparatoru III. Romanos Argyros’un 1030–1034 arasında yaptırdığı Peribleptos Manastırı’nın yerindeki Ermeni kilisesi. Bugünkü yapı 19. yüzyılın sonunda tamamlandı; “Sulu” adı yakındaki ayazmadan gelir."},
+  {"ad": "İmrahor İlyas Bey Camii (Stoudios Manastırı)", "lat": 40.996128, "lon": 28.928685, "wiki": "en:Monastery of Stoudios",
+   "metin": "5. yüzyılın ortasında Romalı soylu Stoudios’un kurduğu manastırın kilisesi; İstanbul’da ayakta kalan en eski kilise yapısı kabul edilir. II. Bayezid’in imrahoru İlyas Bey tarafından camiye çevrildi."}
+ ]
+}
