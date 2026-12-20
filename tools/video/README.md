@@ -1,5 +1,7 @@
 # Haftalık paylaşım videoları
 
+**20 Aralık 2026: maskotun adı artık ACUN (eskiden Kadir).** Metinlerde "Merhaba, ben Acun!" denir; açıklamalarda "Acun" yazılır. Dosya/kod adlarındaki `kadir` (kadir_ekle.py, `"kadir": true`, kadir-kutuphane) değişmez, yalnız görünen/duyulan ad Acun'dur.
+
 **16 Aralık 2026'dan itibaren bütün paylaşım videoları KADİR'Lİ olur** (maskot Kadir anlatır; aşağıdaki "Kadir" bölümü).
 Instagram otomatik paylaşımı DURDURULDU (Meta kısıtlaması); kullanıcı elle paylaşır. Her gün öğlen "Günlük paylaşım videosu"
 görevi `video/reklamlar.json`'daki sıradaki `"kadir": true` videoyu kullanıcıya gönderir.
