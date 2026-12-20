@@ -42,12 +42,13 @@ for f in I.get('fotolar', []):
     elif f.get('dosya'):
         bilgi = commons(f['dosya'])
     elif f.get('ara'):   # Commons araması: geniş, renkli ilk sonuç (ör. {"ad": "x", "ara": "Moda Kadıköy coast"})
-        j = al('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'generator': 'search', 'gsrsearch': f['ara'] + ' filetype:bitmap',
+        j = al('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'generator': 'search', 'gsrsearch': f['ara'],
                 'gsrnamespace': 6, 'gsrlimit': 15, 'prop': 'imageinfo', 'iiprop': 'size|mime', 'format': 'json'}))
         adaylar = sorted((j or {}).get('query', {}).get('pages', {}).values(), key=lambda p: p.get('index', 99))
+        print('  adaylar', [p['title'] for p in adaylar][:10])
         for p in adaylar:
             ii = (p.get('imageinfo') or [{}])[0]
-            if ii.get('mime') == 'image/jpeg' and ii.get('width', 0) >= 1600 and ii.get('width', 0) >= ii.get('height', 1) and not re.search(r'(?i)postcard|kartpostal|18\d\d|19[0-5]\d|map|harita', p['title']):
+            if ii.get('mime') == 'image/jpeg' and ii.get('width', 0) >= 1200 and not re.search(r'(?i)postcard|kartpostal|18\d\d|19[0-5]\d|map|harita', p['title']):
                 print('  seçilen', p['title']); bilgi = commons(p['title']); break
     elif f.get('url'):
         ad = urllib.parse.unquote(f['url'].split('/')[-1]); ad = re.sub(r'^\d+px-', '', ad)
