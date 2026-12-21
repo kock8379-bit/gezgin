@@ -1159,5 +1159,65 @@
    "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı · Nokta: Seebrücke'den aynı açıyla çekilmiş, konum etiketli 2020 fotoğrafıyla karşılaştırıldı (Commons)",
    "dogruluk": "dogrulandi"
   }
+ ],
+ "Q60853296": [
+  {
+   "f": "Ploenlein Rothenburg 1900.jpg",
+   "yil": "~1900",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ploenlein_Rothenburg_1900.jpg/1280px-Ploenlein_Rothenburg_1900.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ploenlein_Rothenburg_1900.jpg/500px-Ploenlein_Rothenburg_1900.jpg",
+   "lat": 49.37468,
+   "lon": 10.18007,
+   "bl": [
+    49.3742,
+    10.1801
+   ],
+   "not": [
+    "Obere Schmiedgasse'den güneye in, Plönlein çatalına yaklaşık 50 m kala dur; güneye bak: solda Sieber Kulesi, sağda Kobolzell Kapısı, ortada yarı ahşap ev.",
+    "Walk south down Obere Schmiedgasse and stop about 50 m before the Plönlein fork; look south: Sieber Tower on the left, Kobolzell Gate on the right, the half-timbered house in the middle."
+   ],
+   "kay": "Fotokrom, ~1900 · Library of Congress · kamu malı · Nokta: dosyadaki kamera koordinatı; aynı açıdan konum etiketli güncel fotoğraflarla uyumlu (Commons)",
+   "dogruluk": "dogrulandi"
+  }
+ ],
+ "Q372647": [
+  {
+   "f": "Chillon Castle, and Dent du Midi, Geneva Lake, Switzerland-LCCN2001702426.tif",
+   "yil": "1890’lar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Chillon_Castle%2C_and_Dent_du_Midi%2C_Geneva_Lake%2C_Switzerland-LCCN2001702426.tif/lossy-page1-1280px-Chillon_Castle%2C_and_Dent_du_Midi%2C_Geneva_Lake%2C_Switzerland-LCCN2001702426.tif.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Chillon_Castle%2C_and_Dent_du_Midi%2C_Geneva_Lake%2C_Switzerland-LCCN2001702426.tif/lossy-page1-500px-Chillon_Castle%2C_and_Dent_du_Midi%2C_Geneva_Lake%2C_Switzerland-LCCN2001702426.tif.jpg",
+   "lat": 46.41641,
+   "lon": 6.92679,
+   "bl": [
+    46.41424,
+    6.9276
+   ],
+   "not": [
+    "Montreux'den gelen göl kıyısı yolunda (Quai Alfred Chatelanat), şatoya yaklaşık 250 m kala kıyıda dur; güney-güneydoğuya bak: şato önde, arkasında Dents du Midi.",
+    "On the lakeside path from Montreux (Quai Alfred Chatelanat), stop at the shore about 250 m before the castle; look south-southeast: the castle in front, the Dents du Midi behind it."
+   ],
+   "kay": "Fotokrom, 1890’lar · Library of Congress · kamu malı · Nokta: aynı açıdan çekilmiş konum etiketli 2026 fotoğrafının bakış çizgisi üzerinde, uzaklık kıyı planından (OpenStreetMap) tahmini",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q155107": [
+  {
+   "f": "Dresden Theaterplatz Semperoper Zwinger 1900.jpg",
+   "yil": "~1900",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Dresden_Theaterplatz_Semperoper_Zwinger_1900.jpg/1280px-Dresden_Theaterplatz_Semperoper_Zwinger_1900.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Dresden_Theaterplatz_Semperoper_Zwinger_1900.jpg/500px-Dresden_Theaterplatz_Semperoper_Zwinger_1900.jpg",
+   "lat": 51.05423,
+   "lon": 13.7371,
+   "bl": [
+    51.05347,
+    13.73464
+   ],
+   "not": [
+    "Theaterplatz'ta, Kral Johann atlı heykelinin yaklaşık 100 m arkasında (Hofkirche tarafında) dur; güneybatıya, heykelin ardındaki Zwinger'in Semper Galerisi'ne bak; sağda Semperoper.",
+    "On Theaterplatz, stand about 100 m behind the King John equestrian statue (on the Hofkirche side); look southwest at the Zwinger's Semper Gallery behind the statue, with the Semperoper on the right."
+   ],
+   "kay": "Fotokrom, ~1900 · Library of Congress · kamu malı · Nokta: heykel ile galeri ekseni ve meydanın planından (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
  ]
 }
