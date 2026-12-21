@@ -33,6 +33,7 @@ def grade(im, sat=1.18):
     glow = cv2.GaussianBlur(cv2.bitwise_and(small, small, mask=m), (0, 0), 12)
     return cv2.addWeighted(im, 1, cv2.resize(glow, (im.shape[1], im.shape[0])), .35, 0)
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+VIGO = (1 - 0.16 * np.clip((((xx - W / 2) / (W * .62)) ** 2 + ((yy - H / 2) / (H * .62)) ** 2), 0, 1) ** 1.5)[..., None]   # kendi haritamız: hafif
 VIG = (1 - 0.45 * np.clip((((xx - W / 2) / (W * .62)) ** 2 + ((yy - H / 2) / (H * .62)) ** 2), 0, 1) ** 1.5)[..., None]
 class Foto:
     def __init__(self, f, cx, cy=.5, yon=1):
@@ -111,7 +112,8 @@ def harita(hedef, mesafe, el, az, rota_u=0.0, aktif=-1, pin_al=1.0):
     DN.ciz(cam, cr)
     rota_cizgi(cr, cam, rota_u, .45)                     # binaların arkasında kalsa da seçilsin
     # ufuk sisi
-    gr = cairo.LinearGradient(0, 0, 0, H * .42); gr.add_color_stop_rgba(0, .90, .86, .80, .92); gr.add_color_stop_rgba(1, .90, .86, .80, 0)
+    sk = (.78, .89, .98) if OZEL else (.90, .86, .80)        # kendi haritamızda açık mavi gökyüzü
+    gr = cairo.LinearGradient(0, 0, 0, H * .42); gr.add_color_stop_rgba(0, *sk, .92); gr.add_color_stop_rgba(1, *sk, 0)
     cr.rectangle(0, 0, W, H * .42); cr.set_source(gr); cr.fill()
     # duraklar: yerden yükselen iğne + fotoğraf kartı
     for i, p in enumerate(SW_):
@@ -136,7 +138,7 @@ def harita(hedef, mesafe, el, az, rota_u=0.0, aktif=-1, pin_al=1.0):
         cr.set_source_rgba(.07, .07, .08, .74 * a); cr.rectangle(lx - 8, ly - e[3] - 8, e[2] + 16, e[3] + 16); cr.fill()
         cr.set_source_rgba(1, 1, 1, a); cr.move_to(lx, ly); cr.show_text(t_)
     sur.flush(); out = np.ndarray((H, W, 4), np.uint8, sur.get_data())[:, :, :3].astype(np.float32)
-    return np.clip(out * VIG, 0, 255).astype(np.uint8)
+    return np.clip(out * (VIGO if OZEL else VIG), 0, 255).astype(np.uint8)
 
 # ---------- ses ve zaman çizelgesi ----------
 SES = [D + '/' + p for p in V['ses']]

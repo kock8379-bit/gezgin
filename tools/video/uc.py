@@ -1,3 +1,4 @@
+import os
 # 3B rota haritası: OSM binaları yükseklikleriyle, harita dokulu zemin, kamera uçuşu (saf numpy + cairo)
 import numpy as np, cv2, json, math, hashlib
 import cairocffi as cairo
@@ -26,6 +27,8 @@ class Dunya:
         try: els = json.load(open(bina_json))['elements']
         except Exception: els = []
         pal = [(.80, .45, .33), (.86, .70, .42), (.42, .62, .62), (.80, .55, .58), (.90, .84, .72), (.55, .68, .80), (.72, .78, .55), (.88, .60, .40)]
+        if os.path.exists(D + '/harita.ozel'):   # kendi çizgi film haritamız: canlı pastel oyuncak renkleri
+            pal = [(.62, .66, .98), (.55, .86, .99), (.80, .92, .72), (.80, .74, .98), (.96, .96, .98), (.70, .80, .99), (.66, .90, .98), (.84, .82, .96)]
         self.agac = []; yesil = []
         YESIL = {'leisure': ('park', 'garden'), 'landuse': ('forest', 'grass', 'meadow', 'recreation_ground', 'village_green', 'orchard'), 'natural': ('wood', 'scrub')}
         for e in els:
