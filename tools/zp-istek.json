@@ -1,15 +1,14 @@
 {"yerler": [
- {"ara": "Küçük Ayasofya Camii", "aramalar": ["Kutchuk Aya Sofia Constantinople", "Little Hagia Sophia Abdullah Frères", "Küçük Ayasofya Sébah", "Sergius Bacchus Constantinople old photograph"]},
- {"ara": "Kariye Camii", "aramalar": ["Kahrié Djami Constantinople", "Kariye mosque Constantinople LOC", "Chora church Abdullah Frères", "Kariye Camii old photograph"]},
- {"ara": "Augustus Tapınağı", "aramalar": ["Temple of Augustus Ankara 1900", "Angora temple Augustus photograph", "Monumentum Ancyranum Hacı Bayram old photograph", "Augustustempel Ankara"]},
- {"ara": "Qutub Minar", "aramalar": ["Delhi Kutab Minar LCCN", "Kutab Minar photochrom", "Qutb Minar 1890", "Kutub Minar old photograph"]},
- {"ara": "Chhatrapati Shivaji Terminus", "aramalar": ["Bombay Victoria station LCCN", "Victoria Terminus Bombay photochrom", "Victoria Terminus Bombay 1890", "Victoria Terminus Bombay old photograph"]},
- {"ara": "Panathinaiko Stadyumu", "aramalar": ["Panathenaic Stadium 1896", "Athens stadium 1896 photograph", "Panathenaic stadium 1906", "Stadion Athen 1900"]},
- {"ara": "Chillon Şatosu", "aramalar": ["Chillon castle photochrom", "Château de Chillon LCCN", "Chillon Montreux 1900", "Schloss Chillon Photochrom"]},
- {"ara": "Alamo Misyonu", "aramalar": ["Alamo San Antonio Detroit Publishing", "The Alamo San Antonio 1900", "Alamo Mission old photograph", "Alamo chapel LOC det"]},
- {"ara": "Independence Hall", "aramalar": ["Independence Hall Philadelphia Detroit Publishing", "Independence Hall Philadelphia 1900", "Independence Hall Chestnut Street old photograph", "Independence Hall det.4a"]},
- {"ara": "Kurtuba Ulu Camii", "aramalar": ["Cordoba mezquita puente romano photochrom", "Córdoba Mosque bridge LCCN", "Mezquita Córdoba 1890", "Cordoba cathedral Roman bridge old photograph"]},
- {"ara": "Powder Tower, Prague", "aramalar": ["Prag Pulverturm photochrom", "Prague Powder Tower LCCN", "Prašná brána 1900", "Prašná brána Celetná"]},
- {"ara": "Vittoriano", "aramalar": ["Vittoriano 1911", "Monumento a Vittorio Emanuele II 1920", "Victor Emmanuel monument Rome old photograph", "Piazza Venezia 1915"]},
- {"ara": "Zwinger", "aramalar": ["Dresden Zwinger photochrom", "Dresden Zwinger LCCN", "Zwinger Dresden 1900", "Zwinger Kronentor 1900"]}
+ {"qid": "Q372647", "aramalar": ["Château de Chillon Dent du Midi", "Chillon castle Veytaux promenade", "Château de Chillon depuis la promenade"], "dosyalar": ["File:Chillon Castle, and Dent du Midi, Geneva Lake, Switzerland-LCCN2001702426.tif", "File:Chillon Castle, Geneva Lake, Switzerland-LCCN2001702424.tif"]},
+ {"qid": "Q187635", "aramalar": ["Qutb Minar Smith's Folly", "Smith's Folly Qutub", "Qutb Minar lawn"], "dosyalar": ["File:KITLV 377921 - Clifton and Co. - The Qutab Minar in Mehrauli in Delhi - Around 1890.tif"]},
+ {"ara": "Dresdner Zwinger", "aramalar": ["Zwinger Wallpavillon Kronentor", "Zwinger Dresden Innenhof Kronentor", "Dresden Zwinger Hof"], "dosyalar": ["File:Dresden. Zwinger & Sophienkirche. - Detroit Publishing Co.jpg", "File:Dresden Theaterplatz Semperoper Zwinger 1900.jpg"]},
+ {"qid": "Q849489", "aramalar": ["Kariye Museum exterior", "Chora Church exterior", "Kariye Camii"], "dosyalar": ["File:Kariye mosque, Constantinople, Turkey LCCN2003653114.tif"]},
+ {"ara": "Goldenes Dachl", "aramalar": ["Innsbruck Goldenes Dachl photochrom", "Innsbruck Herzog-Friedrich-Strasse LCCN", "Goldenes Dachl 1900", "Goldenes Dachl Herzog-Friedrich-Straße"]},
+ {"ara": "Plönlein", "aramalar": ["Rothenburg Plönlein photochrom", "Rothenburg Plönlein LCCN", "Plönlein 1900", "Plönlein Siebersturm"]},
+ {"ara": "Frauenkirche Nürnberg", "aramalar": ["Nürnberg Frauenkirche photochrom", "Nuremberg Frauenkirche LCCN", "Nürnberg Hauptmarkt 1900", "Frauenkirche Hauptmarkt Nürnberg"]},
+ {"ara": "Antwerpen Onze-Lieve-Vrouwekathedraal", "aramalar": ["Anvers cathédrale photochrom", "Antwerp cathedral LCCN", "Antwerpen Kathedraal 1900", "Onze-Lieve-Vrouwekathedraal Groenplaats"]},
+ {"ara": "Radcliffe Camera", "aramalar": ["Radcliffe Camera Oxford LCCN", "Radcliffe Camera photochrom", "Radcliffe Camera 1890", "Radcliffe Camera Catte Street"]},
+ {"ara": "King's College Chapel", "aramalar": ["King's College Chapel Cambridge LCCN", "King's College Cambridge photochrom", "King's College Chapel 1890", "King's Parade Cambridge"]},
+ {"ara": "York Minster", "aramalar": ["York Minster LCCN", "York Minster photochrom", "York Minster 1890", "York Minster west front"]},
+ {"qid": "Q208811", "aramalar": ["Panathenaic Stadium entrance Acropolis", "Kallimarmaro stadium from top seats"], "dosyalar": ["File:Athens 1896-Entrance of the Pan-Athenian stadium.jpg"]}
 ]}
