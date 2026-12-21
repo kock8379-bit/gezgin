@@ -1,14 +1,11 @@
 {"yerler": [
- {"ara": "Vienna State Opera", "aramalar": ["Wien Oper LCCN", "Vienna Imperial Opera photochrom", "Wien Hofoper Ansichtskarte", "Vienna opera house 1900"]},
- {"ara": "Mosque of Muhammad Ali", "aramalar": ["Cairo Mosque of Mohammed Ali photochrom", "Mosque of Mehemet Ali citadel LCCN", "Cairo citadel Mohammed Ali mosque 1900", "Mosque of Muhammad Ali Cairo old photograph"]},
- {"ara": "Kapellbrücke", "aramalar": ["Lucerne Chapel Bridge photochrom", "Luzern Kapellbrücke LCCN", "Kapellbrücke 1900", "Lucerne Kapellbrucke Wasserturm old photograph"]},
- {"ara": "Zytglogge", "aramalar": ["Bern Zeitglockenturm photochrom", "Bern clock tower LCCN", "Zytglogge 1900", "Bern Kramgasse Zeitglocken old photograph"]},
- {"ara": "St. Mary's Basilica, Kraków", "aramalar": ["Krakau Marienkirche photochrom", "Cracow St. Mary's Church LCCN", "Kościół Mariacki 1900", "Kraków Mariacki old photograph"]},
- {"ara": "Cathedral of Our Lady (Antwerp)", "aramalar": ["Antwerp cathedral photochrom", "Anvers cathédrale LCCN", "Antwerpen kathedraal 1900", "Antwerp cathedral Groenplaats old photograph"]},
- {"ara": "New Town Hall (Munich)", "aramalar": ["München Rathaus photochrom", "Munich new town hall LCCN", "Marienplatz Rathaus 1910", "Munich Marienplatz old photograph"]},
- {"ara": "Austrian Parliament Building", "aramalar": ["Wien Parlament photochrom", "Vienna Parliament LCCN", "Wien Reichsratsgebäude 1900", "Vienna parliament old photograph"]},
- {"ara": "Kılıç Ali Paşa Camii", "aramalar": ["Kılıç Ali Paşa mosque Tophane LOC", "Tophane mosque Constantinople", "Kilij Ali Pasha mosque old photograph", "Tophane Constantinople Abdullah Frères"]},
- {"ara": "Şehzade Camii", "aramalar": ["Şehzade Mosque", "Shahzade mosque Constantinople", "Sehzade mosque 1900", "Mosque of the Prince Constantinople"]},
- {"ara": "Dolmabahçe Camii", "aramalar": ["Dolmabahçe Mosque", "Dolmabahce mosque Constantinople", "Dolma Bagtche Constantinople LOC", "Bezm-i Alem Valide Sultan mosque Dolmabahce"]},
- {"ara": "Rüstem Paşa Camii", "aramalar": ["Rüstem Pasha Mosque Constantinople LOC", "Rustem Pasha mosque exterior old photograph", "Rüstem Paşa Camii 1900"]}
+ {"ara": "Frederik's Church", "aramalar": ["Marmorkirken Frederiksgade", "Marble Church Copenhagen from Amalienborg"]},
+ {"qid": "Q246105", "aramalar": ["Kramgasse Zytglogge", "Zytglogge Kramgasse Bern"], "dosyalar": ["File:The clock tower, Berne, Town, Switzerland-LCCN2001701089.jpg"]},
+ {"qid": "Q25225", "aramalar": ["Kapellbrücke Wasserturm Bahnhofstrasse", "Kapellbrücke Wasserturm Jesuitenkirche", "Chapel Bridge Water Tower Lucerne"], "dosyalar": ["File:Chapel Bridge and view of Pilatus, Lucerne, Switzerland-LCCN2002696078.jpg"]},
+ {"qid": "Q614237", "aramalar": ["Nusretiye Mosque Tophane", "Tophane Necatibey Caddesi Nusretiye"], "dosyalar": ["File:Tophane Place Istanbul.jpg"]},
+ {"ara": "Grossmünster", "aramalar": ["Zurich Grossmünster photochrom", "Zürich Grossmünster LCCN", "Grossmünster 1900", "Grossmünster Münsterbrücke"]},
+ {"ara": "Verona Arena", "aramalar": ["Verona Arena photochrom", "Verona amphitheatre LCCN", "Arena di Verona 1900", "Arena di Verona Piazza Bra"]},
+ {"ara": "Maison Carrée", "aramalar": ["Nîmes Maison Carrée photochrom", "Maison Carrée Nimes LCCN", "Maison Carrée 1900", "Maison Carrée Nîmes"]},
+ {"ara": "Powder Tower, Prague", "aramalar": ["Prag Pulverturm photochrom", "Prague Powder Tower LCCN", "Prašná brána 1900", "Prašná brána Celetná"]},
+ {"ara": "Palais des Papes", "aramalar": ["Avignon Palais des Papes photochrom", "Avignon palace of the popes LCCN", "Palais des Papes 1900", "Palais des Papes place"]}
 ]}
