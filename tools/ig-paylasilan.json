@@ -100,5 +100,15 @@
   "reklam": true,
   "tur": "ozellik",
   "tiktok": true
+ },
+ {
+  "f": "reklam-kadir-kadikoy",
+  "ad": "Kadir: Kadıköy'den Moda'ya",
+  "tarih": "2026-12-20",
+  "link": "",
+  "oto": false,
+  "reklam": true,
+  "tur": "rota",
+  "tiktok": true
  }
 ]
