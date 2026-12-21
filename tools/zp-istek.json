@@ -1,11 +1,15 @@
 {"yerler": [
- {"ara": "Frederik's Church", "aramalar": ["Marmorkirken Frederiksgade", "Marble Church Copenhagen from Amalienborg"]},
- {"qid": "Q246105", "aramalar": ["Kramgasse Zytglogge", "Zytglogge Kramgasse Bern"], "dosyalar": ["File:The clock tower, Berne, Town, Switzerland-LCCN2001701089.jpg"]},
- {"qid": "Q25225", "aramalar": ["Kapellbrücke Wasserturm Bahnhofstrasse", "Kapellbrücke Wasserturm Jesuitenkirche", "Chapel Bridge Water Tower Lucerne"], "dosyalar": ["File:Chapel Bridge and view of Pilatus, Lucerne, Switzerland-LCCN2002696078.jpg"]},
- {"qid": "Q614237", "aramalar": ["Nusretiye Mosque Tophane", "Tophane Necatibey Caddesi Nusretiye"], "dosyalar": ["File:Tophane Place Istanbul.jpg"]},
- {"ara": "Grossmünster", "aramalar": ["Zurich Grossmünster photochrom", "Zürich Grossmünster LCCN", "Grossmünster 1900", "Grossmünster Münsterbrücke"]},
- {"ara": "Verona Arena", "aramalar": ["Verona Arena photochrom", "Verona amphitheatre LCCN", "Arena di Verona 1900", "Arena di Verona Piazza Bra"]},
- {"ara": "Maison Carrée", "aramalar": ["Nîmes Maison Carrée photochrom", "Maison Carrée Nimes LCCN", "Maison Carrée 1900", "Maison Carrée Nîmes"]},
+ {"ara": "Küçük Ayasofya Camii", "aramalar": ["Kutchuk Aya Sofia Constantinople", "Little Hagia Sophia Abdullah Frères", "Küçük Ayasofya Sébah", "Sergius Bacchus Constantinople old photograph"]},
+ {"ara": "Kariye Camii", "aramalar": ["Kahrié Djami Constantinople", "Kariye mosque Constantinople LOC", "Chora church Abdullah Frères", "Kariye Camii old photograph"]},
+ {"ara": "Augustus Tapınağı", "aramalar": ["Temple of Augustus Ankara 1900", "Angora temple Augustus photograph", "Monumentum Ancyranum Hacı Bayram old photograph", "Augustustempel Ankara"]},
+ {"ara": "Qutub Minar", "aramalar": ["Delhi Kutab Minar LCCN", "Kutab Minar photochrom", "Qutb Minar 1890", "Kutub Minar old photograph"]},
+ {"ara": "Chhatrapati Shivaji Terminus", "aramalar": ["Bombay Victoria station LCCN", "Victoria Terminus Bombay photochrom", "Victoria Terminus Bombay 1890", "Victoria Terminus Bombay old photograph"]},
+ {"ara": "Panathinaiko Stadyumu", "aramalar": ["Panathenaic Stadium 1896", "Athens stadium 1896 photograph", "Panathenaic stadium 1906", "Stadion Athen 1900"]},
+ {"ara": "Chillon Şatosu", "aramalar": ["Chillon castle photochrom", "Château de Chillon LCCN", "Chillon Montreux 1900", "Schloss Chillon Photochrom"]},
+ {"ara": "Alamo Misyonu", "aramalar": ["Alamo San Antonio Detroit Publishing", "The Alamo San Antonio 1900", "Alamo Mission old photograph", "Alamo chapel LOC det"]},
+ {"ara": "Independence Hall", "aramalar": ["Independence Hall Philadelphia Detroit Publishing", "Independence Hall Philadelphia 1900", "Independence Hall Chestnut Street old photograph", "Independence Hall det.4a"]},
+ {"ara": "Kurtuba Ulu Camii", "aramalar": ["Cordoba mezquita puente romano photochrom", "Córdoba Mosque bridge LCCN", "Mezquita Córdoba 1890", "Cordoba cathedral Roman bridge old photograph"]},
  {"ara": "Powder Tower, Prague", "aramalar": ["Prag Pulverturm photochrom", "Prague Powder Tower LCCN", "Prašná brána 1900", "Prašná brána Celetná"]},
- {"ara": "Palais des Papes", "aramalar": ["Avignon Palais des Papes photochrom", "Avignon palace of the popes LCCN", "Palais des Papes 1900", "Palais des Papes place"]}
+ {"ara": "Vittoriano", "aramalar": ["Vittoriano 1911", "Monumento a Vittorio Emanuele II 1920", "Victor Emmanuel monument Rome old photograph", "Piazza Venezia 1915"]},
+ {"ara": "Zwinger", "aramalar": ["Dresden Zwinger photochrom", "Dresden Zwinger LCCN", "Zwinger Dresden 1900", "Zwinger Kronentor 1900"]}
 ]}
