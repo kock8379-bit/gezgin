@@ -1,14 +1,9 @@
 {"yerler": [
- {"qid": "Q372647", "aramalar": ["Château de Chillon Dent du Midi", "Chillon castle Veytaux promenade", "Château de Chillon depuis la promenade"], "dosyalar": ["File:Chillon Castle, and Dent du Midi, Geneva Lake, Switzerland-LCCN2001702426.tif", "File:Chillon Castle, Geneva Lake, Switzerland-LCCN2001702424.tif"]},
- {"qid": "Q187635", "aramalar": ["Qutb Minar Smith's Folly", "Smith's Folly Qutub", "Qutb Minar lawn"], "dosyalar": ["File:KITLV 377921 - Clifton and Co. - The Qutab Minar in Mehrauli in Delhi - Around 1890.tif"]},
- {"ara": "Dresdner Zwinger", "aramalar": ["Zwinger Wallpavillon Kronentor", "Zwinger Dresden Innenhof Kronentor", "Dresden Zwinger Hof"], "dosyalar": ["File:Dresden. Zwinger & Sophienkirche. - Detroit Publishing Co.jpg", "File:Dresden Theaterplatz Semperoper Zwinger 1900.jpg"]},
- {"qid": "Q849489", "aramalar": ["Kariye Museum exterior", "Chora Church exterior", "Kariye Camii"], "dosyalar": ["File:Kariye mosque, Constantinople, Turkey LCCN2003653114.tif"]},
- {"ara": "Goldenes Dachl", "aramalar": ["Innsbruck Goldenes Dachl photochrom", "Innsbruck Herzog-Friedrich-Strasse LCCN", "Goldenes Dachl 1900", "Goldenes Dachl Herzog-Friedrich-Straße"]},
- {"ara": "Plönlein", "aramalar": ["Rothenburg Plönlein photochrom", "Rothenburg Plönlein LCCN", "Plönlein 1900", "Plönlein Siebersturm"]},
- {"ara": "Frauenkirche Nürnberg", "aramalar": ["Nürnberg Frauenkirche photochrom", "Nuremberg Frauenkirche LCCN", "Nürnberg Hauptmarkt 1900", "Frauenkirche Hauptmarkt Nürnberg"]},
- {"ara": "Antwerpen Onze-Lieve-Vrouwekathedraal", "aramalar": ["Anvers cathédrale photochrom", "Antwerp cathedral LCCN", "Antwerpen Kathedraal 1900", "Onze-Lieve-Vrouwekathedraal Groenplaats"]},
- {"ara": "Radcliffe Camera", "aramalar": ["Radcliffe Camera Oxford LCCN", "Radcliffe Camera photochrom", "Radcliffe Camera 1890", "Radcliffe Camera Catte Street"]},
- {"ara": "King's College Chapel", "aramalar": ["King's College Chapel Cambridge LCCN", "King's College Cambridge photochrom", "King's College Chapel 1890", "King's Parade Cambridge"]},
- {"ara": "York Minster", "aramalar": ["York Minster LCCN", "York Minster photochrom", "York Minster 1890", "York Minster west front"]},
- {"qid": "Q208811", "aramalar": ["Panathenaic Stadium entrance Acropolis", "Kallimarmaro stadium from top seats"], "dosyalar": ["File:Athens 1896-Entrance of the Pan-Athenian stadium.jpg"]}
+ {"qid": "Q155107", "aramalar": ["Theaterplatz Dresden König-Johann-Denkmal Gemäldegalerie", "Semperbau Zwinger Theaterplatz", "König-Johann-Denkmal Dresden"], "dosyalar": ["File:Dresden Theaterplatz Semperoper Zwinger 1900.jpg"]},
+ {"qid": "Q372647", "aramalar": ["Chillon Quai Alfred Chatelanat", "Château de Chillon from the north shore", "Chillon castle Dents du Midi lake shore"]},
+ {"ara": "Holstentor", "aramalar": ["Lübeck Holstentor photochrom", "Lübeck Holstenthor LCCN", "Holstentor 1900", "Holstentor Holstentorplatz"]},
+ {"ara": "Spalentor", "aramalar": ["Basel Spalentor photochrom", "Spalenthor Basel LCCN", "Spalentor 1900", "Spalentor Spalenvorstadt"]},
+ {"ara": "Tom Tower", "aramalar": ["Tom Tower Christ Church Oxford LCCN", "Christ Church Oxford photochrom", "Tom Tower 1890", "Tom Tower St Aldates"]},
+ {"ara": "Schöner Brunnen", "aramalar": ["Nürnberg Schöner Brunnen photochrom", "Nuremberg Schöner Brunnen LCCN", "Schöner Brunnen 1900", "Schöner Brunnen Hauptmarkt"]},
+ {"ara": "Gravensteen", "aramalar": ["Gand château des comtes photochrom", "Ghent Gravensteen LCCN", "Gravensteen 1900", "Gravensteen Sint-Veerleplein"]}
 ]}
