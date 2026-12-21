@@ -35,6 +35,7 @@ figure.wf{margin:0;height:260px;background:var(--line);position:relative}figure.
 <p class="lead">Bizans’tan kalan su kemerinden UNESCO listesindeki Zeyrek’e, oradan Fatih’in adını taşıyan camiye. Toplam 1,3 km; yaklaşık 1 saat.</p></header>
 <div id="map" role="region" aria-label="Rota haritası"></div>
 <a class="cta" id="git" target="_blank" rel="noopener">🚶 Google Haritalar’da yürüyüş tarifi</a>
+<a class="cta sec" id="otel" target="_blank" rel="noopener">🏨 Rotaya yakın oteller</a>
 <button class="cta sec" id="kopya">🔗 Rotayı paylaş</button>
 <ol class="d">
 <li><figure class="wf" data-wiki="en:Valens Aqueduct"></figure><div class="in"><h2><span class="n">1</span>Bozdoğan Su Kemeri</h2><p>İmparator Valens döneminde 368’de tamamlandı. Yüzyıllarca şehre su taşıdı; bugün Atatürk Bulvarı altından geçiyor.</p></div></li>
@@ -57,6 +58,12 @@ D.forEach((d,i)=>L.marker([d[1],d[2]],{icon:L.divIcon({className:'',html:'<div c
 m.fitBounds(pl.getBounds(),{padding:[30,30]});
 const q=a=>a[1]+','+a[2];
 document.getElementById('git').href='https://www.google.com/maps/dir/?api=1&travelmode=walking&origin='+q(D[0])+'&destination='+q(D[D.length-1])+(D.length>2?'&waypoints='+encodeURIComponent(D.slice(1,-1).map(q).join('|')):'');
+/* Otel düğmesi: OTEL_SABLON boşken Google Haritalar'da ilk durağa yakın oteller; Travelpayouts otel programı onaylanınca
+   bağlantı şablonunu ({URL} yerine hedef) buraya yaz: Booking aramasına ortaklık linkiyle gider. Yalnız tıklayınca çalışır, izleme yok. */
+const OTEL_SABLON='';
+{const o=D[0],b='https://www.booking.com/searchresults.html?ss='+encodeURIComponent(document.querySelector('h1').textContent)+'&latitude='+o[1]+'&longitude='+o[2]+'&dest_type=latlong&lang=tr';
+ const e=document.getElementById('otel');e.href=OTEL_SABLON.includes('{URL}')?OTEL_SABLON.replace('{URL}',encodeURIComponent(b)):'https://www.google.com/maps/search/otel/@'+o[1]+','+o[2]+',16z';
+ if(OTEL_SABLON)e.rel='noopener sponsored'}
 document.getElementById('kopya').onclick=async()=>{const u=location.origin+location.pathname;try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);document.getElementById('kopya').textContent='✓ Bağlantı kopyalandı'}}catch(e){}};
 /* Fotoğraflar: Wikipedia sayfasının özgür lisanslı görseli, yazar ve lisansıyla */
 const tx=h=>{const d=document.createElement('div');d.innerHTML=h||'';return (d.textContent||'').trim()};

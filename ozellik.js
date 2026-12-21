@@ -303,6 +303,7 @@ function showPlan({tag,title,meta,stops,skipped,ozet,tips,ai,cokGun}){
     ${skipped?`<p class="note">${esc(T('skipped',skipped))}</p>`:''}
     ${tips&&tips.length?`<h4>${esc(T('tips'))}</h4><ul>${tips.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
     <div class="actions" style="margin:12px 0 4px">${url?`<a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="${esc(url)}" target="_blank" rel="noopener">${esc(T('route'))}</a>`:''}
+    ${cokGun&&lastStops[0]?`<a class="sec gz-hotel" style="display:inline-flex;align-items:center;text-decoration:none" href="${esc(KONAKLAMA_URL(lastStops[0]))}" target="_blank" rel="noopener${ORTAK_ACIK()?' sponsored':''}">🏨 ${esc(T('hotels'))}</a>`:''}
     <button class="sec" type="button" id="plAddAll">${esc(T('addAll'))}</button><button class="sec" type="button" data-close>${esc(T('close'))}</button></div>
     <p class="note">${esc(ai?T('aiNote'):T('planNote'))}</p></div>`;
   G.openSheet('plan');$('#sheet').scrollTop=0;

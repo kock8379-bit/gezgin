@@ -33,6 +33,7 @@ ol.d p{margin:6px 0 0}.mini{font-size:13px;color:var(--mute)}footer{background:#
 <p class="lead">Haliç kıyısından Balat’ın renkli sokaklarına yaklaşık 1,1 km’lik bir yürüyüş. Yokuşlar var; rahat ayakkabı giy. Kahve molasıyla yaklaşık 1 saat.</p></header>
 <div id="map" role="region" aria-label="Rota haritası"></div>
 <a class="cta" id="git" target="_blank" rel="noopener">🚶 Google Haritalar’da yürüyüş tarifi</a>
+<a class="cta sec" id="otel" target="_blank" rel="noopener">🏨 Rotaya yakın oteller</a>
 <button class="cta sec" id="kopya">🔗 Rotayı paylaş</button>
 <ol class="d">
 <li><img src="1.jpg" alt="Sveti Stefan Bulgar Kilisesi" loading="lazy"><div class="in"><h2><span class="n">1</span>Bulgar Kilisesi</h2><p>Haliç kıyısındaki Sveti Stefan Kilisesi’nin yaklaşık 500 tonluk dökme demir parçaları Viyana’da üretildi, Tuna ve Karadeniz üzerinden gemiyle getirilip burada birleştirildi; 1898’de açıldı. Halk arasında “Demir Kilise” diye bilinir. Ziyaret saatlerini gitmeden kontrol et.</p></div></li>
@@ -55,6 +56,12 @@ D.forEach((d,i)=>L.marker([d[1],d[2]],{icon:L.divIcon({className:'',html:'<div c
 m.fitBounds(pl.getBounds(),{padding:[30,30]});
 const q=a=>a[1]+','+a[2];
 document.getElementById('git').href='https://www.google.com/maps/dir/?api=1&travelmode=walking&origin='+q(D[0])+'&destination='+q(D[3])+'&waypoints='+encodeURIComponent(q(D[1])+'|'+q(D[2]));
+/* Otel düğmesi: OTEL_SABLON boşken Google Haritalar'da ilk durağa yakın oteller; Travelpayouts otel programı onaylanınca
+   bağlantı şablonunu ({URL} yerine hedef) buraya yaz: Booking aramasına ortaklık linkiyle gider. Yalnız tıklayınca çalışır, izleme yok. */
+const OTEL_SABLON='';
+{const o=D[0],b='https://www.booking.com/searchresults.html?ss='+encodeURIComponent(document.querySelector('h1').textContent)+'&latitude='+o[1]+'&longitude='+o[2]+'&dest_type=latlong&lang=tr';
+ const e=document.getElementById('otel');e.href=OTEL_SABLON.includes('{URL}')?OTEL_SABLON.replace('{URL}',encodeURIComponent(b)):'https://www.google.com/maps/search/otel/@'+o[1]+','+o[2]+',16z';
+ if(OTEL_SABLON)e.rel='noopener sponsored'}
 document.getElementById('kopya').onclick=async()=>{const u=location.origin+location.pathname;try{if(navigator.share)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);document.getElementById('kopya').textContent='✓ Bağlantı kopyalandı'}}catch(e){}};
 </script>
 </body>
