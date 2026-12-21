@@ -10,7 +10,8 @@ def call(path, params, post=False):
     except urllib.error.HTTPError as e:
         sys.exit("HATA "+str(e.code)+": "+e.read().decode(errors="replace").replace(TOK,"***")[:400])
 if os.environ.get("TUR")=="hikaye":
-    p={"media_type":"STORIES","video_url":os.environ["VIDEO_URL"]}
+    u=os.environ["VIDEO_URL"]
+    p={"media_type":"STORIES","image_url":u} if u.lower().endswith((".jpg",".jpeg",".png")) else {"media_type":"STORIES","video_url":u}
 else:
     p={"media_type":"REELS","video_url":os.environ["VIDEO_URL"],"caption":os.environ["ACIKLAMA"],"share_to_feed":"true"}
     if os.environ.get("KAPAK_URL"): p["cover_url"]=os.environ["KAPAK_URL"]
