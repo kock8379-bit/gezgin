@@ -19,8 +19,8 @@
  },
  "Q184534": {
   "ad": "Selimiye Camii",
-  "sayi": 1,
-  "son": "2026-12-14",
+  "sayi": 2,
+  "son": "2026-12-21",
   "neden": "güvenilir tarihli eski fotoğraf yok"
  },
  "Q47611": {
@@ -451,9 +451,9 @@
  },
  "Q614237": {
   "ad": "Nusretiye Camii",
-  "sayi": 1,
-  "son": "2026-12-19",
-  "neden": "eski fotoğraf küçük ve tarihi belirsiz"
+  "sayi": 2,
+  "son": "2026-12-21",
+  "neden": "eski fotoğrafın çekim noktası belirlenemedi"
  },
  "Q106934": {
   "ad": "Amiens Katedrali",
@@ -574,5 +574,89 @@
   "sayi": 1,
   "son": "2026-12-20",
   "neden": "çevre çok değişmiş, nokta belirsiz"
+ },
+ "Q1072350": {
+  "ad": "Sukiennice",
+  "sayi": 1,
+  "son": "2026-12-21",
+  "neden": "eski fotoğrafın çekim noktası belirlenemedi"
+ },
+ "Q157229": {
+  "ad": "Dresden Frauenkirche",
+  "sayi": 1,
+  "son": "2026-12-21",
+  "neden": "eski fotoğrafın çekim noktası belirlenemedi"
+ },
+ "Q590900": {
+  "ad": "Laleli Camii",
+  "sayi": 1,
+  "son": "2026-12-21",
+  "neden": "cadde çok değişmiş, nokta belirsiz"
+ },
+ "Q171517": {
+  "ad": "Madrid Kraliyet Sarayı",
+  "sayi": 1,
+  "son": "2026-12-21",
+  "neden": "yalnız gravür bulundu"
+ },
+ "Q51112": {
+  "ad": "Vittorio Emanuele Galerisi",
+  "sayi": 1,
+  "son": "2026-12-21",
+  "neden": "yalnız iç mekân fotoğrafı"
+ },
+ "Q2086068": {
+  "ad": "Dolmabahçe Camii",
+  "sayi": 1,
+  "son": "2026-12-21",
+  "neden": "1930 öncesi fotoğraf bulunamadı"
+ },
+ "Q644677": {
+  "ad": "Şehzade Camii",
+  "sayi": 1,
+  "son": "2026-12-21",
+  "neden": "1930 öncesi fotoğraf bulunamadı (yalnız gravür)"
+ },
+ "Q702121": {
+  "ad": "Avusturya Parlamentosu",
+  "sayi": 1,
+  "son": "2026-12-21",
+  "neden": "eski fotoğraf yüksekten"
+ },
+ "Q862848": {
+  "ad": "Kılıç Ali Paşa Camii",
+  "sayi": 1,
+  "son": "2026-12-21",
+  "neden": "uygun eski fotoğraf bulunamadı"
+ },
+ "Q1137511": {
+  "ad": "Rüstem Paşa Camii",
+  "sayi": 1,
+  "son": "2026-12-21",
+  "neden": "yalnız iç mekân fotoğrafı"
+ },
+ "Q684948": {
+  "ad": "Grossmünster",
+  "sayi": 1,
+  "son": "2026-12-21",
+  "neden": "eski fotoğraflar uzaktan"
+ },
+ "Q641556": {
+  "ad": "Verona Arenası",
+  "sayi": 1,
+  "son": "2026-12-21",
+  "neden": "eski fotoğraf yüksekten"
+ },
+ "Q677659": {
+  "ad": "Maison Carrée",
+  "sayi": 1,
+  "son": "2026-12-21",
+  "neden": "eski fotoğrafın çekim noktası belirlenemedi"
+ },
+ "Q143463": {
+  "ad": "Papalık Sarayı (Avignon)",
+  "sayi": 1,
+  "son": "2026-12-21",
+  "neden": "eski fotoğraflar nehrin karşısından, uzaktan"
  }
 }

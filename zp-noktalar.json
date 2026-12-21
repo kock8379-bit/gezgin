@@ -1059,5 +1059,105 @@
    "kay": "Kartpostal, 1905–1914 · ETH-Bibliothek Zürich · kamu malı · Nokta: merdivenin ve tabyanın planından (OpenStreetMap)",
    "dogruluk": "yaklasik"
   }
+ ],
+ "Q188856": [
+  {
+   "f": "The Pantheon, Paris, France, between ca. 1890 and ca. 1900.jpg",
+   "yil": "1890’lar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/The_Pantheon%2C_Paris%2C_France%2C_between_ca._1890_and_ca._1900.jpg/1280px-The_Pantheon%2C_Paris%2C_France%2C_between_ca._1890_and_ca._1900.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/The_Pantheon%2C_Paris%2C_France%2C_between_ca._1890_and_ca._1900.jpg/500px-The_Pantheon%2C_Paris%2C_France%2C_between_ca._1890_and_ca._1900.jpg",
+   "lat": 48.84657,
+   "lon": 2.3441,
+   "bl": [
+    48.8462,
+    2.34605
+   ],
+   "not": [
+    "Rue Soufflot'nun Panthéon Meydanı'na açıldığı ucunda, caddenin ortasında dur; doğuya, Panthéon'un sütunlu girişine bak.",
+    "Stand in the middle of Rue Soufflot where it opens onto Place du Panthéon and look east at the Panthéon's portico."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı · Nokta: Rue Soufflot ekseni ve meydanın planından (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q2946": [
+  {
+   "f": "The palace, exterior, Versailles, France-LCCN2001698730.jpg",
+   "yil": "1890’lar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/The_palace%2C_exterior%2C_Versailles%2C_France-LCCN2001698730.jpg/1280px-The_palace%2C_exterior%2C_Versailles%2C_France-LCCN2001698730.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/The_palace%2C_exterior%2C_Versailles%2C_France-LCCN2001698730.jpg/500px-The_palace%2C_exterior%2C_Versailles%2C_France-LCCN2001698730.jpg",
+   "lat": 48.80325,
+   "lon": 2.1262,
+   "bl": [
+    48.80468,
+    2.12073
+   ],
+   "not": [
+    "Place d'Armes'ta, XIV. Louis'nin atlı heykelinin hemen arkasında (doğusunda) dur; batıya, sarayın orta eksenine ve Mermer Avlu'ya bak.",
+    "On Place d'Armes, stand just behind (east of) the equestrian statue of Louis XIV and look west along the palace's central axis toward the Marble Court."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı · Nokta: sarayın orta ekseni ve Place d'Armes planından (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q1321231": [
+  {
+   "f": "Kopenhagen. Marmorkirche LCCN2017659164.jpg",
+   "yil": "~1890",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Kopenhagen._Marmorkirche_LCCN2017659164.jpg/1280px-Kopenhagen._Marmorkirche_LCCN2017659164.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Kopenhagen._Marmorkirche_LCCN2017659164.jpg/500px-Kopenhagen._Marmorkirche_LCCN2017659164.jpg",
+   "lat": 55.68466,
+   "lon": 12.59098,
+   "bl": [
+    55.685,
+    12.589444
+   ],
+   "not": [
+    "Frederiksgade'de, Bredgade kavşağının hemen doğusunda, caddenin kuzey yanında dur; batıya, kilisenin sütunlu girişine bak.",
+    "On Frederiksgade, just east of the Bredgade crossing on the north side of the street, look west at the church's portico."
+   ],
+   "kay": "Fotokrom, ~1890 · Library of Congress · kamu malı · Nokta: Frederiksgade ekseni ve kavşağın planından (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q246105": [
+  {
+   "f": "The clock tower, Berne, Town, Switzerland-LCCN2001701089.jpg",
+   "yil": "1890’lar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/The_clock_tower%2C_Berne%2C_Town%2C_Switzerland-LCCN2001701089.jpg/1280px-The_clock_tower%2C_Berne%2C_Town%2C_Switzerland-LCCN2001701089.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/The_clock_tower%2C_Berne%2C_Town%2C_Switzerland-LCCN2001701089.jpg/500px-The_clock_tower%2C_Berne%2C_Town%2C_Switzerland-LCCN2001701089.jpg",
+   "lat": 46.94796,
+   "lon": 7.44865,
+   "bl": [
+    46.947947,
+    7.447795
+   ],
+   "not": [
+    "Kramgasse'de, Zähringer Çeşmesi'nin batısında, kuleye yaklaşık 60 m kala caddenin ortasında dur; batıya, saat kulesine bak.",
+    "On Kramgasse, west of the Zähringer Fountain, stand in the middle of the street about 60 m from the tower and look west at the clock tower."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı · Nokta: Kramgasse ekseni ve çeşmenin konumundan (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q25225": [
+  {
+   "f": "Chapel Bridge and view of Pilatus, Lucerne, Switzerland-LCCN2002696078.jpg",
+   "yil": "1890’lar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Chapel_Bridge_and_view_of_Pilatus%2C_Lucerne%2C_Switzerland-LCCN2002696078.jpg/1280px-Chapel_Bridge_and_view_of_Pilatus%2C_Lucerne%2C_Switzerland-LCCN2002696078.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Chapel_Bridge_and_view_of_Pilatus%2C_Lucerne%2C_Switzerland-LCCN2002696078.jpg/500px-Chapel_Bridge_and_view_of_Pilatus%2C_Lucerne%2C_Switzerland-LCCN2002696078.jpg",
+   "lat": 47.0514,
+   "lon": 8.3091,
+   "bl": [
+    47.05128,
+    8.30729
+   ],
+   "not": [
+    "Seebrücke'nin güney (istasyon) ucunda dur; batıya, Su Kulesi'ne ve arkasındaki Kapell Köprüsü'ne bak.",
+    "Stand at the south (station) end of the Seebrücke and look west at the Water Tower and the Chapel Bridge behind it."
+   ],
+   "kay": "Fotokrom, 1890'lar · Library of Congress · kamu malı · Nokta: Seebrücke'den aynı açıyla çekilmiş, konum etiketli 2020 fotoğrafıyla karşılaştırıldı (Commons)",
+   "dogruluk": "dogrulandi"
+  }
  ]
 }
