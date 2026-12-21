@@ -1,0 +1,34 @@
+{
+ "id": "foca-beskapilar",
+ "sehir": "Foça",
+ "rehber": "izmir",
+ "ust": "ESKİ FOÇA · 3 DURAK",
+ "baslik": "Eski Foça’da kale ve iki cami",
+ "kisa": "Eski Foça’da kale ve iki cami",
+ "giris": "Eski Foça’nın deniz kıyısındaki yarımadasında, sokak aralarından surlara inen çok kısa bir yürüyüş.",
+ "aciklama": "Eski Foça’da yürüyüş rotası: Kayalar Camii, Fatih Camii ve deniz kıyısındaki Beşkapılar Kalesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Kayalar Camii",
+   "lat": 38.6691966,
+   "lon": 26.7523413,
+   "wiki": "tr:Kayalar Camii",
+   "metin": "Kale içinde yer alan caminin ne zaman ve kim tarafından yapıldığı bilinmiyor. Mimarisi geç Osmanlı üslubunda; batısında bir şadırvan var."
+  },
+  {
+   "ad": "Fatih Camii",
+   "lat": 38.6681914,
+   "lon": 26.751977,
+   "wiki": "tr:Fatih Camii (Foça)",
+   "metin": "Kale içindeki cami, Foça’nın 1455’te Osmanlılara geçmesinin ardından Fatih Sultan Mehmed tarafından yaptırıldı."
+  },
+  {
+   "ad": "Beşkapılar Kalesi",
+   "lat": 38.6692242,
+   "lon": 26.7509553,
+   "wiki": "tr:Foça Kalesi",
+   "metin": "Surları Cenevizliler onardı; Osmanlılar 1455’ten sonra yeniden onarıp dokuz kule ekledi. Giriş kapısının üstündeki kitabe, Silahtar İskender Ağa’nın 1538–39’daki onarımını anlatır."
+  }
+ ]
+}

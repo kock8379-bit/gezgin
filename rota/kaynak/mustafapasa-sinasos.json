@@ -1,0 +1,34 @@
+{
+ "id": "mustafapasa-sinasos",
+ "sehir": "Ürgüp",
+ "rehber": "nevsehir",
+ "ust": "MUSTAFAPAŞA (SİNASOS) · 3 DURAK",
+ "baslik": "Mustafapaşa’da eski Sinasos",
+ "kisa": "Mustafapaşa’da eski Sinasos",
+ "giris": "Kapadokya’nın taş ustalığıyla bilinen köyünde kısa bir yürüyüş: kemerli bir medrese, kapısını taştan asma dallarının sardığı bir kilise ve vadide bir manastır.",
+ "aciklama": "Ürgüp Mustafapaşa’da yürüyüş rotası: Mehmet Şakir Paşa Medresesi, Konstantin ve Eleni Kilisesi, Aziz Nikolaos Manastırı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Mehmet Şakir Paşa Medresesi",
+   "lat": 38.5835058,
+   "lon": 34.8983867,
+   "wiki": "en:Medrese of Mehmet Şakir Paşa",
+   "metin": "Mehmet Şakir Paşa’nın 1890’da yaptırdığı U planlı medresenin ana kapısında yedi satırlık bir kitabe var. Bir dönem halı çarşısı olarak kullanıldı, 1982’de restore edildi."
+  },
+  {
+   "ad": "Konstantin ve Eleni Kilisesi",
+   "lat": 38.5834714,
+   "lon": 34.8972617,
+   "wiki": "tr:Konstantinos ve Eleni Kilisesi (Mustafapaşa)",
+   "metin": "Köy meydanındaki kilise 1729’da yapıldı, 1850’de onarıldı. Kapısının çevresini saran taş oyma üzüm asması en ünlü ayrıntısı."
+  },
+  {
+   "ad": "Aziz Nikolaos Manastırı",
+   "lat": 38.5770917,
+   "lon": 34.8956049,
+   "wiki": "tr:Aziz Nikolaos Manastırı (Mustafapaşa)",
+   "metin": "Köyün güneyindeki vadide, kayaya oyulmuş kilisesiyle bir manastır. Bugünkü yapılar 1856’dan kısa süre sonrasına tarihleniyor; 2012’de restore edildi."
+  }
+ ]
+}

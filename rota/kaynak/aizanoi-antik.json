@@ -1,0 +1,41 @@
+{
+ "id": "aizanoi-antik",
+ "sehir": "Çavdarhisar",
+ "rehber": "kutahya",
+ "ust": "AİZANOİ · 4 DURAK",
+ "baslik": "Aizanoi’de Zeus Tapınağı",
+ "kisa": "Aizanoi’de Zeus Tapınağı",
+ "giris": "Bir köyün içine dağılmış Roma kenti: birleşik tiyatro ve stadyum, ayaktaki Zeus Tapınağı, Roma köprüsü ve duvarına fiyat listesi kazınmış bir pazar yeri.",
+ "aciklama": "Kütahya Çavdarhisar’da Aizanoi yürüyüş rotası: tiyatro-stadyum, Zeus Tapınağı, Penkalas Köprüsü ve Macellum. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat",
+ "duraklar": [
+  {
+   "ad": "Tiyatro ve Stadyum",
+   "lat": 39.206547,
+   "lon": 29.611856,
+   "wiki": "en:Aizanoi",
+   "metin": "Tiyatro ile stadyum burada bitişik yapıldı; bu düzenin antik dünyada eşi olmadığı söylenir. Yapımına MS 160’tan sonra başlandı, 3. yüzyılın ortasında tamamlandı."
+  },
+  {
+   "ad": "Zeus Tapınağı",
+   "lat": 39.201126,
+   "lon": 29.609671,
+   "wiki": "en:Aizanoi",
+   "metin": "Anadolu’nun en iyi korunmuş tapınaklarından: kısa kenarlarında 8, uzun kenarlarında 15 sütun vardı. 1970 Gediz depreminde hasar gördü, sonra onarıldı."
+  },
+  {
+   "ad": "Penkalas Köprüsü",
+   "lat": 39.200768,
+   "lon": 29.612238,
+   "wiki": "en:Penkalas Bridge",
+   "metin": "Kocaçay üzerindeki beş kemerli Roma köprüsü. Yazıtına göre açılışı MS 157’de yapıldı; parasını Marcus Apuleius Eurycles verdi."
+  },
+  {
+   "ad": "Macellum (yuvarlak pazar yapısı)",
+   "lat": 39.198486,
+   "lon": 29.61083,
+   "wiki": "en:Aizanoi",
+   "metin": "2. yüzyılın ikinci yarısından kalma yuvarlak bir gıda pazarı. Duvarlarına İmparator Diocletianus’un 301 tarihli tavan fiyat listesi kazındı."
+  }
+ ]
+}

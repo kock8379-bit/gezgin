@@ -1,0 +1,48 @@
+{
+ "id": "nisantasi-sisli",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "NİŞANTAŞI – ŞİŞLİ · 5 DURAK",
+ "baslik": "Nişantaşı’ndan Şişli’ye 5 durak",
+ "kisa": "Nişantaşı’ndan Şişli’ye 5 durak",
+ "giris": "Teşvikiye Camii’nden Atatürk’ün 1919’da yaşadığı eve, oradan gökyüzüne ateş eden top biçimli bir anıta. Şehrin günlük temposu içinde kalan tarih.",
+ "aciklama": "İstanbul’da yürüyüş rotası: Teşvikiye Camii, Şişli Atatürk Müzesi, Etfal Saat Kulesi, Şişli Camii ve Abide-i Hürriyet Anıtı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Teşvikiye Camii",
+   "lat": 41.0493802,
+   "lon": 28.9942805,
+   "wiki": "en:Teşvikiye Mosque",
+   "metin": "İlk cami 1794’te III. Selim tarafından yaptırıldı; bugünkü yapının büyük bölümü 1854’te, Abdülmecid döneminde tamamlandı. Ön cephesindeki iri beyaz sütunlarla Nişantaşı’nın simgelerinden."
+  },
+  {
+   "ad": "Atatürk Müzesi (Şişli)",
+   "lat": 41.0564045,
+   "lon": 28.9872128,
+   "wiki": "en:Atatürk Museum, Şişli",
+   "metin": "Mustafa Kemal, Samsun’a doğru yola çıkmadan önce Aralık 1918 – 16 Mayıs 1919 arasında bu evde yaşadı. 1928’de belediyenin aldığı ev 1942’de müze olarak açıldı."
+  },
+  {
+   "ad": "Etfal Hastanesi Saat Kulesi",
+   "lat": 41.0577831,
+   "lon": 28.9895672,
+   "wiki": "en:Etfal Hospital Clock Tower",
+   "metin": "II. Abdülhamid’in yaptırdığı, yaklaşık 20 metrelik kule hastanenin bahçesinde duruyor. Mermer ve Hereke taşından yapılan kulenin ön yüzünde padişahın tuğrası var."
+  },
+  {
+   "ad": "Şişli Camii",
+   "lat": 41.0614504,
+   "lon": 28.9877381,
+   "wiki": "en:Şişli Mosque",
+   "metin": "Yapımına 1945’te başlanan cami 1949’da ibadete açıldı. Mimar Vasfi Egeli onu klasik Osmanlı üslubunda tasarladı; kapısının üstündeki yazı hattat Hamid Aytaç’ın."
+  },
+  {
+   "ad": "Abide-i Hürriyet Anıtı",
+   "lat": 41.0681702,
+   "lon": 28.9820686,
+   "wiki": "en:Monument of Liberty, Istanbul",
+   "metin": "1909’daki 31 Mart Olayı’nda ölen askerler için yapıldı ve 1911’de açıldı. Mimar Muzaffer Bey’in tasarımı, üçgen bir mermer kaide üzerinde gökyüzüne çevrilmiş bir top biçiminde."
+  }
+ ]
+}
