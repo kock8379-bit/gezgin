@@ -29,6 +29,8 @@ class Dunya:
         pal = [(.80, .45, .33), (.86, .70, .42), (.42, .62, .62), (.80, .55, .58), (.90, .84, .72), (.55, .68, .80), (.72, .78, .55), (.88, .60, .40)]
         if os.path.exists(D + '/harita.ozel'):   # kendi çizgi film haritamız: canlı pastel oyuncak renkleri
             pal = [(.62, .66, .98), (.55, .86, .99), (.80, .92, .72), (.80, .74, .98), (.96, .96, .98), (.70, .80, .99), (.66, .90, .98), (.84, .82, .96)]
+        self.gece = os.path.exists(D + '/harita.gece')
+        if self.gece: pal = [(.27, .33, .43), (.30, .37, .48), (.25, .31, .40)]   # gece: lacivert-gri tonlar
         self.agac = []; yesil = []
         YESIL = {'leisure': ('park', 'garden'), 'landuse': ('forest', 'grass', 'meadow', 'recreation_ground', 'village_green', 'orchard'), 'natural': ('wood', 'scrub')}
         for e in els:
@@ -80,6 +82,7 @@ class Dunya:
                 if k >= n: break
                 if ic(cnt, (float(q[0]), float(q[1])), False) > 0:
                     self.agac.append((q, 6 + rng.uniform(0, 6))); k += 1
+        if self.gece: self.agac = []                         # gece stilinde ağaç yok
         if len(self.agac) > 3500:
             self.agac.sort(key=lambda a: np.linalg.norm(a[0])); self.agac = self.agac[:3500]
         self.ag_xy = np.array([a[0] for a in self.agac]) if self.agac else np.zeros((0, 2))
@@ -108,7 +111,7 @@ class Dunya:
                       [-F * u[0] + H / 2 * f[0], -F * u[1] + H / 2 * f[1], (F * u @ C) - H / 2 * (f @ C)],
                       [f[0], f[1], -(f @ C)]])
         Hm = M @ self.A
-        return cv2.warpPerspective(self.HM, Hm, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(150, 170, 185))
+        return cv2.warpPerspective(self.HM, Hm, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(51, 37, 28) if getattr(self, 'gece', False) else (150, 170, 185))
 
     def ciz(self, cam, cr, sis_ust=0.0):
         C = cam[0]
@@ -157,11 +160,11 @@ class Dunya:
                 wl.append((np.linalg.norm(C[:2] - (a + b) / 2), k, max(.35, .55 + .45 * (nrm @ self.sun))))
             for _, k, sh in sorted(wl, reverse=True):
                 k2 = (k + 1) % n
-                c = col * sh * (1 - sis) + np.array([.86, .80, .74]) * sis
+                c = col * sh * (1 - sis) + (np.array([.11, .14, .20]) if self.gece else np.array([.86, .80, .74])) * sis
                 cr.move_to(*s0[k]); cr.line_to(*s0[k2]); cr.line_to(*s1[k2]); cr.line_to(*s1[k]); cr.close_path()
                 cr.set_source_rgb(*c); cr.fill_preserve(); cr.set_source_rgba(0, 0, 0, .18 * (1 - sis)); cr.set_line_width(.8); cr.stroke()
             # çatı
-            rc = (col * .45 + np.array([.62, .38, .30]) * .55) * 1.02 * (1 - sis) + np.array([.86, .80, .74]) * sis
+            rc = ((col * 1.25) * (1 - sis) + np.array([.11, .14, .20]) * sis) if self.gece else ((col * .45 + np.array([.62, .38, .30]) * .55) * 1.02 * (1 - sis) + np.array([.86, .80, .74]) * sis)
             cr.move_to(*s1[0])
             for p in s1[1:]: cr.line_to(*p)
             cr.close_path(); cr.set_source_rgb(*np.clip(rc, 0, 1)); cr.fill_preserve(); cr.set_source_rgba(0, 0, 0, .25 * (1 - sis)); cr.set_line_width(1); cr.stroke()

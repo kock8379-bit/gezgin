@@ -82,3 +82,8 @@ Ekran çekimlerinde API çağrılarını taklit et (örnekte `gezgin-api` route 
 ## UYDU GİRİŞİ (21 Ara 2026)
 `python3 tools/video/uydu_giris.py <lat> <lon> /tmp/uydu.mp4 --sure 5.5` → Avrupa'dan şehre inen 1080x1920 uydu yakınlaşması (Sentinel-2 cloudless 2016, EOX, CC BY 4.0; karolar /home/claude/uydu-karo önbelleğinde, ilk seferde ~10 dk iner). Videonun başına 4,3 sn olarak eklenir (xfade 0,3 sn, hafif rüzgâr sesi) ve uydu bölümünde künye yazılır: "Uydu: Sentinel-2 cloudless 2016 by EOX (CC BY 4.0) · Copernicus Sentinel verisi". 2017+ katmanları ticari olmayan lisanslı: KULLANMA.
 Kendi haritamızın renkleri canlandı (harita_ciz.py), gökyüzü açık mavi, vinyet hafif (rota3d.py), binalar pastel (uc.py).
+
+
+## GECE HARİTASI (22 Ara 2026, deneme)
+`python3 tools/video/harita_ciz.py <klasör> --gece` → koyu lacivert, sade harita; binalar tek tip lacivert-gri, ağaç yok, koyu gökyüzü (harita.gece). Kullanıcı onaylarsa varsayılan yapılacak.
+`harita_uydu.py` (Sentinel zemini) denendi: yakın plan için çok bulanık, KULLANMA (yalnız uydu_giris.py uzaktan iniş için).

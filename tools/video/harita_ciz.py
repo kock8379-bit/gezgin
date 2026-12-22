@@ -9,6 +9,7 @@ import os, sys, shutil
 import cv2, numpy as np
 
 D = sys.argv[1]
+GECE = '--gece' in sys.argv          # koyu, sade 'gece haritası' stili (kutu bina/ağaç yok, parlak rota)
 if not os.path.exists(D + '/harita_osm.png'): shutil.copy(D + '/harita.png', D + '/harita_osm.png')
 OSM = cv2.imread(D + '/harita_osm.png'); H, W = OSM.shape[:2]
 def bgr(h): h = h.lstrip('#'); return [int(h[i:i + 2], 16) for i in (4, 2, 0)]
@@ -51,7 +52,9 @@ for s in (1, 3, 4, 5, 9, 10):
     son[kucuk] = 0 if s != 1 else 9
 
 # ---------- kendi renklerimiz ----------
-REN = {0: 'fbf1d9', 1: 'f2d2b0', 2: '3fb0ea', 3: '8fd66a', 4: '6fc25a', 5: 'fbeedb', 6: 'ffffff', 7: 'ffc94d', 8: 'fff3a6', 9: 'f9e6c8', 10: 'ffe49a'}
+REN_GUNDUZ = {0: 'fbf1d9', 1: 'f2d2b0', 2: '3fb0ea', 3: '8fd66a', 4: '6fc25a', 5: 'fbeedb', 6: 'ffffff', 7: 'ffc94d', 8: 'fff3a6', 9: 'f9e6c8', 10: 'ffe49a'}
+REN = REN_GUNDUZ
+if GECE: REN = {0: '1c2533', 1: '2b3a4f', 2: '0f4c78', 3: '1f3b34', 4: '1b352e', 5: '243042', 6: '4a5b74', 7: '8a6a3c', 8: '6b7d96', 9: '202b3b', 10: '3a3a34'}
 pal = np.zeros((256, 3), np.uint8)
 for s, h in REN.items(): pal[s] = bgr(h)
 out = pal[son]
@@ -60,28 +63,31 @@ def kontur(s, renk, kal=3):
     m_ = (son == s).astype(np.uint8)
     e = cv2.morphologyEx(m_, cv2.MORPH_GRADIENT, np.ones((kal, kal), np.uint8)) > 0
     out[e & (m_ > 0)] = bgr(renk)
-kontur(1, 'd9a878', 3); kontur(3, '5fae45', 5); kontur(4, '4e9a3e', 5); kontur(5, 'e6cfa8', 3)
+if GECE: kontur(1, '3c4f6b', 3); kontur(3, '2a4c42', 3); kontur(4, '24443a', 3)
+else: kontur(1, 'd9a878', 3); kontur(3, '5fae45', 5); kontur(4, '4e9a3e', 5); kontur(5, 'e6cfa8', 3)
 yol = np.isin(son, (6, 7, 8)).astype(np.uint8)
 e = (cv2.dilate(yol, np.ones((7, 7), np.uint8)) > 0) & (yol == 0) & (son != 2)
-out[e] = bgr('f0b98a')
+out[e] = bgr('2a3546') if GECE else bgr('f0b98a')
 # su: kıyıda açık bant + kıyı çizgisi + seyrek dalga çizgileri
 su = (son == 2).astype(np.uint8)
 dt = cv2.distanceTransform(su, cv2.DIST_L2, 5)
-out[(su > 0) & (dt < 26)] = bgr('8fd8f7')
-out[(su > 0) & (dt < 4)] = bgr('2c8fcf')
+out[(su > 0) & (dt < 26)] = bgr('1a6396') if GECE else bgr('8fd8f7')
+out[(su > 0) & (dt < 4)] = bgr('2f6f9a') if GECE else bgr('2c8fcf')
 yy, xx = np.mgrid[0:H, 0:W]
 dalga = (np.sin(xx / 30.0 + np.sin(yy / 70.0) * 2.0 - yy / 9.0) > .97) & ((xx // 140 + yy // 60) % 3 == 0) & (dt > 50)
-out[dalga] = bgr('8fd8f7')
+out[dalga] = bgr('1a5a88') if GECE else bgr('8fd8f7')
 # park içine minik ağaç benekleri (çizgi film dokusu)
 rng = np.random.default_rng(5); park = np.isin(son, (3, 4)).astype(np.uint8)
 pd = cv2.distanceTransform(park, cv2.DIST_L2, 5)
 P = rng.integers(0, [W, H], (int(W * H / 900), 2))
-for x, y in P:
+for x, y in ([] if GECE else P):
     if pd[y, x] > 14:
         cv2.circle(out, (int(x), int(y)), 7, bgr('4fa33c'), -1, cv2.LINE_AA)
         cv2.circle(out, (int(x) - 2, int(y) - 2), 3, bgr('8fd66a'), -1, cv2.LINE_AA)
 # hafif kâğıt dokusu
 doku = cv2.resize(cv2.GaussianBlur(rng.normal(0, 1, (H // 4, W // 4)).astype(np.float32), (0, 0), 1.2), (W, H))[..., None]
-out = np.clip(out.astype(np.float32) * (1 + doku * .02), 0, 255).astype(np.uint8)
+out = np.clip(out.astype(np.float32) * (1 + doku * (.012 if GECE else .02)), 0, 255).astype(np.uint8)
 cv2.imwrite(D + '/harita.png', out); open(D + '/harita.ozel', 'w').write('1')
+if GECE: open(D + '/harita.gece', 'w').write('1')
+elif os.path.exists(D + '/harita.gece'): os.remove(D + '/harita.gece')
 print('harita çizildi', W, 'x', H, {s: round(float((son == s).mean()) * 100, 1) for s in range(S_SAY)})

@@ -78,7 +78,8 @@ g3 = cv2.cvtColor(HM3, cv2.COLOR_BGR2GRAY).astype(np.float32)
 if not OZEL:
     HM3 = np.clip(HM3 * .45 + np.dstack([g3 * .80, g3 * .88, g3 * .97]) * .55, 0, 255).astype(np.uint8)
     HM3 = cv2.convertScaleAbs(HM3, alpha=1.1, beta=-25)
-DN = uc.Dunya(D, HM3, z, tx0, ty0, D + '/bina.json', ozel=V.get('ozel', {}))
+UYDU = os.path.exists(D + '/harita.uydu')                       # uydu zemini: kutu bina/ağaç çizilmez
+DN = uc.Dunya(D, HM3, z, tx0, ty0, (D + '/bina_yok.json') if UYDU else (D + '/bina.json'), ozel=V.get('ozel', {}))
 SW_ = [uc.wxy(d[3], d[4]) for d in DUR]
 RW = np.array([uc.wxy(la, lo) for lo, la in ROTA])
 cumw = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(RW, axis=0), axis=1))])
@@ -112,7 +113,7 @@ def harita(hedef, mesafe, el, az, rota_u=0.0, aktif=-1, pin_al=1.0):
     DN.ciz(cam, cr)
     rota_cizgi(cr, cam, rota_u, .45)                     # binaların arkasında kalsa da seçilsin
     # ufuk sisi
-    sk = (.78, .89, .98) if OZEL else (.90, .86, .80)        # kendi haritamızda açık mavi gökyüzü
+    sk = (.07, .10, .16) if os.path.exists(D + '/harita.gece') else (.78, .89, .98) if OZEL else (.90, .86, .80)        # kendi haritamızda açık mavi gökyüzü
     gr = cairo.LinearGradient(0, 0, 0, H * .42); gr.add_color_stop_rgba(0, *sk, .92); gr.add_color_stop_rgba(1, *sk, 0)
     cr.rectangle(0, 0, W, H * .42); cr.set_source(gr); cr.fill()
     # duraklar: yerden yükselen iğne + fotoğraf kartı
