@@ -1,0 +1,19 @@
+{
+ "id": "kilitbahir-kale", "sehir": "Eceabat", "rehber": "canakkale",
+ "ust": "KİLİTBAHİR · 4 DURAK",
+ "baslik": "Denizin kilidi: Kilitbahir’de kale ve tabyalar",
+ "kisa": "Kilitbahir’de kale ve tabyalar",
+ "giris": "Çanakkale Boğazı’nın en dar noktasında, Çanakkale’nin tam karşısında: Osmanlı kalesi ve Çanakkale Savaşı tabyaları bir arada.",
+ "aciklama": "Kilitbahir yürüyüş rotası: Dur Yolcu Anıtı, Kilitbahir Kalesi, Namazgah Tabyası ve Rumeli Mecidiye Tabyası. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat",
+ "duraklar": [
+  {"ad": "Dur Yolcu Anıtı", "lat": 40.1562818, "lon": 26.3730733, "wiki": "tr:Dur Yolcu Anıtı",
+   "metin": "Necmettin Halil Onan’ın “Bir Yolcuya” şiirinin ilk dizeleri tepeye yazılmıştır; anıt 1960’ta bir grup askerin girişimiyle oluşturuldu."},
+  {"ad": "Kilitbahir Kalesi", "lat": 40.1477743, "lon": 26.3792553, "wiki": "en:Kilitbahir Castle",
+   "metin": "Fatih Sultan Mehmed’in Boğaz’ın en dar yerinde yaptırdığı kale, adını “denizin kilidi” anlamından alır. Yonca planlı kale, 1551’de Kanuni döneminde Sarı Kule ile güçlendirildi."},
+  {"ad": "Namazgah Tabyası", "lat": 40.1449859, "lon": 26.3799513, "wiki": "en:Kilitbahir",
+   "metin": "Çanakkale Savaşı’nda 4. Ağır Topçu Alayı’nın karargâhı olan tabya, restore edilerek 18 Mart 2006’da müze olarak ziyarete açıldı."},
+  {"ad": "Rumeli Mecidiye Tabyası", "lat": 40.1408905, "lon": 26.3737563, "wiki": "tr:Rumeli Mecidiye Tabyası",
+   "metin": "1892’de yapılan tabya sekiz bonetten oluşur. Seyit Onbaşı’nın top mermisini kaldırdığı tabya olarak bilinir."}
+ ]
+}

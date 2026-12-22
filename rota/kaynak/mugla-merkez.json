@@ -1,0 +1,21 @@
+{
+ "id": "mugla-merkez", "sehir": "Muğla", "rehber": "",
+ "ust": "MUĞLA · 5 DURAK",
+ "baslik": "Muğla’nın tarihi kalbi: Müzeden Saatli Kule’ye",
+ "kisa": "Muğla’nın tarihi kalbi",
+ "giris": "Muğla Müzesi’nden Menteşe Beyliği’nden kalan Ulu Cami’ye, Saatli Kule’ye ve Kurşunlu Cami’ye. Duraklar birbirine birkaç yüz metre uzaklıkta.",
+ "aciklama": "Muğla merkezde tarihi yürüyüş rotası: Muğla Müzesi, Ulu Cami, Şeyh Camii, Saatli Kule ve Kurşunlu Cami. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {"ad": "Muğla Müzesi", "lat": 37.2174224, "lon": 28.3685637, "wiki": "en:Muğla Museum",
+   "metin": "Eski cezaevi binası restore edilerek müzeye dönüştürüldü. Kaklıcatepe’de bulunan 5–9 milyon yıllık fosiller ve Stratonikeia kazılarından çıkan eserler burada sergileniyor."},
+  {"ad": "Muğla Ulu Camii", "lat": 37.2190698, "lon": 28.3653302, "wiki": "tr:Muğla Ulu Camii",
+   "metin": "Muğla’nın en eski camisi, 1344’te Menteşe Beyliği beylerinden İbrahim Bey tarafından yaptırıldı. Son cemaat yeri 1838’deki onarımda eklendi."},
+  {"ad": "Şeyh Camii", "lat": 37.218119, "lon": 28.3658992, "wiki": "tr:Şeyh Camii (Muğla)",
+   "metin": "16. yüzyıl Osmanlı dönemine ait cami, 1671’de Muğla’ya gelen Evliya Çelebi’nin şehrin sanatlı camileri arasında saydığı yapılardan. Minaresi 1800’lerde eklendi."},
+  {"ad": "Saatli Kule", "lat": 37.217888, "lon": 28.3656485, "wiki": "tr:Muğla Saat Kulesi",
+   "metin": "Muğlalıların “Saatli Kule” dediği kuleyi Rum usta Filivari yaptı. Kesme taş ve tuğladan, kare planlı, beş katlı bir yapı."},
+  {"ad": "Kurşunlu Cami", "lat": 37.216755, "lon": 28.3646138, "wiki": "tr:Muğla Kurşunlu Cami",
+   "metin": "1493’te Menteşe beylerinden Şucaeddin Bey tarafından başlatılan cami iki yılda tamamlandı. Adını kurşunla kaplı kubbesinden alır."}
+ ]
+}

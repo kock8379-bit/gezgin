@@ -2484,5 +2484,60 @@
   "lon": 29.61115,
   "foto": "",
   "wiki": "en:Aizanoi"
+ },
+ {
+  "id": "egirdir-merkez",
+  "url": "/rota/egirdir-merkez/",
+  "ad": "Eğirdir’de Hamitoğulları izinde",
+  "sehir": "Eğirdir",
+  "alt": "3 durak · 0,6 km · ~1 saat",
+  "lat": 37.87516,
+  "lon": 30.85157,
+  "foto": "",
+  "wiki": "tr:Hızır Bey Camii (Eğirdir)"
+ },
+ {
+  "id": "mugla-merkez",
+  "url": "/rota/mugla-merkez/",
+  "ad": "Muğla’nın tarihi kalbi",
+  "sehir": "Muğla",
+  "alt": "5 durak · 0,8 km · ~1,5 saat",
+  "lat": 37.21785,
+  "lon": 28.36601,
+  "foto": "",
+  "wiki": "en:Muğla Museum"
+ },
+ {
+  "id": "midyat-merkez",
+  "url": "/rota/midyat-merkez/",
+  "ad": "Midyat’ın taş konakları",
+  "sehir": "Midyat",
+  "alt": "3 durak · 1,6 km · ~1,5 saat",
+  "lat": 37.41473,
+  "lon": 41.37898,
+  "foto": "",
+  "wiki": "tr:Midyat Devlet Konukevi"
+ },
+ {
+  "id": "mudanya-mutareke",
+  "url": "/rota/mudanya-mutareke/",
+  "ad": "Mudanya’da Mütareke’nin izinde",
+  "sehir": "Mudanya",
+  "alt": "3 durak · 1,4 km · ~1 saat",
+  "lat": 40.37721,
+  "lon": 28.88471,
+  "foto": "",
+  "wiki": "tr:Mudanya-Bursa demiryolu"
+ },
+ {
+  "id": "kilitbahir-kale",
+  "url": "/rota/kilitbahir-kale/",
+  "ad": "Kilitbahir’de kale ve tabyalar",
+  "sehir": "Eceabat",
+  "alt": "4 durak · 4,3 km · ~2 saat",
+  "lat": 40.14748,
+  "lon": 26.37651,
+  "foto": "",
+  "wiki": "tr:Dur Yolcu Anıtı"
  }
 ]

@@ -1,0 +1,17 @@
+{
+ "id": "mudanya-mutareke", "sehir": "Mudanya", "rehber": "bursa",
+ "ust": "MUDANYA · 3 DURAK",
+ "baslik": "Mudanya’da Mütareke’nin izinde",
+ "kisa": "Mudanya’da Mütareke’nin izinde",
+ "giris": "Bursa’yı limana bağlayan eski demiryolunun gar binasından, Kurtuluş Savaşı’nı sona erdiren mütarekenin imzalandığı eve kısa bir sahil yürüyüşü.",
+ "aciklama": "Mudanya yürüyüş rotası: tarihi Mudanya Garı, Mütareke Evi Müzesi ve Mütareke Anıtı. 1922 Mudanya Mütarekesi’nin izinde harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {"ad": "Tarihi Mudanya Garı", "lat": 40.3726087, "lon": 28.891017, "wiki": "tr:Mudanya-Bursa demiryolu",
+   "metin": "1849’da gümrük binası olarak yapılan bina, 1892’de açılan Mudanya–Bursa demiryolunun garı oldu. Seferleri 1948’de duran hattın bu binası restore edilerek 1989’da otel olarak açıldı."},
+  {"ad": "Mütareke Evi Müzesi", "lat": 40.3797225, "lon": 28.8817456, "wiki": "en:Mudanya Armistice House",
+   "metin": "Kurtuluş Savaşı’nı sona erdiren Mudanya Mütarekesi 11 Ekim 1922’de bu evde imzalandı. Ev 1937’de müze olarak açıldı."},
+  {"ad": "Mütareke Anıtı", "lat": 40.3792902, "lon": 28.881372, "wiki": "en:Mudanya",
+   "metin": "Mütareke Evi’nin hemen yakınındaki anıtta, görüşmelerde Türk heyetine başkanlık eden İsmet İnönü’nün heykeli bulunur. Mudanya, mütarekeden kısa süre önce, 12 Eylül 1922’de kurtarılmıştı."}
+ ]
+}

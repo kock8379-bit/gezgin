@@ -1,0 +1,17 @@
+{
+ "id": "egirdir-merkez", "sehir": "Eğirdir", "rehber": "isparta",
+ "ust": "EĞİRDİR · 3 DURAK",
+ "baslik": "Eğirdir’de Hamitoğulları izinde",
+ "kisa": "Eğirdir’de Hamitoğulları izinde",
+ "giris": "Göl kıyısındaki Eğirdir’de birkaç yüz metrelik kısa bir yürüyüş: Beylikler döneminden bir cami, bir medrese ve kentin eski kalesi.",
+ "aciklama": "Eğirdir yürüyüş rotası: Hızır Bey Camii, Dündar Bey Medresesi (Taş Medrese) ve göl kıyısındaki Eğirdir Kalesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {"ad": "Hızır Bey Camii", "lat": 37.8745177, "lon": 30.8508968, "wiki": "tr:Hızır Bey Camii (Eğirdir)",
+   "metin": "Eğirdir’in en büyük camisi, 1327–1328’de Hızır Bey tarafından yaptırıldı ve 1814’teki yangından sonra yeniden inşa edildi. Kemer üzerinde yükselen minaresiyle dikkat çeker."},
+  {"ad": "Dündar Bey Medresesi (Taş Medrese)", "lat": 37.8748867, "lon": 30.8507482, "wiki": "en:Dündar Bey Madrasa",
+   "metin": "Taş Medrese olarak da bilinen yapı, 1301’de Hamitoğlu Dündar Bey tarafından medrese olarak düzenlendi. Ortası avlulu iki katlı yapı bugün çarşı olarak kullanılıyor."},
+  {"ad": "Eğirdir Kalesi", "lat": 37.8760737, "lon": 30.853078, "wiki": "en:Eğirdir Castle",
+   "metin": "Göl kıyısındaki kalenin yapım tarihi kesin olarak bilinmiyor. Roma ve Bizans dönemlerinde onarılan kaleyi, bir kitabeye göre Hamitoğlu Dündar Bey 1307’de yeniden onarttı."}
+ ]
+}

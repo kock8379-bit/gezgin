@@ -1,0 +1,17 @@
+{
+ "id": "midyat-merkez", "sehir": "Midyat", "rehber": "mardin",
+ "ust": "MİDYAT · 3 DURAK",
+ "baslik": "Midyat’ın taş konakları ve kadim kiliseleri",
+ "kisa": "Midyat’ın taş konakları",
+ "giris": "Tepedeki Konuk Evi’nden Midyat taşından evlerin arasından geçerek 5. yüzyıla uzanan bir kiliseye ve manastıra yürüyün.",
+ "aciklama": "Midyat yürüyüş rotası: Midyat Konuk Evi, Mor Barsavmo Kilisesi ve Mor Hobil–Mor Abrohom Manastırı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {"ad": "Midyat Konuk Evi", "lat": 37.4175887, "lon": 41.3765618, "wiki": "tr:Midyat Devlet Konukevi",
+   "metin": "Midyat’ın en yüksek noktasındaki konak 1850’de Şabo ailesi tarafından yaptırıldı, üçüncü katı 1930’da eklendi. Damından Midyat’ın büyük bölümü görülür."},
+  {"ad": "Mor Barsavmo Kilisesi", "lat": 37.4140887, "lon": 41.3749558, "wiki": "en:Midyat",
+   "metin": "5. yüzyılda inşa edilen kilise, 1943’te eski temelleri üzerinde geleneksel biçimde yeniden yapıldı. Bugün ibadete açık."},
+  {"ad": "Mor Hobil–Mor Abrohom Manastırı", "lat": 37.4125056, "lon": 41.3854373, "wiki": "tr:Mor Hobil Mor Abrohom Manastırı",
+   "metin": "Mor Gabriel Manastırı’nda yetişmiş Mor Hobil ve Mor Abrohom tarafından 5. yüzyılda kuruldu. İçinde iki kilise ve bir Süryani mezarlığı bulunan manastır bugün de kullanılıyor."}
+ ]
+}
