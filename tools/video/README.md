@@ -87,3 +87,9 @@ Kendi haritamızın renkleri canlandı (harita_ciz.py), gökyüzü açık mavi, 
 ## GECE HARİTASI (22 Ara 2026, deneme)
 `python3 tools/video/harita_ciz.py <klasör> --gece` → koyu lacivert, sade harita; binalar tek tip lacivert-gri, ağaç yok, koyu gökyüzü (harita.gece). Kullanıcı onaylarsa varsayılan yapılacak.
 `harita_uydu.py` (Sentinel zemini) denendi: yakın plan için çok bulanık, KULLANMA (yalnız uydu_giris.py uzaktan iniş için).
+
+
+## VİDEO STİLİ (22 Ara 2026'dan itibaren VARSAYILAN): FOTO + MİNİ HARİTA
+video.json `"stil": "foto"` (hazirla_rota.py artık bunu yazar): duraklarda 3B harita uçuşu YOK; tam ekran fotoğraf (yavaş yakınlaşma, durak arası yumuşak geçiş), sol altta yuvarlak mini harita (rota ilerler, aktif durak kırmızı, nabız atan konum). Kullanıcı kutu binalı haritayı "amatör ve çirkin" buldu: 3B haritalı stili KULLANMA.
+Tam akış: 1) uydu_giris.py (4,3 sn) → 2) canlı Acun girişi (vidIQ MiniMax H3, 8 sn, 48 kredi, referans imageId 550e3b22-57be-4cd6-bca6-5c7a332dde5f, başlık yazıları drawtext) → 3) rota3d.py (foto stili) + kadir_ekle.py --haritasiz, ilk bölüm (Acun'un "Merhaba" cümlesi) canlı Acun ile değiştirilir. Birleştirme komutu: bu dosyanın geçmişindeki Kilitbahir örneği (xfade 0,3 sn, ses 4 sn gecikmeli).
+Acun adı TTS'te bazen yanlış okunur: "Merhaba! Ben Acun." yaz, 2 kopya üret, whisper ile kontrol et, doğrusunu seç.

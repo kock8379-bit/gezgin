@@ -60,6 +60,6 @@ V = {'id': rid, 'ust': S['ust'], 'baslik_html': S['kisa'], 'alt': '', 'son_k': '
      'son_s': f'Harita ve yol tarifi: gezginharita.com/rota/{rid}', 'end_l': 'Rotayı haritada aç,<br>adım adım yürü',
      'kredi': 'Fotoğraflar: ' + ', '.join(kredi) + ' / Wikimedia Commons · Harita ve rota © OpenStreetMap katkıcıları',
      'duraklar': [{'ad': p['ad'], 'yer': '', 'alt': '', 'lat': p['lat'], 'lon': p['lon'], 'foto': f'img/{i+1}.jpg', 'cx': .5, 'cy': .5} for i, p in enumerate(DU)],
-     'ozel': {}, 'ses': [f'ses/{i}.wav' for i in range(len(DU) + 2)], 'gen': [20, -40, 950, 55, 188], 'az': [200 + 15 * (i % 3) for i in range(len(DU))]}
+     'ozel': {}, 'ses': [f'ses/{i}.wav' for i in range(len(DU) + 2)], 'stil': 'foto', 'gen': [20, -40, 950, 55, 188], 'az': [200 + 15 * (i % 3) for i in range(len(DU))]}
 if not os.path.exists(D + '/video.json'): json.dump(V, open(D + '/video.json', 'w'), ensure_ascii=False, indent=1)
 print('hazır:', D)

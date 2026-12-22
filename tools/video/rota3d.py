@@ -159,6 +159,40 @@ def odak(i): return (np.array(SW_[i]), 330.0, 40.0, float(AZ[i]))
 def mix(a, b, e):
     e2 = e; return (np.array(a[0]) * (1 - e2) + np.array(b[0]) * e2, a[1] * (1 - e2) + b[1] * e2, a[2] * (1 - e2) + b[2] * e2, a[3] * (1 - e2) + b[3] * e2)
 
+# ---------- FOTO stili: tam ekran fotoğraflar + köşede yuvarlak mini harita (video.json "stil": "foto") ----------
+FST = V.get('stil') == 'foto'
+if FST:
+    MR = 150                                                   # mini harita yarıçapı (px)
+    MC = (40 + MR, 1560)                                       # sol alt köşe (Acun sağ altta)
+    allp = np.vstack([RP, np.array(SP)]); lo_, hi_ = allp.min(0), allp.max(0)
+    cx_, cy_ = (lo_ + hi_) / 2; ext = max(hi_ - lo_) * .5 * 1.35 + 60
+    MS = 2 * MR / (2 * ext)                                    # harita pikseli -> mini pikseli
+    Mm = np.float32([[MS, 0, MR - cx_ * MS], [0, MS, MR - cy_ * MS]])
+    MBASE = cv2.warpAffine(HM, Mm, (2 * MR, 2 * MR), flags=cv2.INTER_AREA, borderMode=cv2.BORDER_REPLICATE)
+    MRP = (RP * MS + np.float32([MR - cx_ * MS, MR - cy_ * MS]))
+    MSP = [(np.array(p_) * MS + np.array([MR - cx_ * MS, MR - cy_ * MS])) for p_ in SP]
+    yy_, xx_ = np.mgrid[0:2 * MR, 0:2 * MR]; dd_ = np.hypot(xx_ - MR + .5, yy_ - MR + .5)
+    MMASK = np.clip(MR - dd_, 0, 1).astype(np.float32)[..., None]
+    MRING = (np.clip(MR - dd_, 0, 1) * np.clip(dd_ - (MR - 7), 0, 1)).astype(np.float32)[..., None]
+    SH = np.zeros((H, W), np.float32); cv2.circle(SH, (MC[0], MC[1] + 10), MR + 6, 1.0, -1, cv2.LINE_AA); SH = cv2.GaussianBlur(SH, (0, 0), 14)[..., None] * .45
+    def mini(img, ru, aktif, t):
+        m = MBASE.copy()
+        k = int(np.searchsorted(cum / cum[-1], ru)); pts = MRP[:max(2, k + 1)].astype(np.int32)
+        cv2.polylines(m, [MRP.astype(np.int32)], False, (255, 255, 255), 3, cv2.LINE_AA)
+        if ru > 0: cv2.polylines(m, [pts], False, (40, 70, 235), 6, cv2.LINE_AA)
+        for j, q in enumerate(MSP):
+            col = (40, 70, 235) if j <= aktif else (150, 150, 150)
+            cv2.circle(m, tuple(int(v) for v in q), 9, (255, 255, 255), -1, cv2.LINE_AA); cv2.circle(m, tuple(int(v) for v in q), 6, col, -1, cv2.LINE_AA)
+        if ru > 0:
+            q = MRP[min(len(MRP) - 1, k)]; pr = 12 + 6 * (0.5 + 0.5 * math.sin(t * 6))
+            ov = m.copy(); cv2.circle(ov, (int(q[0]), int(q[1])), int(pr + 8), (40, 70, 235), -1, cv2.LINE_AA); m = cv2.addWeighted(ov, .3, m, .7, 0)
+            cv2.circle(m, (int(q[0]), int(q[1])), 10, (255, 255, 255), -1, cv2.LINE_AA); cv2.circle(m, (int(q[0]), int(q[1])), 7, (40, 70, 235), -1, cv2.LINE_AA)
+        img *= (1 - SH)
+        x0_, y0_ = MC[0] - MR, MC[1] - MR; reg = img[y0_:y0_ + 2 * MR, x0_:x0_ + 2 * MR]
+        reg[:] = reg * (1 - MMASK) + m.astype(np.float32) * MMASK
+        reg[:] = reg * (1 - MRING) + 255 * MRING
+        return img
+
 # ---------- yazılar ----------
 P = ([l.split('://', 1)[1] for l in os.popen('env').read().splitlines() if l.lower().startswith('https_proxy=')] or [None])[0]
 HEAD = '''<html><head><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800&family=Figtree:wght@600;700;800&display=swap" rel="stylesheet"><style>
@@ -196,6 +230,30 @@ def win(t, a, b, fi=.3, fo=.25): return min(ease((t - a) / fi), 1 - ease((t - b)
 
 def frame(t):
     sec = min(int(np.searchsorted(B, t, side='right') - 1), N + 1); u = t - B[sec]; L = LN[sec]
+    if FST:
+        ru_ = 0.0; ak_ = -1
+        if sec == 0:
+            f = FOTO[0].at(0).astype(np.float32) * .55; yz = [('ac', win(t, .3, B[1] - .2))]
+        elif sec <= N:
+            i = sec - 1; ak_ = i
+            ru0 = cumw[RI[i - 1]] / cumw[-1] if i > 0 else 0.0; ru1 = cumw[RI[i]] / cumw[-1]
+            ru_ = ru0 + (ru1 - ru0) * ease(u / 1.8)
+            f = FOTO[i].at(u / L).astype(np.float32)
+            if u < .45 and i > 0: a_ = ease(u / .45); f = FOTO[i - 1].at(1).astype(np.float32) * (1 - a_) + f * a_
+            yz = [(f'd{i}', win(t, B[sec] + .2, B[sec + 1] - .25))]
+        else:
+            ru_ = 1.0; ak_ = N - 1
+            f = FOTO[N - 1].at(1).astype(np.float32) * .55; yz = [('son', win(t, B[N + 1] + .3, B[N + 2] - 2.2))]
+        f = f * VIG * (1 - GR)
+        f = mini(f, ru_, ak_, t)
+        im = Image.fromarray(np.clip(f, 0, 255).astype(np.uint8)[:, :, ::-1]).convert('RGBA')
+        for k, al in yz: over(im, T[k], al, 18 * (1 - min(1, max(0, al))))
+        out = np.asarray(im.convert('RGB'))[:, :, ::-1]
+        e = ease((t - (TOT - 2.4)) / .5)
+        if e > 0:
+            card = Image.new('RGBA', (W, H), (74, 38, 22, 255)); over(card, T['end'], ease((t - (TOT - 2.1)) / .4))
+            out = cv2.addWeighted(out, 1 - e, np.asarray(card.convert('RGB'))[:, :, ::-1], e, 0)
+        return np.ascontiguousarray(out)
     if sec == 0:
         cam = mix((CEN, 1300.0, 64.0, 225.0), GEN, ease(u / L)); f = harita(*cam, rota_u=0.0, pin_al=ease((u - .3) / .6)).astype(np.float32)
         yz = [('ac', win(t, .3, B[1] - .2))]
