@@ -182,7 +182,7 @@ function panelleri(){const L_=Object.entries(veri.sayi).sort((a,b)=>b[1]-a[1]),m
   $('#toplam').textContent=say(Object.values(veri.sayi).reduce((a,b)=>a+b,0));$('#ilsay').textContent=L_.length;etiketler()}
 let akisN=15,akisIl=null;
 function akisCiz(){const L=akisIl?veri.liste.filter(d=>d.il===akisIl):veri.liste;
-  $('#akis').innerHTML=L.length?L.slice(0,akisN).map(d=>`<li>“${es(d.metin)}”${(d.f||d.foto)?`<div class="fk lfk"><img src="${API}/dilek/${d.id}/foto" alt="Dileğe eklenen fotoğraf" loading="lazy"><button type="button" class="goster">👁 Fotoğrafı göster</button></div>`:''}<small>${es(d.ad||'Anonim')} · ${es(IL[d.il]?.ad||'')}</small>${(d.f||d.foto)?` · <button type="button" class="lbildir" data-bildir="${d.id}">Bildir</button>`:''}</li>`).join(''):'<li class="bos">'+(akisIl?'Bu şehirden henüz dilek yok. İlk sen as!':'İlk dileği sen as!')+'</li>';
+  $('#akis').innerHTML=L.length?L.slice(0,akisN).map(d=>`<li>“${es(d.metin)}”${(d.f||d.foto)?`<div class="fk lfk"><img src="${API}/dilek/${d.id}/foto" alt="Dileğe eklenen fotoğraf" loading="lazy"><button type="button" class="goster">👁 Fotoğrafı göster</button></div>`:'<br>'}<small>${es(d.ad||'Anonim')} · ${es(IL[d.il]?.ad||'')}</small>${(d.f||d.foto)?` · <button type="button" class="lbildir" data-bildir="${d.id}">Bildir</button>`:''}</li>`).join(''):'<li class="bos">'+(akisIl?'Bu şehirden henüz dilek yok. İlk sen as!':'İlk dileği sen as!')+'</li>';
   $('#dahaBtn').hidden=L.length<=akisN;
   const f=$('#ilfiltre');if(akisIl){f.hidden=false;f.innerHTML=`${es(IL[akisIl]?.ad||akisIl)} dilekleri · <button type="button" id="filtreKaldir">tümünü göster</button>`}else f.hidden=true;
   $('#okuBtn').textContent=`📜 Dilekleri oku (${say(veri.liste.length)})`}
