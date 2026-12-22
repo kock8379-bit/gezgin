@@ -110,5 +110,15 @@
   "reklam": true,
   "tur": "rota",
   "tiktok": true
+ },
+ {
+  "f": "reklam-acun-kilitbahir",
+  "ad": "Acun: Kilitbahir",
+  "tarih": "2026-12-22",
+  "link": "https://www.instagram.com/reel/DhQu2quAVrv/",
+  "oto": true,
+  "reklam": true,
+  "tur": "rota",
+  "tiktok": false
  }
 ]
