@@ -1,9 +1,15 @@
 {"yerler": [
- {"qid": "Q155107", "aramalar": ["Theaterplatz Dresden König-Johann-Denkmal Gemäldegalerie", "Semperbau Zwinger Theaterplatz", "König-Johann-Denkmal Dresden"], "dosyalar": ["File:Dresden Theaterplatz Semperoper Zwinger 1900.jpg"]},
- {"qid": "Q372647", "aramalar": ["Chillon Quai Alfred Chatelanat", "Château de Chillon from the north shore", "Chillon castle Dents du Midi lake shore"]},
- {"ara": "Holstentor", "aramalar": ["Lübeck Holstentor photochrom", "Lübeck Holstenthor LCCN", "Holstentor 1900", "Holstentor Holstentorplatz"]},
- {"ara": "Spalentor", "aramalar": ["Basel Spalentor photochrom", "Spalenthor Basel LCCN", "Spalentor 1900", "Spalentor Spalenvorstadt"]},
- {"ara": "Tom Tower", "aramalar": ["Tom Tower Christ Church Oxford LCCN", "Christ Church Oxford photochrom", "Tom Tower 1890", "Tom Tower St Aldates"]},
- {"ara": "Schöner Brunnen", "aramalar": ["Nürnberg Schöner Brunnen photochrom", "Nuremberg Schöner Brunnen LCCN", "Schöner Brunnen 1900", "Schöner Brunnen Hauptmarkt"]},
- {"ara": "Gravensteen", "aramalar": ["Gand château des comtes photochrom", "Ghent Gravensteen LCCN", "Gravensteen 1900", "Gravensteen Sint-Veerleplein"]}
+ {"qid": "Q581641", "aramalar": ["Divriği Ulu Cami old photograph", "Divrigi mosque 1900", "Divriği Darüşşifa eski fotoğraf", "Divrigi Great Mosque portal photograph"]},
+ {"qid": "Q599462", "aramalar": ["Termessos Lanckoroński photograph", "Termessos 1885", "Termessos theatre old photograph"]},
+ {"qid": "Q251712", "aramalar": ["Feldherrnhalle photochrom", "Feldherrnhalle LCCN", "Feldherrnhalle 1900", "Feldherrnhalle Ludwigstraße alte Aufnahme"]},
+ {"qid": "Q254294", "aramalar": ["Siegestor München photochrom", "Siegesthor München LCCN", "Siegestor 1900", "Siegestor München Ludwigstraße historisch"]},
+ {"qid": "Q209937", "aramalar": ["Wien Hofoper photochrom", "Vienna Opera House LCCN", "Hofoper Wien 1900", "Wiener Staatsoper Opernring historisch"]},
+ {"qid": "Q390418", "aramalar": ["Pont Alexandre III photochrom", "Pont Alexandre III LCCN", "Pont Alexandre III 1900", "Pont Alexandre III Exposition 1900 photograph"]},
+ {"ara": "Albert Memorial", "aramalar": ["Albert Memorial photochrom", "Albert Memorial LCCN", "Albert Memorial 1890", "Albert Memorial Kensington Gardens old photograph"]},
+ {"ara": "Saint-Jacques Kulesi", "aramalar": ["Tour Saint-Jacques photochrom", "Tour Saint-Jacques LCCN", "Tour Saint-Jacques 1900", "Tour Saint-Jacques Atget"]},
+ {"qid": "Q576929", "aramalar": ["Temple of Vesta Rome photochrom", "Temple of Vesta Rome LCCN", "Tempio di Vesta Bocca della Verità 1890", "Tempio di Ercole Vincitore fotografia storica"]},
+ {"qid": "Q180422", "aramalar": ["Golden Temple Amritsar photochrom", "Golden Temple Amritsar LCCN", "Golden Temple Amritsar 1880", "Golden Temple Amritsar old photograph"]},
+ {"qid": "Q862890", "aramalar": ["Chicago Water Tower Detroit Publishing", "Water Tower Chicago LCCN", "Chicago Water Tower 1900", "Chicago water works tower Pine Street"]},
+ {"qid": "Q2615945", "aramalar": ["Library of Congress building Detroit Publishing", "Library of Congress Washington photochrom", "Library of Congress building 1900", "Library of Congress Jefferson Building old photograph"]},
+ {"qid": "Q5901", "aramalar": ["Anvers cathédrale photochrom", "Antwerp cathedral LCCN", "Antwerpen kathedraal 1900", "Antwerp cathedral Groenplaats old photograph"]}
 ]}
