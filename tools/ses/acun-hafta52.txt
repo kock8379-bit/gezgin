@@ -1,0 +1,95 @@
+!stil: On yaşında, meraklı ve neşeli bir erkek çocuk gibi oku; heyecanlı, gülümseyen, tatlı ve anlaşılır bir sesle, acele etmeden; bağırma
+# kadir-ant-0
+Merhaba! Ben Acun. Bugün seni Antalya Kaleiçi'ne götürüyorum. Burada 1900 yaşında bir kapı var!
+# kadir-ant-0b
+Merhaba! Ben Acun. Bugün seni Antalya Kaleiçi'ne götürüyorum. Burada 1900 yaşında bir kapı var!
+# kadir-ant-1
+İlk durak Yivli Minare. Selçuklular yaptırdı. Oluklu gövdesi, Antalya'nın simgesi!
+# kadir-ant-2
+Şimdi Hadrian Kapısı. Roma İmparatoru Hadrianus, 130 yılında şehre gelince yapıldı. Halk ona Üçkapılar diyor!
+# kadir-ant-3
+Bu da Kesik Minare. Önce Roma tapınağıymış, sonra kilise, sonra cami. 1896'daki yangından sonra minaresi kesik kalmış!
+# kadir-ant-4
+Son durak Hıdırlık Kulesi. Roma'dan kalma bu yuvarlak kuleden, denize batan güneşi izle!
+# kadir-ant-5
+Haritası ve yol tarifi, gezginharita nokta kom'da. Kaydet, Antalya'ya gideceğin arkadaşına gönder. Hadi, birlikte yürüyelim!
+# kadir-saf-0
+Merhaba! Ben Acun. Bugün seni Safranbolu'ya götürüyorum. Kırmızı çatılı, masal gibi bir Osmanlı şehri!
+# kadir-saf-0b
+Merhaba! Ben Acun. Bugün seni Safranbolu'ya götürüyorum. Kırmızı çatılı, masal gibi bir Osmanlı şehri!
+# kadir-saf-1
+İlk durak Saat Kulesi. Sadrazam İzzet Mehmet Paşa, 1797'de yaptırdı. Saati hâlâ çalışıyor!
+# kadir-saf-2
+Aynı paşa, çarşının ortasına bu camiyi de yaptırdı: İzzet Mehmet Paşa Camii.
+# kadir-saf-3
+Cinci Hanı! Yaklaşık 380 yaşında, ve bugün bir otel.
+# kadir-saf-4
+Kaymakamlar Evi'ne gir. Eski bir Safranbolu evinde yaşamak nasılmış, gör!
+# kadir-saf-5
+Son durak Hıdırlık Tepesi. Kırmızı kiremitli evler, buradan bir tablo gibi görünüyor. Safranbolu, 1994'ten beri UNESCO listesinde!
+# kadir-saf-6
+Haritası ve yol tarifi, gezginharita nokta kom'da. Kaydet, Safranbolu'ya gideceğin kişiye gönder. Hadi, birlikte yürüyelim!
+# kadir-gaz-0
+Merhaba! Ben Acun. Bugün seni Gaziantep'e götürüyorum. Mozaik, kale, bakır ve kahve kokusu!
+# kadir-gaz-0b
+Merhaba! Ben Acun. Bugün seni Gaziantep'e götürüyorum. Mozaik, kale, bakır ve kahve kokusu!
+# kadir-gaz-1
+İlk durak Zeugma Mozaik Müzesi. Dünyanın en büyük mozaik müzelerinden biri. Ünlü Çingene Kızı burada!
+# kadir-gaz-2
+Şimdi Gaziantep Kalesi. Şehrin tam ortasında, bir tepenin üstünde.
+# kadir-gaz-3
+Zincirli Bedesten, 1718'de yapıldı. Bugün çarşının en canlı köşesi!
+# kadir-gaz-4
+Bakırcılar Çarşısı'nda, ustaların çekiç seslerini duyuyor musun?
+# kadir-gaz-5
+Son durak Tahmis Kahvesi. 1635'ten beri burada. Menengiç kahvesinin kokusu her yeri sarıyor!
+# kadir-gaz-6
+Haritası ve yol tarifi, gezginharita nokta kom'da. Kaydet, Antep'e gideceğin arkadaşına gönder. Hadi, birlikte yürüyelim!
+# kadir-gor-0
+Merhaba! Ben Acun. Bugün seni Kapadokya'ya, Göreme'ye götürüyorum. Burada kiliseler kayaların içinde!
+# kadir-gor-0b
+Merhaba! Ben Acun. Bugün seni Kapadokya'ya, Göreme'ye götürüyorum. Burada kiliseler kayaların içinde!
+# kadir-gor-1
+İlk durak Göreme kasabası. Peri bacalarının arasında. Sabahları gökyüzü balonlarla doluyor!
+# kadir-gor-2
+Şimdi Tokalı Kilise. Yaklaşık bin yaşında. Duvarlarındaki lacivert boyalar, değerli bir taştan yapılmış!
+# kadir-gor-3
+Son durak Göreme Açık Hava Müzesi. Kayaya oyulmuş kilise ve şapeller. 1985'ten beri UNESCO Dünya Mirası!
+# kadir-gor-4
+Haritası ve yol tarifi, gezginharita nokta kom'da. Kaydet, Kapadokya'ya gideceğin kişiye gönder. Hadi, birlikte yürüyelim!
+# kadir-eyf-0
+Merhaba! Ben Acun. Bak, Paris'teyiz, karşımızda Eyfel Kulesi! Peki 125 yıl önce burası nasıldı?
+# kadir-eyf-0b
+Merhaba! Ben Acun. Bak, Paris'teyiz, karşımızda Eyfel Kulesi! Peki 125 yıl önce burası nasıldı?
+# kadir-eyf-1
+İşte 1900 yılı! Paris'te dev bir dünya fuarı var. Kule o zaman sadece 11 yaşında!
+# kadir-eyf-2
+Ve bugün! Kule aynen duruyor. Ama etrafındaki fuar binaları çoktan gitmiş.
+# kadir-eyf-3
+Gezgin'de bu noktayı aç. Eski fotoğrafın çekildiği yere git, sen de aynı yerden çek!
+# kadir-eyf-4
+Dünün ve bugünün fotoğrafları, gezginharita nokta kom'da. Kaydet, Paris'e gidecek arkadaşına gönder!
+# kadir-kol-0
+Merhaba! Ben Acun. Roma'dayız, karşımızda Kolezyum! Peki 130 yıl önce burası nasıldı?
+# kadir-kol-0b
+Merhaba! Ben Acun. Roma'dayız, karşımızda Kolezyum! Peki 130 yıl önce burası nasıldı?
+# kadir-kol-1
+İşte 1890'lar! Önünde, Meta Sudans denen eski bir Roma çeşmesinin kalıntısı var.
+# kadir-kol-2
+Bugün o çeşme yok. 1936'da, yeni bir yol için yıkılmış. Kolezyum ise neredeyse 2000 yaşında, ve hâlâ ayakta!
+# kadir-kol-3
+Gezgin'de bu noktayı aç. Eski fotoğrafın çekildiği yere git, sen de aynı yerden çek!
+# kadir-kol-4
+Dünün ve bugünün fotoğrafları, gezginharita nokta kom'da. Kaydet, Roma'ya gidecek arkadaşına gönder!
+# kadir-ead-0
+Merhaba! Ben Acun. Biliyor musun, şehirlerin de eski adları var!
+# kadir-ead-0b
+Merhaba! Ben Acun. Biliyor musun, şehirlerin de eski adları var!
+# kadir-ead-1
+Gezgin'de haritayı aç, ve Eski adlar düğmesine dokun.
+# kadir-ead-2
+Bak! Trabzon'un eski adı Trapezus. Sinop'un Sinope. Giresun'un ise Kerasus!
+# kadir-ead-3
+Kerasus, kiraz demek. Romalı komutan Lucullus, kirazı buradan Avrupa'ya götürmüş!
+# kadir-ead-4
+Senin şehrinin eski adı ne? gezginharita nokta kom'da bul. Kaydet, arkadaşına gönder!
