@@ -1,0 +1,36 @@
+{
+ "aspect": "9:16",
+ "refs": [
+  "tools/resim/ref/elif_b_kucuk.jpg"
+ ],
+ "items": [
+  {
+   "name": "w1228_t4-ace_a",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: 16th century: a large Ottoman galley with plain red flags bearing only a single white crescent moon and NO star (16th century Ottoman style, not the modern Turkish flag) sailing on a turquoise tropical sea toward the green volcanic coast of Sumatra with palm trees, golden hour."
+  },
+  {
+   "name": "w1228_t6-pizza_c",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Tarihin Dipnotu': warm historical storybook palette, golden hour light, sepia, amber and deep teal accents, subtle film grain. Scene: 2010: a pizza delivery person handing two stacked plain brown pizza boxes with no printing, no logo and no words, at the front door of a suburban Florida house in warm evening light, the happy homeowner at the door."
+  },
+  {
+   "name": "w1228_c1-tacmucevher_a",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: 1907: an open heavy iron safe standing empty in a dark Victorian library at night, one oil lamp glowing on the desk, bookshelves in shadow, fog in the window. No calendar, no signs, no labels, no writing anywhere."
+  },
+  {
+   "name": "w1228_c2-valentich_b",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: 1978: a dim windowless flight control room with an old radio console and a microphone, a silhouette of an operator wearing headphones listening intently, one warm desk lamp."
+  },
+  {
+   "name": "w1228_c3-elisalam_d",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: A city rooftop at dawn with four old cylindrical metal water tanks on a platform, a metal ladder, downtown skyline in mist, quiet and somber. Absolutely no people, no figures, no silhouettes."
+  },
+  {
+   "name": "w1228_c5-shaffer_a",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: Night: the entrance of a lively bar with no sign and no lettering at all in a modern campus shopping area, a security camera mounted on the wall in the foreground pointing at the door, warm light from inside, cold street."
+  },
+  {
+   "name": "w1228_c5-shaffer_c",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Vertical 9:16 frame, one clear subject, strong silhouette readable on a phone. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: Black and white security camera style high-angle view of a group of adult college-age people leaving a bar door at closing time onto a sidewalk at night, all figures as dark adult silhouettes, grainy surveillance look, no children."
+  }
+ ]
+}
