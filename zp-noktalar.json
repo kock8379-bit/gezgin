@@ -1339,5 +1339,65 @@
    "kay": "Fotokrom, 1898 · Library of Congress · kamu malı · Nokta: cephe, merdiven ve kubbenin fotoğraftaki açısından, sokak planıyla (OpenStreetMap)",
    "dogruluk": "yaklasik"
   }
+ ],
+ "Q643520": [
+  {
+   "f": "Place Vendome, Paris, France-LCCN2001698543.tif",
+   "yil": "~1895",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Place_Vendome%2C_Paris%2C_France-LCCN2001698543.tif/lossy-page1-1280px-Place_Vendome%2C_Paris%2C_France-LCCN2001698543.tif.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Place_Vendome%2C_Paris%2C_France-LCCN2001698543.tif/lossy-page1-500px-Place_Vendome%2C_Paris%2C_France-LCCN2001698543.tif.jpg",
+   "lat": 48.86695,
+   "lon": 2.3286,
+   "bl": [
+    48.86747,
+    2.32944
+   ],
+   "not": [
+    "Meydanın güneybatı köşesinde, Rue de Castiglione'nin meydana girdiği yerin biraz batısında dur; kuzeydoğuya, ortadaki Vendôme Sütunu'na bak; Rue de la Paix sütunun sağında.",
+    "At the south-west corner of the square, just west of where Rue de Castiglione enters it; look north-east at the Vendôme Column in the middle, with Rue de la Paix to its right."
+   ],
+   "kay": "Fotokrom, 1890–1900 · Library of Congress · kamu malı · Nokta: sütun ve Rue de la Paix ağzının fotoğraftaki dizilişinden, meydan planıyla (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q42182": [
+  {
+   "f": "Buckingham Palace - DPLA - f2be5ddcbaace40218f598c1b57ff62f.jpg",
+   "yil": "1913",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Buckingham_Palace_-_DPLA_-_f2be5ddcbaace40218f598c1b57ff62f.jpg/1280px-Buckingham_Palace_-_DPLA_-_f2be5ddcbaace40218f598c1b57ff62f.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Buckingham_Palace_-_DPLA_-_f2be5ddcbaace40218f598c1b57ff62f.jpg/500px-Buckingham_Palace_-_DPLA_-_f2be5ddcbaace40218f598c1b57ff62f.jpg",
+   "lat": 51.50235,
+   "lon": -0.13906,
+   "bl": [
+    51.5014,
+    -0.1419
+   ],
+   "not": [
+    "The Mall'un sarayın önüne açıldığı yerde, Victoria Anıtı'nın yaklaşık 120 m doğusunda dur; güneybatıya bak: önde anıt, arkada saray cephesi.",
+    "On The Mall where it opens in front of the palace, about 120 m east of the Victoria Memorial; look south-west: the memorial in front, the palace front behind it."
+   ],
+   "kay": "Fotoğraf, 1913 (cephe yenilenirken, iskeleli) · Edmund F. Arras / Columbus Metropolitan Library · kamu malı · Nokta: anıt ile saray cephesinin fotoğraftaki büyüklük oranından, The Mall ekseni üzerinde (OpenStreetMap)",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q1241240": [
+  {
+   "f": "Royal Exchange, London, England-LCCN2002696923.jpg",
+   "yil": "~1895",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Royal_Exchange%2C_London%2C_England-LCCN2002696923.jpg/1280px-Royal_Exchange%2C_London%2C_England-LCCN2002696923.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Royal_Exchange%2C_London%2C_England-LCCN2002696923.jpg/500px-Royal_Exchange%2C_London%2C_England-LCCN2002696923.jpg",
+   "lat": 51.51375,
+   "lon": -0.08845,
+   "bl": [
+    51.51361,
+    -0.08722
+   ],
+   "not": [
+    "Bank kavşağında, Mansion House ile İngiltere Bankası arasında, kavşağın kuzeybatı tarafında dur; doğuya, Royal Exchange'in sütunlu cephesine bak; Cornhill sağda.",
+    "At Bank junction, between Mansion House and the Bank of England, on the north-west side of the junction; look east at the columned front of the Royal Exchange, with Cornhill on the right."
+   ],
+   "kay": "Fotokrom, 1890–1900 · Library of Congress · kamu malı · Nokta: aynı açıdan çekilmiş konum etiketli 2020 Commons fotoğrafıyla karşılaştırıldı, heykel konumuna göre biraz kuzeye kaydırıldı",
+   "dogruluk": "yaklasik"
+  }
  ]
 }
