@@ -1,0 +1,204 @@
+[
+ {
+  "no": 25,
+  "metin": "Osmanlı'nın topçu ustaları, İstanbul'dan binlerce kilometre ",
+  "eslesme": 0.82,
+  "bas": 0,
+  "sure": 7.19,
+  "uyari": false
+ },
+ {
+  "no": 26,
+  "metin": "1500'lerde Portekizliler, Hint Okyanusu'ndaki baharat yollar",
+  "eslesme": 0.89,
+  "bas": 7.19,
+  "sure": 5.68,
+  "uyari": false
+ },
+ {
+  "no": 27,
+  "metin": "Sumatra Adası'ndaki Açe Sultanlığı onlarla savaşıyordu. Sult",
+  "eslesme": 0.62,
+  "bas": 12.88,
+  "sure": 9.9,
+  "uyari": false
+ },
+ {
+  "no": 28,
+  "metin": "Kanuni'nin ölümünden sonra İkinci Selim bir filo hazırlattı.",
+  "eslesme": 0.77,
+  "bas": 22.78,
+  "sure": 6.73,
+  "uyari": false
+ },
+ {
+  "no": 29,
+  "metin": "Ama Yemen'de çıkan isyan yüzünden filonun büyük kısmı yolda ",
+  "eslesme": 0.91,
+  "bas": 29.5,
+  "sure": 5.1,
+  "uyari": false
+ },
+ {
+  "no": 30,
+  "metin": "Açe'ye yalnızca birkaç gemi, toplar ve topçu ustaları ulaşab",
+  "eslesme": 0.83,
+  "bas": 34.61,
+  "sure": 8.91,
+  "uyari": false
+ },
+ {
+  "no": 31,
+  "metin": "Osmanlı ustaları Açelilere top dökmeyi öğretti. On yedinci y",
+  "eslesme": 0.67,
+  "bas": 43.52,
+  "sure": 8.61,
+  "uyari": false
+ },
+ {
+  "no": 32,
+  "metin": "Bu hikâyeyi daha önce duymuş muydun? Yorumlara yaz. Çünkü Os",
+  "eslesme": 0.95,
+  "bas": 52.12,
+  "sure": 8.83,
+  "uyari": false
+ },
+ {
+  "no": 33,
+  "metin": "Bilmece: 1911'de çalınınca dünyanın en ünlü tablosu olan ese",
+  "eslesme": 0.86,
+  "bas": 60.96,
+  "sure": 10.2,
+  "uyari": false
+ },
+ {
+  "no": 34,
+  "metin": "Cevap: Mona Lisa! Üstelik onu çalan kişi, Louvre'da çalışmış",
+  "eslesme": 1.0,
+  "bas": 71.15,
+  "sure": 9.69,
+  "uyari": false
+ },
+ {
+  "no": 35,
+  "metin": "Ağustos 1911. Vincenzo Peruggia sabah erkenden, beyaz bir iş",
+  "eslesme": 0.88,
+  "bas": 80.84,
+  "sure": 9.93,
+  "uyari": false
+ },
+ {
+  "no": 36,
+  "metin": "Bir servis merdiveninde çerçeveyi söktü, tabloyu önlüğünün a",
+  "eslesme": 1.0,
+  "bas": 90.78,
+  "sure": 6.82,
+  "uyari": false
+ },
+ {
+  "no": 37,
+  "metin": "Hırsızlık ancak ertesi gün fark edildi. Şüpheliler arasında ",
+  "eslesme": 0.87,
+  "bas": 97.6,
+  "sure": 7.53,
+  "uyari": false
+ },
+ {
+  "no": 38,
+  "metin": "Müze yeniden açıldığında binlerce kişi, sadece tablonun duva",
+  "eslesme": 1.0,
+  "bas": 105.12,
+  "sure": 6.52,
+  "uyari": false
+ },
+ {
+  "no": 39,
+  "metin": "Peruggia tabloyu iki yılı aşkın süre evinde sakladı. 1913'te",
+  "eslesme": 0.88,
+  "bas": 111.65,
+  "sure": 8.17,
+  "uyari": false
+ },
+ {
+  "no": 40,
+  "metin": "Doğru bildin mi? Yorumlara yaz. Çünkü bu bilmecenin cevabı h",
+  "eslesme": 0.94,
+  "bas": 119.82,
+  "sure": 8.85,
+  "uyari": false
+ },
+ {
+  "no": 41,
+  "metin": "Tarihin en pahalı pizzası, bir milyar dolardan fazla etti. Ü",
+  "eslesme": 0.53,
+  "bas": 128.66,
+  "sure": 7.73,
+  "uyari": true,
+  "gecersiz": true,
+  "not": "TTS \"Tarihin en pahalı pizzası\" kısmını yuttu/bozdu (iki Whisper modeli). Yarın tarih_uzun isteğinin başında yeniden okunacak."
+ },
+ {
+  "no": 42,
+  "metin": "Mayıs 2010. Florida'da yaşayan programcı Laszlo Hanyecz, bir",
+  "eslesme": 0.79,
+  "bas": 136.39,
+  "sure": 7.42,
+  "uyari": false
+ },
+ {
+  "no": 43,
+  "metin": "İki büyük pizza getirene on bin bitcoin ödeyecekti. O günler",
+  "eslesme": 0.89,
+  "bas": 143.82,
+  "sure": 8.27,
+  "uyari": false
+ },
+ {
+  "no": 44,
+  "metin": "Kaliforniyalı bir bitcoin meraklısı teklifi kabul etti ve ya",
+  "eslesme": 0.53,
+  "bas": 152.08,
+  "sure": 7.47,
+  "uyari": true
+ },
+ {
+  "no": 45,
+  "metin": "22 Mayıs 2010'da pizzalar Hanyecz'in kapısına geldi. O gün o",
+  "eslesme": 0.67,
+  "bas": 159.56,
+  "sure": 8.94,
+  "uyari": false
+ },
+ {
+  "no": 46,
+  "metin": "Bu, bitcoinle yapılan ilk ticari alışveriş olarak Guinness R",
+  "eslesme": 1.0,
+  "bas": 168.49,
+  "sure": 8.84,
+  "uyari": false
+ },
+ {
+  "no": 47,
+  "metin": "Yıllar içinde bitcoinin değeri uçtu. 2025'te o on bin bitcoi",
+  "eslesme": 0.73,
+  "bas": 177.34,
+  "sure": 8.09,
+  "uyari": false
+ },
+ {
+  "no": 48,
+  "metin": "Sen olsan o pizzaları alır mıydın? Yorumlara yaz. Çünkü o ik",
+  "eslesme": 0.94,
+  "bas": 185.42,
+  "sure": 7.12,
+  "uyari": false
+ },
+ {
+  "no": 49,
+  "metin": "Görüşmek üzere.",
+  "eslesme": 1.0,
+  "bas": 192.54,
+  "sure": 1.84,
+  "uyari": false
+ }
+]
