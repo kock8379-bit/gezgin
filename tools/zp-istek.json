@@ -1,11 +1,8 @@
 {"yerler": [
- {"ara": "Royal Exchange", "aramalar": ["Royal Exchange London photochrom", "Royal Exchange and Bank of England", "Royal Exchange London LCCN", "Mansion House Royal Exchange 1900"]},
- {"ara": "Arch of Titus", "aramalar": ["Arch of Titus photochrom", "Arch of Titus Rome LCCN", "Arco di Tito Roma 1890", "Arch of Titus Rome Italy"]},
- {"ara": "Trinity Church", "aramalar": ["Trinity Church Wall Street Detroit Publishing", "Trinity Church New York 1900", "Wall Street Trinity Church LCCN"]},
- {"ara": "Powder Tower", "aramalar": ["Powder Tower Prague photochrom", "Prag Pulverturm LCCN", "Prašná brána Praha 1900"]},
- {"ara": "Washington Square Arch", "aramalar": ["Washington Arch New York", "Washington Memorial Arch Fifth Avenue", "Washington Arch Washington Square 1900"]},
- {"ara": "Tour Saint-Jacques", "aramalar": ["Tour Saint-Jacques Paris", "Tour St. Jacques Paris LCCN", "Tour Saint-Jacques 1900"]},
- {"ara": "Arc de Triomphe du Carrousel", "aramalar": ["Arc de Triomphe du Carrousel photochrom", "Arc du Carrousel LCCN", "Arc de Triomphe du Carrousel 1900"]},
- {"ara": "Neues Rathaus München", "aramalar": ["Munich Rathaus photochrom", "München Rathaus LCCN", "Marienplatz Rathaus 1900"]},
- {"ara": "Porte Saint-Denis", "aramalar": ["Porte Saint-Denis photochrom", "Porte St. Denis LCCN", "Porte Saint-Denis 1900"]}
+ {"qid": "Q723887", "aramalar": ["Arco di Tito", "Arch of Titus", "Titusbogen"]},
+ {"qid": "Q1488700", "aramalar": ["Pulverturm Prag", "Prašná brána", "Powder Tower Prague"]},
+ {"qid": "Q2550491", "aramalar": ["Washington Arch", "Washington Square arch Detroit"]},
+ {"qid": "Q631104", "aramalar": ["Arc du Carrousel", "Arc de Triomphe du Carrousel"]},
+ {"ara": "Saint-Jacques Tower", "aramalar": ["Tour Saint-Jacques", "Tour St Jacques"]},
+ {"ara": "New Town Hall Munich", "aramalar": ["Neues Rathaus München", "Rathaus Munich photochrom"]}
 ]}
