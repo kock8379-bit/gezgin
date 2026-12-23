@@ -1,15 +1,11 @@
 {"yerler": [
- {"ara": "Buckingham Palace", "aramalar": ["Buckingham Palace photochrom", "Buckingham Palace LCCN", "Buckingham Palace London 1900", "Buckingham Palace old photograph"]},
- {"ara": "Royal Exchange London", "aramalar": ["Royal Exchange London photochrom", "Royal Exchange Bank of England LCCN", "Royal Exchange London 1900"]},
- {"ara": "Marble Arch", "aramalar": ["Marble Arch photochrom", "Marble Arch London LCCN", "Marble Arch 1900"]},
- {"ara": "Tour Saint-Jacques", "aramalar": ["Tour Saint-Jacques photochrom", "Tour Saint-Jacques LCCN", "Tour Saint-Jacques 1900", "Tour Saint-Jacques Atget"]},
- {"ara": "Vendôme Meydanı", "aramalar": ["Place Vendôme photochrom", "Place Vendome LCCN", "Colonne Vendôme 1900"]},
- {"ara": "Titus Takı", "aramalar": ["Arch of Titus photochrom", "Arch of Titus LCCN", "Arco di Tito 1890", "Arch of Titus old photograph"]},
- {"ara": "Palais de Justice de Bruxelles", "aramalar": ["Palais de Justice Bruxelles photochrom", "Palace of Justice Brussels LCCN", "Palais de Justice Bruxelles 1900"]},
- {"ara": "Washington Square Arch", "aramalar": ["Washington Arch New York Detroit Publishing", "Washington Square Arch 1900", "Washington Arch Fifth Avenue LCCN"]},
- {"ara": "Trinity Church Manhattan", "aramalar": ["Trinity Church Wall Street Detroit Publishing", "Trinity Church New York 1900", "Wall Street Trinity Church LCCN"]},
- {"ara": "Yıldız Hamidiye Camii", "aramalar": ["Hamidiye mosque Yildiz Abdul Hamid II collection", "Hamidiye Camii Yıldız LCCN", "Hamidie mosque Constantinople"]},
- {"ara": "Beyazıt Kulesi", "aramalar": ["Beyazit Tower Seraskerat photochrom", "Seraskier tower Constantinople LCCN", "Beyazıt Kulesi 1900"]},
- {"ara": "Barut Kulesi Prag", "aramalar": ["Powder Tower Prague photochrom", "Pulverturm Prag LCCN", "Prašná brána 1900"]},
- {"ara": "Mehmet Ali Paşa Camii", "aramalar": ["Mosque of Muhammad Ali Cairo photochrom", "Cairo citadel mosque LCCN", "Mosque Mohammed Ali Cairo 1900"]}
+ {"ara": "Royal Exchange", "aramalar": ["Royal Exchange London photochrom", "Royal Exchange and Bank of England", "Royal Exchange London LCCN", "Mansion House Royal Exchange 1900"]},
+ {"ara": "Arch of Titus", "aramalar": ["Arch of Titus photochrom", "Arch of Titus Rome LCCN", "Arco di Tito Roma 1890", "Arch of Titus Rome Italy"]},
+ {"ara": "Trinity Church", "aramalar": ["Trinity Church Wall Street Detroit Publishing", "Trinity Church New York 1900", "Wall Street Trinity Church LCCN"]},
+ {"ara": "Powder Tower", "aramalar": ["Powder Tower Prague photochrom", "Prag Pulverturm LCCN", "Prašná brána Praha 1900"]},
+ {"ara": "Washington Square Arch", "aramalar": ["Washington Arch New York", "Washington Memorial Arch Fifth Avenue", "Washington Arch Washington Square 1900"]},
+ {"ara": "Tour Saint-Jacques", "aramalar": ["Tour Saint-Jacques Paris", "Tour St. Jacques Paris LCCN", "Tour Saint-Jacques 1900"]},
+ {"ara": "Arc de Triomphe du Carrousel", "aramalar": ["Arc de Triomphe du Carrousel photochrom", "Arc du Carrousel LCCN", "Arc de Triomphe du Carrousel 1900"]},
+ {"ara": "Neues Rathaus München", "aramalar": ["Munich Rathaus photochrom", "München Rathaus LCCN", "Marienplatz Rathaus 1900"]},
+ {"ara": "Porte Saint-Denis", "aramalar": ["Porte Saint-Denis photochrom", "Porte St. Denis LCCN", "Porte Saint-Denis 1900"]}
 ]}
