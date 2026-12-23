@@ -1,0 +1,122 @@
+{
+ "t1-krakatoa": {
+  "1": "w1228_t1-krakatoa_a",
+  "2": "w1228_t1-krakatoa_a",
+  "3": "w1228_t1-krakatoa_b",
+  "4": "w1228_t1-krakatoa_c",
+  "5": "w1228_t1-krakatoa_d",
+  "6": "w1228_t1-krakatoa_d",
+  "7": "w1228_t1-krakatoa_c",
+  "8": "w1228_t1-krakatoa_a"
+ },
+ "t2-napolyon": {
+  "1": "w1228_t2-napolyon_a",
+  "2": "w1228_t2-napolyon_b",
+  "3": "w1228_t2-napolyon_a",
+  "4": "w1228_t2-napolyon_c",
+  "5": "w1228_t2-napolyon_c",
+  "6": "w1228_t2-napolyon_b",
+  "7": "w1228_t2-napolyon_d",
+  "8": "w1228_t2-napolyon_b"
+ },
+ "t3-liberya": {
+  "1": "w1228_t3-liberya_a",
+  "2": "w1228_t3-liberya_b",
+  "3": "w1228_t3-liberya_c",
+  "4": "w1228_t3-liberya_b",
+  "5": "w1228_t3-liberya_a",
+  "6": "w1228_t3-liberya_a",
+  "7": "w1228_t3-liberya_d",
+  "8": "w1228_t3-liberya_a"
+ },
+ "t4-ace": {
+  "1": "w1228_t4-ace_a",
+  "2": "w1228_t4-ace_b",
+  "3": "w1228_t4-ace_c",
+  "4": "w1228_t4-ace_a",
+  "5": "w1228_t4-ace_a",
+  "6": "w1228_t4-ace_d",
+  "7": "w1228_t4-ace_d",
+  "8": "w1228_t4-ace_a"
+ },
+ "t5-monalisa": {
+  "1": "w1228_t5-monalisa_a",
+  "2": "w1228_t5-monalisa_d",
+  "3": "w1228_t5-monalisa_b",
+  "4": "w1228_t5-monalisa_b",
+  "5": "w1228_t5-monalisa_c",
+  "6": "w1228_t5-monalisa_a",
+  "7": "w1228_t5-monalisa_d",
+  "8": "w1228_t5-monalisa_d"
+ },
+ "t6-pizza": {
+  "1": "w1228_t6-pizza_a",
+  "2": "w1228_t6-pizza_b",
+  "3": "w1228_t6-pizza_b",
+  "4": "w1228_t6-pizza_c",
+  "5": "w1228_t6-pizza_c",
+  "6": "w1228_t6-pizza_a",
+  "7": "w1228_t6-pizza_d",
+  "8": "w1228_t6-pizza_a"
+ },
+ "c1-tacmucevher": {
+  "1": "w1228_c1-tacmucevher_a",
+  "2": "w1228_c1-tacmucevher_b",
+  "3": "w1228_c1-tacmucevher_a",
+  "4": "w1228_c1-tacmucevher_a",
+  "5": "w1228_c1-tacmucevher_d",
+  "6": "w1228_c1-tacmucevher_c",
+  "7": "w1228_c1-tacmucevher_d",
+  "8": "w1228_c1-tacmucevher_a"
+ },
+ "c2-valentich": {
+  "1": "w1228_c2-valentich_a",
+  "2": "w1228_c2-valentich_a",
+  "3": "w1228_c2-valentich_b",
+  "4": "w1228_c2-valentich_c",
+  "5": "w1228_c2-valentich_c",
+  "6": "w1228_c2-valentich_b",
+  "7": "w1228_c2-valentich_d",
+  "8": "w1228_c2-valentich_a"
+ },
+ "c3-elisalam": {
+  "1": "w1228_c3-elisalam_a",
+  "2": "w1228_c3-elisalam_b",
+  "3": "w1228_c3-elisalam_b",
+  "4": "w1228_c3-elisalam_a",
+  "5": "w1228_c3-elisalam_c",
+  "6": "w1228_c3-elisalam_c",
+  "7": "w1228_c3-elisalam_d",
+  "8": "w1228_c3-elisalam_a"
+ },
+ "c4-hoffa": {
+  "1": "w1228_c4-hoffa_a",
+  "2": "w1228_c4-hoffa_b",
+  "3": "w1228_c4-hoffa_a",
+  "4": "w1228_c4-hoffa_a",
+  "5": "w1228_c4-hoffa_a",
+  "6": "w1228_c4-hoffa_c",
+  "7": "w1228_c4-hoffa_d",
+  "8": "w1228_c4-hoffa_a"
+ },
+ "c5-shaffer": {
+  "1": "w1228_c5-shaffer_a",
+  "2": "w1228_c5-shaffer_b",
+  "3": "w1228_c5-shaffer_b",
+  "4": "w1228_c5-shaffer_a",
+  "5": "w1228_c5-shaffer_c",
+  "6": "w1228_c5-shaffer_d",
+  "7": "w1228_c5-shaffer_c",
+  "8": "w1228_c5-shaffer_a"
+ },
+ "c6-crater": {
+  "1": "w1228_c6-crater_a",
+  "2": "w1228_c6-crater_b",
+  "3": "w1228_c6-crater_b",
+  "4": "w1228_c6-crater_c",
+  "5": "w1228_c6-crater_a",
+  "6": "w1228_c6-crater_d",
+  "7": "w1228_c6-crater_a",
+  "8": "w1228_c6-crater_a"
+ }
+}
