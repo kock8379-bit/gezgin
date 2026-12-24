@@ -1,14 +1,108 @@
-{"yerler": [
- {"qid": "Q154996", "aramalar": ["Berlin Charlottenburg castle photochrom LCCN", "Schloss Charlottenburg Ehrenhof Tor", "Schloss Charlottenburg Spandauer Damm"]},
- {"qid": "Q505950", "aramalar": ["Holyrood Palace from Calton Hill", "Holyrood Palace from Regent Road", "Holyroodhouse Arthur's Seat view"]},
- {"ara": "Maschio Angioino", "aramalar": ["Naples Castel Nuovo photochrom", "Castel Nuovo Napoli LCCN", "Maschio Angioino 1900"]},
- {"ara": "Castello Sforzesco", "aramalar": ["Milan Castello photochrom", "Castello Sforzesco LCCN", "Castello Sforzesco 1900"]},
- {"ara": "Hamburger Rathaus", "aramalar": ["Hamburg Rathaus photochrom", "Hamburg town hall LCCN", "Hamburger Rathaus 1900"]},
- {"ara": "Rosenborg Slot", "aramalar": ["Copenhagen Rosenborg photochrom", "Rosenborg Castle LCCN", "Rosenborg Slot 1900"]},
- {"ara": "Neues Rathaus München", "aramalar": ["München Rathaus photochrom", "Munich Rathaus LCCN", "Neues Rathaus Marienplatz 1910"]},
- {"ara": "Heidelberger Schloss", "aramalar": ["Heidelberg castle photochrom", "Heidelberg Schloss LCCN", "Heidelberger Schloss Hof 1900"]},
- {"ara": "Salisbury Cathedral", "aramalar": ["Salisbury Cathedral photochrom", "Salisbury Cathedral LCCN", "Salisbury Cathedral 1890"]},
- {"ara": "Royal Albert Hall", "aramalar": ["Royal Albert Hall photochrom", "Albert Hall London LCCN", "Royal Albert Hall 1900"]},
- {"ara": "Jama Masjid Delhi", "aramalar": ["Jama Masjid Delhi photochrom", "Jumma Musjid Delhi LCCN", "Jama Masjid Delhi 1890"]},
- {"ara": "Mihrimah Sultan Camii Üsküdar", "aramalar": ["Mihrimah Sultan Mosque Üsküdar", "Scutari mosque Mihrimah", "Iskele Camii Üsküdar"]}
-]}
+{
+ "yerler": [
+  {
+   "qid": "Q154996",
+   "aramalar": [
+    "Charlottenburg intitle:LCCN",
+    "Charlottenburg Photochrom",
+    "Charlottenburg 1900"
+   ]
+  },
+  {
+   "qid": "Q3987",
+   "aramalar": [
+    "Hamburg Rathaus intitle:LCCN",
+    "Hamburg Rathaus Photochrom",
+    "Hamburg Rathaus 1900"
+   ]
+  },
+  {
+   "qid": "Q206101",
+   "aramalar": [
+    "Rosenborg intitle:LCCN",
+    "Rosenborg Photochrom",
+    "Rosenborg 1900"
+   ]
+  },
+  {
+   "qid": "Q327265",
+   "aramalar": [
+    "Heidelberg Schloss intitle:LCCN",
+    "Heidelberg Schloss Photochrom",
+    "Heidelberg Schloss 1900"
+   ]
+  },
+  {
+   "qid": "Q390150",
+   "aramalar": [
+    "Salisbury Cathedral intitle:LCCN",
+    "Salisbury Cathedral Photochrom",
+    "Salisbury Cathedral 1900"
+   ]
+  },
+  {
+   "qid": "Q193639",
+   "aramalar": [
+    "Albert Hall intitle:LCCN",
+    "Albert Hall Photochrom",
+    "Albert Hall 1900"
+   ]
+  },
+  {
+   "qid": "Q781219",
+   "aramalar": [
+    "Castel Nuovo intitle:LCCN",
+    "Castel Nuovo Photochrom",
+    "Castel Nuovo 1900"
+   ]
+  },
+  {
+   "qid": "Q23354",
+   "aramalar": [
+    "Castello Milan intitle:LCCN",
+    "Castello Milan Photochrom",
+    "Castello Milan 1900"
+   ]
+  },
+  {
+   "qid": "Q44562",
+   "aramalar": [
+    "Ulm Münster intitle:LCCN",
+    "Ulm Münster Photochrom",
+    "Ulm Münster 1900"
+   ]
+  },
+  {
+   "ara": "Amalienborg",
+   "aramalar": [
+    "Amalienborg intitle:LCCN",
+    "Amalienborg Photochrom",
+    "Amalienborg 1900"
+   ]
+  },
+  {
+   "ara": "Stockholms slott",
+   "aramalar": [
+    "Stockholm Palace intitle:LCCN",
+    "Stockholm Palace Photochrom",
+    "Stockholm Palace 1900"
+   ]
+  },
+  {
+   "ara": "Bremer Rathaus",
+   "aramalar": [
+    "Bremen Rathaus intitle:LCCN",
+    "Bremen Rathaus Photochrom",
+    "Bremen Rathaus 1900"
+   ]
+  },
+  {
+   "ara": "Jama Masjid",
+   "aramalar": [
+    "Jumma Musjid Delhi intitle:LCCN",
+    "Jumma Musjid Delhi Photochrom",
+    "Jumma Musjid Delhi 1900"
+   ]
+  }
+ ]
+}
