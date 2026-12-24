@@ -1,0 +1,40 @@
+{
+ "aspect": "16:9",
+ "refs": [
+  "tools/resim/ref/elif_b_kucuk.jpg"
+ ],
+ "items": [
+  {
+   "name": "w1228_ea_a",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: 1937, dawn: a white US Coast Guard cutter ship anchored off a tiny flat sandy island in the middle of the vast Pacific Ocean, a radio operator silhouette in a glowing radio room window, calm sea, lonely mood."
+  },
+  {
+   "name": "w1228_ea_b",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: 1930s: a small red single-engine monoplane flying alone above a dark Atlantic Ocean at dusk, clouds below, a single warm sunset light on the horizon."
+  },
+  {
+   "name": "w1228_ea_c",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: 1937: a silver twin-engine 1930s airliner-style monoplane with two round engines and twin tail fins, no markings, standing on a grass airfield at dawn, a woman pilot silhouette in a leather flight jacket and a man silhouette seen from behind walking toward it, no faces."
+  },
+  {
+   "name": "w1228_ea_d",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: an old 1930s world globe and a navigation chart on a wooden desk, a dotted route line circling the globe along the equator, a brass compass and a pilot's leather cap, warm lamp light, no text on the map."
+  },
+  {
+   "name": "w1228_ea_e",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: night above the Pacific: inside a 1930s aircraft cockpit seen from behind the two seats, two silhouettes from behind, glowing round dials without numbers, a headset hanging, dark ocean and stars through the windshield, tension."
+  },
+  {
+   "name": "w1228_ea_f",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: 1937: an old valve radio set with glowing tubes and a headset on a table inside a ship's radio room, static waves of light coming from the speaker, a fading signal, nobody visible."
+  },
+  {
+   "name": "w1228_ea_g",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: a remote uninhabited tropical atoll with a turquoise lagoon and a ring of coral reef seen from above, a shipwreck rusting on the reef edge, palm trees, overcast mysterious mood."
+  },
+  {
+   "name": "w1228_ea_h",
+   "prompt": "Stylized 3D animated short film still in the same simple style as the reference image (soft matte shading, clean rounded shapes, minimal detail, smooth surfaces, cinematic lighting). Use the reference ONLY for rendering style; do NOT include the girl from the reference. Horizontal 16:9 widescreen cinematic frame, one clear subject, strong readable silhouette. No text, no letters, no numbers, no watermark. Channel look 'Kapanmayan Dosyalar': dark mysterious noir palette, cold blue-teal shadows with a single warm light source, fog, no gore, no blood, no dead bodies, no realistic faces of real people. Scene: deep sea: a yellow autonomous underwater vehicle gliding above a dark sandy ocean floor, sweeping a fan-shaped sonar beam of soft light that reveals the faint outline of a silver aircraft wing half buried in sand."
+  }
+ ]
+}
