@@ -2539,5 +2539,49 @@
   "lon": 26.37651,
   "foto": "",
   "wiki": "tr:Dur Yolcu Anıtı"
+ },
+ {
+  "id": "selimiye-karacaahmet",
+  "url": "/rota/selimiye-karacaahmet/",
+  "ad": "Selimiye ve Karacaahmet",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 2,8 km · ~1,5 saat (içeri girmeden)",
+  "lat": 41.00791,
+  "lon": 29.01774,
+  "foto": "",
+  "wiki": "en:Karacaahmet Cemetery"
+ },
+ {
+  "id": "haseki-silivrikapi",
+  "url": "/rota/haseki-silivrikapi/",
+  "ad": "Haseki’den Silivrikapı’ya",
+  "sehir": "İstanbul",
+  "alt": "6 durak · 3,2 km · ~2 saat (içeri girmeden)",
+  "lat": 41.00664,
+  "lon": 28.93027,
+  "foto": "",
+  "wiki": "en:Haseki Sultan Complex"
+ },
+ {
+  "id": "kumkapi-yenikapi",
+  "url": "/rota/kumkapi-yenikapi/",
+  "ad": "Kumkapı’dan Yenikapı’ya",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,2 km · ~1 saat",
+  "lat": 41.00455,
+  "lon": 28.95964,
+  "foto": "",
+  "wiki": "en:Kumkapı"
+ },
+ {
+  "id": "edirne-kaleici-meric",
+  "url": "/rota/edirne-kaleici-meric/",
+  "ad": "Kaleiçi’nden Meriç’e",
+  "sehir": "Edirne",
+  "alt": "3 durak · 1,2 km · ~1 saat",
+  "lat": 41.66763,
+  "lon": 26.55264,
+  "foto": "",
+  "wiki": "en:Grand Synagogue of Edirne"
  }
 ]

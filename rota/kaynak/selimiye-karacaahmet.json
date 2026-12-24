@@ -1,0 +1,19 @@
+{
+ "id": "selimiye-karacaahmet", "sehir": "İstanbul", "rehber": "istanbul",
+ "ust": "ÜSKÜDAR – SELİMİYE · 4 DURAK",
+ "baslik": "Selimiye’de Florence Nightingale’in izinde",
+ "kisa": "Selimiye ve Karacaahmet",
+ "giris": "İstanbul’un en eski mezarlıklarından birinden, Kırım Savaşı’nın hastanesine dönüşen dev kışlaya. Üsküdar’la Haydarpaşa arasında sakin bir yürüyüş.",
+ "aciklama": "Üsküdar Selimiye yürüyüş rotası: Karacaahmet Mezarlığı, Selimiye Camii, Selimiye Kışlası ve Haydarpaşa İngiliz Mezarlığı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (içeri girmeden)",
+ "duraklar": [
+  {"ad": "Karacaahmet Mezarlığı ve Türbesi", "lat": 41.01321, "lon": 29.02006, "wiki": "en:Karacaahmet Cemetery",
+   "metin": "Adını Orhan Gazi’nin silah arkadaşı Karaca Ahmed’den alan, 14. yüzyıl ortasından beri kullanılan, İstanbul’un en eski mezarlıklarından biri. Hattat Şeyh Hamdullah, Cem Karaca ve Arif Mardin burada yatıyor."},
+  {"ad": "Büyük Selimiye Camii", "lat": 41.00965, "lon": 29.01635, "wiki": "en:Selimiye Mosque, Üsküdar",
+   "metin": "III. Selim 1801–1805 arasında yaptırdı; İstanbul’daki Osmanlı barok camilerinin örneklerinden. Yanındaki tarihi hamam 2021’de kütüphane ve küçük müze olarak yeniden açıldı."},
+  {"ad": "Selimiye Kışlası", "lat": 41.00806, "lon": 29.01583, "wiki": "en:Selimiye Barracks",
+   "metin": "III. Selim’in Nizam-ı Cedid askerleri için yaptırdığı ahşap kışla yandıktan sonra II. Mahmud döneminde taştan yeniden yapıldı (1828). Kırım Savaşı’nda İngiliz hastanesi oldu; Florence Nightingale 1854’te buraya geldi. Bugün askeri bölge, dışarıdan görülür."},
+  {"ad": "Haydarpaşa İngiliz Mezarlığı", "lat": 41.00071, "lon": 29.01871, "wiki": "en:Haydarpaşa Cemetery",
+   "metin": "1855’te, kışlada çoğu koleradan ölen İngiliz askerleri için açıldı. Kraliçe Victoria’nın 1857’de diktirdiği dikilitaş burada; 1925’ten beri bakımını Commonwealth War Graves Commission yapıyor."}
+ ]
+}

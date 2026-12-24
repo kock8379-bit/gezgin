@@ -1,0 +1,23 @@
+{
+ "id": "haseki-silivrikapi", "sehir": "İstanbul", "rehber": "istanbul",
+ "ust": "HASEKİ – CERRAHPAŞA – SİLİVRİKAPI · 6 DURAK",
+ "baslik": "Hürrem’in külliyesinden kara surlarına",
+ "kisa": "Haseki’den Silivrikapı’ya",
+ "giris": "Mimar Sinan’ın ilk sultan eserinden, bir Bizans zafer sütununun kalıntısına ve kara surlarının tarihi kapısına. Turist kalabalığından uzak, mahalle aralarında bir yürüyüş.",
+ "aciklama": "Haseki–Silivrikapı yürüyüş rotası: Haseki Sultan Külliyesi, Arkadios Sütunu, Ese Kapı Mescidi, Hadım İbrahim Paşa Camii, Silivrikapı, Balıklı Kilisesi.",
+ "sure": "yaklaşık 2 saat (içeri girmeden)",
+ "duraklar": [
+  {"ad": "Haseki Sultan Külliyesi", "lat": 41.00859, "lon": 28.94186, "wiki": "en:Haseki Sultan Complex",
+   "metin": "Kanuni’nin eşi Hürrem Sultan yaptırdı; Mimar Sinan’ın saray için yaptığı ilk büyük eser. Cami 1538–39’da, darüşşifa (hastane) 1550–51’de tamamlandı."},
+  {"ad": "Arkadios Sütunu (Avrat Taşı)", "lat": 41.00774, "lon": 28.94306, "wiki": "en:Column of Arcadius",
+   "metin": "İmparator Arkadios’un Gotlara karşı zaferi için 401’den sonra yapımına başlanan, 421’de tamamlanan zafer sütunu. 1719 depreminden sonra yalnızca kaidesi kaldı; bugün evlerin arasında, Haseki Kadın Sokağı’nda."},
+  {"ad": "Ese Kapı Mescidi", "lat": 41.0048, "lon": 28.93667, "wiki": "en:Ese Kapi Mosque",
+   "metin": "Aslen bir Bizans kilisesi; 1551–1560 arasında Vezir Hadım İbrahim Paşa camiye çevirtti, Mimar Sinan medrese ekledi. 1894 depreminde yıkılan yapı yeniden inşa edildi; Cerrahpaşa Hastanesi bahçesinde."},
+  {"ad": "Hadım İbrahim Paşa Camii", "lat": 41.00603, "lon": 28.92273, "wiki": "en:Hadim Ibrahim Pasha Mosque",
+   "metin": "Mimar Sinan’ın aynı vezir için yaptığı, 1551’de tamamlanan cami. 12 metrelik tek kubbesi ve İznik çinileri var."},
+  {"ad": "Silivrikapı", "lat": 41.00594, "lon": 28.92175, "wiki": "en:Walls of Constantinople",
+   "metin": "Kara surlarının Pege (Kaynak) Kapısı. 25 Temmuz 1261’de İznik İmparatorluğu askerleri şehri Latinlerden bu kapıdan girerek geri aldı; kuledeki yazıt 1439’daki onarımı anar."},
+  {"ad": "Balıklı Meryem Ana Rum Kilisesi", "lat": 41.00676, "lon": 28.91552, "wiki": "en:Church of St. Mary of the Spring (Istanbul)",
+   "metin": "Surların hemen dışında, ilk yapısı İmparator Justinianus döneminde kurulan kutsal kaynak (ayazma). Bugünkü kilise 1835’te yapıldı ve hâlâ ibadete açık."}
+ ]
+}

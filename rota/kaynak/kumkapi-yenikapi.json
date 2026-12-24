@@ -1,0 +1,17 @@
+{
+ "id": "kumkapi-yenikapi", "sehir": "İstanbul", "rehber": "istanbul",
+ "ust": "KUMKAPI – YENİKAPI · 3 DURAK",
+ "baslik": "Kumkapı’dan Yenikapı’ya: batık gemilerin kıyısı",
+ "kisa": "Kumkapı’dan Yenikapı’ya",
+ "giris": "Balıkçı meyhaneleriyle ünlü “Kum Kapı”dan, Marmaray kazısında Bizans limanının ve onlarca batık geminin çıktığı Yenikapı’ya. Kısa ve düz bir yürüyüş.",
+ "aciklama": "Kumkapı–Yenikapı yürüyüş rotası: Kumkapı meyhaneleri, Surp Asdvadzadzin Patrikhane Kilisesi ve Theodosius Limanı’nın bulunduğu Yenikapı. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {"ad": "Kumkapı", "lat": 41.00421, "lon": 28.96469, "wiki": "en:Kumkapı",
+   "metin": "Adı “Kum Kapı”dan gelen, deniz ürünü lokantalarıyla bilinen tarihi semt. Bizans döneminde burada Kontoskalion limanı vardı; Ara Güler 1952’de semtin Ermeni balıkçılarını fotoğrafladı."},
+  {"ad": "Surp Asdvadzadzin Patrikhane Kilisesi", "lat": 41.00472, "lon": 28.96083, "wiki": "en:Surp Asdvadzadzin Patriarchal Church",
+   "metin": "İstanbul Ermeni Patrikhanesi’nin kilisesi; patrikhane binası karşısında. Kumkapı tarihsel olarak şehrin Ermeni toplumunun merkezlerinden biri."},
+  {"ad": "Yenikapı – Theodosius Limanı", "lat": 41.00471, "lon": 28.9534, "wiki": "en:Yenikapı",
+   "metin": "Marmaray kazılarında, 4. yüzyılda I. Theodosius döneminde kurulan limanın kalıntıları ve 7.–11. yüzyıllardan 30’u aşkın batık gemi bulundu. Kazıda yaklaşık 8000 yıllık mezarlar da çıktı."}
+ ]
+}

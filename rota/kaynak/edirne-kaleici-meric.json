@@ -1,0 +1,17 @@
+{
+ "id": "edirne-kaleici-meric", "sehir": "Edirne", "rehber": "edirne",
+ "ust": "KALEİÇİ – MERİÇ · 3 DURAK",
+ "baslik": "Edirne’de Kaleiçi’nden Meriç’e",
+ "kisa": "Kaleiçi’nden Meriç’e",
+ "giris": "Türkiye’nin en büyük sinagogundan, iki nehri aşan iki Osmanlı köprüsüne. Düz ve kolay bir yürüyüş.",
+ "aciklama": "Edirne Kaleiçi–Meriç yürüyüş rotası: Büyük Sinagog, Tunca Köprüsü ve Meriç Köprüsü. Harita, yol tarifi ve kısa tarihçe.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {"ad": "Edirne Büyük Sinagogu", "lat": 41.6716, "lon": 26.55163, "wiki": "en:Grand Synagogue of Edirne",
+   "metin": "1905 büyük yangınından sonra yapıldı ve 1909’da açıldı; Türkiye’nin en büyük sinagogu. 1983’te terk edilen yapı restore edilerek 2015’te yeniden açıldı."},
+  {"ad": "Tunca Köprüsü", "lat": 41.66786, "lon": 26.55418, "wiki": "en:Tunca Bridge",
+   "metin": "Ekmekçizade Ahmed Paşa’nın yaptırdığı, 1608–1615 arasında inşa edilen 10 kemerli köprü. Ortasında küçük bir kule var; Karaağaç yolunu taşır."},
+  {"ad": "Meriç Köprüsü", "lat": 41.66342, "lon": 26.55212, "wiki": "en:Meriç Bridge",
+   "metin": "II. Mahmud döneminde başlanıp 1843’te Sultan Abdülmecid zamanında tamamlandı. 263 metre uzunluğunda, 7 metre genişliğinde ve 12 kemerli."}
+ ]
+}
