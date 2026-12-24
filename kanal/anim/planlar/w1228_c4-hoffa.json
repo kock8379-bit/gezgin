@@ -1,0 +1,88 @@
+{
+ "audio": "/home/claude/w/v/c4-hoffa/mix.wav",
+ "dur": 70.26,
+ "brand": "KAPANMAYAN DOSYALAR",
+ "accent": [
+  222,
+  72,
+  64
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_suc_b.png",
+ "teaser": "Bara girdi. Ama hiç çıkmadı.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1228_c4-hoffa_a.png",
+   "t0": 0.0,
+   "text": "Amerika'nın en güçlü sendika lideri, bir restoranın otoparkından kayboldu. Elli yıldır aranıyor.",
+   "speech": [
+    0.0,
+    7.32
+   ],
+   "hook": "50 yıldır kayıp"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c4-hoffa_b.png",
+   "t0": 7.69,
+   "text": "Jimmy Hoffa, milyonlarca üyesi olan Teamsters sendikasının efsanevi başkanıydı. Mafyayla bağlantıları da hep konuşulurdu.",
+   "speech": [
+    7.84,
+    16.46
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c4-hoffa_a.png",
+   "t0": 16.83,
+   "text": "30 Temmuz 1975. Hoffa, Detroit yakınlarındaki Machus Red Fox restoranının otoparkında bir görüşme için bekliyordu.",
+   "speech": [
+    16.98,
+    25.58
+   ],
+   "chip": "DETROIT · 1975"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c4-hoffa_a.png",
+   "t0": 25.95,
+   "text": "Görüşeceği kişilerin, mafyayla bağlantılı Anthony Giacalone ve Anthony Provenzano olduğu söyleniyordu.",
+   "speech": [
+    26.1,
+    32.64
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c4-hoffa_a.png",
+   "t0": 33.01,
+   "text": "Ama o gün buluşma gerçekleşmedi. Hoffa'nın arabası otoparkta bulundu. Kendisi ise bir daha hiç görülmedi.",
+   "speech": [
+    33.16,
+    41.44
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c4-hoffa_c.png",
+   "t0": 41.81,
+   "text": "1982'de hukuken ölü ilan edildi. FBI yıllar içinde tarlaları, evleri, hatta eski bir çöp alanını kazdı.",
+   "speech": [
+    41.96,
+    51.3
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c4-hoffa_d.png",
+   "t0": 51.6,
+   "text": "Bir efsaneye göre New Jersey'deki eski Giants Stadyumu'nun altına gömülmüştü. Bu da hiçbir zaman doğrulanmadı.",
+   "speech": [
+    51.75,
+    58.81
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c4-hoffa_a.png",
+   "t0": 59.18,
+   "text": "Bugüne kadar kimse suçlanmadı. Sence Hoffa'ya ne oldu? Yorumlara yaz. Çünkü o otopark, elli yıldır sırrını saklıyor.",
+   "speech": [
+    59.33,
+    68.41
+   ]
+  }
+ ]
+}

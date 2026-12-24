@@ -1,0 +1,88 @@
+{
+ "audio": "/home/claude/w/v/t6-pizza/mix.wav",
+ "dur": 61.4,
+ "brand": "TARİHİN DİPNOTU",
+ "accent": [
+  236,
+  182,
+  84
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_tarih_a.png",
+ "teaser": "Pazar 21:00 - haftanın 6 hikâyesi tek videoda.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1228_t6-pizza_a.png",
+   "t0": 0.0,
+   "text": "Tarihin en pahalı pizzası, bir milyar dolardan fazla etti. Üstelik bunlar iki tane sıradan pizzaydı.",
+   "speech": [
+    0.0,
+    7.02
+   ],
+   "hook": "1 milyar dolarlık pizza"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t6-pizza_b.png",
+   "t0": 7.39,
+   "text": "Mayıs 2010. Florida'da yaşayan programcı Laszlo Hanyecz, bir internet forumuna ilginç bir ilan verdi.",
+   "speech": [
+    7.54,
+    13.76
+   ],
+   "chip": "FLORIDA · 2010"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t6-pizza_b.png",
+   "t0": 14.13,
+   "text": "İki büyük pizza getirene on bin bitcoin ödeyecekti. O günlerde bitcoin, neredeyse kimsenin bilmediği yeni bir dijital paraydı.",
+   "speech": [
+    14.28,
+    21.72
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t6-pizza_c.png",
+   "t0": 22.09,
+   "text": "Kaliforniyalı bir bitcoin meraklısı teklifi kabul etti ve yaklaşık yirmi beş dolar ödeyerek iki pizza siparişi verdi.",
+   "speech": [
+    22.24,
+    28.56
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t6-pizza_c.png",
+   "t0": 28.93,
+   "text": "22 Mayıs 2010'da pizzalar Hanyecz'in kapısına geldi. O gün on bin bitcoinin değeri yalnızca kırk bir dolar civarındaydı.",
+   "speech": [
+    29.08,
+    37.02
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t6-pizza_a.png",
+   "t0": 37.39,
+   "text": "Bu, bitcoinle yapılan ilk ticari alışveriş olarak Guinness Rekorlar Kitabı'na geçti. 22 Mayıs hâlâ Bitcoin Pizza Günü olarak kutlanıyor.",
+   "speech": [
+    37.54,
+    45.46
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t6-pizza_d.png",
+   "t0": 45.83,
+   "text": "Yıllar içinde bitcoinin değeri uçtu. 2025'te o on bin bitcoin, bir milyar dolardan fazla ediyordu.",
+   "speech": [
+    45.98,
+    52.96
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t6-pizza_a.png",
+   "t0": 53.33,
+   "text": "Sen olsan o pizzaları alır mıydın? Yorumlara yaz. Çünkü o iki pizza, tarihin en pahalı pizzasıydı.",
+   "speech": [
+    53.48,
+    59.58
+   ]
+  }
+ ]
+}

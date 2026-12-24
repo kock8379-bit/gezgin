@@ -1,0 +1,154 @@
+[
+ {
+  "no": 1,
+  "metin": "Tarihin en pahalı pizzası, bir milyar dolardan fazla etti. Ü",
+  "eslesme": 0.93,
+  "bas": 0,
+  "sure": 7.28,
+  "uyari": false
+ },
+ {
+  "no": 2,
+  "metin": "Geçen hafta üç yüz otuz beş yıl süren bir savaşı, onbaşı bir",
+  "eslesme": 0.69,
+  "bas": 7.28,
+  "sure": 10.81,
+  "uyari": false
+ },
+ {
+  "no": 3,
+  "metin": "Dünyanın öbür ucundan duyulan bir patlama. Bir imparatoru ka",
+  "eslesme": 1.0,
+  "bas": 18.08,
+  "sure": 7.77,
+  "uyari": false
+ },
+ {
+  "no": 4,
+  "metin": "Endonezya'ya kadar giden Osmanlı topçuları, çalınınca ünlene",
+  "eslesme": 0.87,
+  "bas": 25.86,
+  "sure": 7.25,
+  "uyari": false
+ },
+ {
+  "no": 5,
+  "metin": "Hazırsan başlayalım. Burası Tarihin Dipnotu.",
+  "eslesme": 1.0,
+  "bas": 33.1,
+  "sure": 3.69,
+  "uyari": false
+ },
+ {
+  "no": 6,
+  "metin": "Ağustos 1883. Endonezya'da, Java ile Sumatra arasındaki boğa",
+  "eslesme": 0.85,
+  "bas": 36.8,
+  "sure": 9.2,
+  "uyari": false
+ },
+ {
+  "no": 7,
+  "metin": "26 Ağustos'ta patlamalar başlıyor. Ertesi sabah, saat onu ik",
+  "eslesme": 0.95,
+  "bas": 46.0,
+  "sure": 9.22,
+  "uyari": false
+ },
+ {
+  "no": 8,
+  "metin": "Altmış dört kilometre uzaktaki Norham Castle gemisinin kapta",
+  "eslesme": 0.78,
+  "bas": 55.22,
+  "sure": 9.27,
+  "uyari": false
+ },
+ {
+  "no": 9,
+  "metin": "Yüz altmış kilometre ötedeki Batavia'da, yani bugünkü Cakart",
+  "eslesme": 0.55,
+  "bas": 64.49,
+  "sure": 9.17,
+  "uyari": true
+ },
+ {
+  "no": 10,
+  "metin": "Ses, Avustralya'da, Yeni Gine'de ve dört bin sekiz yüz kilom",
+  "eslesme": 0.75,
+  "bas": 73.66,
+  "sure": 9.89,
+  "uyari": false
+ },
+ {
+  "no": 11,
+  "metin": "Basınç dalgası ise Dünya'nın etrafını her iki yönde üç dört ",
+  "eslesme": 0.95,
+  "bas": 83.54,
+  "sure": 10.02,
+  "uyari": false
+ },
+ {
+  "no": 12,
+  "metin": "Patlama ve ardından gelen dev dalgalar on binlerce kişinin h",
+  "eslesme": 0.83,
+  "bas": 93.56,
+  "sure": 11.18,
+  "uyari": false
+ },
+ {
+  "no": 13,
+  "metin": "Temmuz 1807. Napolyon, Rusya ile Tilsit Antlaşması'nı imzala",
+  "eslesme": 0.8,
+  "bas": 104.74,
+  "sure": 7.9,
+  "uyari": false
+ },
+ {
+  "no": 14,
+  "metin": "Zaferi kutlamak için kurmay başkanı Mareşal Berthier bir tav",
+  "eslesme": 0.83,
+  "bas": 112.64,
+  "sure": 9.2,
+  "uyari": false
+ },
+ {
+  "no": 15,
+  "metin": "Ama bir sorun var. Berthier'in adamları yabani tavşan yakala",
+  "eslesme": 0.91,
+  "bas": 121.84,
+  "sure": 11.62,
+  "uyari": false
+ },
+ {
+  "no": 16,
+  "metin": "Kafesler açılıyor. Tavşanlar kaçmak yerine avcılara doğru ko",
+  "eslesme": 1.0,
+  "bas": 133.45,
+  "sure": 9.59,
+  "uyari": false
+ },
+ {
+  "no": 17,
+  "metin": "General Thiébault'nun anılarına göre, tavşan sürüsü ne kamçı",
+  "eslesme": 0.89,
+  "bas": 143.05,
+  "sure": 10.22,
+  "uyari": false
+ },
+ {
+  "no": 18,
+  "metin": "Hikâyenin farklı anlatımları var ve ayrıntıları abartılmış o",
+  "eslesme": 0.86,
+  "bas": 153.27,
+  "sure": 12.36,
+  "uyari": false
+ },
+ {
+  "no": 19,
+  "metin": "Görüşmek üzere.",
+  "eslesme": 1.0,
+  "bas": 165.62,
+  "sure": 1.15,
+  "uyari": false
+ }
+]

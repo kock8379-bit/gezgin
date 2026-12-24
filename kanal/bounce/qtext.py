@@ -9,10 +9,10 @@ def ban(t,p):
     d.rounded_rectangle([x0,15,x0+w+80,155],36,fill=(255,214,60,245))
     d.text((540,85),t,font=F,anchor="mm",fill=(20,14,30))
     im.save(p)
-ban(a,"/tmp/claude-0/qa.png"); ban(b,"/tmp/claude-0/qb.png")
+ban(a,"/home/claude/bounce/qa.png"); ban(b,"/home/claude/bounce/qb.png")
 dur=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",inp]))
 e=dur-2.3
-subprocess.run(["ffmpeg","-v","error","-y","-i",inp,"-i","/tmp/claude-0/qa.png","-i","/tmp/claude-0/qb.png","-filter_complex",
+subprocess.run(["ffmpeg","-v","error","-y","-i",inp,"-i","/home/claude/bounce/qa.png","-i","/home/claude/bounce/qb.png","-filter_complex",
  f"[0:v][1:v]overlay=0:1690:enable='lt(t,2.3)'[v1];[v1][2:v]overlay=0:{YE}:enable='gt(t,{e:.2f})'[v]",
  "-map","[v]","-map","0:a","-c:v","libx264","-preset","veryfast","-crf","20","-pix_fmt","yuv420p","-c:a","copy","-movflags","+faststart",out],check=True)
 print("ok",out,dur)

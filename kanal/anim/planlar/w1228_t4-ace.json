@@ -1,0 +1,89 @@
+{
+ "audio": "/home/claude/w/v/t4-ace/mix.wav",
+ "dur": 60.45,
+ "brand": "TARİHİN DİPNOTU",
+ "accent": [
+  236,
+  182,
+  84
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_tarih_a.png",
+ "teaser": "Çalınınca dünyanın en ünlü tablosu oldu.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_a.png",
+   "t0": 0.0,
+   "text": "Osmanlı'nın topçu ustaları, İstanbul'dan binlerce kilometre uzağa, bugünkü Endonezya'ya kadar gitti.",
+   "speech": [
+    0.0,
+    6.82
+   ],
+   "hook": "Osmanlı topçuları Endonezya'da"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_b.png",
+   "t0": 7.19,
+   "text": "1500'lerde Portekizliler, Hint Okyanusu'ndaki baharat yollarını ele geçirmeye çalışıyordu.",
+   "speech": [
+    7.34,
+    12.16
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_c.png",
+   "t0": 12.53,
+   "text": "Sumatra Adası'ndaki Açe Sultanlığı onlarla savaşıyordu. Sultan Alaaddin Riayet Şah, 1560'larda İstanbul'a elçi gönderip yardım istedi.",
+   "speech": [
+    12.68,
+    21.9
+   ],
+   "chip": "AÇE · 1560'LAR"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_a.png",
+   "t0": 22.27,
+   "text": "Kanuni'nin ölümünden sonra İkinci Selim bir filo hazırlattı. Komutası Kurtoğlu Hızır Reis'e verildi.",
+   "speech": [
+    22.42,
+    28.32
+   ],
+   "chip": "İSTANBUL"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_a.png",
+   "t0": 28.61,
+   "text": "Ama Yemen'de çıkan isyan yüzünden filonun büyük kısmı yolda oraya çevrildi.",
+   "speech": [
+    28.76,
+    32.9
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_d.png",
+   "t0": 33.27,
+   "text": "Açe'ye yalnızca birkaç gemi, toplar ve topçu ustaları ulaşabildi. Açeliler bu yardımın karşılığını inci ve değerli taşlarla ödedi.",
+   "speech": [
+    33.42,
+    41.94
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_d.png",
+   "t0": 42.29,
+   "text": "Osmanlı ustaları Açelilere top dökmeyi öğretti. On yedinci yüzyılın başında sultanlığın yaklaşık bin iki yüz tunç topu vardı.",
+   "speech": [
+    42.44,
+    50.16
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_a.png",
+   "t0": 50.53,
+   "text": "Bu hikâyeyi daha önce duymuş muydun? Yorumlara yaz. Çünkü Osmanlı'nın topçu ustaları, gerçekten de dünyanın öbür ucuna kadar gitti.",
+   "speech": [
+    50.68,
+    58.6
+   ]
+  }
+ ]
+}

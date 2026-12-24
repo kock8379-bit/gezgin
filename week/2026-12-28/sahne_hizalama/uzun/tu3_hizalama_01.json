@@ -1,0 +1,123 @@
+[
+ {
+  "no": 1,
+  "metin": "Ağustos 1911, Paris. Louvre Müzesi'nde çalışmış İtalyan işçi",
+  "eslesme": 0.78,
+  "bas": 0,
+  "sure": 9.89,
+  "uyari": false
+ },
+ {
+  "no": 2,
+  "metin": "Kimse ona dikkat etmiyor. Peruggia Mona Lisa'yı duvardan ind",
+  "eslesme": 0.8,
+  "bas": 9.89,
+  "sure": 9.06,
+  "uyari": false
+ },
+ {
+  "no": 3,
+  "metin": "Hırsızlık ancak ertesi gün fark ediliyor. Polis herkesten şü",
+  "eslesme": 0.82,
+  "bas": 18.94,
+  "sure": 10.92,
+  "uyari": false
+ },
+ {
+  "no": 4,
+  "metin": "O güne kadar Mona Lisa, uzmanların bildiği değerli bir tablo",
+  "eslesme": 0.85,
+  "bas": 29.86,
+  "sure": 9.14,
+  "uyari": false
+ },
+ {
+  "no": 5,
+  "metin": "Müze yeniden açıldığında binlerce kişi, sadece tablonun duva",
+  "eslesme": 0.85,
+  "bas": 39.0,
+  "sure": 6.92,
+  "uyari": false
+ },
+ {
+  "no": 6,
+  "metin": "Peruggia tabloyu iki yılı aşkın süre evinde saklıyor. 1913't",
+  "eslesme": 0.93,
+  "bas": 45.92,
+  "sure": 13.02,
+  "uyari": false
+ },
+ {
+  "no": 7,
+  "metin": "Mayıs 2010. Bitcoin henüz bir yaşında bile değil. Onu sadece",
+  "eslesme": 1.0,
+  "bas": 58.94,
+  "sure": 7.08,
+  "uyari": false
+ },
+ {
+  "no": 8,
+  "metin": "Florida'da yaşayan programcı Laszlo Hanyecz, bir internet fo",
+  "eslesme": 0.78,
+  "bas": 66.03,
+  "sure": 8.29,
+  "uyari": false
+ },
+ {
+  "no": 9,
+  "metin": "Birkaç gün sonra Kaliforniyalı bir bitcoin meraklısı teklifi",
+  "eslesme": 0.75,
+  "bas": 74.32,
+  "sure": 7.58,
+  "uyari": false
+ },
+ {
+  "no": 10,
+  "metin": "22 Mayıs 2010'da pizzalar kapıya geliyor. O gün on bin bitco",
+  "eslesme": 0.77,
+  "bas": 81.9,
+  "sure": 12.17,
+  "uyari": false
+ },
+ {
+  "no": 11,
+  "metin": "Yıllar içinde bitcoinin değeri katlanarak artıyor. 2025'e ge",
+  "eslesme": 0.8,
+  "bas": 94.06,
+  "sure": 12.41,
+  "uyari": false
+ },
+ {
+  "no": 12,
+  "metin": "Bir yanardağ dünyanın öbür ucuna seslendi. Tavşanlar bir imp",
+  "eslesme": 0.88,
+  "bas": 106.48,
+  "sure": 8.65,
+  "uyari": false
+ },
+ {
+  "no": 13,
+  "metin": "Osmanlı topçuları Endonezya'ya ulaştı, çalınan bir tablo ünl",
+  "eslesme": 1.0,
+  "bas": 115.12,
+  "sure": 6.93,
+  "uyari": false
+ },
+ {
+  "no": 14,
+  "metin": "Peki sence bu haftanın en şaşırtıcı hikâyesi hangisiydi? Yor",
+  "eslesme": 0.87,
+  "bas": 122.05,
+  "sure": 6.95,
+  "uyari": false,
+  "not_": "elle kesildi (enerji); son 'Görüşmek üzere' 129.3-129.9, cızırtı 130.0"
+ },
+ {
+  "no": 15,
+  "metin": "Görüşmek üzere.",
+  "eslesme": 0.0,
+  "bas": 129.3,
+  "sure": 0.7,
+  "uyari": false
+ }
+]

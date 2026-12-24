@@ -1,0 +1,114 @@
+[
+ {
+  "no": 1,
+  "metin": "1927 yılı, Batı Afrika. Liberya'da Devlet Başkanı Charles Ki",
+  "eslesme": 0.83,
+  "bas": 0,
+  "sure": 6.26,
+  "uyari": false
+ },
+ {
+  "no": 2,
+  "metin": "Rakibi, başkent Monrovia'nın eski belediye başkanı Thomas Fa",
+  "eslesme": 0.63,
+  "bas": 6.26,
+  "sure": 8.74,
+  "uyari": false
+ },
+ {
+  "no": 3,
+  "metin": "Sayım bitiyor ve sonuç açıklanıyor: King, iki yüz yirmi doku",
+  "eslesme": 0.24,
+  "bas": 15.0,
+  "sure": 8.55,
+  "uyari": true
+ },
+ {
+  "no": 4,
+  "metin": "Yani kazanan aday, kayıtlı seçmen sayısının on katından fazl",
+  "eslesme": 0.82,
+  "bas": 23.54,
+  "sure": 9.51,
+  "uyari": false
+ },
+ {
+  "no": 5,
+  "metin": "Ama Faulkner susmuyor. Hükümeti, insanları zorla çalıştırmak",
+  "eslesme": 0.94,
+  "bas": 33.06,
+  "sure": 8.07,
+  "uyari": false
+ },
+ {
+  "no": 6,
+  "metin": "1930'da yayımlanan rapor, üst düzey yöneticilerin zorla çalı",
+  "eslesme": 1.0,
+  "bas": 41.12,
+  "sure": 11.25,
+  "uyari": false
+ },
+ {
+  "no": 7,
+  "metin": "On altıncı yüzyıl. Portekizliler, Hint Okyanusu'ndaki bahara",
+  "eslesme": 0.82,
+  "bas": 52.38,
+  "sure": 7.56,
+  "uyari": false
+ },
+ {
+  "no": 8,
+  "metin": "Sumatra Adası'nın kuzeyindeki Açe Sultanlığı, Portekizlilere",
+  "eslesme": 0.77,
+  "bas": 59.94,
+  "sure": 6.47,
+  "uyari": false
+ },
+ {
+  "no": 9,
+  "metin": "Sultan Alaaddin Riayet Şah, 1560'larda İstanbul'a elçi gönde",
+  "eslesme": 0.58,
+  "bas": 66.4,
+  "sure": 6.14,
+  "uyari": true
+ },
+ {
+  "no": 10,
+  "metin": "Kanuni Sultan Süleyman'ın ölümünden sonra tahta çıkan İkinci",
+  "eslesme": 0.94,
+  "bas": 72.54,
+  "sure": 6.96,
+  "uyari": false
+ },
+ {
+  "no": 11,
+  "metin": "Ancak Yemen'de büyük bir isyan çıkıyor ve filonun büyük kısm",
+  "eslesme": 0.9,
+  "bas": 79.5,
+  "sure": 8.78,
+  "uyari": false
+ },
+ {
+  "no": 12,
+  "metin": "Bu küçük yardım büyük bir iz bırakıyor. Osmanlı ustaları Açe",
+  "eslesme": 0.72,
+  "bas": 88.28,
+  "sure": 9.62,
+  "uyari": false
+ },
+ {
+  "no": 13,
+  "metin": "Kaynaklara göre Açe gemilerinin Osmanlı sancağı taşımasına b",
+  "eslesme": 0.89,
+  "bas": 97.9,
+  "sure": 10.69,
+  "uyari": false
+ },
+ {
+  "no": 14,
+  "metin": "Görüşmek üzere.",
+  "eslesme": 1.0,
+  "bas": 108.6,
+  "sure": 1.59,
+  "uyari": false
+ }
+]

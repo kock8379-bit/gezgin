@@ -1,0 +1,88 @@
+{
+ "audio": "/home/claude/w/v/c3-elisalam/mix.wav",
+ "dur": 65.6,
+ "brand": "KAPANMAYAN DOSYALAR",
+ "accent": [
+  222,
+  72,
+  64
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_suc_b.png",
+ "teaser": "50 yıldır aranan sendika lideri.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1228_c3-elisalam_a.png",
+   "t0": 0.0,
+   "text": "Bir otelin asansöründeki iki dakikalık bir kayıt, internetin en çok tartışılan gizemlerinden biri oldu.",
+   "speech": [
+    0.15,
+    6.75
+   ],
+   "hook": "Asansördeki 2 dakika"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c3-elisalam_b.png",
+   "t0": 7.12,
+   "text": "Ocak 2013. Yirmi bir yaşındaki Kanadalı üniversite öğrencisi Elisa Lam, tek başına Kaliforniya gezisine çıkmıştı.",
+   "speech": [
+    7.27,
+    14.89
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c3-elisalam_b.png",
+   "t0": 15.26,
+   "text": "Los Angeles'ta, karanlık geçmişiyle bilinen Cecil Oteli'nde kalıyordu. 31 Ocak'ta son kez görüldü.",
+   "speech": [
+    15.41,
+    22.01
+   ],
+   "chip": "LOS ANGELES · 2013"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c3-elisalam_a.png",
+   "t0": 22.38,
+   "text": "Polis, 14 Şubat'ta asansör kamerasının görüntülerini yayınladı. Elisa düğmelere basıyor, koridora bakıyor, sanki birinden saklanıyordu.",
+   "speech": [
+    22.53,
+    31.65
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c3-elisalam_c.png",
+   "t0": 32.02,
+   "text": "En garip ayrıntı: asansörün kapıları uzun süre kapanmadı. Ama koridorda kimse görünmüyordu.",
+   "speech": [
+    32.17,
+    38.15
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c3-elisalam_c.png",
+   "t0": 38.52,
+   "text": "Birkaç gün sonra otel misafirleri, musluklardan gelen suyun basıncının düştüğünden yakındı.",
+   "speech": [
+    38.67,
+    43.95
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c3-elisalam_d.png",
+   "t0": 44.32,
+   "text": "19 Şubat'ta bir görevli çatıdaki su depolarını kontrol etti ve Elisa'yı orada buldu. Oysa çatı kapıları kilitli ve alarmlıydı. Ölüm sonradan kaza olarak kayda geçti.",
+   "speech": [
+    44.47,
+    56.49
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c3-elisalam_a.png",
+   "t0": 56.86,
+   "text": "Sence o kayıtta neler oluyordu? Yorumlara yaz. Çünkü o iki dakikalık görüntü, hâlâ cevap bekliyor.",
+   "speech": [
+    57.01,
+    63.75
+   ]
+  }
+ ]
+}

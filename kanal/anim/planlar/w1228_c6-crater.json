@@ -1,0 +1,88 @@
+{
+ "audio": "/home/claude/w/v/c6-crater/mix.wav",
+ "dur": 75.6,
+ "brand": "KAPANMAYAN DOSYALAR",
+ "accent": [
+  222,
+  72,
+  64
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_suc_b.png",
+ "teaser": "Pazar 21:00 - Amelia Earhart'a ne oldu?",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1228_c6-crater_a.png",
+   "t0": 0.0,
+   "text": "Amerika'nın en kayıp adamı bir yargıçtı. Bir akşam restorandan çıktı ve tarihe karıştı.",
+   "speech": [
+    0.15,
+    6.97
+   ],
+   "hook": "Amerika'nın en kayıp adamı"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c6-crater_b.png",
+   "t0": 7.34,
+   "text": "6 Ağustos 1930. New York Yüksek Mahkemesi yargıcı Joseph Crater, günü ofisinde dosyaları karıştırarak geçirdi.",
+   "speech": [
+    7.49,
+    16.83
+   ],
+   "chip": "NEW YORK · 1930"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c6-crater_b.png",
+   "t0": 17.2,
+   "text": "Anlatılanlara göre bazı belgeleri yok etti. Yardımcısına iki çek bozdurdu: toplam beş bin yüz elli dolar.",
+   "speech": [
+    17.35,
+    25.45
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c6-crater_c.png",
+   "t0": 25.82,
+   "text": "Akşam, Manhattan'da bir restoranda arkadaşlarıyla yemek yedi. Saat dokuz buçuk civarında restorandan ayrıldı.",
+   "speech": [
+    25.97,
+    33.45
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c6-crater_a.png",
+   "t0": 33.82,
+   "text": "Kimi tanıklar onun bir taksiye bindiğini söyledi, ama ifadeler zamanla değişti. Crater bir daha hiç görülmedi.",
+   "speech": [
+    33.97,
+    42.71
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c6-crater_d.png",
+   "t0": 43.08,
+   "text": "Ocak 1931'de karısı Stella, polisin daha önce aradığı bir çekmecede çekler, hisse senetleri ve bir not dolu zarflar buldu.",
+   "speech": [
+    43.23,
+    53.35
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c6-crater_a.png",
+   "t0": 53.72,
+   "text": "Gazeteler ona Amerika'nın en kayıp adamı dedi. 1939'da hukuken ölü ilan edildi.",
+   "speech": [
+    53.87,
+    61.51
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c6-crater_a.png",
+   "t0": 61.88,
+   "text": "Sence Yargıç Crater kaçtı mı, yoksa biri onu mu susturdu? Yorumlara yaz. Çünkü o akşamdan beri, Amerika'nın en kayıp adamı hâlâ kayıp.",
+   "speech": [
+    62.03,
+    73.75
+   ]
+  }
+ ]
+}

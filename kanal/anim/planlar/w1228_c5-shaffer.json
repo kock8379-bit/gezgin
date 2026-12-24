@@ -1,0 +1,88 @@
+{
+ "audio": "/home/claude/w/v/c5-shaffer/mix.wav",
+ "dur": 56.98,
+ "brand": "KAPANMAYAN DOSYALAR",
+ "accent": [
+  222,
+  72,
+  64
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_suc_b.png",
+ "teaser": "Amerika'nın en kayıp adamı bir yargıçtı.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1228_c5-shaffer_a.png",
+   "t0": 0.0,
+   "text": "Bir adam bir bara girdi. Kameralar onu kaydetti. Ama dışarı çıktığını hiçbir kamera görmedi.",
+   "speech": [
+    0.15,
+    6.61
+   ],
+   "hook": "Girdi ama hiç çıkmadı"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c5-shaffer_b.png",
+   "t0": 6.98,
+   "text": "31 Mart 2006 gecesi. Yirmi yedi yaşındaki tıp öğrencisi Brian Shaffer, Ohio'da arkadaşlarıyla dışarı çıkmıştı.",
+   "speech": [
+    7.13,
+    14.45
+   ],
+   "chip": "OHIO · 2006"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c5-shaffer_b.png",
+   "t0": 14.82,
+   "text": "Birkaç hafta önce annesini kaybetmişti. Birkaç gün sonra kız arkadaşıyla Miami'ye tatile gidecekti.",
+   "speech": [
+    14.97,
+    20.53
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c5-shaffer_a.png",
+   "t0": 20.9,
+   "text": "Gece yarısından sonra Ugly Tuna Saloona adlı bara gittiler. Saat ikiye doğru kameralar Brian'ı barın girişinde kaydetti.",
+   "speech": [
+    21.05,
+    28.49
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c5-shaffer_c.png",
+   "t0": 28.86,
+   "text": "Bar kapandığında arkadaşları onu bulamadı. Çıkışları gören kameraların hiçbirinde Brian yoktu.",
+   "speech": [
+    29.01,
+    34.77
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c5-shaffer_d.png",
+   "t0": 35.14,
+   "text": "Barın, bir inşaat alanına açılan servis kapısı vardı. Ama polise göre oradan fark edilmeden geçmek zordu.",
+   "speech": [
+    35.29,
+    41.45
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c5-shaffer_c.png",
+   "t0": 41.82,
+   "text": "Brian, Miami uçağına binmedi. Telefonundan gelen tek bir sinyal dışında, ondan hiçbir iz bulunamadı.",
+   "speech": [
+    41.97,
+    48.65
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c5-shaffer_a.png",
+   "t0": 49.02,
+   "text": "Sence Brian o bardan nasıl çıktı? Yorumlara yaz. Çünkü kameralara göre, o hâlâ içeride.",
+   "speech": [
+    49.17,
+    55.19
+   ]
+  }
+ ]
+}

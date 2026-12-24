@@ -1,0 +1,444 @@
+{
+ "audio": "/home/claude/w/v/j-tarih-derleme-tr/mix.wav",
+ "dur": 402.4,
+ "brand": "TARİHİN DİPNOTU",
+ "accent": [
+  236,
+  182,
+  84
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_tarih_a.png",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1228_t3-liberya_a.png",
+   "t0": 0.3,
+   "text": "Geçen hafta üç yüz otuz beş yıl süren bir savaşı, onbaşı bir ayıyı ve yirmi dakikalık bir kralı konuştuk. Bu hafta ise tarihin kenarında kalmış altı yeni hikâye var.",
+   "speech": [
+    0.38,
+    10.86
+   ],
+   "hook": "Tarihin dipnotlarından 6 hikâye"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_a.png",
+   "t0": 11.36,
+   "text": "Dünyanın öbür ucundan duyulan bir patlama. Bir imparatoru kaçıran tavşanlar. Seçmen sayısından fazla oy çıkan bir sandık.",
+   "speech": [
+    11.51,
+    18.53
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_b.png",
+   "t0": 18.95,
+   "text": "Endonezya'ya kadar giden Osmanlı topçuları, çalınınca ünlenen bir tablo ve bir milyar dolarlık iki pizza.",
+   "speech": [
+    19.1,
+    25.84
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t2-napolyon_a.png",
+   "t0": 26.16,
+   "text": "Hazırsan başlayalım. Burası Tarihin Dipnotu.",
+   "speech": [
+    26.31,
+    29.23
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_a.png",
+   "t0": 29.71,
+   "text": "Ağustos 1883. Endonezya'da, Java ile Sumatra arasındaki boğazda bulunan Krakatoa yanardağı aylardır huzursuz.",
+   "speech": [
+    31.26,
+    39.24
+   ],
+   "bolum": {
+    "no": "BÖLÜM 1",
+    "ad": "Tarihin en yüksek sesi"
+   },
+   "chip": "KRAKATOA · 1883"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_a.png",
+   "t0": 39.61,
+   "text": "26 Ağustos'ta patlamalar başlıyor. Ertesi sabah, saat onu iki geçe, en büyük patlama geliyor ve ada neredeyse tamamen yok oluyor.",
+   "speech": [
+    39.71,
+    48.55
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_b.png",
+   "t0": 49.05,
+   "text": "Altmış dört kilometre uzaktaki Norham Castle gemisinin kaptanı seyir defterine, mürettebatının yarısından fazlasının kulak zarının zarar gördüğünü yazıyor.",
+   "speech": [
+    49.2,
+    57.66
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_c.png",
+   "t0": 58.16,
+   "text": "Yüz altmış kilometre ötedeki Batavia'da, yani bugünkü Cakarta'da, bir gazhanenin basınç ölçeri yüz yetmiş iki desibelin üzerinde bir değer kaydediyor.",
+   "speech": [
+    58.2,
+    67.12
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_d.png",
+   "t0": 67.58,
+   "text": "Ses, Avustralya'da, Yeni Gine'de ve dört bin sekiz yüz kilometre uzaktaki Rodrigues Adası'nda duyuluyor. Oradakiler bunun uzak bir savaş gemisinin top sesleri olduğunu sanıyor.",
+   "speech": [
+    67.73,
+    77.19
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_d.png",
+   "t0": 77.445,
+   "text": "Basınç dalgası ise Dünya'nın etrafını her iki yönde üç dört kez dolaşıyor. Londra'dan Washington'a kadar barometreler günlerce aynı dalgayı yakalıyor.",
+   "speech": [
+    77.445,
+    87.325
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_c.png",
+   "t0": 87.72,
+   "text": "Patlama ve ardından gelen dev dalgalar on binlerce kişinin hayatına mal oluyor. Gökyüzüne savrulan kül yüzünden dünyanın birçok yerinde aylarca kızıl gün batımları görülüyor.",
+   "speech": [
+    87.82,
+    98.56
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t2-napolyon_a.png",
+   "t0": 99.06,
+   "text": "Temmuz 1807. Napolyon, Rusya ile Tilsit Antlaşması'nı imzalamış ve Avrupa'nın en güçlü adamı olmuş durumda.",
+   "speech": [
+    100.61,
+    107.95
+   ],
+   "bolum": {
+    "no": "BÖLÜM 2",
+    "ad": "Napolyon'u kaçıran tavşanlar"
+   },
+   "chip": "TİLSİT · 1807"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t2-napolyon_b.png",
+   "t0": 108.215,
+   "text": "Zaferi kutlamak için kurmay başkanı Mareşal Berthier bir tavşan avı düzenliyor. İmparator ve subaylar avlanacak, ardından ziyafet verilecek.",
+   "speech": [
+    108.365,
+    116.745
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t2-napolyon_a.png",
+   "t0": 117.245,
+   "text": "Ama bir sorun var. Berthier'in adamları yabani tavşan yakalamak yerine çiftçilerden evcil tavşanlar satın alıyor. Bazı anlatılara göre sayıları üç bine yakın.",
+   "speech": [
+    117.395,
+    127.975
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t2-napolyon_c.png",
+   "t0": 128.475,
+   "text": "Kafesler açılıyor. Tavşanlar kaçmak yerine avcılara doğru koşuyor. Aç kalmışlar ve insanları, kendilerini besleyen bakıcılar sanıyorlar.",
+   "speech": [
+    128.625,
+    137.345
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t2-napolyon_b.png",
+   "t0": 137.845,
+   "text": "General Thiébault'nun anılarına göre, tavşan sürüsü ne kamçıyla ne de bağırışlarla durdurulabiliyor. Fatihlerin fatihi, sonunda geri çekilmek zorunda kalıyor.",
+   "speech": [
+    137.945,
+    147.585
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t2-napolyon_d.png",
+   "t0": 148.085,
+   "text": "Hikâyenin farklı anlatımları var ve ayrıntıları abartılmış olabilir. Ama Avrupa'yı titreten bir imparatorun tavşanlar karşısında geri çekilmesi, tarihin en sevimli dipnotlarından biri.",
+   "speech": [
+    148.235,
+    159.915
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t3-liberya_a.png",
+   "t0": 160.415,
+   "text": "1927 yılı, Batı Afrika. Liberya'da Devlet Başkanı Charles King yeniden aday oluyor.",
+   "speech": [
+    161.815,
+    167.815
+   ],
+   "bolum": {
+    "no": "BÖLÜM 3",
+    "ad": "Tarihin en hileli seçimi"
+   },
+   "chip": "LİBERYA · 1927"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t3-liberya_b.png",
+   "t0": 168.315,
+   "text": "Rakibi, başkent Monrovia'nın eski belediye başkanı Thomas Faulkner. Resmi kayıtlara göre ülkede yaklaşık on dokuz bin kayıtlı seçmen var.",
+   "speech": [
+    168.465,
+    176.325
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t3-liberya_c.png",
+   "t0": 176.825,
+   "text": "Sayım bitiyor ve sonuç açıklanıyor: King, iki yüz yirmi dokuz bin beş yüz yirmi yedi oy almış. Faulkner ise sekiz bin dokuz yüz doksan iki.",
+   "speech": [
+    176.905,
+    185.065
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t3-liberya_a.png",
+   "t0": 185.565,
+   "text": "Yani kazanan aday, kayıtlı seçmen sayısının on katından fazla oy almış. Guinness Rekorlar Kitabı bu seçimi tarihin en hileli seçimi olarak kaydediyor.",
+   "speech": [
+    185.715,
+    194.275
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t3-liberya_a.png",
+   "t0": 194.775,
+   "text": "Ama Faulkner susmuyor. Hükümeti, insanları zorla çalıştırmak ve yurt dışına göndermekle suçluyor. Milletler Cemiyeti bir soruşturma başlatıyor.",
+   "speech": [
+    194.925,
+    202.225
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t3-liberya_d.png",
+   "t0": 202.705,
+   "text": "1930'da yayımlanan rapor, üst düzey yöneticilerin zorla çalıştırmadan çıkar sağladığını ortaya koyuyor. Meclis harekete geçiyor ve King istifa etmek zorunda kalıyor.",
+   "speech": [
+    202.855,
+    211.155
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_a.png",
+   "t0": 211.655,
+   "text": "On altıncı yüzyıl. Portekizliler, Hint Okyanusu'ndaki baharat yollarını ele geçirmek için kaleler kuruyor ve Malakka'yı ellerinde tutuyor.",
+   "speech": [
+    213.205,
+    220.265
+   ],
+   "bolum": {
+    "no": "BÖLÜM 4",
+    "ad": "Osmanlı topçuları Endonezya'da"
+   },
+   "chip": "AÇE · 1560'LAR"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_b.png",
+   "t0": 220.765,
+   "text": "Sumatra Adası'nın kuzeyindeki Açe Sultanlığı, Portekizlilere karşı savaşan en güçlü Müslüman devletlerden biri.",
+   "speech": [
+    220.915,
+    226.535
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_c.png",
+   "t0": 227.035,
+   "text": "Sultan Alaaddin Riayet Şah, 1560'larda İstanbul'a elçi gönderiyor ve Osmanlı'dan yardım istiyor.",
+   "speech": [
+    227.185,
+    232.625
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_a.png",
+   "t0": 233.125,
+   "text": "Kanuni Sultan Süleyman'ın ölümünden sonra tahta çıkan İkinci Selim bir filo hazırlatıyor ve komutasını Kurtoğlu Hızır Reis'e veriyor.",
+   "speech": [
+    233.275,
+    239.495
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_a.png",
+   "t0": 239.995,
+   "text": "Ancak Yemen'de büyük bir isyan çıkıyor ve filonun büyük kısmı oraya yönlendiriliyor. Açe'ye yalnızca birkaç gemi, toplar ve topçu ustaları ulaşabiliyor.",
+   "speech": [
+    240.145,
+    248.205
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_d.png",
+   "t0": 248.575,
+   "text": "Bu küçük yardım büyük bir iz bırakıyor. Osmanlı ustaları Açelilere top dökmeyi öğretiyor. On yedinci yüzyılın başında sultanlığın yaklaşık bin iki yüz tunç topu oluyor.",
+   "speech": [
+    248.725,
+    257.265
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t4-ace_d.png",
+   "t0": 257.765,
+   "text": "Kaynaklara göre Açe gemilerinin Osmanlı sancağı taşımasına bile izin veriliyor. İstanbul'dan binlerce kilometre uzakta, Osmanlı'nın izi bugün de anılıyor.",
+   "speech": [
+    257.885,
+    268.445
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t5-monalisa_a.png",
+   "t0": 268.71,
+   "text": "Ağustos 1911, Paris. Louvre Müzesi'nde çalışmış İtalyan işçi Vincenzo Peruggia, sabah erkenden beyaz bir iş önlüğüyle müzede dolaşıyor.",
+   "speech": [
+    270.11,
+    279.57
+   ],
+   "bolum": {
+    "no": "BÖLÜM 5",
+    "ad": "Çalınınca ünlenen tablo"
+   },
+   "chip": "PARİS · 1911"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t5-monalisa_d.png",
+   "t0": 280.07,
+   "text": "Kimse ona dikkat etmiyor. Peruggia Mona Lisa'yı duvardan indiriyor, bir servis merdiveninde çerçeveyi söküyor ve tabloyu önlüğünün altına saklayıp çıkıyor.",
+   "speech": [
+    280.22,
+    288.72
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t5-monalisa_b.png",
+   "t0": 289.22,
+   "text": "Hırsızlık ancak ertesi gün fark ediliyor. Polis herkesten şüpheleniyor. Şair Guillaume Apollinaire tutuklanıyor, genç ressam Pablo Picasso sorgulanıyor. İkisi de suçsuz çıkıyor.",
+   "speech": [
+    289.37,
+    299.75
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t5-monalisa_c.png",
+   "t0": 300.2,
+   "text": "O güne kadar Mona Lisa, uzmanların bildiği değerli bir tablo. Ama gazeteler hırsızlığı manşetlere taşıyınca bütün dünya onu konuşmaya başlıyor.",
+   "speech": [
+    300.35,
+    308.63
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t5-monalisa_a.png",
+   "t0": 309.13,
+   "text": "Müze yeniden açıldığında binlerce kişi, sadece tablonun duvarda bıraktığı boşluğa bakmak için geliyor.",
+   "speech": [
+    309.28,
+    315.1
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t5-monalisa_d.png",
+   "t0": 315.6,
+   "text": "Peruggia tabloyu iki yılı aşkın süre evinde saklıyor. 1913'te Floransa'da bir sanat tüccarına satmaya çalışıyor ve yakalanıyor. Tablo Louvre'a geri dönüyor ve artık dünyanın en ünlü tablosu.",
+   "speech": [
+    315.75,
+    327.73
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t6-pizza_a.png",
+   "t0": 328.23,
+   "text": "Mayıs 2010. Bitcoin henüz bir yaşında bile değil. Onu sadece bir avuç bilgisayar meraklısı tanıyor.",
+   "speech": [
+    329.78,
+    335.82
+   ],
+   "bolum": {
+    "no": "BÖLÜM 6",
+    "ad": "Tarihin en pahalı pizzası"
+   },
+   "chip": "FLORIDA · 2010"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t6-pizza_b.png",
+   "t0": 336.32,
+   "text": "Florida'da yaşayan programcı Laszlo Hanyecz, bir internet forumuna ilan veriyor: İki büyük pizza getirene on bin bitcoin ödeyecek.",
+   "speech": [
+    336.42,
+    344.16
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t6-pizza_c.png",
+   "t0": 344.66,
+   "text": "Birkaç gün sonra Kaliforniyalı bir bitcoin meraklısı teklifi kabul ediyor ve yaklaşık yirmi beş dolar ödeyerek iki pizza siparişi veriyor.",
+   "speech": [
+    344.81,
+    351.61
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t6-pizza_c.png",
+   "t0": 352.11,
+   "text": "22 Mayıs 2010'da pizzalar kapıya geliyor. O gün on bin bitcoinin değeri yalnızca kırk bir dolar civarında. Guinness bunu bitcoinle yapılan ilk ticari alışveriş olarak kaydediyor.",
+   "speech": [
+    352.26,
+    363.48
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t6-pizza_d.png",
+   "t0": 363.98,
+   "text": "Yıllar içinde bitcoinin değeri katlanarak artıyor. 2025'e gelindiğinde o on bin bitcoin bir milyar dolardan fazla ediyor. Ve 22 Mayıs, Bitcoin Pizza Günü olarak kutlanıyor.",
+   "speech": [
+    364.13,
+    375.87
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_a.png",
+   "t0": 376.37,
+   "text": "Bir yanardağ dünyanın öbür ucuna seslendi. Tavşanlar bir imparatoru kaçırdı. Bir sandıktan seçmenden fazla oy çıktı.",
+   "speech": [
+    377.92,
+    385.96
+   ],
+   "bolum": {
+    "no": "",
+    "ad": "Kapanış"
+   }
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t5-monalisa_c.png",
+   "t0": 386.46,
+   "text": "Osmanlı topçuları Endonezya'ya ulaştı, çalınan bir tablo ünlendi ve iki pizza bir servete mal oldu.",
+   "speech": [
+    386.61,
+    392.87
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t6-pizza_a.png",
+   "t0": 393.37,
+   "text": "Peki sence bu haftanın en şaşırtıcı hikâyesi hangisiydi? Yorumlara yaz. Bir sonraki dipnotta görüşmek üzere.",
+   "speech": [
+    393.52,
+    399.9
+   ]
+  }
+ ]
+}

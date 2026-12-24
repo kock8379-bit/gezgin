@@ -1,0 +1,89 @@
+{
+ "audio": "/home/claude/w/v/t1-krakatoa/mix.wav",
+ "dur": 73.67,
+ "brand": "TARİHİN DİPNOTU",
+ "accent": [
+  236,
+  182,
+  84
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_tarih_a.png",
+ "teaser": "Büyük Napolyon'u hangi hayvanlar kaçırdı?",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_a.png",
+   "t0": 0.0,
+   "text": "Tarihin en yüksek sesi, tam dört bin sekiz yüz kilometre öteden duyuldu. Ve o sesi çıkaran bir dağdı.",
+   "speech": [
+    0.0,
+    8.32
+   ],
+   "hook": "Tarihin en yüksek sesi"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_a.png",
+   "t0": 8.69,
+   "text": "27 Ağustos 1883, sabah saat onu iki geçe. Endonezya'daki Krakatoa yanardağı, art arda gelen patlamaların en büyüğüyle paramparça oldu.",
+   "speech": [
+    8.84,
+    19.42
+   ],
+   "chip": "KRAKATOA · 1883"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_b.png",
+   "t0": 19.79,
+   "text": "Ses, Hint Okyanusu'nun ortasındaki Rodrigues Adası'na kadar ulaştı. Oradakiler, uzaktan gelen ağır top sesleri duyduklarını sandı.",
+   "speech": [
+    19.94,
+    28.26
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_c.png",
+   "t0": 28.63,
+   "text": "Altmış dört kilometre uzaktaki Norham Castle gemisinin kaptanı, mürettebatının yarısından fazlasının kulak zarının zarar gördüğünü yazdı.",
+   "speech": [
+    28.78,
+    36.18
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_d.png",
+   "t0": 36.55,
+   "text": "Yüz altmış kilometre ötedeki Batavia'da, bir gazhanenin basınç ölçeri yüz yetmiş iki desibelin üzerinde bir değer kaydetti.",
+   "speech": [
+    36.7,
+    43.48
+   ],
+   "chip": "BATAVIA · 1883"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_d.png",
+   "t0": 43.85,
+   "text": "Patlamanın basınç dalgası Dünya'nın etrafını her iki yönde üç dört kez dolaştı. Dünyanın dört bir yanındaki barometreler günlerce aynı dalgayı yakaladı.",
+   "speech": [
+    44.0,
+    53.36
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_c.png",
+   "t0": 53.73,
+   "text": "Patlama ve ardından gelen dev dalgalar on binlerce kişinin hayatına mal oldu. Yüz altmış beş kıyı köyü haritadan silindi.",
+   "speech": [
+    53.88,
+    61.32
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t1-krakatoa_a.png",
+   "t0": 61.69,
+   "text": "Sence bir ses gerçekten Dünya'yı dolaşabilir mi? Yorumlara yaz. Çünkü Krakatoa'nın sesi dolaştı ve bu yüzden o, tarihin en yüksek sesi.",
+   "speech": [
+    61.84,
+    71.82
+   ]
+  }
+ ]
+}

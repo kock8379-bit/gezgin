@@ -1,0 +1,89 @@
+{
+ "audio": "/home/claude/w/v/t5-monalisa/mix.wav",
+ "dur": 66.22,
+ "brand": "TARİHİN DİPNOTU",
+ "accent": [
+  236,
+  182,
+  84
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_tarih_a.png",
+ "teaser": "Tarihin en pahalı pizzası: 1 milyar dolar.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1228_t5-monalisa_a.png",
+   "t0": 0.0,
+   "text": "Bilmece: 1911'de çalınınca dünyanın en ünlü tablosu olan eser hangisi? Yıldızlı Gece mi, Çığlık mı, yoksa Mona Lisa mı? Üç, iki, bir!",
+   "speech": [
+    0.15,
+    9.53
+   ],
+   "hook": "Yıldızlı Gece? Çığlık? Mona Lisa?"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t5-monalisa_d.png",
+   "t0": 9.9,
+   "text": "Cevap: Mona Lisa! Üstelik onu çalan kişi, Louvre'da çalışmış bir İtalyan işçiydi.",
+   "speech": [
+    10.05,
+    18.89
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t5-monalisa_b.png",
+   "t0": 19.26,
+   "text": "Ağustos 1911. Vincenzo Peruggia sabah erkenden, beyaz bir iş önlüğüyle müzede dolaşıyordu. Ve tabloyu duvardan indirdi.",
+   "speech": [
+    19.41,
+    28.59
+   ],
+   "chip": "PARİS · 1911"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t5-monalisa_b.png",
+   "t0": 28.88,
+   "text": "Bir servis merdiveninde çerçeveyi söktü, tabloyu önlüğünün altına sakladı ve müzeden çıkıp gitti.",
+   "speech": [
+    29.03,
+    35.17
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t5-monalisa_c.png",
+   "t0": 35.54,
+   "text": "Hırsızlık ancak ertesi gün fark edildi. Şüpheliler arasında şair Apollinaire ve ressam Picasso bile vardı.",
+   "speech": [
+    35.69,
+    42.29
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t5-monalisa_a.png",
+   "t0": 42.62,
+   "text": "Müze yeniden açıldığında binlerce kişi, sadece tablonun duvarda bıraktığı boşluğa bakmak için geldi.",
+   "speech": [
+    42.77,
+    48.21
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t5-monalisa_d.png",
+   "t0": 48.58,
+   "text": "Peruggia tabloyu iki yılı aşkın süre evinde sakladı. 1913'te Floransa'da bir sanat tüccarına satmaya çalışınca yakalandı.",
+   "speech": [
+    48.73,
+    55.97
+   ],
+   "chip": "FLORANSA · 1913"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t5-monalisa_d.png",
+   "t0": 56.34,
+   "text": "Doğru bildin mi? Yorumlara yaz. Çünkü bu bilmecenin cevabı hep aynı: çalınınca ünlenen o tablo Mona Lisa'ydı.",
+   "speech": [
+    56.49,
+    64.37
+   ]
+  }
+ ]
+}

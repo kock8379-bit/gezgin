@@ -1,0 +1,88 @@
+{
+ "audio": "/home/claude/w/v/c2-valentich/mix.wav",
+ "dur": 73.84,
+ "brand": "KAPANMAYAN DOSYALAR",
+ "accent": [
+  222,
+  72,
+  64
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_suc_b.png",
+ "teaser": "Asansördeki 2 dakikalık gizemli kayıt.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1228_c2-valentich_a.png",
+   "t0": 0.0,
+   "text": "Genç bir pilotun telsizdeki son sözleri şunlardı: Bu bir uçak değil.",
+   "speech": [
+    0.15,
+    4.71
+   ],
+   "hook": "Bu bir uçak değil"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c2-valentich_a.png",
+   "t0": 5.08,
+   "text": "21 Ekim 1978, akşam. Yirmi yaşındaki Frederick Valentich, küçük bir Cessna ile Avustralya'nın Bass Boğazı üzerinden King Adası'na uçuyordu.",
+   "speech": [
+    5.23,
+    15.61
+   ],
+   "chip": "BASS BOĞAZI · 1978"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c2-valentich_b.png",
+   "t0": 15.93,
+   "text": "Melbourne'deki uçuş kontrolüne, yakınında başka bir uçak olup olmadığını sordu. Kontrol, bölgede bilinen bir trafik olmadığını söyledi.",
+   "speech": [
+    16.08,
+    23.9
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c2-valentich_c.png",
+   "t0": 24.27,
+   "text": "Valentich, büyük ve ışıklı bir cismin uçağının üstünde dolaştığını anlattı. Cisim bir görünüp bir kayboluyordu.",
+   "speech": [
+    24.42,
+    31.96
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c2-valentich_c.png",
+   "t0": 32.32,
+   "text": "Sonra motorunun düzensiz çalıştığını bildirdi. Ve son cümlesi geldi: Bu bir uçak değil. Ardından telsizden metalik, sürtünen sesler duyuldu.",
+   "speech": [
+    32.47,
+    42.89
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c2-valentich_b.png",
+   "t0": 43.26,
+   "text": "Ne Valentich ne de uçağı bir daha görüldü. Arama birkaç gün sonra sonuçsuz bırakıldı.",
+   "speech": [
+    43.41,
+    48.65
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c2-valentich_d.png",
+   "t0": 49.02,
+   "text": "Beş yıl sonra Flinders Adası'nda, onun uçağıyla aynı seriden bir Cessna'ya ait olabilecek bir parça kıyıya vurdu. Ama kesin bağlantı kurulamadı.",
+   "speech": [
+    49.17,
+    58.13
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c2-valentich_a.png",
+   "t0": 58.5,
+   "text": "Uzmanlar yönünü kaybeden pilotun denize düştüğünü düşünüyor, başkaları UFO diyor. Sence o gece ne gördü? Yorumlara yaz. Çünkü son sözleri hâlâ yankılanıyor: bu bir uçak değil.",
+   "speech": [
+    58.65,
+    71.99
+   ]
+  }
+ ]
+}

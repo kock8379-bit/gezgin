@@ -1,0 +1,88 @@
+{
+ "audio": "/home/claude/w/v/t3-liberya/mix.wav",
+ "dur": 53.72,
+ "brand": "TARİHİN DİPNOTU",
+ "accent": [
+  236,
+  182,
+  84
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_tarih_a.png",
+ "teaser": "Osmanlı topçuları Endonezya'ya kadar gitti.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1228_t3-liberya_a.png",
+   "t0": 0.0,
+   "text": "Tarihin en hileli seçiminde, kazanan aday ülkedeki seçmen sayısının on katından fazla oy aldı.",
+   "speech": [
+    0.15,
+    6.41
+   ],
+   "hook": "Seçmenden 10 kat fazla oy"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t3-liberya_b.png",
+   "t0": 6.78,
+   "text": "Yıl 1927. Batı Afrika'daki Liberya'da Devlet Başkanı Charles King yeniden aday oldu.",
+   "speech": [
+    6.93,
+    12.71
+   ],
+   "chip": "LİBERYA · 1927"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t3-liberya_c.png",
+   "t0": 13.08,
+   "text": "Rakibi, başkent Monrovia'nın eski belediye başkanı Thomas Faulkner'dı.",
+   "speech": [
+    13.23,
+    17.17
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t3-liberya_b.png",
+   "t0": 17.54,
+   "text": "Resmi sonuçlara göre ülkede kayıtlı seçmen sayısı yaklaşık on dokuz bindi.",
+   "speech": [
+    17.69,
+    21.43
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t3-liberya_a.png",
+   "t0": 21.8,
+   "text": "Ama sayım bittiğinde King'in hanesinde tam iki yüz yirmi dokuz bin beş yüz yirmi yedi oy vardı.",
+   "speech": [
+    21.95,
+    26.99
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t3-liberya_a.png",
+   "t0": 27.36,
+   "text": "Bu seçim, Guinness Rekorlar Kitabı'na tarihin en hileli seçimi olarak geçti.",
+   "speech": [
+    27.51,
+    31.69
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t3-liberya_d.png",
+   "t0": 32.06,
+   "text": "Hikâye burada bitmedi. Faulkner hükümeti zorla çalıştırmayla suçladı. Milletler Cemiyeti soruşturmasının ardından King, 1930'da istifa etti.",
+   "speech": [
+    32.21,
+    41.67
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t3-liberya_a.png",
+   "t0": 42.04,
+   "text": "Sence sandıktan seçmenden fazla oy çıkarsa, o seçim sayılır mı? Yorumlara yaz. Çünkü bu sorunun cevabı, tarihin en hileli seçiminde saklı.",
+   "speech": [
+    42.19,
+    51.87
+   ]
+  }
+ ]
+}

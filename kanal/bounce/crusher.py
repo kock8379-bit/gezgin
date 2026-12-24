@@ -1,6 +1,7 @@
 import numpy as np, math, sys, json
 from engine import *
-R=440; BR=13; SPEED=520; ARMS=3; ARML0=130; ARMG=7.5; ARMW=16; HUB=46; GAME=42.0; TAIL=2.5
+import os
+R=440; BR=13; SPEED=520; ARMS=int(os.environ.get("ARMS","3")); ARML0=130; ARMG=7.5; ARMW=16; HUB=46; GAME=42.0; TAIL=2.5
 PAL=["RED","BLUE","GREEN","YELLOW","PURPLE","ORANGE","PINK","CYAN"]
 class Sim:
     def __init__(s,seed,psplit,w0,wacc):

@@ -1,0 +1,88 @@
+{
+ "audio": "/home/claude/w/v/c1-tacmucevher/mix.wav",
+ "dur": 74.78,
+ "brand": "KAPANMAYAN DOSYALAR",
+ "accent": [
+  222,
+  72,
+  64
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_suc_b.png",
+ "teaser": "Pilotun son sözü: Bu bir uçak değil.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1228_c1-tacmucevher_a.png",
+   "t0": 0.0,
+   "text": "Kralın ziyaretinden dört gün önce, krallığın mücevherleri kilitli bir kasadan sırra kadem bastı. Ve kasa zorlanmamıştı.",
+   "speech": [
+    0.0,
+    9.4
+   ],
+   "hook": "Kasa zorlanmamıştı"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c1-tacmucevher_b.png",
+   "t0": 9.77,
+   "text": "Temmuz 1907, Dublin. Şatonun kulesinde, Aziz Patrick Nişanı'nın elmas ve zümrütlü mücevherleri saklanıyordu.",
+   "speech": [
+    9.92,
+    18.72
+   ],
+   "chip": "DUBLİN · 1907"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c1-tacmucevher_a.png",
+   "t0": 19.09,
+   "text": "Kasa, güvenli odanın kapısından sığmadığı için Silah Dairesi şefi Sir Arthur Vicars'ın kütüphanesine konmuştu.",
+   "speech": [
+    19.17,
+    26.39
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c1-tacmucevher_a.png",
+   "t0": 26.76,
+   "text": "6 Temmuz'da kasa açıldı. Mücevherler yoktu. Kral Yedinci Edward'ın ziyaretine sadece dört gün kalmıştı.",
+   "speech": [
+    26.91,
+    34.79
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c1-tacmucevher_d.png",
+   "t0": 35.16,
+   "text": "Kasada zorlama izi yoktu. Hırsız büyük ihtimalle çalınmış ya da kopyalanmış bir anahtar kullanmıştı. Kasanın iki anahtarı da Vicars'taydı.",
+   "speech": [
+    35.31,
+    44.91
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c1-tacmucevher_c.png",
+   "t0": 45.28,
+   "text": "Garip bir ayrıntı daha var. Anlatılana göre Vicars bir sabah uyandığında, bir şaka sonucu mücevherleri kendi boynunda bulmuştu.",
+   "speech": [
+    45.43,
+    53.45
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c1-tacmucevher_d.png",
+   "t0": 53.82,
+   "text": "Vicars, meslektaşı Francis Shackleton'ı suçladı. Ünlü kâşif Ernest Shackleton'ın kardeşiydi. Ama komisyon onu akladı.",
+   "speech": [
+    53.97,
+    61.93
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_c1-tacmucevher_a.png",
+   "t0": 62.3,
+   "text": "Mücevherler bir daha hiç bulunmadı. Sence kasanın anahtarı kimdeydi? Yorumlara yaz. Çünkü kral gelmeden kaybolan o mücevherler, hâlâ kayıp.",
+   "speech": [
+    62.45,
+    72.93
+   ]
+  }
+ ]
+}

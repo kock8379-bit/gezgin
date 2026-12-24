@@ -1,4 +1,6 @@
-# Hafta 2026-12-28 → 2027-01-03 — Durum (1. gün: 2026-12-23)
+# Hafta 2026-12-28 → 2027-01-03 — Durum (1. gün: 2026-12-23, 2. gün: 2026-12-24)
+
+**TÜM VİDEOLAR TESLİM EDİLDİ (24 Ara 2026)** — 6+1 Tarihin Dipnotu, 6+1 Kapanmayan Dosyalar, 7 Pop Physics, 2 kapak; yükleme listesi gönderildi (`yukleme_listesi.md`). Bu hafta için başka iş yok.
 
 BÜTÇE MODU geçerli (1 Ocak 2027'ye kadar): resimler yalnız `kontrol=toplu`, Short başına ≤4 kare, uzun başına ≤8 kare, video üretimi yok.
 OLD CASE FILES ARCHIVE durduruldu: İngilizce metin/ses/video yok.
@@ -32,12 +34,19 @@ Teaser (YARIN kutusu): her video bir sonrakinin hook cümlesini kullansın; Cuma
   - **Bu hafta şimdiye kadar istenen kare: 55 (48 + 7). Kullanılacak: 48.** Kareler yalnız run artifact'larında (`ses-<run_id>/resim/`, 14 gün; düzeltilmiş 7 kare 51289763225'ten alınacak). kanal/img'ye konmadı.
   - Sahne→kare eşlemesi: `sahne_plani.json` (anahtar = slug, sahne no → kare adı). Bilmecelerde 1. sahne cevabı göstermiyor (Napolyon_a: tavşan yok; Mona Lisa_a: boş duvar).
 
-## Yarın (2. gün) yapılacak
-- [ ] Seslendirme (≤4 istek): `w1228_tarih_uzun.txt` (3 bölüm = 3 istek; ilk cümle tarih_41 düzeltmesi) + `w1228_uzun_tr.txt` (Earhart, 1 istek). Stil: tarih → canlı/sıcak; uzun suç → gizemli belgesel.
-- [ ] Uzun video kareleri (16:9, toplu): Earhart ≤8 kare; tarih derlemesi Short karelerini (bulanık arka planlı) tekrar kullanır, gerekirse ≤2 yeni kare. Tek JSON.
-- [ ] Render: 12 Short (render_anim.py: kelime altyazısı, hook, çip, teaser, maskot, döngü sonu) + 2 uzun (render_anim16.py), betikler kanal/anim/w1221/ örnek alınarak kanal/anim/w1228/.
-- [ ] verify_audio + burst_check, kapaklar 1280x720, Pop Physics 7 video, teslim + yükleme listesi.
-- [ ] Not: Tarihin Dipnotu tip karşılaştırma raporu (25 Aralık civarı, PIPELINE) hâlâ yapılacak.
+## Bitti (24 Ara, 2. gün)
+- [x] Seslendirme 4 istek (Bodi, gemini-3.8-flash-tts): run **51545042866** `w1228-tarih-uzun-1/2/3` (167/110/130 sn; ilk cümle tarih_41 pizza hook düzeltmesi) · run **51545057661** `w1228-uzun-tr` (Earhart, 279 sn). Tam kayıtlar `ses/*.flac`.
+  - Bölme: tools/split_bodi.py → `sahne_hizalama/uzun/` (tu1/tu2/tu3/ea json + satır dosyaları). tu3 son iki satır (14–15) Whisper'da eşleşmedi → enerjiyle elle kesildi (json'da not var). Düşük eşleşmeler (tu1_09, tu2_03, tu2_09, ea_12, ea_15, ea_21) Whisper ile dinlendi: sayı/özel ad yazımı farkı, okuma doğru.
+  - tarih_41 artık doğru okunuyor (t6-pizza Whisper eşleşmesi 0.81).
+- [x] Kareler: `tools/resim/w1228_uzun_toplu.json` (16:9, 8 kare, Earhart), toplu run **51545169813** (batches/0fjsdl4i207h87tygds38x38dniypuo1nr0b), 8/8. ea_b'de siyah bant vardı → yeniden üretmeden kırpıldı. Tarih derlemesi Short karelerini tekrar kullandı (yeni kare yok).
+  - **Bu hafta istenen toplam kare: 63 (55 + 8).**
+- [x] Render: 12 Short (render_anim.py; kelime altyazısı, hook, çip, teaser, maskot, döngü sonu, sahneye göre hafif efekt) + 2 uzun (render_anim16.py: Earhart 4:36, tarih derleme 6:42). Betikler `kanal/anim/w1228/`, planlar `kanal/anim/planlar/w1228_*`.
+  - Not: tarih derlemesi 6:42 (PIPELINE 8–10 dk diyor) — metin 870 kelimeydi; ek seslendirme yapılmadı (bütçe).
+- [x] verify (Whisper, eşleşme>0.75): 14 konuşmalı video OK; burst_check hepsi temiz.
+- [x] Kapaklar 1280x720 (Earhart, tarih derleme).
+- [x] Pop Physics 7: crusher 4 bıçak (ARMS=4, seed 52, ps .35, 37.2 sn'de ezildi), grow seed2 g3.0, ringrace 74 (foto finiş), colorwar 62 (25 lider değişimi), crusher 2 bıçak (ARMS=2, seed 62), grow seed1 g4.0, colorwar6 60. crusher.py'ye ARMS ortam değişkeni eklendi. Baş/son soru bandı qtext.py. volumedetect: ortalama −14.8…−16.4 dB, tepe ≤ −0.2 dB (normal).
+- [x] Teslim (SendUserFile, teslim_20261224) + yükleme listesi (SendUserMessage).
+- [ ] Hâlâ yapılacak: Tarihin Dipnotu tip karşılaştırma raporu (PIPELINE, 25 Aralık civarı) — bu çalıştırmada yapılmadı.
 
 ## Doğruluk notları
 - Krakatoa: "172 dB" Batavia gazhanesindeki basınç ölçerin kaydı (~160 km); Rodrigues ~4.800 km ("uzak ağır top sesleri"); dalga "her iki yönde 3–4 kez" dolaştı; ölü sayısı tahminleri 36.417 (Hollanda) – 120.000+ → metin "on binlerce" diyor.

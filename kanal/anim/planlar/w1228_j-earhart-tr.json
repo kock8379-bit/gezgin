@@ -1,0 +1,319 @@
+{
+ "audio": "/home/claude/w/v/j-earhart-tr/mix.wav",
+ "dur": 276.21,
+ "brand": "KAPANMAYAN DOSYALAR",
+ "accent": [
+  222,
+  72,
+  64
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_suc_b.png",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_a.png",
+   "t0": 0.3,
+   "text": "2 Temmuz 1937. Pasifik Okyanusu'nun ortasında, küçük bir adanın kıyısında bir gemi telsizini dinliyor.",
+   "speech": [
+    0.3,
+    10.62
+   ],
+   "chip": "PASİFİK OKYANUSU · 2 TEMMUZ 1937",
+   "hook": "Son mesaj. Sonra sessizlik."
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_f.png",
+   "t0": 11.12,
+   "text": "Beklenen ses, dünyanın en ünlü kadın pilotu Amelia Earhart'ın sesi. Ama o ses bir daha hiç gelmeyecek.",
+   "speech": [
+    11.27,
+    20.17
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_b.png",
+   "t0": 20.67,
+   "text": "Amelia Earhart 1897'de Kansas'ta doğdu. Gençken bir hava gösterisinde uçakları gördü ve hayatı değişti.",
+   "speech": [
+    22.22,
+    30.8
+   ],
+   "bolum": {
+    "no": "BÖLÜM 1",
+    "ad": "Gökyüzünün kraliçesi"
+   },
+   "chip": "KANSAS · 1897"
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_b.png",
+   "t0": 31.3,
+   "text": "1932'de Atlantik Okyanusu'nu tek başına geçen ilk kadın pilot oldu. Artık bütün dünya onu tanıyordu.",
+   "speech": [
+    31.45,
+    39.63
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_d.png",
+   "t0": 40.09,
+   "text": "Ama Earhart'ın aklında daha büyük bir hedef vardı: Dünya'yı ekvator boyunca dolaşan ilk pilot olmak.",
+   "speech": [
+    40.24,
+    48.34
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_c.png",
+   "t0": 48.84,
+   "text": "Bu uçuş için iki motorlu bir Lockheed Electra hazırlandı. Yanında, deneyimli seyrüsefer uzmanı Fred Noonan vardı.",
+   "speech": [
+    48.99,
+    56.89
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_d.png",
+   "t0": 57.39,
+   "text": "Haziran 1937'de Kaliforniya'dan doğuya doğru yola çıktılar. Güney Amerika, Afrika, Hindistan ve Güneydoğu Asya'yı geçtiler.",
+   "speech": [
+    57.54,
+    67.12
+   ],
+   "chip": "KALİFORNİYA · HAZİRAN 1937"
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_c.png",
+   "t0": 67.48,
+   "text": "Bir ay sonra Yeni Gine'deki Lae kasabasına vardılar. Yolculuğun otuz beş bin kilometreden fazlası tamamlanmıştı.",
+   "speech": [
+    67.63,
+    75.45
+   ],
+   "chip": "LAE · YENİ GİNE"
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_d.png",
+   "t0": 75.91,
+   "text": "Geriye en zor bölüm kalmıştı: Pasifik'in ortasındaki minicik Howland Adası'na, binlerce kilometrelik açık deniz uçuşu.",
+   "speech": [
+    77.46,
+    85.84
+   ],
+   "bolum": {
+    "no": "BÖLÜM 2",
+    "ad": "Howland Adası'na son uçuş"
+   }
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_a.png",
+   "t0": 86.34,
+   "text": "Howland Adası yaklaşık iki buçuk kilometre uzunluğundaydı. Okyanusun ortasında, havadan bakınca bir toz tanesi gibiydi.",
+   "speech": [
+    86.49,
+    93.77
+   ],
+   "chip": "HOWLAND ADASI"
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_a.png",
+   "t0": 94.27,
+   "text": "Adanın yakınında, ABD Sahil Güvenlik gemisi Itasca bekliyordu. Görevi, telsizle uçağı adaya yönlendirmekti.",
+   "speech": [
+    94.42,
+    101.82
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_c.png",
+   "t0": 102.32,
+   "text": "2 Temmuz sabahı Earhart ve Noonan, ağzına kadar yakıt dolu Electra ile Lae'den havalandı.",
+   "speech": [
+    102.47,
+    107.89
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_e.png",
+   "t0": 108.39,
+   "text": "Gece boyunca uçtular. Sabaha karşı Itasca, Earhart'ın sesini telsizde duymaya başladı. Ama iki taraf birbiriyle düzgün iletişim kuramıyordu.",
+   "speech": [
+    108.54,
+    117.84
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_e.png",
+   "t0": 118.34,
+   "text": "Earhart yakıtının azaldığını ve adayı göremediğini söyledi. Sesi giderek daha endişeli geliyordu.",
+   "speech": [
+    118.49,
+    124.41
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_f.png",
+   "t0": 124.91,
+   "text": "Saat sekizi kırk üç geçe son mesajı geldi: Bir hat üzerindeyiz, yüz elli yedi, üç yüz otuz yedi. Sonra sessizlik.",
+   "speech": [
+    125.06,
+    133.5
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_a.png",
+   "t0": 134.0,
+   "text": "O gün ABD Donanması ve Sahil Güvenlik, o güne kadarki en büyük deniz ve hava aramalarından birini başlattı.",
+   "speech": [
+    135.55,
+    143.95
+   ],
+   "bolum": {
+    "no": "BÖLÜM 3",
+    "ad": "Büyük arama"
+   }
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_f.png",
+   "t0": 144.45,
+   "text": "Gemiler ve uçaklar haftalarca okyanusu taradı. Ama ne uçaktan ne de iki pilottan bir iz bulunabildi.",
+   "speech": [
+    144.6,
+    153.02
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_d.png",
+   "t0": 153.52,
+   "text": "Bir buçuk yıl sonra Amelia Earhart hukuken ölü ilan edildi. Ve onlarca yıl sürecek bir gizem başladı.",
+   "speech": [
+    153.67,
+    161.61
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_h.png",
+   "t0": 162.11,
+   "text": "Birinci teori en basit olanı: Yakıtı biten Electra, Howland yakınlarında okyanusa düştü ve derin sulara gömüldü.",
+   "speech": [
+    163.66,
+    171.24
+   ],
+   "bolum": {
+    "no": "BÖLÜM 4",
+    "ad": "Teori 1: Okyanusa düştü"
+   }
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_h.png",
+   "t0": 171.74,
+   "text": "Bu teoriyi savunanlar yıllardır deniz tabanını sonar cihazlarıyla tarıyor. Ama uçağın enkazı henüz bulunamadı.",
+   "speech": [
+    171.89,
+    179.99
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_g.png",
+   "t0": 180.49,
+   "text": "İkinci teori, uçağın güneydeki Gardner Adası'na, bugünkü adıyla Nikumaroro'ya zorunlu iniş yaptığını söylüyor.",
+   "speech": [
+    182.04,
+    189.32
+   ],
+   "bolum": {
+    "no": "BÖLÜM 5",
+    "ad": "Teori 2: Nikumaroro"
+   },
+   "chip": "NİKUMARORO"
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_g.png",
+   "t0": 189.82,
+   "text": "1940'ta bu ıssız adada kemikler bulundu. O zaman Fiji'de bir doktor, kemiklerin büyük ihtimalle bir erkeğe ait olduğuna karar verdi.",
+   "speech": [
+    189.97,
+    199.13
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_d.png",
+   "t0": 199.63,
+   "text": "Sonra kemikler kayboldu. Yıllar sonra bir araştırmacı, eski ölçümleri yeniden inceledi ve Earhart'a ait olma ihtimalinin yüksek olduğunu öne sürdü.",
+   "speech": [
+    199.78,
+    209.64
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_e.png",
+   "t0": 210.14,
+   "text": "Üçüncü teoriye göre ise Earhart ve Noonan, Japonların kontrolündeki adalara düştü ve esir alındı.",
+   "speech": [
+    211.69,
+    217.57
+   ],
+   "bolum": {
+    "no": "BÖLÜM 6",
+    "ad": "Teori 3: Esir alındı"
+   }
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_f.png",
+   "t0": 218.07,
+   "text": "2017'de bu teoriyi kanıtladığı söylenen bir fotoğraf ortaya çıktı. Ama fotoğrafın, uçuştan önce yayımlanmış bir kitapta olduğu anlaşıldı.",
+   "speech": [
+    218.22,
+    226.72
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_g.png",
+   "t0": 227.22,
+   "text": "2026'da bir ekip, Nikumaroro'nun lagününde uydu görüntülerinde fark edilen garip bir cismi incelemeye gitti.",
+   "speech": [
+    228.77,
+    235.31
+   ],
+   "bolum": {
+    "no": "BÖLÜM 7",
+    "ad": "2026 seferi"
+   },
+   "chip": "2026"
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_g.png",
+   "t0": 235.81,
+   "text": "Sonuç hayal kırıklığıydı: Cismin Electra'nın parçası olduğuna dair kesin bir kanıt bulunamadı. Yalnızca incelenmek üzere bir metal boru çıkarıldı.",
+   "speech": [
+    235.96,
+    245.94
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_b.png",
+   "t0": 246.44,
+   "text": "Aradan neredeyse doksan yıl geçti. Amelia Earhart'ın uçağı hâlâ kayıp ve gizem hâlâ çözülemedi.",
+   "speech": [
+    246.59,
+    254.61
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_h.png",
+   "t0": 255.11,
+   "text": "Belki bir gün bir sonar ekranında, okyanus tabanında yatan bir kanat belirecek. Belki de bu dosya hiç kapanmayacak.",
+   "speech": [
+    255.26,
+    263.14
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare16/w1228_ea_a.png",
+   "t0": 263.64,
+   "text": "Sence Amelia Earhart'a ne oldu? Okyanusa mı düştü, bir adaya mı indi, yoksa esir mi alındı? Yorumlara yaz.",
+   "speech": [
+    263.79,
+    273.71
+   ]
+  }
+ ]
+}

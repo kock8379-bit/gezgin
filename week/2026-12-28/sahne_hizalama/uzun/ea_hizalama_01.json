@@ -1,0 +1,250 @@
+[
+ {
+  "no": 1,
+  "metin": "2 Temmuz 1937. Pasifik Okyanusu'nun ortasında, küçük bir ada",
+  "eslesme": 1.0,
+  "bas": 0,
+  "sure": 11.0,
+  "uyari": false
+ },
+ {
+  "no": 2,
+  "metin": "Beklenen ses, dünyanın en ünlü kadın pilotu Amelia Earhart'ı",
+  "eslesme": 0.82,
+  "bas": 11.0,
+  "sure": 9.99,
+  "uyari": false
+ },
+ {
+  "no": 3,
+  "metin": "Amelia Earhart 1897'de Kansas'ta doğdu. Gençken bir hava gös",
+  "eslesme": 0.79,
+  "bas": 20.98,
+  "sure": 9.79,
+  "uyari": false
+ },
+ {
+  "no": 4,
+  "metin": "1932'de Atlantik Okyanusu'nu tek başına geçen ilk kadın pilo",
+  "eslesme": 0.87,
+  "bas": 30.78,
+  "sure": 9.53,
+  "uyari": false
+ },
+ {
+  "no": 5,
+  "metin": "Ama Earhart'ın aklında daha büyük bir hedef vardı: Dünya'yı ",
+  "eslesme": 0.93,
+  "bas": 40.3,
+  "sure": 8.86,
+  "uyari": false
+ },
+ {
+  "no": 6,
+  "metin": "Bu uçuş için iki motorlu bir Lockheed Electra hazırlandı. Ya",
+  "eslesme": 0.81,
+  "bas": 49.16,
+  "sure": 9.78,
+  "uyari": false
+ },
+ {
+  "no": 7,
+  "metin": "Haziran 1937'de Kaliforniya'dan doğuya doğru yola çıktılar. ",
+  "eslesme": 0.87,
+  "bas": 58.94,
+  "sure": 10.49,
+  "uyari": false
+ },
+ {
+  "no": 8,
+  "metin": "Bir ay sonra Yeni Gine'deki Lae kasabasına vardılar. Yolculu",
+  "eslesme": 0.73,
+  "bas": 69.44,
+  "sure": 8.67,
+  "uyari": false
+ },
+ {
+  "no": 9,
+  "metin": "Geriye en zor bölüm kalmıştı: Pasifik'in ortasındaki minicik",
+  "eslesme": 0.8,
+  "bas": 78.1,
+  "sure": 9.73,
+  "uyari": false
+ },
+ {
+  "no": 10,
+  "metin": "Howland Adası yaklaşık iki buçuk kilometre uzunluğundaydı. O",
+  "eslesme": 0.73,
+  "bas": 87.84,
+  "sure": 9.14,
+  "uyari": false
+ },
+ {
+  "no": 11,
+  "metin": "Adanın yakınında, ABD Sahil Güvenlik gemisi Itasca bekliyord",
+  "eslesme": 0.85,
+  "bas": 96.98,
+  "sure": 8.79,
+  "uyari": false
+ },
+ {
+  "no": 12,
+  "metin": "2 Temmuz sabahı Earhart ve Noonan, ağzına kadar yakıt dolu E",
+  "eslesme": 0.5,
+  "bas": 105.76,
+  "sure": 6.68,
+  "uyari": true
+ },
+ {
+  "no": 13,
+  "metin": "Gece boyunca uçtular. Sabaha karşı Itasca, Earhart'ın sesini",
+  "eslesme": 0.89,
+  "bas": 112.44,
+  "sure": 10.13,
+  "uyari": false
+ },
+ {
+  "no": 14,
+  "metin": "Earhart yakıtının azaldığını ve adayı göremediğini söyledi. ",
+  "eslesme": 0.83,
+  "bas": 122.58,
+  "sure": 6.74,
+  "uyari": false
+ },
+ {
+  "no": 15,
+  "metin": "Saat sekizi kırk üç geçe son mesajı geldi: Bir hat üzerindey",
+  "eslesme": 0.45,
+  "bas": 129.32,
+  "sure": 9.49,
+  "uyari": true
+ },
+ {
+  "no": 16,
+  "metin": "O gün ABD Donanması ve Sahil Güvenlik, o güne kadarki en büy",
+  "eslesme": 0.94,
+  "bas": 138.8,
+  "sure": 9.63,
+  "uyari": false
+ },
+ {
+  "no": 17,
+  "metin": "Gemiler ve uçaklar haftalarca okyanusu taradı. Ama ne uçakta",
+  "eslesme": 1.0,
+  "bas": 148.44,
+  "sure": 9.35,
+  "uyari": false
+ },
+ {
+  "no": 18,
+  "metin": "Bir buçuk yıl sonra Amelia Earhart hukuken ölü ilan edildi. ",
+  "eslesme": 0.94,
+  "bas": 157.78,
+  "sure": 9.56,
+  "uyari": false
+ },
+ {
+  "no": 19,
+  "metin": "Birinci teori en basit olanı: Yakıtı biten Electra, Howland ",
+  "eslesme": 0.88,
+  "bas": 167.34,
+  "sure": 9.73,
+  "uyari": false
+ },
+ {
+  "no": 20,
+  "metin": "Bu teoriyi savunanlar yıllardır deniz tabanını sonar cihazla",
+  "eslesme": 0.93,
+  "bas": 177.08,
+  "sure": 8.99,
+  "uyari": false
+ },
+ {
+  "no": 21,
+  "metin": "İkinci teori, uçağın güneydeki Gardner Adası'na, bugünkü adı",
+  "eslesme": 0.62,
+  "bas": 186.06,
+  "sure": 8.49,
+  "uyari": false
+ },
+ {
+  "no": 22,
+  "metin": "1940'ta bu ıssız adada kemikler bulundu. O zaman Fiji'de bir",
+  "eslesme": 0.9,
+  "bas": 194.56,
+  "sure": 9.94,
+  "uyari": false
+ },
+ {
+  "no": 23,
+  "metin": "Sonra kemikler kayboldu. Yıllar sonra bir araştırmacı, eski ",
+  "eslesme": 0.85,
+  "bas": 204.49,
+  "sure": 10.56,
+  "uyari": false
+ },
+ {
+  "no": 24,
+  "metin": "Üçüncü teoriye göre ise Earhart ve Noonan, Japonların kontro",
+  "eslesme": 0.86,
+  "bas": 215.06,
+  "sure": 7.14,
+  "uyari": false
+ },
+ {
+  "no": 25,
+  "metin": "2017'de bu teoriyi kanıtladığı söylenen bir fotoğraf ortaya ",
+  "eslesme": 1.0,
+  "bas": 222.2,
+  "sure": 9.35,
+  "uyari": false
+ },
+ {
+  "no": 26,
+  "metin": "2026'da bir ekip, Nikumaroro'nun lagününde uydu görüntülerin",
+  "eslesme": 0.86,
+  "bas": 231.54,
+  "sure": 7.44,
+  "uyari": false
+ },
+ {
+  "no": 27,
+  "metin": "Sonuç hayal kırıklığıydı: Cismin Electra'nın parçası olduğun",
+  "eslesme": 0.84,
+  "bas": 238.98,
+  "sure": 10.87,
+  "uyari": false
+ },
+ {
+  "no": 28,
+  "metin": "Aradan neredeyse doksan yıl geçti. Amelia Earhart'ın uçağı h",
+  "eslesme": 0.86,
+  "bas": 249.86,
+  "sure": 8.9,
+  "uyari": false
+ },
+ {
+  "no": 29,
+  "metin": "Belki bir gün bir sonar ekranında, okyanus tabanında yatan b",
+  "eslesme": 0.83,
+  "bas": 258.76,
+  "sure": 8.58,
+  "uyari": false
+ },
+ {
+  "no": 30,
+  "metin": "Sence Amelia Earhart'a ne oldu? Okyanusa mı düştü, bir adaya",
+  "eslesme": 0.94,
+  "bas": 267.34,
+  "sure": 10.82,
+  "uyari": false
+ },
+ {
+  "no": 31,
+  "metin": "Görüşmek üzere.",
+  "eslesme": 1.0,
+  "bas": 278.16,
+  "sure": 1.29,
+  "uyari": false
+ }
+]

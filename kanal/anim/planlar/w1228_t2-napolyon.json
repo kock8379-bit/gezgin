@@ -1,0 +1,88 @@
+{
+ "audio": "/home/claude/w/v/t2-napolyon/mix.wav",
+ "dur": 64.1,
+ "brand": "TARİHİN DİPNOTU",
+ "accent": [
+  236,
+  182,
+  84
+ ],
+ "maskot": "/home/claude/gezgin/kanal/anim/maskot/maskot_tarih_a.png",
+ "teaser": "Seçmen sayısının 10 katı oy çıkan seçim.",
+ "scenes": [
+  {
+   "img": "/home/claude/w/kare/w1228_t2-napolyon_a.png",
+   "t0": 0.0,
+   "text": "Bilmece: Büyük Napolyon'u bir av sırasında hangi hayvanlar kaçırdı? Kurtlar mı, arılar mı, yoksa tavşanlar mı? Üç, iki, bir!",
+   "speech": [
+    0.15,
+    8.61
+   ],
+   "hook": "Kurt? Arı? Tavşan?"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t2-napolyon_b.png",
+   "t0": 8.98,
+   "text": "Cevap: tavşanlar! Anlatılana göre yüzlercesi aynı anda imparatorun üzerine koştu.",
+   "speech": [
+    9.13,
+    18.53
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t2-napolyon_a.png",
+   "t0": 18.87,
+   "text": "Temmuz 1807. Napolyon, Tilsit Antlaşması'nı yeni imzalamıştı ve zaferini kutlamak istiyordu.",
+   "speech": [
+    19.02,
+    24.92
+   ],
+   "chip": "TİLSİT · 1807"
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t2-napolyon_c.png",
+   "t0": 25.29,
+   "text": "Kurmay başkanı Mareşal Berthier, imparator ve subayları için büyük bir tavşan avı düzenledi.",
+   "speech": [
+    25.44,
+    30.42
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t2-napolyon_c.png",
+   "t0": 30.79,
+   "text": "Ama Berthier'in adamları yabani tavşan yerine çiftçilerden evcil tavşanlar satın aldı. Bazı anlatılara göre sayıları üç bine yakındı.",
+   "speech": [
+    30.94,
+    39.36
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t2-napolyon_b.png",
+   "t0": 39.73,
+   "text": "Kafesler açıldığında tavşanlar kaçmadı. Aç kalmışlardı ve avcıları, kendilerine yem getiren insanlar sandılar.",
+   "speech": [
+    39.88,
+    46.76
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t2-napolyon_d.png",
+   "t0": 47.13,
+   "text": "General Thiébault'nun anılarına göre tavşan sürüsü durdurulamadı ve fatihlerin fatihi, sonunda geri çekilmek zorunda kaldı.",
+   "speech": [
+    47.28,
+    54.76
+   ]
+  },
+  {
+   "img": "/home/claude/w/kare/w1228_t2-napolyon_b.png",
+   "t0": 55.06,
+   "text": "Doğru bildin mi? Yorumlara yaz. Çünkü bu bilmecenin cevabı hep aynı: Napolyon'u kaçıran hayvanlar tavşanlardı.",
+   "speech": [
+    55.21,
+    62.25
+   ]
+  }
+ ]
+}
