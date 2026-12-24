@@ -1,8 +1,16 @@
 {"yerler": [
- {"qid": "Q723887", "aramalar": ["Arco di Tito", "Arch of Titus", "Titusbogen"]},
- {"qid": "Q1488700", "aramalar": ["Pulverturm Prag", "Prašná brána", "Powder Tower Prague"]},
- {"qid": "Q2550491", "aramalar": ["Washington Arch", "Washington Square arch Detroit"]},
- {"qid": "Q631104", "aramalar": ["Arc du Carrousel", "Arc de Triomphe du Carrousel"]},
- {"ara": "Saint-Jacques Tower", "aramalar": ["Tour Saint-Jacques", "Tour St Jacques"]},
- {"ara": "New Town Hall Munich", "aramalar": ["Neues Rathaus München", "Rathaus Munich photochrom"]}
+ {"ara": "Beyazıt Kulesi", "aramalar": ["Beyazit Tower Constantinople", "Seraskier tower Constantinople", "Tour du Séraskier Sébah"]},
+ {"ara": "Dolmabahçe Saat Kulesi", "aramalar": ["Dolmabahçe clock tower", "Dolma Bagtche clock tower Constantinople", "Dolmabahçe saat kulesi eski"]},
+ {"ara": "Mihrimah Sultan Camii Üsküdar", "aramalar": ["Mosque Mihrimah Scutari", "Iskele mosque Uskudar old photograph", "Scutari mosque Abdullah Frères"]},
+ {"ara": "Castel Nuovo", "aramalar": ["Castel Nuovo Naples photochrom", "Naples Castel Nuovo LCCN", "Castel Nuovo Napoli 1890"]},
+ {"ara": "Sforza Kalesi", "aramalar": ["Castello Sforzesco photochrom", "Milan Castello LCCN", "Castello Sforzesco 1900"]},
+ {"ara": "Popolo Meydanı", "aramalar": ["Piazza del Popolo Rome photochrom", "Piazza del Popolo LCCN", "Piazza del Popolo 1890"]},
+ {"ara": "Burgtheater", "aramalar": ["Wien Burgtheater photochrom", "Burgtheater LCCN", "Burgtheater Wien 1900"]},
+ {"ara": "Charlottenburg Sarayı", "aramalar": ["Charlottenburg Schloss photochrom", "Berlin Charlottenburg LCCN", "Schloss Charlottenburg 1900"]},
+ {"ara": "Hamburg Belediye Binası", "aramalar": ["Hamburg Rathaus photochrom", "Hamburg Rathaus LCCN", "Hamburger Rathaus 1900"]},
+ {"ara": "Ulm Katedrali", "aramalar": ["Ulm Münster photochrom", "Ulm Minster LCCN", "Ulmer Münster 1900"]},
+ {"ara": "Rosenborg Şatosu", "aramalar": ["Rosenborg photochrom", "Copenhagen Rosenborg LCCN", "Rosenborg Slot 1900"]},
+ {"ara": "Holyrood Sarayı", "aramalar": ["Holyrood Palace photochrom", "Holyrood Palace LCCN", "Holyrood Palace 1890"]},
+ {"ara": "Canterbury Katedrali", "aramalar": ["Canterbury Cathedral photochrom", "Canterbury Cathedral LCCN", "Canterbury Cathedral 1890"]},
+ {"ara": "Münih Yeni Belediye Sarayı", "aramalar": ["Neues Rathaus München photochrom", "München Rathaus LCCN", "Neues Rathaus München 1910"]}
 ]}
