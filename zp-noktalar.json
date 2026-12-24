@@ -1399,5 +1399,25 @@
    "kay": "Fotokrom, 1890–1900 · Library of Congress · kamu malı · Nokta: aynı açıdan çekilmiş konum etiketli 2020 Commons fotoğrafıyla karşılaştırıldı, heykel konumuna göre biraz kuzeye kaydırıldı",
    "dogruluk": "yaklasik"
   }
+ ],
+ "Q154996": [
+  {
+   "f": "Berlin Schloss Charlottenburg um 1900.jpeg",
+   "yil": "~1900",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Berlin_Schloss_Charlottenburg_um_1900.jpeg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Berlin_Schloss_Charlottenburg_um_1900.jpeg",
+   "lat": 52.519717,
+   "lon": 13.295828,
+   "bl": [
+    52.521111,
+    13.295833
+   ],
+   "not": [
+    "Spandauer Damm tarafından saray avlusunun ana kapısına yürü; kapıdaki iki kılıççı heykelinden yaklaşık 50 m önce, Schloßstraße ekseninde dur; kubbeli kule tam karşında olsun.",
+    "Walk from Spandauer Damm towards the main gate of the palace courtyard; stop on the axis of Schloßstraße about 50 m before the two fencer statues on the gate, with the domed tower straight ahead."
+   ],
+   "kay": "Fotokrom, 1890–1905 · Library of Congress · kamu malı · Nokta: kapı ve kubbe ekseninden, OSM haritasıyla belirlendi",
+   "dogruluk": "yaklasik"
+  }
  ]
 }
