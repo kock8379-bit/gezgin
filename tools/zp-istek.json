@@ -1,107 +1,130 @@
 {
  "yerler": [
   {
-   "qid": "Q154996",
+   "ara": "Augustus Tapınağı (Ankara)",
    "aramalar": [
-    "Charlottenburg intitle:LCCN",
-    "Charlottenburg Photochrom",
-    "Charlottenburg 1900"
+    "Angora temple of Augustus",
+    "Monumentum Ancyranum photograph",
+    "Temple of Augustus Ankara 1900",
+    "Ankara Hacı Bayram old photograph",
+    "Temple of Augustus Ankara old photograph"
    ]
   },
   {
-   "qid": "Q3987",
+   "ara": "İnce Minareli Medrese",
    "aramalar": [
-    "Hamburg Rathaus intitle:LCCN",
-    "Hamburg Rathaus Photochrom",
-    "Hamburg Rathaus 1900"
+    "Konia Ince Minare",
+    "Konia medresse 1900",
+    "Ince Minareli Medrese old photograph",
+    "Ince Minareli Konya old photograph"
    ]
   },
   {
-   "qid": "Q206101",
+   "ara": "Trabzon Ayasofya Camii",
    "aramalar": [
-    "Rosenborg intitle:LCCN",
-    "Rosenborg Photochrom",
-    "Rosenborg 1900"
+    "Trebizond Saint Sophia",
+    "Trebizond 1900 church",
+    "Ayasofya Trabzon old photograph",
+    "Hagia Sophia Trebizond old photograph"
    ]
   },
   {
-   "qid": "Q327265",
+   "ara": "Çifte Minareli Medrese",
    "aramalar": [
-    "Heidelberg Schloss intitle:LCCN",
-    "Heidelberg Schloss Photochrom",
-    "Heidelberg Schloss 1900"
+    "Erzerum medrese",
+    "Erzurum 1916 photograph",
+    "Erzurum Çifte Minareli eski",
+    "Erzurum Cifte Minareli old photograph"
    ]
   },
   {
-   "qid": "Q390150",
+   "ara": "Porta Nigra",
    "aramalar": [
-    "Salisbury Cathedral intitle:LCCN",
-    "Salisbury Cathedral Photochrom",
-    "Salisbury Cathedral 1900"
+    "Trier Porta Nigra photochrom",
+    "Trier Porta Nigra LCCN",
+    "Porta Nigra 1900",
+    "Porta Nigra old photograph"
    ]
   },
   {
-   "qid": "Q193639",
+   "ara": "Pont du Gard",
    "aramalar": [
-    "Albert Hall intitle:LCCN",
-    "Albert Hall Photochrom",
-    "Albert Hall 1900"
+    "Pont du Gard photochrom",
+    "Pont du Gard LCCN",
+    "Pont du Gard 1900",
+    "Pont du Gard old photograph"
    ]
   },
   {
-   "qid": "Q781219",
+   "ara": "Mole Antonelliana",
    "aramalar": [
-    "Castel Nuovo intitle:LCCN",
-    "Castel Nuovo Photochrom",
-    "Castel Nuovo 1900"
+    "Torino Mole Antonelliana photochrom",
+    "Turin Mole LCCN",
+    "Mole Antonelliana 1900",
+    "Mole Antonelliana old photograph"
    ]
   },
   {
-   "qid": "Q23354",
+   "ara": "Woolworth Binası",
    "aramalar": [
-    "Castello Milan intitle:LCCN",
-    "Castello Milan Photochrom",
-    "Castello Milan 1900"
+    "Woolworth Building 1913",
+    "Woolworth Building Detroit Publishing",
+    "Woolworth Building LCCN",
+    "Woolworth Building old photograph"
    ]
   },
   {
-   "qid": "Q44562",
+   "ara": "Luksor Tapınağı",
    "aramalar": [
-    "Ulm Münster intitle:LCCN",
-    "Ulm Münster Photochrom",
-    "Ulm Münster 1900"
+    "Luxor temple photochrom",
+    "Luxor temple LCCN",
+    "Luxor temple 1890",
+    "Luxor Temple old photograph"
    ]
   },
   {
-   "ara": "Amalienborg",
+   "ara": "Gök Tapınağı",
    "aramalar": [
-    "Amalienborg intitle:LCCN",
-    "Amalienborg Photochrom",
-    "Amalienborg 1900"
+    "Temple of Heaven Peking 1900",
+    "Temple of Heaven Beijing old photograph",
+    "Hall of Prayer for Good Harvests 1900",
+    "Temple of Heaven old photograph"
    ]
   },
   {
-   "ara": "Stockholms slott",
+   "ara": "Kamakura Daibutsu",
    "aramalar": [
-    "Stockholm Palace intitle:LCCN",
-    "Stockholm Palace Photochrom",
-    "Stockholm Palace 1900"
+    "Daibutsu Kamakura 1890",
+    "Great Buddha Kamakura photograph",
+    "Kamakura Daibutsu Kusakabe",
+    "Kamakura Daibutsu old photograph"
    ]
   },
   {
-   "ara": "Bremer Rathaus",
+   "ara": "Philadelphia Belediye Binası",
    "aramalar": [
-    "Bremen Rathaus intitle:LCCN",
-    "Bremen Rathaus Photochrom",
-    "Bremen Rathaus 1900"
+    "Philadelphia City Hall Detroit Publishing",
+    "City Hall Philadelphia 1900",
+    "Philadelphia City Hall LCCN",
+    "Philadelphia City Hall old photograph"
    ]
   },
   {
-   "ara": "Jama Masjid",
+   "ara": "Notre-Dame de la Garde",
    "aramalar": [
-    "Jumma Musjid Delhi intitle:LCCN",
-    "Jumma Musjid Delhi Photochrom",
-    "Jumma Musjid Delhi 1900"
+    "Marseille Notre-Dame de la Garde photochrom",
+    "Notre Dame de la Garde LCCN",
+    "Notre-Dame de la Garde 1900",
+    "Notre-Dame de la Garde old photograph"
+   ]
+  },
+  {
+   "ara": "Leuven Belediye Binası",
+   "aramalar": [
+    "Louvain Hôtel de Ville photochrom",
+    "Louvain town hall LCCN",
+    "Leuven stadhuis 1900",
+    "Leuven Town Hall old photograph"
    ]
   }
  ]
