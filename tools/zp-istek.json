@@ -1,71 +1,23 @@
 {
  "yerler": [
   {
-   "ara": "Augustus Tapınağı (Ankara)",
+   "qid": "Q152339",
    "aramalar": [
-    "Angora temple of Augustus",
-    "Monumentum Ancyranum photograph",
-    "Temple of Augustus Ankara 1900",
-    "Ankara Hacı Bayram old photograph",
-    "Temple of Augustus Ankara old photograph"
+    "Porta Nigra Feldseite",
+    "Porta Nigra Nordseite",
+    "Porta Nigra north side"
    ]
   },
   {
-   "ara": "İnce Minareli Medrese",
+   "qid": "Q189764",
    "aramalar": [
-    "Konia Ince Minare",
-    "Konia medresse 1900",
-    "Ince Minareli Medrese old photograph",
-    "Ince Minareli Konya old photograph"
+    "Pont du Gard aval",
+    "Pont du Gard downstream side",
+    "Pont du Gard rive gauche rochers"
    ]
   },
   {
-   "ara": "Trabzon Ayasofya Camii",
-   "aramalar": [
-    "Trebizond Saint Sophia",
-    "Trebizond 1900 church",
-    "Ayasofya Trabzon old photograph",
-    "Hagia Sophia Trebizond old photograph"
-   ]
-  },
-  {
-   "ara": "Çifte Minareli Medrese",
-   "aramalar": [
-    "Erzerum medrese",
-    "Erzurum 1916 photograph",
-    "Erzurum Çifte Minareli eski",
-    "Erzurum Cifte Minareli old photograph"
-   ]
-  },
-  {
-   "ara": "Porta Nigra",
-   "aramalar": [
-    "Trier Porta Nigra photochrom",
-    "Trier Porta Nigra LCCN",
-    "Porta Nigra 1900",
-    "Porta Nigra old photograph"
-   ]
-  },
-  {
-   "ara": "Pont du Gard",
-   "aramalar": [
-    "Pont du Gard photochrom",
-    "Pont du Gard LCCN",
-    "Pont du Gard 1900",
-    "Pont du Gard old photograph"
-   ]
-  },
-  {
-   "ara": "Mole Antonelliana",
-   "aramalar": [
-    "Torino Mole Antonelliana photochrom",
-    "Turin Mole LCCN",
-    "Mole Antonelliana 1900",
-    "Mole Antonelliana old photograph"
-   ]
-  },
-  {
-   "ara": "Woolworth Binası",
+   "ara": "Woolworth Building",
    "aramalar": [
     "Woolworth Building 1913",
     "Woolworth Building Detroit Publishing",
@@ -74,34 +26,16 @@
    ]
   },
   {
-   "ara": "Luksor Tapınağı",
-   "aramalar": [
-    "Luxor temple photochrom",
-    "Luxor temple LCCN",
-    "Luxor temple 1890",
-    "Luxor Temple old photograph"
-   ]
-  },
-  {
-   "ara": "Gök Tapınağı",
+   "ara": "Temple of Heaven",
    "aramalar": [
     "Temple of Heaven Peking 1900",
-    "Temple of Heaven Beijing old photograph",
-    "Hall of Prayer for Good Harvests 1900",
-    "Temple of Heaven old photograph"
+    "Temple of Heaven Peking photograph",
+    "Temple of Heaven 1901",
+    "Hall of Prayer for Good Harvests old photograph"
    ]
   },
   {
-   "ara": "Kamakura Daibutsu",
-   "aramalar": [
-    "Daibutsu Kamakura 1890",
-    "Great Buddha Kamakura photograph",
-    "Kamakura Daibutsu Kusakabe",
-    "Kamakura Daibutsu old photograph"
-   ]
-  },
-  {
-   "ara": "Philadelphia Belediye Binası",
+   "ara": "Philadelphia City Hall",
    "aramalar": [
     "Philadelphia City Hall Detroit Publishing",
     "City Hall Philadelphia 1900",
@@ -110,21 +44,84 @@
    ]
   },
   {
-   "ara": "Notre-Dame de la Garde",
+   "ara": "Notre-Dame-de-la-Garde",
    "aramalar": [
     "Marseille Notre-Dame de la Garde photochrom",
     "Notre Dame de la Garde LCCN",
     "Notre-Dame de la Garde 1900",
-    "Notre-Dame de la Garde old photograph"
+    "Marseille Notre-Dame de la Garde old photograph"
    ]
   },
   {
-   "ara": "Leuven Belediye Binası",
+   "ara": "Leuven Town Hall",
    "aramalar": [
     "Louvain Hôtel de Ville photochrom",
     "Louvain town hall LCCN",
     "Leuven stadhuis 1900",
-    "Leuven Town Hall old photograph"
+    "Leuven town hall old photograph"
+   ]
+  },
+  {
+   "qid": "Q201902",
+   "aramalar": [
+    "Torino Mole Antonelliana 1900",
+    "Turin Mole Antonelliana photograph",
+    "Mole Antonelliana Brogi",
+    "Mole Antonelliana Alinari"
+   ]
+  },
+  {
+   "ara": "St. Patrick's Cathedral",
+   "aramalar": [
+    "St. Patrick's Cathedral New York Detroit Publishing",
+    "St. Patrick's Cathedral Fifth Avenue 1900",
+    "St. Patrick's Cathedral New York LCCN",
+    "St. Patrick's Cathedral New York old photograph"
+   ]
+  },
+  {
+   "ara": "Arles Amphitheatre",
+   "aramalar": [
+    "Arles arènes photochrom",
+    "Arles amphitheatre LCCN",
+    "Arles arena 1900",
+    "Arles amphitheatre old photograph"
+   ]
+  },
+  {
+   "ara": "Château de Chambord",
+   "aramalar": [
+    "Chambord photochrom",
+    "Chambord château LCCN",
+    "Château de Chambord 1900",
+    "Chambord old photograph"
+   ]
+  },
+  {
+   "ara": "Aachen Cathedral",
+   "aramalar": [
+    "Aachen Münster photochrom",
+    "Aix-la-Chapelle cathédrale LCCN",
+    "Aachen Dom 1900",
+    "Aachen Cathedral old photograph"
+   ]
+  },
+  {
+   "ara": "Asinelli Tower",
+   "aramalar": [
+    "Bologna Torre Asinelli photochrom",
+    "Bologna two towers LCCN",
+    "Bologna Due Torri 1900",
+    "Bologna towers old photograph"
+   ]
+  },
+  {
+   "ara": "Augustus Tapınağı",
+   "aramalar": [
+    "Angora temple Augustus",
+    "Monumentum Ancyranum photograph",
+    "Temple of Augustus Ankara 1900",
+    "Ankara Augustus temple old photograph"
    ]
   }
  ]
