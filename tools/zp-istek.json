@@ -1,127 +1,120 @@
 {
  "yerler": [
   {
-   "qid": "Q152339",
+   "ara": "Luxembourg Palace",
    "aramalar": [
-    "Porta Nigra Feldseite",
-    "Porta Nigra Nordseite",
-    "Porta Nigra north side"
+    "Palais du Luxembourg photochrom",
+    "Palais du Luxembourg LCCN",
+    "Luxembourg palace Paris 1900",
+    "Luxembourg palace Paris old photograph"
    ]
   },
   {
-   "qid": "Q189764",
+   "ara": "Natural History Museum, London",
    "aramalar": [
-    "Pont du Gard aval",
-    "Pont du Gard downstream side",
-    "Pont du Gard rive gauche rochers"
+    "Natural History Museum London photochrom",
+    "Natural History Museum London LCCN",
+    "Natural History Museum South Kensington 1900",
+    "Natural History Museum South Kensington old photograph"
    ]
   },
   {
-   "ara": "Woolworth Building",
+   "ara": "Altes Museum",
    "aramalar": [
-    "Woolworth Building 1913",
-    "Woolworth Building Detroit Publishing",
-    "Woolworth Building LCCN",
-    "Woolworth Building old photograph"
+    "Berlin Altes Museum photochrom",
+    "Berlin Altes Museum LCCN",
+    "Berlin Museum Lustgarten 1900",
+    "Berlin Museum Lustgarten old photograph"
    ]
   },
   {
-   "ara": "Temple of Heaven",
+   "ara": "Propyläen",
    "aramalar": [
-    "Temple of Heaven Peking 1900",
-    "Temple of Heaven Peking photograph",
-    "Temple of Heaven 1901",
-    "Hall of Prayer for Good Harvests old photograph"
+    "München Propyläen photochrom",
+    "München Propyläen LCCN",
+    "Munich Propylaea 1900",
+    "Munich Propylaea old photograph"
    ]
   },
   {
-   "ara": "Philadelphia City Hall",
+   "ara": "Santa Maria Maggiore",
    "aramalar": [
-    "Philadelphia City Hall Detroit Publishing",
-    "City Hall Philadelphia 1900",
-    "Philadelphia City Hall LCCN",
-    "Philadelphia City Hall old photograph"
+    "Santa Maria Maggiore Rome photochrom",
+    "Santa Maria Maggiore Rome LCCN",
+    "S. Maria Maggiore Roma 1900",
+    "S. Maria Maggiore Roma old photograph"
    ]
   },
   {
-   "ara": "Notre-Dame-de-la-Garde",
+   "ara": "Arco della Pace",
    "aramalar": [
-    "Marseille Notre-Dame de la Garde photochrom",
-    "Notre Dame de la Garde LCCN",
-    "Notre-Dame de la Garde 1900",
-    "Marseille Notre-Dame de la Garde old photograph"
+    "Milano Arco della Pace photochrom",
+    "Milano Arco della Pace LCCN",
+    "Milan Arch of Peace 1900",
+    "Milan Arch of Peace old photograph"
    ]
   },
   {
-   "ara": "Leuven Town Hall",
+   "ara": "Basilica of Santa Croce",
    "aramalar": [
-    "Louvain Hôtel de Ville photochrom",
-    "Louvain town hall LCCN",
-    "Leuven stadhuis 1900",
-    "Leuven town hall old photograph"
+    "Firenze Santa Croce photochrom",
+    "Firenze Santa Croce LCCN",
+    "Florence Santa Croce church 1900",
+    "Florence Santa Croce church old photograph"
    ]
   },
   {
-   "qid": "Q201902",
+   "ara": "Monte Carlo Casino",
    "aramalar": [
-    "Torino Mole Antonelliana 1900",
-    "Turin Mole Antonelliana photograph",
-    "Mole Antonelliana Brogi",
-    "Mole Antonelliana Alinari"
+    "Monte Carlo Casino photochrom",
+    "Monte Carlo Casino LCCN",
+    "Monaco Casino 1900",
+    "Monaco Casino old photograph"
    ]
   },
   {
-   "ara": "St. Patrick's Cathedral",
+   "ara": "Stephen A. Schwarzman Building",
    "aramalar": [
-    "St. Patrick's Cathedral New York Detroit Publishing",
-    "St. Patrick's Cathedral Fifth Avenue 1900",
-    "St. Patrick's Cathedral New York LCCN",
-    "St. Patrick's Cathedral New York old photograph"
+    "New York Public Library Fifth Avenue photochrom",
+    "New York Public Library Fifth Avenue LCCN",
+    "Public Library New York 1900",
+    "Public Library New York Detroit Publishing"
    ]
   },
   {
-   "ara": "Arles Amphitheatre",
+   "ara": "Kazan Cathedral",
    "aramalar": [
-    "Arles arènes photochrom",
-    "Arles amphitheatre LCCN",
-    "Arles arena 1900",
-    "Arles amphitheatre old photograph"
+    "St. Petersburg Kazan Cathedral photochrom",
+    "St. Petersburg Kazan Cathedral LCCN",
+    "Kazan Cathedral Nevsky 1900",
+    "Kazan Cathedral Nevsky old photograph"
    ]
   },
   {
-   "ara": "Château de Chambord",
+   "ara": "Burgos Cathedral",
    "aramalar": [
-    "Chambord photochrom",
-    "Chambord château LCCN",
-    "Château de Chambord 1900",
-    "Chambord old photograph"
+    "Burgos Cathedral photochrom",
+    "Burgos Cathedral LCCN",
+    "Burgos catedral 1900",
+    "Burgos catedral old photograph"
    ]
   },
   {
-   "ara": "Aachen Cathedral",
+   "ara": "Massachusetts State House",
    "aramalar": [
-    "Aachen Münster photochrom",
-    "Aix-la-Chapelle cathédrale LCCN",
-    "Aachen Dom 1900",
-    "Aachen Cathedral old photograph"
+    "Boston State House photochrom",
+    "Boston State House LCCN",
+    "Massachusetts State House 1900",
+    "Massachusetts State House Detroit Publishing"
    ]
   },
   {
-   "ara": "Asinelli Tower",
+   "ara": "Archbasilica of Saint John Lateran",
    "aramalar": [
-    "Bologna Torre Asinelli photochrom",
-    "Bologna two towers LCCN",
-    "Bologna Due Torri 1900",
-    "Bologna towers old photograph"
-   ]
-  },
-  {
-   "ara": "Augustus Tapınağı",
-   "aramalar": [
-    "Angora temple Augustus",
-    "Monumentum Ancyranum photograph",
-    "Temple of Augustus Ankara 1900",
-    "Ankara Augustus temple old photograph"
+    "Rome St. John Lateran photochrom",
+    "Rome St. John Lateran LCCN",
+    "San Giovanni in Laterano Roma 1900",
+    "San Giovanni in Laterano Roma old photograph"
    ]
   }
  ]
