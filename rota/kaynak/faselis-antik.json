@@ -1,0 +1,21 @@
+{
+ "id": "faselis-antik", "sehir": "Kemer", "rehber": "antalya",
+ "ust": "FASELİS · 5 DURAK",
+ "baslik": "Faselis: üç limanlı antik kentte çam altında yürüyüş",
+ "kisa": "Faselis Antik Kenti",
+ "giris": "Rodoslu kolonistlerin kurduğu liman kentinde su kemerinden başla, hamamları ve 24 metre genişliğindeki ana caddeyi izleyerek Hadrian Kapısı’na yürü.",
+ "aciklama": "Faselis yürüyüş rotası: su kemeri, Roma hamamı, ana cadde, Domitian Agorası ve Hadrian Kapısı. Kemer Tekirova antik kent haritası ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {"ad": "Su Kemeri", "lat": 36.525361, "lon": 30.551899, "wiki": "en:Phaselis",
+   "metin": "Kente su taşıyan su kemerinin ayakta kalan bölümleri. Su, kent merkezi ile yaklaşık 70 metre yükseklikteki düzlük arasında kanallarla taşınıyordu."},
+  {"ad": "Büyük Hamam", "lat": 36.524473, "lon": 30.552047, "wiki": "en:Phaselis",
+   "metin": "Kentin Roma hamamlarından biri; hemen yakında küçük bir hamam daha var. Faselis, Rodoslular tarafından kurulmuş bir liman kentiydi."},
+  {"ad": "Ana Cadde", "lat": 36.5239, "lon": 30.551835, "wiki": "en:Phaselis",
+   "metin": "Kentin ortasından geçen 24 metre genişliğindeki antik cadde; iki yanı dükkânlarla çevriliydi. Kuzey Limanı, Savaş Limanı ve Korunaklı (Güneş) Liman’ı birbirine bağlar."},
+  {"ad": "Domitian Agorası", "lat": 36.523651, "lon": 30.551702, "wiki": "en:Phaselis",
+   "metin": "Ana cadde üzerindeki agoralardan biri. Faselis daha sonra Büyük İskender tarafından ele geçirildi; MÖ 1. yüzyılda bir süre korsan Zeniketes’in eline geçti."},
+  {"ad": "Hadrian Kapısı", "lat": 36.52308, "lon": 30.55126, "wiki": "en:Phaselis",
+   "metin": "Ana caddenin güney ucundaki anıtsal kapı; Roma imparatoru Hadrian’ın adını taşır. Buradan bugün en önemli liman olan Güneş Limanı’na inilir."}
+ ]
+}

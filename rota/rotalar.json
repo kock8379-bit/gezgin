@@ -2583,5 +2583,60 @@
   "lon": 26.55264,
   "foto": "",
   "wiki": "en:Grand Synagogue of Edirne"
+ },
+ {
+  "id": "troya-antik",
+  "url": "/rota/troya-antik/",
+  "ad": "Troya Antik Kenti",
+  "sehir": "Çanakkale",
+  "alt": "6 durak · 1,5 km · ~2 saat (müzeye girmeden)",
+  "lat": 39.95689,
+  "lon": 26.24099,
+  "foto": "",
+  "wiki": "en:Troy Museum"
+ },
+ {
+  "id": "faselis-antik",
+  "url": "/rota/faselis-antik/",
+  "ad": "Faselis Antik Kenti",
+  "sehir": "Kemer",
+  "alt": "5 durak · 0,3 km · ~1 saat",
+  "lat": 36.52409,
+  "lon": 30.55175,
+  "foto": "",
+  "wiki": "en:Phaselis"
+ },
+ {
+  "id": "uzuncaburc-antik",
+  "url": "/rota/uzuncaburc-antik/",
+  "ad": "Uzuncaburç (Diokaisareia)",
+  "sehir": "Silifke",
+  "alt": "4 durak · 0,8 km · ~1 saat",
+  "lat": 36.58158,
+  "lon": 33.92554,
+  "foto": "",
+  "wiki": "en:Uzuncaburç (Diokaisareia)"
+ },
+ {
+  "id": "kaunos-antik",
+  "url": "/rota/kaunos-antik/",
+  "ad": "Kaunos Antik Kenti",
+  "sehir": "Ortaca",
+  "alt": "4 durak · 0,8 km · ~1 saat",
+  "lat": 36.82572,
+  "lon": 28.62113,
+  "foto": "",
+  "wiki": "en:Kaunos"
+ },
+ {
+  "id": "knidos-antik",
+  "url": "/rota/knidos-antik/",
+  "ad": "Knidos Antik Kenti",
+  "sehir": "Datça",
+  "alt": "3 durak · 0,6 km · ~1 saat",
+  "lat": 36.68783,
+  "lon": 27.37389,
+  "foto": "",
+  "wiki": "en:Knidos"
  }
 ]

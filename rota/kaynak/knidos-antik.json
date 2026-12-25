@@ -1,0 +1,17 @@
+{
+ "id": "knidos-antik", "sehir": "Datça", "rehber": "",
+ "ust": "KNİDOS · 3 DURAK",
+ "baslik": "Knidos: Afrodit’in yuvarlak tapınağına kısa tırmanış",
+ "kisa": "Knidos Antik Kenti",
+ "giris": "İki limanlı Dor kenti Knidos’ta limana bakan tiyatrodan başla, yamaçtaki teraslardan Apollon ve Afrodit tapınaklarına çık.",
+ "aciklama": "Knidos yürüyüş rotası: liman kıyısındaki antik tiyatro, Apollon Tapınağı ve yuvarlak Afrodit Tapınağı. Datça Yazıköy antik kent haritası ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {"ad": "Knidos Tiyatrosu", "lat": 36.685938, "lon": 27.375192, "wiki": "en:Knidos",
+   "metin": "Limanın hemen yanındaki tiyatro. Kent kısmen anakarada, kısmen Triopion Adası’nda kurulmuştu; aradaki set ve kanal iki liman oluşturuyordu."},
+  {"ad": "Apollon Tapınağı", "lat": 36.688625, "lon": 27.373148, "wiki": "en:Knidos",
+   "metin": "Yamaç teraslarındaki tapınak kalıntıları. Knidos, Halikarnassos ve Kos ile birlikte Dor Hexapolisi’nin üyesiydi; İskenderiye Feneri’nin mimarı Sostratos ve gökbilimci Eudoksos bu kentlidir."},
+  {"ad": "Afrodit Tapınağı", "lat": 36.688918, "lon": 27.373324, "wiki": "en:Temple of Aphrodite, Knidos",
+   "metin": "Revaklarla çevrili yuvarlak Dor tapınağı; ortasında Praksiteles’in MÖ 365’te yonttuğu, tanrıçayı çıplak gösteren ilk kült heykeli dururdu. Tapınağı 1969’da Iris C. Love buldu."}
+ ]
+}

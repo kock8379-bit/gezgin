@@ -1,0 +1,19 @@
+{
+ "id": "kaunos-antik", "sehir": "Ortaca", "rehber": "",
+ "ust": "KAUNOS · 4 DURAK",
+ "baslik": "Kaunos: Dalyan kıyısında Karya’nın liman kenti",
+ "kisa": "Kaunos Antik Kenti",
+ "giris": "Akropol yamacındaki 5000 kişilik tiyatrodan Roma hamamına, oradan teras tapınağına ve Sülüklü Göl kıyısındaki eski limana yürü.",
+ "aciklama": "Kaunos yürüyüş rotası: antik tiyatro, Roma hamamı ve bazilika, teras tapınağı ve liman agorası. Dalyan Ortaca antik kent haritası ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {"ad": "Kaunos Tiyatrosu", "lat": 36.825316, "lon": 28.623497, "wiki": "en:Kaunos",
+   "metin": "Akropol yamacına yaslanan, Helenistik ve Roma özellikleri taşıyan tiyatro 5000 seyirci alıyordu ve hâlâ ara sıra gösterilere ev sahipliği yapıyor. Akropol 152 metrelik bir kayalığın üzerinde."},
+  {"ad": "Roma Hamamı ve Bazilika", "lat": 36.826581, "lon": 28.621583, "wiki": "en:Kaunos",
+   "metin": "Roma döneminde palestrayla birlikte yapılan hamam bir buluşma yeriydi; Bizans döneminde soğukluk bölümü kilise olarak kullanıldı. Yanında kubbeli bir Bizans bazilikası yer alır."},
+  {"ad": "Teras Tapınağı", "lat": 36.825819, "lon": 28.620619, "wiki": "en:Kaunos",
+   "metin": "MÖ 3. yüzyıldan bir teras tapınağı ve karşısındaki sütunlu daire; dairenin içinde bir dikilitaş bulundu. Kentte ikisi Helenistik, dördü Roma dönemine ait altı tapınak kazıldı."},
+  {"ad": "Liman Agorası", "lat": 36.825158, "lon": 28.618834, "wiki": "en:Kaunos",
+   "metin": "Sülüklü Göl’ün önündeki düzlükte MÖ 4. yüzyıla uzanan liman agorası. Körfezin MÖ 200’lerden itibaren dolmasıyla kent bugün denizden yaklaşık 8 km içeride kaldı; 15. yüzyıldaki sıtma salgınından sonra tamamen terk edildi."}
+ ]
+}

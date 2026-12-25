@@ -1,0 +1,23 @@
+{
+ "id": "troya-antik", "sehir": "Çanakkale", "rehber": "canakkale",
+ "ust": "TROYA · 6 DURAK",
+ "baslik": "Troya’da 4000 yıl: müzeden Athena Tapınağı’na",
+ "kisa": "Troya Antik Kenti",
+ "giris": "Ödüllü Troya Müzesi’nden başla, tahta atın önünden geçip Hisarlık Tepesi’nde dokuz katmanlı kentin surlarını, tapınağını ve Odeon’unu gez.",
+ "aciklama": "Troya yürüyüş rotası: Troya Müzesi, Truva Atı, Troya VI surları, Athena Tapınağı, Schliemann Yarması ve Odeon. Çanakkale Tevfikiye harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (müzeye girmeden)",
+ "duraklar": [
+  {"ad": "Troya Müzesi", "lat": 39.955276, "lon": 26.249266, "wiki": "en:Troy Museum",
+   "metin": "10 Ekim 2018’de açılan, paslı renkli çelikle kaplı küp biçimli müze; Polyxena lahdi gibi eserleri sergiler. 2020’de Avrupa Yılın Müzesi Özel Takdir Ödülü’nü aldı."},
+  {"ad": "Truva Atı", "lat": 39.957088, "lon": 26.240498, "wiki": "en:Troy",
+   "metin": "Ören yeri girişindeki büyük tahta at; merdiveni ve iç odalarıyla ziyaretçilerin içine girebileceği bir anıt."},
+  {"ad": "Doğu Suru ve Doğu Kulesi", "lat": 39.95704, "lon": 26.239566, "wiki": "en:Troy",
+   "metin": "Troya VI (MÖ 1750–1300) surlarının kireçtaşı temelleri bugün de görülebilir. Testere dişi biçiminde yapılan surların 9 metreyi aşan yüksekliğe ulaştığı ve gözetleme kuleleriyle korunduğu biliniyor."},
+  {"ad": "Athena Tapınağı", "lat": 39.957763, "lon": 26.23927, "wiki": "en:Troy",
+   "metin": "Tunç Çağı saray yapılarının kalıntıları üzerine kurulan tapınak. Roma imparatoru Augustus, Athena Ilias kutsal alanının onarılıp yeniden yapılmasını destekledi."},
+  {"ad": "Megaron ve Schliemann Yarması", "lat": 39.957417, "lon": 26.238749, "wiki": "en:Troy",
+   "metin": "Heinrich Schliemann 1870’te tepeyi boydan boya yaran bir hendekle kazıya başladı; bu kesit bugün “Schliemann Yarması” olarak bilinir. Yakındaki Troya II megaronları MÖ 2550 dolaylarına uzanır."},
+  {"ad": "Odeon ve Meclis Binası", "lat": 39.956775, "lon": 26.23857, "wiki": "en:Troy",
+   "metin": "Kentin Roma dönemine ait küçük tiyatrosu (Odeon) ve yakınındaki Meclis Binası (Bouleuterion). Troya 1998’de UNESCO Dünya Mirası Listesi’ne girdi."}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "uzuncaburc-antik", "sehir": "Silifke", "rehber": "mersin",
+ "ust": "UZUNCABURÇ · 4 DURAK",
+ "baslik": "Uzuncaburç: Olba’nın kutsal kenti Diokaisareia",
+ "kisa": "Uzuncaburç (Diokaisareia)",
+ "giris": "Köye adını veren 23 metrelik Helenistik kuleden başla, Roma tiyatrosunu geç, 36 sütunu ayakta kalan Zeus Tapınağı ve Tyche Tapınağı’na yürü.",
+ "aciklama": "Uzuncaburç yürüyüş rotası: Helenistik Kule, Roma tiyatrosu, Zeus Tapınağı ve Tyche Tapınağı. Silifke Diokaisareia antik kent haritası ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {"ad": "Helenistik Kule", "lat": 36.583911, "lon": 33.92729, "wiki": "en:Uzuncaburç (Diokaisareia)",
+   "metin": "Teukros adlı birinin yaptırdığı, 23 metre yüksekliğindeki kule; Türkçede “uzun burç” anlamına gelen köy adı ondan gelir. Savaş zamanlarında halkın sığınağı olarak kullanıldığı düşünülüyor."},
+  {"ad": "Roma Tiyatrosu", "lat": 36.581345, "lon": 33.92685, "wiki": "en:Uzuncaburç (Diokaisareia)",
+   "metin": "Surların dışındaki tiyatro, Marcus Aurelius ve Lucius Verus döneminde (MS 161–169 arası) yapılmış bir Roma yapısıdır."},
+  {"ad": "Zeus Tapınağı", "lat": 36.580532, "lon": 33.924822, "wiki": "en:Uzuncaburç (Diokaisareia)",
+   "metin": "Ören yerinin ortasındaki peripteros planlı tapınağın 36 sütunu ayakta. Büyük olasılıkla Seleukos I Nikator (MÖ 305–281) tarafından yaptırıldı; burası Olba halkının kutsal yeriydi."},
+  {"ad": "Tyche Tapınağı", "lat": 36.580525, "lon": 33.923194, "wiki": "en:Uzuncaburç (Diokaisareia)",
+   "metin": "Batı uçta, her biri 6 metre yüksekliğinde beş sütunun taşıdığı bir arşitrav kalmış. Yazıta göre Oppius ve Kyria yaptırdı. Kenti, Roma imparatoru Vespasianus kutsal alandan şehre dönüştürdü."}
+ ]
+}
