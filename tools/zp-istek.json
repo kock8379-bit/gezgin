@@ -1,97 +1,7 @@
 {
  "yerler": [
   {
-   "ara": "Traianus Sütunu",
-   "aramalar": [
-    "Trajan's Column Rome 1890",
-    "Trajan's Column Rome photochrom",
-    "Trajan's Column Rome LCCN",
-    "Trajan's Column Rome old photograph"
-   ]
-  },
-  {
-   "ara": "Vittorio Emanuele II Anıtı",
-   "aramalar": [
-    "Vittoriano Rome 1890",
-    "Vittoriano Rome photochrom",
-    "Vittoriano Rome LCCN",
-    "Vittoriano Rome old photograph"
-   ]
-  },
-  {
-   "ara": "Dört Nehir Çeşmesi",
-   "aramalar": [
-    "Piazza Navona Rome 1890",
-    "Piazza Navona Rome photochrom",
-    "Piazza Navona Rome LCCN",
-    "Piazza Navona Rome old photograph"
-   ]
-  },
-  {
-   "ara": "III. Aleksandr Köprüsü",
-   "aramalar": [
-    "Pont Alexandre III Paris 1890",
-    "Pont Alexandre III Paris photochrom",
-    "Pont Alexandre III Paris LCCN",
-    "Pont Alexandre III Paris old photograph"
-   ]
-  },
-  {
-   "ara": "Marble Arch",
-   "aramalar": [
-    "Marble Arch London 1890",
-    "Marble Arch London photochrom",
-    "Marble Arch London LCCN",
-    "Marble Arch London old photograph"
-   ]
-  },
-  {
-   "ara": "Hindistan Kapısı",
-   "aramalar": [
-    "Gateway of India Bombay 1890",
-    "Gateway of India Bombay photochrom",
-    "Gateway of India Bombay LCCN",
-    "Gateway of India Bombay old photograph"
-   ]
-  },
-  {
-   "ara": "Victoria Memorial",
-   "aramalar": [
-    "Victoria Memorial Calcutta 1890",
-    "Victoria Memorial Calcutta photochrom",
-    "Victoria Memorial Calcutta LCCN",
-    "Victoria Memorial Calcutta old photograph"
-   ]
-  },
-  {
-   "ara": "Hawa Mahal",
-   "aramalar": [
-    "Hawa Mahal Jaipur 1890",
-    "Hawa Mahal Jaipur photochrom",
-    "Hawa Mahal Jaipur LCCN",
-    "Hawa Mahal Jaipur old photograph"
-   ]
-  },
-  {
-   "ara": "Neues Rathaus",
-   "aramalar": [
-    "Munich Rathaus Marienplatz 1890",
-    "Munich Rathaus Marienplatz photochrom",
-    "Munich Rathaus Marienplatz LCCN",
-    "Munich Rathaus Marienplatz old photograph"
-   ]
-  },
-  {
-   "ara": "Kinkaku-ji",
-   "aramalar": [
-    "Kinkakuji Kyoto 1890",
-    "Kinkakuji Kyoto photochrom",
-    "Kinkakuji Kyoto LCCN",
-    "Kinkakuji Kyoto old photograph"
-   ]
-  },
-  {
-   "qid": "Q13217",
+   "ara": "Great Sphinx of Giza",
    "aramalar": [
     "Sphinx Giza 1890",
     "Sphinx Giza photochrom",
@@ -100,21 +10,102 @@
    ]
   },
   {
-   "ara": "Baalbek",
+   "ara": "Gateway of India",
    "aramalar": [
-    "Baalbek temple 1890",
-    "Baalbek temple photochrom",
-    "Baalbek temple LCCN",
-    "Baalbek temple old photograph"
+    "Gateway of India Bombay 1890",
+    "Gateway of India Bombay photochrom",
+    "Gateway of India Bombay LCCN",
+    "Gateway of India Bombay old photograph"
    ]
   },
   {
-   "ara": "Augustus Tapınağı",
+   "ara": "Pont Alexandre III",
    "aramalar": [
-    "Temple of Augustus Angora 1890",
-    "Angora temple Augustus Bell",
-    "Temple of Augustus Angora LCCN",
-    "Temple of Augustus Angora old photograph"
+    "Pont Alexandre III Paris 1890",
+    "Pont Alexandre III Paris photochrom",
+    "Pont Alexandre III Paris LCCN",
+    "Pont Alexandre III Paris old photograph"
+   ]
+  },
+  {
+   "ara": "Piazza Navona",
+   "aramalar": [
+    "Piazza Navona Rome 1890",
+    "Piazza Navona Rome photochrom",
+    "Piazza Navona Rome LCCN",
+    "Piazza Navona Rome old photograph"
+   ]
+  },
+  {
+   "ara": "Jama Masjid, Delhi",
+   "aramalar": [
+    "Jumma Musjid Delhi 1890",
+    "Jumma Musjid Delhi photochrom",
+    "Jumma Musjid Delhi LCCN",
+    "Jumma Musjid Delhi old photograph"
+   ]
+  },
+  {
+   "ara": "Scott Monument",
+   "aramalar": [
+    "Scott Monument Edinburgh 1890",
+    "Scott Monument Edinburgh photochrom",
+    "Scott Monument Edinburgh LCCN",
+    "Scott Monument Edinburgh old photograph"
+   ]
+  },
+  {
+   "ara": "Mihrimah Sultan Camii",
+   "aramalar": [
+    "Mihrimah mosque Scutari 1890",
+    "Mihrimah mosque Scutari photochrom",
+    "Mihrimah mosque Scutari LCCN",
+    "Mihrimah mosque Scutari old photograph"
+   ]
+  },
+  {
+   "ara": "Muradiye Külliyesi",
+   "aramalar": [
+    "Muradiye Brousse 1890",
+    "Muradiye Brousse photochrom",
+    "Muradiye Brousse LCCN",
+    "Muradiye Brousse old photograph"
+   ]
+  },
+  {
+   "ara": "Gros-Horloge",
+   "aramalar": [
+    "Gros Horloge Rouen 1890",
+    "Gros Horloge Rouen photochrom",
+    "Gros Horloge Rouen LCCN",
+    "Gros Horloge Rouen old photograph"
+   ]
+  },
+  {
+   "ara": "Eyüp Sultan Camii",
+   "aramalar": [
+    "Eyoub mosque Constantinople 1890",
+    "Eyoub mosque Constantinople photochrom",
+    "Eyoub mosque Constantinople LCCN",
+    "Eyoub mosque Constantinople old photograph"
+   ]
+  },
+  {
+   "ara": "Yeni Valide Camii",
+   "aramalar": [
+    "Yeni Valide mosque Scutari 1890",
+    "Yeni Valide mosque Scutari photochrom",
+    "Yeni Valide mosque Scutari LCCN",
+    "Yeni Valide mosque Scutari old photograph"
+   ]
+  },
+  {
+   "ara": "Emevi Camii",
+   "aramalar": [
+    "Umayyad mosque Damascus 1890",
+    "Umayyad mosque Damascus photochrom",
+    "Umayyad mosque Damascus LCCN",
+    "Umayyad mosque Damascus old photograph"
    ]
   }
  ]
