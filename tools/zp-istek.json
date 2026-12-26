@@ -1,111 +1,114 @@
 {
  "yerler": [
   {
-   "ara": "Great Sphinx of Giza",
+   "ara": "Humayun Türbesi",
    "aramalar": [
-    "Sphinx Giza 1890",
-    "Sphinx Giza photochrom",
-    "Sphinx Giza LCCN",
-    "Sphinx Giza old photograph"
+    "Humayun's Tomb",
+    "Humayun tomb Delhi Bourne",
+    "Humayun's Tomb LCCN",
+    "Humayun tomb 19th century photograph"
    ]
   },
   {
-   "ara": "Gateway of India",
+   "ara": "Charminar",
    "aramalar": [
-    "Gateway of India Bombay 1890",
-    "Gateway of India Bombay photochrom",
-    "Gateway of India Bombay LCCN",
-    "Gateway of India Bombay old photograph"
+    "Charminar",
+    "Char Minar Hyderabad Deen Dayal",
+    "Charminar LCCN",
+    "Charminar 19th century photograph"
    ]
   },
   {
-   "ara": "Pont Alexandre III",
+   "ara": "Buland Darvaza",
    "aramalar": [
-    "Pont Alexandre III Paris 1890",
-    "Pont Alexandre III Paris photochrom",
-    "Pont Alexandre III Paris LCCN",
-    "Pont Alexandre III Paris old photograph"
+    "Buland Darwaza",
+    "Buland Darwaza Fatehpur Sikri Bourne",
+    "Fatehpur Sikri gate photograph 1880",
+    "Buland Darwaza LCCN"
    ]
   },
   {
-   "ara": "Piazza Navona",
+   "ara": "Alamo Misyonu",
    "aramalar": [
-    "Piazza Navona Rome 1890",
-    "Piazza Navona Rome photochrom",
-    "Piazza Navona Rome LCCN",
-    "Piazza Navona Rome old photograph"
+    "The Alamo San Antonio Detroit Publishing",
+    "Alamo mission San Antonio LCCN",
+    "Alamo San Antonio 1900",
+    "The Alamo photochrom"
    ]
   },
   {
-   "ara": "Jama Masjid, Delhi",
+   "ara": "San Francisco Ferry Building",
    "aramalar": [
-    "Jumma Musjid Delhi 1890",
-    "Jumma Musjid Delhi photochrom",
-    "Jumma Musjid Delhi LCCN",
-    "Jumma Musjid Delhi old photograph"
+    "Ferry Building San Francisco Detroit Publishing",
+    "Ferry Building San Francisco LCCN",
+    "Ferry building Market street 1900",
+    "Ferry Building San Francisco 1910"
    ]
   },
   {
-   "ara": "Scott Monument",
+   "ara": "Tōdai-ji",
    "aramalar": [
-    "Scott Monument Edinburgh 1890",
-    "Scott Monument Edinburgh photochrom",
-    "Scott Monument Edinburgh LCCN",
-    "Scott Monument Edinburgh old photograph"
+    "Todaiji Daibutsuden",
+    "Todaiji Nara photograph 1890",
+    "Daibutsu-den Nara old photograph",
+    "Nara Daibutsu temple Meiji"
    ]
   },
   {
-   "ara": "Mihrimah Sultan Camii",
+   "qid": "Q506234",
    "aramalar": [
-    "Mihrimah mosque Scutari 1890",
-    "Mihrimah mosque Scutari photochrom",
-    "Mihrimah mosque Scutari LCCN",
-    "Mihrimah mosque Scutari old photograph"
+    "Vittoriano 1911",
+    "Monumento a Vittorio Emanuele II 1911",
+    "Altare della Patria 1925",
+    "Monumento Vittorio Emanuele Roma fotografia"
    ]
   },
   {
-   "ara": "Muradiye Külliyesi",
+   "ara": "Altes Rathaus (München)",
    "aramalar": [
-    "Muradiye Brousse 1890",
-    "Muradiye Brousse photochrom",
-    "Muradiye Brousse LCCN",
-    "Muradiye Brousse old photograph"
+    "Muenchen Altes Rathaus",
+    "München Altes Rathaus photochrom",
+    "Munich Old Town Hall LCCN",
+    "München Tal Altes Rathaus 1900"
+   ],
+   "dosyalar": [
+    "File:Muenchen Altes Rathaus ca1900.jpg"
    ]
   },
   {
-   "ara": "Gros-Horloge",
+   "ara": "Pitti Sarayı",
    "aramalar": [
-    "Gros Horloge Rouen 1890",
-    "Gros Horloge Rouen photochrom",
-    "Gros Horloge Rouen LCCN",
-    "Gros Horloge Rouen old photograph"
+    "Palazzo Pitti",
+    "Pitti Palace Florence LCCN",
+    "Palazzo Pitti Alinari",
+    "Palazzo Pitti 19th century photograph"
    ]
   },
   {
-   "ara": "Eyüp Sultan Camii",
+   "ara": "Doğuş Kilisesi",
    "aramalar": [
-    "Eyoub mosque Constantinople 1890",
-    "Eyoub mosque Constantinople photochrom",
-    "Eyoub mosque Constantinople LCCN",
-    "Eyoub mosque Constantinople old photograph"
+    "Church of the Nativity Bethlehem Matson",
+    "Church of the Nativity Bethlehem LCCN",
+    "Bethlehem Church of Nativity photochrom",
+    "Church of the Nativity exterior 1900"
    ]
   },
   {
-   "ara": "Yeni Valide Camii",
+   "qid": "Q1581190",
    "aramalar": [
-    "Yeni Valide mosque Scutari 1890",
-    "Yeni Valide mosque Scutari photochrom",
-    "Yeni Valide mosque Scutari LCCN",
-    "Yeni Valide mosque Scutari old photograph"
+    "Mihrimah mosque Edirnekapi",
+    "Mihrimah Sultan Mosque Edirnekapı",
+    "Mihrimah mosque Adrianople gate",
+    "Mihrimah Sultan Camii Edirnekapı eski"
    ]
   },
   {
-   "ara": "Emevi Camii",
+   "qid": "Q956677",
    "aramalar": [
-    "Umayyad mosque Damascus 1890",
-    "Umayyad mosque Damascus photochrom",
-    "Umayyad mosque Damascus LCCN",
-    "Umayyad mosque Damascus old photograph"
+    "Eyoub mosque Constantinople",
+    "Eyüp Sultan Mosque",
+    "Eyoub Sebah",
+    "Eyüp Sultan Camii eski fotoğraf"
    ]
   }
  ]
