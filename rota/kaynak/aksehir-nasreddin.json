@@ -1,0 +1,17 @@
+{
+ "id": "aksehir-nasreddin", "sehir": "Akşehir", "rehber": "konya",
+ "ust": "AKŞEHİR · 3 DURAK",
+ "baslik": "Akşehir’de Nasreddin Hoca’nın izinde",
+ "kisa": "Akşehir’de Nasreddin Hoca’nın izinde",
+ "giris": "Selçuklu medresesinden Nasreddin Hoca’nın türbesine: fıkraların şehrinde kısa ve düz bir yürüyüş.",
+ "aciklama": "Akşehir yürüyüş rotası: Taş Medrese, Akşehir Müzesi ve Nasreddin Hoca Türbesi. Harita, yol tarifi ve durak bilgileri.",
+ "sure": "yaklaşık 1 saat (içeri girmeden)",
+ "duraklar": [
+  {"ad": "Taş Medrese", "lat": 38.36000, "lon": 31.40944, "wiki": "en:Taşmedrese",
+   "metin": "Anadolu Selçuklu veziri Sahip Ata’nın yaptırdığı medrese 1250’de, yanındaki cami 1261’de yapıldı. Selçuklu döneminde ender görülen çift şerefeli minaresiyle dikkat çeker."},
+  {"ad": "Akşehir Müzesi", "lat": 38.35676, "lon": 31.41132, "wiki": "en:Akşehir Museum",
+   "metin": "Nasreddin Hoca Arkeoloji ve Etnografya Müzesi olarak da bilinir. 1914 yapımı bir konakta yer alır ve 5 Temmuz 2007’de Nasreddin Hoca Festivali sırasında açıldı."},
+  {"ad": "Nasreddin Hoca Türbesi", "lat": 38.35558, "lon": 31.41830, "wiki": "tr:Nasreddin Hoca Türbesi",
+   "metin": "Nasreddin Hoca’nın mezarının Akşehir’de olduğu kabul edilir. Kentte her yıl 5–10 Temmuz’da Uluslararası Nasreddin Hoca Festivali yapılır; Nasreddin fıkralarını anlatma geleneği 2022’de UNESCO listesine girdi."}
+ ]
+}

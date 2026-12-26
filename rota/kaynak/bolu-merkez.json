@@ -1,0 +1,17 @@
+{
+ "id": "bolu-merkez", "sehir": "Bolu", "rehber": "bolu",
+ "ust": "BOLU · 3 DURAK",
+ "baslik": "Bolu merkezinde müze, han ve cami",
+ "kisa": "Bolu merkezinde müze, han ve cami",
+ "giris": "Neolitik buluntulardan Osmanlı hanlarına: Bolu’nun tarihi merkezinde birkaç yüz metrelik kolay bir yürüyüş.",
+ "aciklama": "Bolu merkez yürüyüş rotası: Bolu Müzesi, Yukarı Taşhan ve Yıldırım Bayezid Camii ile Aşağı Taşhan. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika (içeri girmeden)",
+ "duraklar": [
+  {"ad": "Bolu Müzesi", "lat": 40.73330, "lon": 31.60705, "wiki": "en:Bolu Museum",
+   "metin": "Neolitik çağdan Bizans dönemine uzanan arkeolojik eserler ile Osmanlı dönemi etnografya koleksiyonu sergilenir. 1999 Düzce depreminde hasar gören müze 2006’da yeniden açıldı."},
+  {"ad": "Yukarı Taşhan", "lat": 40.73339, "lon": 31.60919, "wiki": "tr:Taşhan, Bolu",
+   "metin": "Bolu’nun iki tarihi taş hanından biri. Diğeri olan Aşağı Taşhan, birkaç adım ötede Bayezid Camii’nin hemen yanındadır."},
+  {"ad": "Yıldırım Bayezid Camii", "lat": 40.73330, "lon": 31.60948, "wiki": "en:Bolu",
+   "metin": "Kent merkezindeki büyük cami ilk olarak Yıldırım Bayezid döneminde yapıldı; bugünkü yapı 1899’da II. Abdülhamid döneminde yenilendi. İçindeki süslemeler kumaş işlemesini andırır."}
+ ]
+}

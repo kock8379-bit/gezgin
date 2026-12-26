@@ -1,0 +1,17 @@
+{
+ "id": "zile-kale", "sehir": "Zile", "rehber": "tokat",
+ "ust": "ZİLE · 3 DURAK",
+ "baslik": "Zile’de “Geldim, gördüm, yendim”",
+ "kisa": "Zile’de “Geldim, gördüm, yendim”",
+ "giris": "Antik adı Zela olan Zile, Julius Caesar’ın ünlü sözüyle anılır. Çarşıdaki camilerden kale tepesine kısa bir yürüyüş.",
+ "aciklama": "Zile yürüyüş rotası: Ulu Cami, Boyacı Hasan Ağa Camii ve Caesar’ın “Veni, vidi, vici” dediği Zela’nın kalesi Zile Kalesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat (kale yokuşuyla)",
+ "duraklar": [
+  {"ad": "Zile Ulu Camii", "lat": 40.30281, "lon": 35.88641, "wiki": "tr:Zile Ulu Camii",
+   "metin": "Zile’nin en ünlü tarihi yapıları arasında sayılır. Yürüyüşe kent merkezindeki bu camiden başlayın."},
+  {"ad": "Boyacı Hasan Ağa Camii", "lat": 40.30283, "lon": 35.88822, "wiki": "en:Zile",
+   "metin": "1479 tarihli bir Osmanlı camisi. Mihrabındaki sarkıt biçimli (mukarnaslı) süslemeyle bilinir."},
+  {"ad": "Zile Kalesi", "lat": 40.30392, "lon": 35.89072, "wiki": "tr:Zile Kalesi",
+   "metin": "Kent, kalenin oturduğu tepenin çevresine kurulmuştur. MÖ 2 Ağustos 47’de Julius Caesar burada Pontus kralı II. Pharnakes’i yendi ve zaferini “Veni, vidi, vici” (Geldim, gördüm, yendim) sözleriyle duyurdu."}
+ ]
+}

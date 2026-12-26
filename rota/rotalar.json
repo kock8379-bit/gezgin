@@ -2638,5 +2638,38 @@
   "lon": 27.37389,
   "foto": "",
   "wiki": "en:Knidos"
+ },
+ {
+  "id": "aksehir-nasreddin",
+  "url": "/rota/aksehir-nasreddin/",
+  "ad": "Akşehir’de Nasreddin Hoca’nın izinde",
+  "sehir": "Akşehir",
+  "alt": "3 durak · 1,3 km · ~1 saat (içeri girmeden)",
+  "lat": 38.35745,
+  "lon": 31.41302,
+  "foto": "",
+  "wiki": "en:Taşmedrese"
+ },
+ {
+  "id": "zile-kale",
+  "url": "/rota/zile-kale/",
+  "ad": "Zile’de “Geldim, gördüm, yendim”",
+  "sehir": "Zile",
+  "alt": "3 durak · 0,5 km · ~1 saat (kale yokuşuyla)",
+  "lat": 40.30319,
+  "lon": 35.88845,
+  "foto": "",
+  "wiki": "tr:Zile Ulu Camii"
+ },
+ {
+  "id": "bolu-merkez",
+  "url": "/rota/bolu-merkez/",
+  "ad": "Bolu merkezinde müze, han ve cami",
+  "sehir": "Bolu",
+  "alt": "3 durak · 0,5 km · ~45 dakika (içeri girmeden)",
+  "lat": 40.73333,
+  "lon": 31.60857,
+  "foto": "",
+  "wiki": "en:Bolu Museum"
  }
 ]
