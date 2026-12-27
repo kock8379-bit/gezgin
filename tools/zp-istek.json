@@ -1,18 +1,17 @@
 {
  "yerler": [
-  {"ara": "Mezquita de Córdoba", "aramalar": ["Cordova mosque photochrom", "Cordoba mosque bridge LCCN", "Mezquita Cordoba 1890", "Cordoba Roman bridge mosque old photograph"]},
-  {"ara": "Burg Eltz", "aramalar": ["Burg Eltz photochrom", "Eltz castle LCCN", "Burg Eltz 1900", "Burg Eltz ETH-BIB"]},
-  {"ara": "Reichsburg Cochem", "aramalar": ["Cochem photochrom", "Cochem Moselle LCCN", "Cochem Reichsburg 1900", "Cochem castle old photograph"]},
-  {"ara": "Römer (Frankfurt)", "aramalar": ["Frankfurt Römer photochrom", "Frankfurt Romerberg LCCN", "Frankfurt Römerberg 1900", "Römer Frankfurt old photograph"]},
-  {"ara": "Sanssouci", "aramalar": ["Sanssouci photochrom", "Potsdam Sanssouci LCCN", "Sanssouci 1900", "Sanssouci terraces old photograph"]},
-  {"ara": "Frederiksborg Slot", "aramalar": ["Frederiksborg photochrom", "Frederiksborg castle LCCN", "Frederiksborg Slot 1900", "Frederiksborg old photograph"]},
-  {"ara": "Windsor Castle", "aramalar": ["Windsor Castle photochrom", "Windsor Castle LCCN", "Windsor Castle 1890", "Windsor Castle old photograph"]},
-  {"ara": "Durham Cathedral", "aramalar": ["Durham Cathedral photochrom", "Durham cathedral LCCN", "Durham Cathedral 1890", "Durham cathedral river old photograph"]},
-  {"ara": "Bath Abbey", "aramalar": ["Bath Abbey photochrom", "Bath abbey LCCN", "Bath Abbey 1890", "Bath Abbey old photograph"]},
-  {"ara": "Santa Maria Maggiore", "aramalar": ["Santa Maria Maggiore Rome photochrom", "Santa Maria Maggiore LCCN", "Santa Maria Maggiore 1890", "Santa Maria Maggiore Roma old photograph"]},
-  {"ara": "Sultan Hasan Camii", "aramalar": ["Sultan Hassan mosque Cairo photochrom", "Sultan Hassan mosque LCCN", "Sultan Hassan mosque Bonfils", "Sultan Hasan mosque old photograph"]},
-  {"ara": "Alamo Misyonu", "aramalar": ["The Alamo San Antonio Detroit Publishing", "Alamo mission LCCN", "Alamo San Antonio 1900", "The Alamo photochrom"]},
-  {"ara": "Hohensalzburg", "aramalar": ["Hohensalzburg photochrom", "Salzburg fortress LCCN", "Hohensalzburg 1900", "Salzburg Festung old photograph"]},
-  {"ara": "Augustus Tapınağı (Ankara)", "aramalar": ["Temple of Augustus Ankara 1900", "Angora temple Augustus old photograph", "Monumentum Ancyranum photograph", "Ankara Hacı Bayram 1920"]}
+  {"ara": "Sultan Hassan Mosque", "aramalar": ["Mosque of Sultan Hassan Cairo photochrom"]},
+  {"ara": "Mosque–Cathedral of Córdoba", "aramalar": ["Cordova mosque photochrom", "Cordoba mezquita LCCN", "Cordoba puente romano mezquita 1890"]},
+  {"qid": "Q153426", "aramalar": ["Eltz photochrom", "Burg Eltz LCCN", "Burg Eltz 1910"]},
+  {"qid": "Q506465", "aramalar": ["Cochem photochrom", "Cochem LCCN", "Cochem Burg 1900"]},
+  {"qid": "Q42646", "aramalar": ["Windsor Castle photochrom", "Windsor Castle England LCCN", "Windsor Castle 1895"]},
+  {"qid": "Q334399", "aramalar": ["Bath Abbey photochrom", "Abbey Bath England LCCN", "Bath Abbey 1900"]},
+  {"qid": "Q186282", "aramalar": ["Santa Maria Maggiore photochrom", "Santa Maria Maggiore Rome LCCN", "Santa Maria Maggiore Roma 1890"]},
+  {"qid": "Q679292", "aramalar": ["Hohensalzburg photochrom", "Salzburg LCCN fortress", "Festung Hohensalzburg 1900"]},
+  {"ara": "Frederiksborg Castle", "aramalar": ["Frederiksborg photochrom", "Frederiksborg LCCN", "Frederiksborg Slot 1890"]},
+  {"ara": "The Alamo", "aramalar": ["Alamo San Antonio Detroit Publishing", "Alamo mission LCCN", "Alamo chapel 1900"]},
+  {"ara": "Limburg Cathedral", "aramalar": ["Limburg Lahn photochrom", "Limburg cathedral LCCN", "Limburger Dom 1900"]},
+  {"ara": "Wartburg", "aramalar": ["Wartburg photochrom", "Wartburg Eisenach LCCN", "Wartburg 1900"]},
+  {"ara": "Temple of Augustus in Ankara", "aramalar": ["Augustus temple Angora", "Ankara Augustus temple 1910", "Monumentum Ancyranum"]}
  ]
 }
