@@ -1619,5 +1619,105 @@
    "kay": "Fotokrom, ~1900 · kamu malı · Nokta: kule ve salonun fotoğraftaki dizilişinden (batıdan, Marienplatz'tan), OSM haritasıyla",
    "dogruluk": "yaklasik"
   }
+ ],
+ "Q42646": [
+  {
+   "f": "Windsor, view of the castle from the river, England-LCCN2002696958.jpg",
+   "yil": "~1895",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Windsor%2C_view_of_the_castle_from_the_river%2C_England-LCCN2002696958.jpg/1280px-Windsor%2C_view_of_the_castle_from_the_river%2C_England-LCCN2002696958.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Windsor%2C_view_of_the_castle_from_the_river%2C_England-LCCN2002696958.jpg/500px-Windsor%2C_view_of_the_castle_from_the_river%2C_England-LCCN2002696958.jpg",
+   "lat": 51.487262,
+   "lon": -0.612316,
+   "bl": [
+    51.483889,
+    -0.604444
+   ],
+   "not": [
+    "Eton tarafında, Brocas çayırında Thames kıyısında dur; güneydoğuya, nehrin karşısındaki kaleye bak: Yuvarlak Kule solda, Curfew Kulesi sağda olsun.",
+    "Stand on the Thames bank at the Brocas meadow on the Eton side; look southeast across the river at the castle, with the Round Tower on the left and the Curfew Tower on the right."
+   ],
+   "kay": "Fotokrom, ~1895 · Photoglob Zürich / Library of Congress · kamu malı · Nokta: aynı fotokromun Commons kopyasındaki kamera konumu",
+   "dogruluk": "dogrulandi"
+  }
+ ],
+ "Q506465": [
+  {
+   "f": "Theodor Creifelds Stadtansichten Moselbahnstrecke in Cochem, circa 1878 (F 8210).jpg",
+   "yil": "~1878",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Theodor_Creifelds_Stadtansichten_Moselbahnstrecke_in_Cochem%2C_circa_1878_%28F_8210%29.jpg/1280px-Theodor_Creifelds_Stadtansichten_Moselbahnstrecke_in_Cochem%2C_circa_1878_%28F_8210%29.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Theodor_Creifelds_Stadtansichten_Moselbahnstrecke_in_Cochem%2C_circa_1878_%28F_8210%29.jpg/500px-Theodor_Creifelds_Stadtansichten_Moselbahnstrecke_in_Cochem%2C_circa_1878_%28F_8210%29.jpg",
+   "lat": 50.15053691,
+   "lon": 7.16537872,
+   "bl": [
+    50.1422,
+    7.16694
+   ],
+   "not": [
+    "Cochem'in kuzeyinde, Pinnerstraße'deki otoparkın yakınında yamaçta dur; güneye, demiryolu ve kasabanın üzerinden tepedeki kaleye bak.",
+    "Stand on the hillside near the car park on Pinnerstraße, north of Cochem; look south over the railway and the town to the castle on its hill."
+   ],
+   "kay": "Fotoğraf, ~1878 · Theodor Creifelds / TU Berlin Mimarlık Müzesi · CC0 · Nokta: Commons'taki kamera konumu",
+   "dogruluk": "dogrulandi"
+  }
+ ],
+ "Q746207": [
+  {
+   "f": "Unidentified Photographer - Durham Cathedral - 1991.241 - Cleveland Museum of Art.tif",
+   "yil": "1858",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Unidentified_Photographer_-_Durham_Cathedral_-_1991.241_-_Cleveland_Museum_of_Art.tif/lossy-page1-1280px-Unidentified_Photographer_-_Durham_Cathedral_-_1991.241_-_Cleveland_Museum_of_Art.tif.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Unidentified_Photographer_-_Durham_Cathedral_-_1991.241_-_Cleveland_Museum_of_Art.tif/lossy-page1-1280px-Unidentified_Photographer_-_Durham_Cathedral_-_1991.241_-_Cleveland_Museum_of_Art.tif.jpg",
+   "lat": 54.77093,
+   "lon": -1.57944,
+   "bl": [
+    54.77347539,
+    -1.576214961
+   ],
+   "not": [
+    "Prebends Köprüsü'nün ortasında dur; kuzeye, nehir boyunca bak: solda uzakta Framwellgate Köprüsü, aşağıda Eski Fulling Değirmeni, sağda yukarıda katedralin kuleleri olsun.",
+    "Stand in the middle of Prebends Bridge; look north along the river, with Framwellgate Bridge far left, the Old Fulling Mill below and the cathedral towers high on the right."
+   ],
+   "kay": "Fotoğraf, 1858 · Cleveland Sanat Müzesi · CC0 · Nokta: Framwellgate Köprüsü, değirmen ve katedralin fotoğraftaki dizilişinden, OSM haritasıyla",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q334399": [
+  {
+   "f": "The Abbey, from the bridge, Bath, England-LCCN2002696365.jpg",
+   "yil": "~1890–1900",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Abbey%2C_from_the_bridge%2C_Bath%2C_England-LCCN2002696365.jpg/1280px-The_Abbey%2C_from_the_bridge%2C_Bath%2C_England-LCCN2002696365.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Abbey%2C_from_the_bridge%2C_Bath%2C_England-LCCN2002696365.jpg/500px-The_Abbey%2C_from_the_bridge%2C_Bath%2C_England-LCCN2002696365.jpg",
+   "lat": 51.38085,
+   "lon": -2.35537,
+   "bl": [
+    51.381389,
+    -2.358889
+   ],
+   "not": [
+    "North Parade Köprüsü'nün üzerinde dur; kuzeybatıya, nehir boyunca bak: Bath Manastırı solda, uzakta Pulteney Köprüsü sağda olsun.",
+    "Stand on North Parade Bridge; look northwest along the river, with Bath Abbey on the left and Pulteney Bridge in the distance on the right."
+   ],
+   "kay": "Fotokrom, ~1890–1900 · Library of Congress · kamu malı · Nokta: başlıktaki köprü ve Pulteney Köprüsü'nün fotoğraftaki konumundan, OSM haritasıyla",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q1430119": [
+  {
+   "f": "Kairo, Mosquée Sultan Hassan LCCN2017657142.jpg",
+   "yil": "~1890",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Kairo%2C_Mosqu%C3%A9e_Sultan_Hassan_LCCN2017657142.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Kairo%2C_Mosqu%C3%A9e_Sultan_Hassan_LCCN2017657142.jpg",
+   "lat": 30.0289,
+   "lon": 31.259,
+   "bl": [
+    30.0319,
+    31.2567
+   ],
+   "not": [
+    "Kale'de, Mehmet Ali Paşa Camii'nin batı terasında dur; kuzeybatıya, aşağıdaki Sultan Hasan Camii'ne bak: kubbe ve iki minare tam karşında, Rifai Camii sağda olsun.",
+    "Stand on the western terrace of the Muhammad Ali Mosque in the Citadel; look northwest down at the Sultan Hassan Mosque, with its dome and two minarets facing you and the Al-Rifa'i Mosque on the right."
+   ],
+   "kay": "Fotokrom, ~1890 · Photoglob / Library of Congress · kamu malı · Nokta: caminin kubbe tarafından ve yüksek bakış açısından, Kale terası (OSM haritasıyla)",
+   "dogruluk": "yaklasik"
+  }
  ]
 }

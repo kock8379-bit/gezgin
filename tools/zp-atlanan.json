@@ -1198,5 +1198,59 @@
   "sayi": 1,
   "son": "2026-12-27",
   "neden": "arama sonuç vermedi"
+ },
+ "Q153426": {
+  "ad": "Eltz Kalesi",
+  "sayi": 1,
+  "son": "2026-12-28",
+  "neden": "aramada 1930 öncesi fotoğraf bulunamadı"
+ },
+ "Q226103": {
+  "ad": "Frederiksborg Sarayı",
+  "sayi": 1,
+  "son": "2026-12-28",
+  "neden": "fotokromun çekildiği kıyı noktası belirlenemedi"
+ },
+ "Q679292": {
+  "ad": "Hohensalzburg Kalesi",
+  "sayi": 1,
+  "son": "2026-12-28",
+  "neden": "fotokromdaki köprü ve kıyı noktası belirlenemedi"
+ },
+ "Q186282": {
+  "ad": "Santa Maria Maggiore Bazilikası",
+  "sayi": 1,
+  "son": "2026-12-28",
+  "neden": "eski fotoğrafların çekim noktası güvenilir bulunamadı"
+ },
+ "Q1621909": {
+  "ad": "Alamo",
+  "sayi": 1,
+  "son": "2026-12-28",
+  "neden": "1930 öncesi yalnız yakın çekim kapı fotoğrafı"
+ },
+ "Q564957": {
+  "ad": "Limburg Katedrali",
+  "sayi": 1,
+  "son": "2026-12-28",
+  "neden": "aramada 1930 öncesi fotoğraf bulunamadı"
+ },
+ "Q59181": {
+  "ad": "Wartburg",
+  "sayi": 1,
+  "son": "2026-12-28",
+  "neden": "1930 öncesi uygun fotoğraf yok"
+ },
+ "Q1640233": {
+  "ad": "Augustus Tapınağı (Ankara)",
+  "sayi": 1,
+  "son": "2026-12-28",
+  "neden": "1922 fotoğrafları kapıya çok yakından (40 m altı)"
+ },
+ "Q151330": {
+  "ad": "Sanssouci",
+  "sayi": 1,
+  "son": "2026-12-28",
+  "neden": "1930 öncesi saray fotoğrafı yok"
  }
 }
