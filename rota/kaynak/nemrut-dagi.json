@@ -1,0 +1,34 @@
+{
+ "id": "nemrut-dagi",
+ "sehir": "Kâhta",
+ "rehber": "adiyaman",
+ "ust": "NEMRUT DAĞI · 3 DURAK",
+ "baslik": "Nemrut Dağı’nda tanrıların başları",
+ "kisa": "Nemrut Dağı terasları",
+ "giris": "Kommagene Kralı I. Antiokhos’un 2.100 metreyi aşan zirvedeki anıt mezarı; 1987’den beri UNESCO Dünya Mirası. Batı Terası’ndan tümülüsün çevresinden Doğu Terası’na.",
+ "aciklama": "Nemrut Dağı yürüyüş rotası (Kâhta, Adıyaman): Batı Terası, Antiokhos tümülüsü ve Doğu Terası’ndaki dev heykel başları. Harita ve tarih notları.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Batı Terası",
+   "lat": 37.9802338,
+   "lon": 38.7400262,
+   "wiki": "en:Mount Nemrut",
+   "metin": "Apollon, Zeus, Herakles ve Kommagene tanrıçasının başları burada. Terastaki büyük aslan kabartmasındaki yıldızlar, MÖ 7 Temmuz 62’nin gökyüzü olarak yorumlanmıştır."
+  },
+  {
+   "ad": "Antiokhos Tümülüsü",
+   "lat": 37.9807644,
+   "lon": 38.7408388,
+   "wiki": "en:Mount Nemrut",
+   "metin": "I. Antiokhos’un MÖ 62’de yaptırdığı anıt mezarın üstündeki yapay tepe 49 metre yüksekliğinde, 152 metre çapındadır."
+  },
+  {
+   "ad": "Doğu Terası",
+   "lat": 37.9810758,
+   "lon": 38.7416289,
+   "wiki": "en:Mount Nemrut",
+   "metin": "8–9 metrelik heykellerin başları bir zaman gövdelerinden ayrılmış, bugün alana dağılmış durumda. Alanda ilk kazıyı 1881’de Alman mühendis Karl Sester yaptı."
+  }
+ ]
+}

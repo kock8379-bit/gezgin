@@ -1,0 +1,41 @@
+{
+ "id": "sagalassos-antik",
+ "sehir": "Ağlasun",
+ "rehber": "burdur",
+ "ust": "SAGALASSOS · 4 DURAK",
+ "baslik": "Sagalassos: dağların arasındaki Roma kenti",
+ "kisa": "Sagalassos antik kenti",
+ "giris": "Toros Dağları’nda, Ağlasun’un üstündeki Pisidya kenti. Büyük İskender MÖ 333’te ele geçirdi; 518 depremi ve 7. yüzyıl ortasındaki ikinci depremden sonra terk edildi.",
+ "aciklama": "Sagalassos yürüyüş rotası (Ağlasun, Burdur): Roma hamamı, Apollon Klarios Tapınağı, Yukarı Agora ve Antoninler Çeşmesi, tiyatro. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5–2 saat",
+ "duraklar": [
+  {
+   "ad": "Roma Hamamı",
+   "lat": 37.6758492,
+   "lon": 30.5189568,
+   "wiki": "en:Sagalassos",
+   "metin": "Kentin hamamında 2007’de dev bir Hadrianus heykelinin parçaları bulundu; heykelin 4–5 metre boyunda olduğu düşünülüyor."
+  },
+  {
+   "ad": "Apollon Klarios Tapınağı",
+   "lat": 37.6757092,
+   "lon": 30.517805,
+   "wiki": "en:Sagalassos",
+   "metin": "Sagalassos’ta Apollon Klarios, Zeus, Tykhe ve tanrılaştırılmış imparatorlar için tapınaklar yapıldı; bu kalıntılar Apollon Klarios’a adanan tapınağa aittir."
+  },
+  {
+   "ad": "Yukarı Agora ve Antoninler Çeşmesi",
+   "lat": 37.6771247,
+   "lon": 30.517983,
+   "wiki": "en:Sagalassos",
+   "metin": "Agoranın kuzeyindeki anıtsal çeşmeyi MS 160–180 dolaylarında T. Flavius Severianus Neon’un ailesi yaptırdı. 1998–2010 arasında yeniden ayağa kaldırıldı ve suyu yeniden akıtıldı."
+  },
+  {
+   "ad": "Tiyatro",
+   "lat": 37.6783083,
+   "lon": 30.5217608,
+   "wiki": "en:Sagalassos",
+   "metin": "Kentin Roma dönemi tiyatrosu. Sagalassos’ta 1990’dan beri Leuven Katolik Üniversitesi (KU Leuven) kazı yapıyor; ilk yöneticisi Marc Waelkens’ti."
+  }
+ ]
+}

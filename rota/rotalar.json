@@ -2671,5 +2671,60 @@
   "lon": 31.60857,
   "foto": "",
   "wiki": "en:Bolu Museum"
+ },
+ {
+  "id": "fener-balat",
+  "url": "/rota/fener-balat/",
+  "ad": "Fener’den Balat’a",
+  "sehir": "İstanbul",
+  "alt": "5 durak · 1,4 km · ~1–1,5 saat",
+  "lat": 41.03054,
+  "lon": 28.9491,
+  "foto": "",
+  "wiki": "en:St. George's Cathedral, Istanbul"
+ },
+ {
+  "id": "topkapi-sarayi",
+  "url": "/rota/topkapi-sarayi/",
+  "ad": "Topkapı Sarayı avluları",
+  "sehir": "İstanbul",
+  "alt": "6 durak · 1,3 km · ~2 saat (müze içi)",
+  "lat": 41.0122,
+  "lon": 28.98354,
+  "foto": "",
+  "wiki": "en:Hagia Irene"
+ },
+ {
+  "id": "sagalassos-antik",
+  "url": "/rota/sagalassos-antik/",
+  "ad": "Sagalassos antik kenti",
+  "sehir": "Ağlasun",
+  "alt": "4 durak · 0,9 km · ~1,5–2 saat",
+  "lat": 37.67675,
+  "lon": 30.51913,
+  "foto": "",
+  "wiki": "en:Sagalassos"
+ },
+ {
+  "id": "catalhoyuk-neolitik",
+  "url": "/rota/catalhoyuk-neolitik/",
+  "ad": "Çatalhöyük Neolitik kenti",
+  "sehir": "Çumra",
+  "alt": "4 durak · 2,0 km · ~1–1,5 saat",
+  "lat": 37.66724,
+  "lon": 32.82575,
+  "foto": "",
+  "wiki": "en:Çatalhöyük"
+ },
+ {
+  "id": "nemrut-dagi",
+  "url": "/rota/nemrut-dagi/",
+  "ad": "Nemrut Dağı terasları",
+  "sehir": "Kâhta",
+  "alt": "3 durak · 0,2 km · ~1 saat",
+  "lat": 37.98069,
+  "lon": 38.74083,
+  "foto": "",
+  "wiki": "en:Mount Nemrut"
  }
 ]

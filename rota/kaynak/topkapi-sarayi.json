@@ -1,0 +1,55 @@
+{
+ "id": "topkapi-sarayi",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "TOPKAPI SARAYI · 6 DURAK",
+ "baslik": "Topkapı Sarayı’nda avlu avlu",
+ "kisa": "Topkapı Sarayı avluları",
+ "giris": "II. Mehmed’in 1459’da yaptırmaya başladığı saray, 1924’ten beri müze. Birinci avludaki Bizans kilisesinden Sarayburnu’na bakan köşke, kapı kapı içeri.",
+ "aciklama": "Topkapı Sarayı yürüyüş rotası: Aya İrini, Bâbüsselâm, Divan-ı Hümayun, Bâbüssaâde, Arz Odası ve Bağdat Köşkü. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (müze içi)",
+ "duraklar": [
+  {
+   "ad": "Aya İrini",
+   "lat": 41.0097447,
+   "lon": 28.9810632,
+   "wiki": "en:Hagia Irene",
+   "metin": "532 Nika isyanında yanan kiliseyi I. Justinianus 548’de yeniden yaptırdı. Osmanlı döneminde cephanelik olarak kullanıldı; bugün daha çok konser salonu."
+  },
+  {
+   "ad": "Bâbüsselâm (Orta Kapı)",
+   "lat": 41.0113977,
+   "lon": 28.9832354,
+   "wiki": "en:Topkapı Palace",
+   "metin": "İki sekizgen kuleli kapı ikinci avluya açılır. Buradan atla yalnızca padişah geçebilirdi; herkes attan inerdi."
+  },
+  {
+   "ad": "Divan-ı Hümayun (Kubbealtı)",
+   "lat": 41.0125263,
+   "lon": 28.9835167,
+   "wiki": "en:Topkapı Palace",
+   "metin": "Divan toplantılarının yapıldığı Kubbealtı. Hemen yanındaki Adalet Kulesi sarayın en yüksek yapısı; padişah toplantıları kafesli bir pencereden izleyebilirdi."
+  },
+  {
+   "ad": "Bâbüssaâde (Saadet Kapısı)",
+   "lat": 41.0126229,
+   "lon": 28.9843475,
+   "wiki": "en:Topkapı Palace",
+   "metin": "Üçüncü avluya padişahın izni olmadan geçilemezdi. Tahta çıkış ve bayram törenlerinde padişah bu kapının önünde tahtına otururdu."
+  },
+  {
+   "ad": "Arz Odası",
+   "lat": 41.0127744,
+   "lon": 28.9845332,
+   "wiki": "en:Topkapı Palace",
+   "metin": "Padişahın elçileri ve devlet adamlarını kabul ettiği taht odası; 22 sütunlu bir revakla çevrilidir. 1856 yangınından sonra Abdülmecid döneminde yeniden yapıldı."
+  },
+  {
+   "ad": "Bağdat Köşkü",
+   "lat": 41.0141603,
+   "lon": 28.9845401,
+   "wiki": "en:Topkapı Palace",
+   "metin": "IV. Murad’ın Bağdat Seferi’nin anısına 1638–1639’da yapıldı. İçi mavi-beyaz çinilerle kaplıdır."
+  }
+ ]
+}

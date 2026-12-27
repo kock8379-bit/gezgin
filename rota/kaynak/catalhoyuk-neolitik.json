@@ -1,0 +1,41 @@
+{
+ "id": "catalhoyuk-neolitik",
+ "sehir": "Çumra",
+ "rehber": "konya",
+ "ust": "ÇATALHÖYÜK · 4 DURAK",
+ "baslik": "Çatalhöyük: 9000 yıllık Neolitik kasaba",
+ "kisa": "Çatalhöyük Neolitik kenti",
+ "giris": "MÖ 7500–5600 dolaylarında yaşanan dünyanın en eski yerleşimlerinden biri; 2012’den beri UNESCO Dünya Mirası. Doğu Höyüğü’nün iki kazı alanından Batı Höyüğü’ne kısa bir yürüyüş.",
+ "aciklama": "Çatalhöyük yürüyüş rotası (Çumra, Konya): giriş, Doğu Höyüğü kuzey ve güney kazı alanları, Batı Höyüğü. Harita ve tarih notları.",
+ "sure": "yaklaşık 1–1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Giriş ve müze binası",
+   "lat": 37.6689327,
+   "lon": 32.8250031,
+   "wiki": "en:Çatalhöyük",
+   "metin": "Höyüğü 1958’de James Mellaart buldu ve 1961–1965 arasında kazdı. 1993’ten 2018’e kadar kazıları Ian Hodder yönetti."
+  },
+  {
+   "ad": "Doğu Höyüğü – Kuzey Kazı Alanı",
+   "lat": 37.6677138,
+   "lon": 32.8283726,
+   "wiki": "en:Çatalhöyük",
+   "metin": "Evlere çoğunlukla damdaki deliklerden girilirdi. Damlar adeta sokak işlevi görüyordu."
+  },
+  {
+   "ad": "Doğu Höyüğü – Güney Kazı Alanı",
+   "lat": 37.6658543,
+   "lon": 32.8269176,
+   "wiki": "en:Çatalhöyük",
+   "metin": "Yaklaşık 20 metre yükseklikteki Doğu Höyüğü’nde iç ve dış duvarlarda renkli resimler bulundu. Ölüler evlerin tabanı, özellikle ocakların altına gömülüyordu."
+  },
+  {
+   "ad": "Batı Höyüğü",
+   "lat": 37.6664692,
+   "lon": 32.8226988,
+   "wiki": "en:Çatalhöyük",
+   "metin": "Daha genç olan Batı Höyüğü yaklaşık 7,5 metre yüksekliğinde; MÖ 5600 dolaylarından itibaren, Erken Kalkolitik dönemde iskân edildi."
+  }
+ ]
+}

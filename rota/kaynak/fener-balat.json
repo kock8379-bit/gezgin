@@ -1,0 +1,48 @@
+{
+ "id": "fener-balat",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "FENER–BALAT · 5 DURAK",
+ "baslik": "Fener ve Balat’ta beş inanç, beş yapı",
+ "kisa": "Fener’den Balat’a",
+ "giris": "Haliç kıyısındaki Fener ve Balat’ta Rum, Bulgar ve Yahudi topluluklarının yüzyıllık yapıları birkaç sokak arayla dizilir.",
+ "aciklama": "Fener–Balat yürüyüş rotası: Fener Rum Patrikhanesi, Fener Rum Lisesi, Kanlı Kilise, Bulgar Demir Kilisesi ve Ahrida Sinagogu. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1–1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Fener Rum Patrikhanesi (Aya Yorgi Kilisesi)",
+   "lat": 41.0291209,
+   "lon": 28.9518948,
+   "wiki": "en:St. George's Cathedral, Istanbul",
+   "metin": "Ekümenik Patrikhane yaklaşık 400 yıldır burada. Eski bazilika 1720 yangınında yandı; bugünkü kilise neoklasik cephesiyle Bizans üslubundaki kiliselerden ayrılır."
+  },
+  {
+   "ad": "Fener Rum Lisesi",
+   "lat": 41.0292759,
+   "lon": 28.9493921,
+   "wiki": "en:Phanar Greek Orthodox College",
+   "metin": "Şato görünümlü binayı mimar Konstantinos Dimadis tasarladı; 1881–1883 arasında yapıldı, kubbesinde bir gözlemevi vardır."
+  },
+  {
+   "ad": "Kanlı Kilise (Moğolların Meryem Kilisesi)",
+   "lat": 41.0296012,
+   "lon": 28.949027,
+   "wiki": "en:Church of Saint Mary of the Mongols",
+   "metin": "Bugünkü biçimini 1281’de Bizans prensesi Maria Palaiologina’dan aldı. Dört yonca planlı kubbeli yapı, İstanbul’da hâlâ ibadete açık Bizans kiliselerinden."
+  },
+  {
+   "ad": "Sveti Stefan Bulgar Kilisesi",
+   "lat": 41.0317775,
+   "lon": 28.949686,
+   "wiki": "en:Bulgarian St. Stephen Church",
+   "metin": "“Demir Kilise”: dökme demir parçaları 1893–1896’da Viyana’da üretilip Haliç’e taşındı ve 1898’de açıldı. Mimarı Hovsep Aznavur; dünyada ayakta kalan az sayıdaki prefabrik demir kiliseden."
+  },
+  {
+   "ad": "Ahrida Sinagogu",
+   "lat": 41.0329117,
+   "lon": 28.9455186,
+   "wiki": "en:Ahrida Synagogue of Istanbul",
+   "metin": "1430 dolaylarında Ohri’den gelen Romaniot Yahudilerince yapıldı; adını bu kentten alır. İçindeki gemi biçimli teva (okuma kürsüsü) ile tanınır."
+  }
+ ]
+}
