@@ -1,115 +1,18 @@
 {
  "yerler": [
-  {
-   "ara": "Humayun Türbesi",
-   "aramalar": [
-    "Humayun's Tomb",
-    "Humayun tomb Delhi Bourne",
-    "Humayun's Tomb LCCN",
-    "Humayun tomb 19th century photograph"
-   ]
-  },
-  {
-   "ara": "Charminar",
-   "aramalar": [
-    "Charminar",
-    "Char Minar Hyderabad Deen Dayal",
-    "Charminar LCCN",
-    "Charminar 19th century photograph"
-   ]
-  },
-  {
-   "ara": "Buland Darvaza",
-   "aramalar": [
-    "Buland Darwaza",
-    "Buland Darwaza Fatehpur Sikri Bourne",
-    "Fatehpur Sikri gate photograph 1880",
-    "Buland Darwaza LCCN"
-   ]
-  },
-  {
-   "ara": "Alamo Misyonu",
-   "aramalar": [
-    "The Alamo San Antonio Detroit Publishing",
-    "Alamo mission San Antonio LCCN",
-    "Alamo San Antonio 1900",
-    "The Alamo photochrom"
-   ]
-  },
-  {
-   "ara": "San Francisco Ferry Building",
-   "aramalar": [
-    "Ferry Building San Francisco Detroit Publishing",
-    "Ferry Building San Francisco LCCN",
-    "Ferry building Market street 1900",
-    "Ferry Building San Francisco 1910"
-   ]
-  },
-  {
-   "ara": "Tōdai-ji",
-   "aramalar": [
-    "Todaiji Daibutsuden",
-    "Todaiji Nara photograph 1890",
-    "Daibutsu-den Nara old photograph",
-    "Nara Daibutsu temple Meiji"
-   ]
-  },
-  {
-   "qid": "Q506234",
-   "aramalar": [
-    "Vittoriano 1911",
-    "Monumento a Vittorio Emanuele II 1911",
-    "Altare della Patria 1925",
-    "Monumento Vittorio Emanuele Roma fotografia"
-   ]
-  },
-  {
-   "ara": "Altes Rathaus (München)",
-   "aramalar": [
-    "Muenchen Altes Rathaus",
-    "München Altes Rathaus photochrom",
-    "Munich Old Town Hall LCCN",
-    "München Tal Altes Rathaus 1900"
-   ],
-   "dosyalar": [
-    "File:Muenchen Altes Rathaus ca1900.jpg"
-   ]
-  },
-  {
-   "ara": "Pitti Sarayı",
-   "aramalar": [
-    "Palazzo Pitti",
-    "Pitti Palace Florence LCCN",
-    "Palazzo Pitti Alinari",
-    "Palazzo Pitti 19th century photograph"
-   ]
-  },
-  {
-   "ara": "Doğuş Kilisesi",
-   "aramalar": [
-    "Church of the Nativity Bethlehem Matson",
-    "Church of the Nativity Bethlehem LCCN",
-    "Bethlehem Church of Nativity photochrom",
-    "Church of the Nativity exterior 1900"
-   ]
-  },
-  {
-   "qid": "Q1581190",
-   "aramalar": [
-    "Mihrimah mosque Edirnekapi",
-    "Mihrimah Sultan Mosque Edirnekapı",
-    "Mihrimah mosque Adrianople gate",
-    "Mihrimah Sultan Camii Edirnekapı eski"
-   ]
-  },
-  {
-   "qid": "Q956677",
-   "aramalar": [
-    "Eyoub mosque Constantinople",
-    "Eyüp Sultan Mosque",
-    "Eyoub Sebah",
-    "Eyüp Sultan Camii eski fotoğraf"
-   ]
-  }
+  {"ara": "Mezquita de Córdoba", "aramalar": ["Cordova mosque photochrom", "Cordoba mosque bridge LCCN", "Mezquita Cordoba 1890", "Cordoba Roman bridge mosque old photograph"]},
+  {"ara": "Burg Eltz", "aramalar": ["Burg Eltz photochrom", "Eltz castle LCCN", "Burg Eltz 1900", "Burg Eltz ETH-BIB"]},
+  {"ara": "Reichsburg Cochem", "aramalar": ["Cochem photochrom", "Cochem Moselle LCCN", "Cochem Reichsburg 1900", "Cochem castle old photograph"]},
+  {"ara": "Römer (Frankfurt)", "aramalar": ["Frankfurt Römer photochrom", "Frankfurt Romerberg LCCN", "Frankfurt Römerberg 1900", "Römer Frankfurt old photograph"]},
+  {"ara": "Sanssouci", "aramalar": ["Sanssouci photochrom", "Potsdam Sanssouci LCCN", "Sanssouci 1900", "Sanssouci terraces old photograph"]},
+  {"ara": "Frederiksborg Slot", "aramalar": ["Frederiksborg photochrom", "Frederiksborg castle LCCN", "Frederiksborg Slot 1900", "Frederiksborg old photograph"]},
+  {"ara": "Windsor Castle", "aramalar": ["Windsor Castle photochrom", "Windsor Castle LCCN", "Windsor Castle 1890", "Windsor Castle old photograph"]},
+  {"ara": "Durham Cathedral", "aramalar": ["Durham Cathedral photochrom", "Durham cathedral LCCN", "Durham Cathedral 1890", "Durham cathedral river old photograph"]},
+  {"ara": "Bath Abbey", "aramalar": ["Bath Abbey photochrom", "Bath abbey LCCN", "Bath Abbey 1890", "Bath Abbey old photograph"]},
+  {"ara": "Santa Maria Maggiore", "aramalar": ["Santa Maria Maggiore Rome photochrom", "Santa Maria Maggiore LCCN", "Santa Maria Maggiore 1890", "Santa Maria Maggiore Roma old photograph"]},
+  {"ara": "Sultan Hasan Camii", "aramalar": ["Sultan Hassan mosque Cairo photochrom", "Sultan Hassan mosque LCCN", "Sultan Hassan mosque Bonfils", "Sultan Hasan mosque old photograph"]},
+  {"ara": "Alamo Misyonu", "aramalar": ["The Alamo San Antonio Detroit Publishing", "Alamo mission LCCN", "Alamo San Antonio 1900", "The Alamo photochrom"]},
+  {"ara": "Hohensalzburg", "aramalar": ["Hohensalzburg photochrom", "Salzburg fortress LCCN", "Hohensalzburg 1900", "Salzburg Festung old photograph"]},
+  {"ara": "Augustus Tapınağı (Ankara)", "aramalar": ["Temple of Augustus Ankara 1900", "Angora temple Augustus old photograph", "Monumentum Ancyranum photograph", "Ankara Hacı Bayram 1920"]}
  ]
 }
