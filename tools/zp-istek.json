@@ -1,16 +1,9 @@
 {
  "yerler": [
-  {"ara": "Temple of Concordia", "aramalar": ["Girgenti Temple of Concord", "Girgenti Sicily LCCN", "Agrigento Concordia 1890"]},
-  {"ara": "Cité de Carcassonne", "aramalar": ["Carcassonne France LCCN", "Carcassonne la Cite 1900", "Carcassonne remparts 1890"]},
-  {"qid": "Q188528", "aramalar": ["Mostar Herzegovina LCCN", "Mostar 1890", "Mostar bridge 1900"]},
-  {"qid": "Q215208", "aramalar": ["Church of the Resurrection St. Petersburg Russia", "Resurrection church Petersburg 1910", "Savior on Spilled Blood 1900"]},
-  {"qid": "Q609835", "aramalar": ["Law Courts London England", "Royal Courts of Justice Strand 1900", "Law Courts Strand 1890"]},
-  {"ara": "Tintern Abbey", "aramalar": ["Tintern Abbey photochrom", "Tintern Abbey England LCCN", "Tintern Abbey 1890"]},
-  {"ara": "Rock of Cashel", "aramalar": ["Rock of Cashel photochrom", "Cashel Tipperary LCCN", "Rock of Cashel 1890"]},
-  {"ara": "Blarney Castle", "aramalar": ["Blarney Castle photochrom", "Blarney Castle Cork LCCN", "Blarney Castle 1890"]},
-  {"ara": "Stirling Castle", "aramalar": ["Stirling Castle photochrom", "Stirling Castle Scotland LCCN", "Stirling Castle 1890"]},
-  {"ara": "Wells Cathedral", "aramalar": ["Wells Cathedral photochrom", "Wells Cathedral England LCCN", "Wells Cathedral 1890"]},
-  {"ara": "Lincoln Cathedral", "aramalar": ["Lincoln Cathedral photochrom", "Lincoln Cathedral England LCCN", "Lincoln Cathedral 1890"]},
-  {"ara": "Nuremberg Castle", "aramalar": ["Nuremberg castle photochrom", "Nuremberg castle LCCN", "Nürnberg Burg 1900"]}
+  {"qid": "Q188528", "aramalar": ["Stari Most Koski Mehmed Pasha", "Stari Most Mostar Neretva Hum", "Mostar Stari Most from north"]},
+  {"qid": "Q941276", "aramalar": ["Warwick Castle from Castle Bridge", "Warwick Castle River Avon Castle Bridge"]},
+  {"qid": "Q275128", "aramalar": ["Caernarfon Castle from Coed Helen", "Caernarfon Castle across Afon Seiont"]},
+  {"qid": "Q756830", "aramalar": ["Conwy Castle Telford suspension bridge", "Conwy Suspension Bridge castle"]},
+  {"qid": "Q390169", "aramalar": ["Lincoln Cathedral from Lincoln Castle walls", "Lincoln Cathedral west front from castle"]}
  ]
 }
