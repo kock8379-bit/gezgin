@@ -1,0 +1,48 @@
+{
+ "id": "tire-merkez",
+ "sehir": "Tire",
+ "rehber": "izmir",
+ "ust": "TİRE · 5 DURAK",
+ "baslik": "Tire’de Aydınoğulları’ndan Osmanlı’ya",
+ "kisa": "Tire’nin tarihi çarşısı",
+ "giris": "Aydınoğulları’nın Ulu Camii’nden çarşının bedesten ve hanlarına, oradan Yahşi Bey’in camisine ve 1827’den kalma kütüphaneye. Kısa ve kolay bir yürüyüş.",
+ "aciklama": "Tire yürüyüş rotası: Ulu Camii, Bedesten, Kutu Han, Yahşi Bey (Yeşil İmaret) Camii ve Necip Paşa Kütüphanesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Tire Ulu Camii",
+   "lat": 38.08374,
+   "lon": 27.73641,
+   "wiki": "tr:Tire Ulu Camii",
+   "metin": "Kuzey kapısındaki 1870 tarihli onarım kitabesine göre Aydınoğlu Cüneyd Bey yaptırdı; ilk yapının 14. yüzyılın ilk yarısına uzandığı düşünülüyor. Silindir biçimli tuğla minaresi kuzeydoğu köşesinde yükselir."
+  },
+  {
+   "ad": "Tire Bedesteni",
+   "lat": 38.08518,
+   "lon": 27.73561,
+   "wiki": "en:Tire, İzmir",
+   "metin": "Çarşının ortasındaki bedesten 16. yüzyıl mimarisinin özelliklerini taşıyor. Kasabanın ticaret geleneği, her salı kurulan ünlü Tire pazarıyla bugün de sürüyor."
+  },
+  {
+   "ad": "Kutu Han",
+   "lat": 38.08654,
+   "lon": 27.73483,
+   "wiki": "en:Tire, İzmir",
+   "metin": "15. yüzyılın ortasında Aydın sancak beyi Halil Yahşi Bey yaptırdı. Çevresindeki dükkânlar arasta denen kapalı çarşıya bağlanıyor; Tire Belediyesi’nin restore ettiği han bugün konser ve etkinliklere ev sahipliği yapıyor."
+  },
+  {
+   "ad": "Yahşi Bey (Yeşil İmaret) Camii",
+   "lat": 38.08567,
+   "lon": 27.73339,
+   "wiki": "en:Tire, İzmir",
+   "metin": "1441 tarihli vakfiyesine göre II. Murad döneminin Tire sancak beyi Halil Yahşi Bey yaptırdı. Mihrabın önünü yirmi iki dilimli bir yarım kubbe örter; minaresi bir zamanlar firuze ve mor sırlı tuğlalarla kaplıydı."
+  },
+  {
+   "ad": "Necip Paşa Kütüphanesi",
+   "lat": 38.08637,
+   "lon": 27.73246,
+   "wiki": "tr:Gürcü Necip Paşa Kütüphanesi",
+   "metin": "Bağdat valiliği de yapmış Necip Paşa 1827’de yaptırdı. Paşanın kütüphaneyi neden Tire’de kurdurduğu bilinmiyor."
+  }
+ ]
+}

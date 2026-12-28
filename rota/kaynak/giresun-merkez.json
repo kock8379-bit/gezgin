@@ -1,0 +1,41 @@
+{
+ "id": "giresun-merkez",
+ "sehir": "Giresun",
+ "rehber": "giresun",
+ "ust": "GİRESUN · 4 DURAK",
+ "baslik": "Giresun’da kale tepesinden Gogora’ya",
+ "kisa": "Giresun’da kale ve Gogora",
+ "giris": "Gazi Caddesi’ndeki 17. yüzyıl camisinden şehre hakim kale tepesine, oradan eski bir kiliseye yerleşen müzeye. Kaleye çıkış yokuşlu.",
+ "aciklama": "Giresun yürüyüş rotası: Şeyh Keramettin Camii, Kale Camii, Giresun Kalesi ve Gogora Kilisesi’ndeki Giresun Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Şeyh Keramettin Camii",
+   "lat": 40.91698,
+   "lon": 38.38631,
+   "wiki": "tr:Şeyh Keramettin Camii",
+   "metin": "Gazi Caddesi’ndeki bu caminin 17. yüzyılın başlarında Şeyh Keramettin tarafından yaptırıldığı kabul edilir; 1642 tarihli bir defterde cami ve türbesinden söz edilir. İçeride ahşap tavan ve iki katlı ahşap mahfil dikkat çeker."
+  },
+  {
+   "ad": "Kale Camii",
+   "lat": 40.91958,
+   "lon": 38.38615,
+   "wiki": "tr:Kale Camii (Giresun)",
+   "metin": "Kitabelerine göre ilk cami 1830’da yaptırıldı, bugünkü yapı 1911–1912’de yeniden inşa edildi. Caddeden yüksek bir platformdaki tek kubbeli kesme taş cami, Barok etkili kapısı ve süslemeleriyle Batı etkisindeki Osmanlı mimarisinin bir örneği."
+  },
+  {
+   "ad": "Giresun Kalesi",
+   "lat": 40.92121,
+   "lon": 38.39175,
+   "wiki": "en:Giresun Castle",
+   "metin": "Şehri ikiye bölen yarımadanın en yüksek noktasındaki kalenin MÖ 2. yüzyılda Pontus Kralı I. Farnakes döneminde yapıldığı düşünülüyor. Bugün piknik ve gezi alanı; Giresun’u ve Karadeniz’i yukarıdan izlemek için ideal."
+  },
+  {
+   "ad": "Giresun Müzesi (Gogora Kilisesi)",
+   "lat": 40.91957,
+   "lon": 38.39376,
+   "wiki": "en:Giresun Museum",
+   "metin": "Eski adı Gogora olan Zeytinlik semtindeki Rum Ortodoks kilisesi; 1948–1967 arasında cezaevi olarak kullanıldı, restorasyonun ardından 1988’de müze olarak açıldı. Yaklaşık MÖ 3000’den Osmanlı dönemine uzanan arkeolojik ve etnografik eserler sergileniyor."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "divrigi-merkez",
+ "sehir": "Divriği",
+ "rehber": "sivas",
+ "ust": "DİVRİĞİ · 3 DURAK",
+ "baslik": "Divriği’de Mengücekliler’in izinde",
+ "kisa": "Divriği’de Mengücekliler",
+ "giris": "Mengücekliler’in 12. yüzyıldan kalma kümbetinden UNESCO listesindeki Ulu Cami’ye, oradan da kasabaya tepeden bakan kaleye kısa ama yokuşlu bir yürüyüş.",
+ "aciklama": "Divriği yürüyüş rotası: Hacib Kamereddin Kümbeti, Divriği Ulu Camii ve Darüşşifası, Divriği Kalesi ve Kale Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Hacib Kamereddin Kümbeti",
+   "lat": 39.3717,
+   "lon": 38.11969,
+   "wiki": "en:Divriği",
+   "metin": "1196 tarihli bu kümbet, Mengücekli hazinedarı Kamereddin’e ait. Divriği’nin Mengücekli dönemi kümbetlerinden biri."
+  },
+  {
+   "ad": "Divriği Ulu Camii ve Darüşşifası",
+   "lat": 39.37131,
+   "lon": 38.12189,
+   "wiki": "en:Divriği Great Mosque and Hospital",
+   "metin": "1228–1229’da Mengücekli Ahmed Şah’ın camisi ile Turan Melik’in darüşşifası (hastanesi) yan yana yapıldı; mimarı Ahlatlı Hürremşah. Olağanüstü taş işçiliğiyle 1985’te UNESCO Dünya Mirası Listesi’ne girdi."
+  },
+  {
+   "ad": "Divriği Kalesi ve Kale Camii",
+   "lat": 39.37534,
+   "lon": 38.1232,
+   "wiki": "en:Divriği",
+   "metin": "Kasabaya hâkim dik bir tepedeki kalenin kalıntıları çoğunlukla 13. yüzyıldan. İçindeki Kale Camii, taçkapı kitabesine göre 1181’de Mengücekli Seyfeddin Şehinşah tarafından yaptırıldı."
+  }
+ ]
+}

@@ -2726,5 +2726,60 @@
   "lon": 38.74083,
   "foto": "",
   "wiki": "en:Mount Nemrut"
+ },
+ {
+  "id": "tire-merkez",
+  "url": "/rota/tire-merkez/",
+  "ad": "Tire’nin tarihi çarşısı",
+  "sehir": "Tire",
+  "alt": "5 durak · 0,8 km · ~1 saat",
+  "lat": 38.0855,
+  "lon": 27.73454,
+  "foto": "",
+  "wiki": "tr:Tire Ulu Camii"
+ },
+ {
+  "id": "divrigi-merkez",
+  "url": "/rota/divrigi-merkez/",
+  "ad": "Divriği’de Mengücekliler",
+  "sehir": "Divriği",
+  "alt": "3 durak · 1,0 km · ~1 saat (içeri girmeden)",
+  "lat": 39.37278,
+  "lon": 38.12159,
+  "foto": "",
+  "wiki": "en:Divriği"
+ },
+ {
+  "id": "giresun-merkez",
+  "url": "/rota/giresun-merkez/",
+  "ad": "Giresun’da kale ve Gogora",
+  "sehir": "Giresun",
+  "alt": "4 durak · 2,5 km · ~1,5 saat",
+  "lat": 40.91934,
+  "lon": 38.38949,
+  "foto": "",
+  "wiki": "tr:Şeyh Keramettin Camii"
+ },
+ {
+  "id": "burdur-merkez",
+  "url": "/rota/burdur-merkez/",
+  "ad": "Burdur merkez",
+  "sehir": "Burdur",
+  "alt": "4 durak · 1,0 km · ~1,5 saat (müzelerle birlikte)",
+  "lat": 37.71717,
+  "lon": 30.28496,
+  "foto": "",
+  "wiki": "en:Burdur"
+ },
+ {
+  "id": "mudurnu-merkez",
+  "url": "/rota/mudurnu-merkez/",
+  "ad": "Mudurnu",
+  "sehir": "Mudurnu",
+  "alt": "3 durak · 0,5 km · ~45 dakika",
+  "lat": 40.46365,
+  "lon": 31.21175,
+  "foto": "",
+  "wiki": "en:Mudurnu"
  }
 ]

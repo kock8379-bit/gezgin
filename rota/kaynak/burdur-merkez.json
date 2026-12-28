@@ -1,0 +1,41 @@
+{
+ "id": "burdur-merkez",
+ "sehir": "Burdur",
+ "rehber": "burdur",
+ "ust": "BURDUR · 4 DURAK",
+ "baslik": "Burdur’da fosillerden Sagalassos heykellerine",
+ "kisa": "Burdur merkez",
+ "giris": "Eski bir Rum kilisesindeki fosillerden, kentin etrafında büyüdüğü 1300 tarihli Ulu Camii’ye ve Sagalassos eserleriyle dolu müzeye kısa bir yürüyüş.",
+ "aciklama": "Burdur yürüyüş rotası: Doğa Tarihi Müzesi, Burdur Ulu Camii, Saat Kulesi ve Sagalassos eserleriyle Burdur Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (müzelerle birlikte)",
+ "duraklar": [
+  {
+   "ad": "Burdur Doğa Tarihi Müzesi",
+   "lat": 37.71411,
+   "lon": 30.28123,
+   "wiki": "en:Burdur",
+   "metin": "Kentteki eski bir Rum kilisesi müzeye dönüştürüldü. İçinde, Elmacık omurgalı fosil yatağında bilimsel kazılarla çıkarılan hayvan fosilleri sergileniyor."
+  },
+  {
+   "ad": "Burdur Ulu Camii",
+   "lat": 37.71738,
+   "lon": 30.28648,
+   "wiki": "tr:Burdur Ulu Camii",
+   "metin": "Hamitoğlu Dündar Bey 1300 yılında yaptırdı; kent de bu caminin çevresinde gelişti. Depremlerde zarar gören yapı 1919’da ahşap karkas olarak yeniden inşa edildi."
+  },
+  {
+   "ad": "Burdur Saat Kulesi",
+   "lat": 37.71763,
+   "lon": 30.28626,
+   "wiki": "tr:Burdur Saat Kulesi",
+   "metin": "İlk kule 1830 ya da 1836’da dikildi, 1914 depreminde yıkıldı. Bugünkü kule 1937’de aynı noktada yeniden yapıldı."
+  },
+  {
+   "ad": "Burdur Müzesi",
+   "lat": 37.71955,
+   "lon": 30.28588,
+   "wiki": "en:Burdur Archaeological Museum",
+   "metin": "1969’da açılan müze, Bulguroğlu (Pirkulzade) Medresesi’nin kütüphane binasında ve yeni ek binalarında hizmet veriyor. En önemli eserlerinden biri, Sagalassos’taki Antoninler Çeşmesi’nden gelen Dionysos heykeli."
+  }
+ ]
+}

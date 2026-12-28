@@ -1,0 +1,34 @@
+{
+ "id": "mudurnu-merkez",
+ "sehir": "Mudurnu",
+ "rehber": "bolu",
+ "ust": "MUDURNU · 3 DURAK",
+ "baslik": "Mudurnu: Yıldırım Bayezid’den saat kulesine",
+ "kisa": "Mudurnu",
+ "giris": "Mudurnu, 2015’ten beri UNESCO Dünya Mirası Geçici Listesi’nde “Tarihi Lonca Kenti” olarak yer alıyor. İki sultan camiinden saat kulesine kısa bir yürüyüş.",
+ "aciklama": "Mudurnu yürüyüş rotası: Kanuni Sultan Süleyman Camii, Yıldırım Bayezid Camii ve Hamamı, Saat Kulesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {
+   "ad": "Kanuni Sultan Süleyman Camii",
+   "lat": 40.463852,
+   "lon": 31.210712,
+   "wiki": "en:Mudurnu",
+   "metin": "Mudurnu’da 14.–16. yüzyıllarda yapılan üç “sultan camii”nden biri. Klasik Osmanlı döneminde yapıldı ve bugün hâlâ ibadete açık."
+  },
+  {
+   "ad": "Yıldırım Bayezid Camii ve Hamamı",
+   "lat": 40.464247,
+   "lon": 31.211931,
+   "wiki": "en:Mudurnu",
+   "metin": "Yıldırım Bayezid’in şehzadeliği sırasında, 1382’de hamam ve medreseyle birlikte yaptırıldı; yaklaşık 19,5 metrelik kubbesiyle Osmanlı’da tek kubbeli camilerin en erken örneklerinden. Karşısındaki hamam da 1382’de Ömer bin İbrahim’e yaptırıldı ve hâlâ kullanılıyor."
+  },
+  {
+   "ad": "Saat Kulesi",
+   "lat": 40.46284,
+   "lon": 31.21261,
+   "wiki": "en:Mudurnu",
+   "metin": "1890 tarihli saat kulesi, Mudurnu’nun UNESCO geçici liste dosyasında kasabanın anıtları arasında sayılıyor."
+  }
+ ]
+}
