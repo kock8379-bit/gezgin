@@ -1,17 +1,16 @@
 {
  "yerler": [
-  {"ara": "Warwick Castle", "aramalar": ["Warwick Castle photochrom", "Warwick Castle England LCCN", "Warwick Castle from the bridge 1890"]},
-  {"ara": "Caernarfon Castle", "aramalar": ["Carnarvon Castle photochrom", "Carnarvon Castle Wales LCCN", "Caernarfon Castle 1890"]},
-  {"ara": "Conwy Castle", "aramalar": ["Conway Castle photochrom", "Conway Castle Wales LCCN", "Conwy Castle 1890"]},
-  {"ara": "Stari Most", "aramalar": ["Mostar bridge photochrom", "Mostar old bridge LCCN", "Mostar Brücke 1900"]},
-  {"ara": "Forbidden City", "aramalar": ["Forbidden City from Coal Hill 1900", "Forbidden City Peking 1901", "Imperial Palace Peking old photograph"]},
-  {"ara": "Château Frontenac", "aramalar": ["Chateau Frontenac photochrom", "Chateau Frontenac Quebec Detroit Publishing", "Chateau Frontenac 1900"]},
-  {"ara": "Ancient theatre of Taormina", "aramalar": ["Taormina Greek theatre photochrom", "Taormina theatre LCCN", "Taormina teatro greco 1890"]},
-  {"ara": "Temple of Concordia Agrigento", "aramalar": ["Girgenti Temple of Concord photochrom", "Girgenti temple LCCN", "Tempio della Concordia 1890"]},
-  {"ara": "Carcassonne citadel", "aramalar": ["Carcassonne photochrom", "Carcassonne LCCN", "Cite de Carcassonne 1900"]},
-  {"ara": "Pont Alexandre III", "aramalar": ["Pont Alexandre III photochrom", "Pont Alexandre III Paris LCCN", "Pont Alexandre III 1900"]},
-  {"ara": "Royal Courts of Justice", "aramalar": ["Law Courts London photochrom", "Law Courts London England LCCN", "Royal Courts of Justice 1890"]},
-  {"ara": "Stockholm Palace", "aramalar": ["Stockholm Royal Palace photochrom", "Stockholm palace LCCN", "Stockholms slott 1900"]},
-  {"ara": "Church of the Savior on Blood", "aramalar": ["Church of the Resurrection St. Petersburg photochrom", "Church of the Resurrection St Petersburg LCCN", "Spas na Krovi 1910"]}
+  {"ara": "Temple of Concordia", "aramalar": ["Girgenti Temple of Concord", "Girgenti Sicily LCCN", "Agrigento Concordia 1890"]},
+  {"ara": "Cité de Carcassonne", "aramalar": ["Carcassonne France LCCN", "Carcassonne la Cite 1900", "Carcassonne remparts 1890"]},
+  {"qid": "Q188528", "aramalar": ["Mostar Herzegovina LCCN", "Mostar 1890", "Mostar bridge 1900"]},
+  {"qid": "Q215208", "aramalar": ["Church of the Resurrection St. Petersburg Russia", "Resurrection church Petersburg 1910", "Savior on Spilled Blood 1900"]},
+  {"qid": "Q609835", "aramalar": ["Law Courts London England", "Royal Courts of Justice Strand 1900", "Law Courts Strand 1890"]},
+  {"ara": "Tintern Abbey", "aramalar": ["Tintern Abbey photochrom", "Tintern Abbey England LCCN", "Tintern Abbey 1890"]},
+  {"ara": "Rock of Cashel", "aramalar": ["Rock of Cashel photochrom", "Cashel Tipperary LCCN", "Rock of Cashel 1890"]},
+  {"ara": "Blarney Castle", "aramalar": ["Blarney Castle photochrom", "Blarney Castle Cork LCCN", "Blarney Castle 1890"]},
+  {"ara": "Stirling Castle", "aramalar": ["Stirling Castle photochrom", "Stirling Castle Scotland LCCN", "Stirling Castle 1890"]},
+  {"ara": "Wells Cathedral", "aramalar": ["Wells Cathedral photochrom", "Wells Cathedral England LCCN", "Wells Cathedral 1890"]},
+  {"ara": "Lincoln Cathedral", "aramalar": ["Lincoln Cathedral photochrom", "Lincoln Cathedral England LCCN", "Lincoln Cathedral 1890"]},
+  {"ara": "Nuremberg Castle", "aramalar": ["Nuremberg castle photochrom", "Nuremberg castle LCCN", "Nürnberg Burg 1900"]}
  ]
 }
