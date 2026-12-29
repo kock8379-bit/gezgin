@@ -1,9 +1,15 @@
-{
- "yerler": [
-  {"qid": "Q188528", "aramalar": ["Stari Most Koski Mehmed Pasha", "Stari Most Mostar Neretva Hum", "Mostar Stari Most from north"]},
-  {"qid": "Q941276", "aramalar": ["Warwick Castle from Castle Bridge", "Warwick Castle River Avon Castle Bridge"]},
-  {"qid": "Q275128", "aramalar": ["Caernarfon Castle from Coed Helen", "Caernarfon Castle across Afon Seiont"]},
-  {"qid": "Q756830", "aramalar": ["Conwy Castle Telford suspension bridge", "Conwy Suspension Bridge castle"]},
-  {"qid": "Q390169", "aramalar": ["Lincoln Cathedral from Lincoln Castle walls", "Lincoln Cathedral west front from castle"]}
- ]
-}
+{"yerler": [
+ {"ara": "Pont Alexandre III", "aramalar": ["Pont Alexandre III photochrom", "Pont Alexandre III 1900", "Pont Alexandre III LCCN", "Pont Alexandre III old photograph"]},
+ {"ara": "Custom House, Dublin", "aramalar": ["Custom House Dublin photochrom", "Custom House Dublin LCCN", "Custom House Dublin 1890", "Custom House Dublin Lawrence"]},
+ {"ara": "Römer", "aramalar": ["Frankfurt Römerberg photochrom", "Frankfurt Römer 1900", "Römerberg Frankfurt LCCN", "Frankfurt Römer old photograph"]},
+ {"ara": "Mezquita-Catedral de Córdoba", "aramalar": ["Cordova mosque bridge photochrom", "Córdoba puente romano mezquita 1890", "Cordoba Roman bridge LCCN", "Córdoba mezquita old photograph"]},
+ {"ara": "Paestum", "aramalar": ["Paestum temple of Neptune photochrom", "Paestum temple LCCN", "Paestum 1890", "Paestum Tempio di Nettuno old photograph"]},
+ {"ara": "Niagara Şelalesi", "aramalar": ["American Falls Prospect Point photochrom", "Niagara Falls Detroit Publishing", "Niagara Falls LCCN 1900", "Horseshoe Fall photochrom"]},
+ {"ara": "Himeji Kalesi", "aramalar": ["Himeji castle 1910", "Himeji castle old photograph", "Himeji castle Meiji", "Himeji castle 1920"]},
+ {"ara": "Trinity College Dublin", "aramalar": ["Trinity College Dublin photochrom", "Trinity College Dublin LCCN", "Trinity College College Green 1890", "Trinity College Dublin Lawrence"]},
+ {"ara": "Didyma", "aramalar": ["Didyma temple of Apollo 1910", "Didymaion old photograph", "Didyma Wiegand", "Didyma 1900"]},
+ {"ara": "Sveti Stefan Kilisesi", "aramalar": ["Bulgarian church Constantinople", "St. Stephen Bulgarian church Istanbul 1900", "Bulgarian Church Fener Balat old photograph", "Bulgar kilisesi Sébah"]},
+ {"ara": "Bodrum Kalesi", "aramalar": ["Bodrum castle 1900", "Budrum castle old photograph", "Castle of St. Peter Bodrum 1910", "Halicarnassus castle photograph 1890"]},
+ {"ara": "Hadrian Kapısı", "aramalar": ["Hadrian's Gate Antalya 1900", "Adalia gate old photograph", "Antalya Üç Kapılar 1910", "Hadrian gate Adalia"]},
+ {"ara": "Chenonceau Şatosu", "aramalar": ["Chenonceau photochrom", "Chenonceaux château LCCN", "Chenonceau 1900", "Chenonceaux old photograph"]}
+]}
