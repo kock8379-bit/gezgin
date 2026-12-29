@@ -1,0 +1,34 @@
+{
+ "id": "cavusin-zelve",
+ "sehir": "Kapadokya",
+ "rehber": "kapadokya",
+ "ust": "ÇAVUŞİN · ZELVE · 3 DURAK",
+ "baslik": "Çavuşin’den Zelve’ye peri bacaları arasında",
+ "kisa": "Çavuşin–Paşabağ–Zelve",
+ "giris": "Bizans imparatorunun fresklerinin olduğu bir kaya kilisesinden Rahipler Vadisi’ne, oradan 1950’lere kadar insanların yaşadığı Zelve’ye uzanan bir yürüyüş.",
+ "aciklama": "Kapadokya yürüyüş rotası: Çavuşin kaya kilisesi, Paşabağ (Rahipler Vadisi) peri bacaları ve Zelve Açık Hava Müzesi. Harita ve yol tarifi.",
+ "sure": "yaklaşık 2 saat (Zelve gezisiyle)",
+ "duraklar": [
+  {
+   "ad": "Çavuşin Kilisesi (Nikeforos Fokas)",
+   "lat": 38.67358,
+   "lon": 34.83993,
+   "wiki": "en:Çavuşin",
+   "metin": "Çavuşin köyündeki bu kaya kilisesinde Bizans İmparatoru Nikeforos Fokas ile eşi Theophano’nun freskleri var; kilise 963–969 yıllarına tarihlenir. Köylüler 1960’ların başında, eski evlerin çökme tehlikesi yüzünden ana yola yakın yeni evlere taşındı."
+  },
+  {
+   "ad": "Paşabağ (Rahipler Vadisi)",
+   "lat": 38.67701,
+   "lon": 34.85491,
+   "wiki": "en:Çavuşin",
+   "metin": "Çavuşin yakınındaki Paşabağ, “Rahipler Vadisi” adıyla da bilinir. Vadi, peri bacaları ve kayaya oyulmuş oluşumlarıyla tanınır."
+  },
+  {
+   "ad": "Zelve Açık Hava Müzesi",
+   "lat": 38.66813,
+   "lon": 34.86479,
+   "wiki": "en:Zelve Monastery",
+   "metin": "Üç vadiye yayılan Zelve, 9. ile 13. yüzyıllar arasında bir manastır yerleşimiydi. Güvenlik kaygısıyla 1952’ye kadar boşaltılan yerleşim 1967’de açık hava müzesi oldu; kaya evleri, kiliseleri ve küçük bir camisi gezilebilir."
+  }
+ ]
+}

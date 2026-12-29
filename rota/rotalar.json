@@ -2781,5 +2781,49 @@
   "lon": 31.21175,
   "foto": "",
   "wiki": "en:Mudurnu"
+ },
+ {
+  "id": "cavusin-zelve",
+  "url": "/rota/cavusin-zelve/",
+  "ad": "Çavuşin–Paşabağ–Zelve",
+  "sehir": "Kapadokya",
+  "alt": "3 durak · 4,0 km · ~2 saat (Zelve gezisiyle)",
+  "lat": 38.67291,
+  "lon": 34.85321,
+  "foto": "",
+  "wiki": "en:Çavuşin"
+ },
+ {
+  "id": "seddulbahir-helles",
+  "url": "/rota/seddulbahir-helles/",
+  "ad": "Seddülbahir ve Helles Burnu",
+  "sehir": "Çanakkale",
+  "alt": "4 durak · 3,2 km · ~1,5 saat",
+  "lat": 40.04637,
+  "lon": 26.18097,
+  "foto": "",
+  "wiki": "en:Sedd el Bahr"
+ },
+ {
+  "id": "fatih-sarachane",
+  "url": "/rota/fatih-sarachane/",
+  "ad": "Fatih’in saklı Bizans’ı",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 1,5 km · ~1 saat",
+  "lat": 41.01526,
+  "lon": 28.95059,
+  "foto": "",
+  "wiki": "en:Fenari Isa Mosque"
+ },
+ {
+  "id": "burgazada",
+  "url": "/rota/burgazada/",
+  "ad": "Burgazada yürüyüşü",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 2,3 km · ~1,5 saat",
+  "lat": 40.88031,
+  "lon": 29.06472,
+  "foto": "",
+  "wiki": "en:Burgazada"
  }
 ]

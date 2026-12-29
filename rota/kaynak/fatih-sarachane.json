@@ -1,0 +1,41 @@
+{
+ "id": "fatih-sarachane",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "FATİH · SARAÇHANE · 4 DURAK",
+ "baslik": "Fatih’in saklı Bizans’ı: Fenari İsa’dan Bozdoğan Kemeri’ne",
+ "kisa": "Fatih’in saklı Bizans’ı",
+ "giris": "908’de kurulan bir manastırdan Ayasofya’dan önceki en büyük kilisenin kalıntılarına, oradan 4. yüzyıl su kemerine: kalabalıktan uzak bir Bizans yürüyüşü.",
+ "aciklama": "Fatih yürüyüş rotası: Fenari İsa Camii (Lips Manastırı), Kıztaşı, Saraçhane’deki Polyeuktos Kilisesi kalıntıları ve Bozdoğan Kemeri. Harita.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {
+   "ad": "Fenari İsa Camii (Lips Manastırı)",
+   "lat": 41.01522,
+   "lon": 28.9439,
+   "wiki": "en:Fenari Isa Mosque",
+   "metin": "Kuzey kilisesini 908’de Bizans amirali Konstantin Lips açtı; güney kilisesi 1286–1304 arasında İmparatoriçe Theodora tarafından eklendi. 1497–1498’de mescide çevrildi; 2012’de başlayan restorasyon 2019’da bitti."
+  },
+  {
+   "ad": "Kıztaşı (Markianos Sütunu)",
+   "lat": 41.01543,
+   "lon": 28.9503,
+   "wiki": "en:Column of Marcian",
+   "metin": "450–452 yıllarında İmparator Markianos adına dikildi. Türkçe adı, “kız taşı” demek; adın kaidedeki kanatlı figürlerden geldiği düşünülüyor. Tepedeki imparator heykeli zamanla kayboldu."
+  },
+  {
+   "ad": "Polyeuktos Kilisesi kalıntıları",
+   "lat": 41.01423,
+   "lon": 28.95296,
+   "wiki": "en:Church of St. Polyeuctus",
+   "metin": "Soylu Bizanslı Anicia Juliana’nın 524–527 arasında yaptırdığı kilise, Ayasofya’dan önce kentin en büyük kilisesiydi. 1960’larda yol yapımı sırasında bulundu; Venedik’teki San Marco Bazilikası’nda duran iki süslü sütun (Pilastri Acritani) buradan götürüldü."
+  },
+  {
+   "ad": "Bozdoğan Kemeri",
+   "lat": 41.01616,
+   "lon": 28.95521,
+   "wiki": "en:Aqueduct of Valens",
+   "metin": "İmparator Valens döneminde 4. yüzyılda tamamlanan su kemeri, kente su taşıyan sistemin parçasıydı. Bugün ayakta kalan 921 metrelik bölümün altından Atatürk Bulvarı geçiyor; en yüksek yeri yaklaşık 29 metre."
+  }
+ ]
+}

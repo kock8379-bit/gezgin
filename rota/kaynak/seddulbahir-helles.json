@@ -1,0 +1,41 @@
+{
+ "id": "seddulbahir-helles",
+ "sehir": "Çanakkale",
+ "rehber": "canakkale",
+ "ust": "SEDDÜLBAHİR · 4 DURAK",
+ "baslik": "Seddülbahir’de 25 Nisan 1915’in izinde",
+ "kisa": "Seddülbahir ve Helles Burnu",
+ "giris": "Gelibolu Yarımadası’nın en ucunda, 1659 yapımı bir kaleden 1915 çıkarmalarının yapıldığı kıyılara ve anıtlara kısa bir yürüyüş.",
+ "aciklama": "Seddülbahir yürüyüş rotası: Seddülbahir Kalesi, V Sahili Mezarlığı, Helles Anıtı ve Lancashire Çıkarması Mezarlığı. Gelibolu harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {
+   "ad": "Seddülbahir Kalesi",
+   "lat": 40.0424,
+   "lon": 26.18769,
+   "wiki": "en:Sedd el Bahr",
+   "metin": "Gelibolu Yarımadası’nın ucundaki kale 1659’da yapıldı; 1915’te İngilizler ona “3 Numaralı Tabya” diyordu. 3 Kasım 1914’te İngiliz donanmasının bombardımanında kalede 86 Osmanlı askeri hayatını kaybetti."
+  },
+  {
+   "ad": "V Sahili Mezarlığı",
+   "lat": 40.04361,
+   "lon": 26.18361,
+   "wiki": "en:V Beach Commonwealth War Graves Commission Cemetery",
+   "metin": "25 Nisan 1915’te İngiliz birlikleri bu kıyıya, karaya bilerek oturtulan River Clyde gemisiyle çıkmaya çalıştı. Kalenin dibindeki küçük mezarlıkta 696 asker yatıyor; 480’inin kimliği bilinmiyor."
+  },
+  {
+   "ad": "Helles Anıtı",
+   "lat": 40.04583,
+   "lon": 26.17917,
+   "wiki": "en:Helles Memorial",
+   "metin": "Gelibolu’da ölen ve mezarı bilinmeyen Britanya ve Commonwealth askerleri için yapılan anıt, 30 metreyi aşan bir dikilitaş. John James Burnet’in tasarladığı anıt 1924’te açıldı."
+  },
+  {
+   "ad": "Lancashire Çıkarması Mezarlığı",
+   "lat": 40.05362,
+   "lon": 26.17339,
+   "wiki": "en:Lancashire Landing Commonwealth War Graves Commission Cemetery",
+   "metin": "Adını W Sahili’ne çıkan Lancashire Fusiliers taburundan alır; sahilden yaklaşık 500 metre içeride. Mezarlığın büyük kısmı Nisan 1915’teki çıkarma ile Ocak 1916’daki tahliye arasında oluştu."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "burgazada", "sehir": "İstanbul", "rehber": "istanbul",
+ "ust": "BURGAZADA · 4 DURAK",
+ "baslik": "Burgazada’da Sait Faik’in izinde",
+ "kisa": "Burgazada yürüyüşü",
+ "giris": "Vapurdan iner inmez 1899 yapımı kilise, Sait Faik’in müze olan evi ve adanın uzak ucundaki Kalpazankaya: Adalar’ın en sakini Burgaz’da bir yürüyüş.",
+ "aciklama": "Burgazada yürüyüş rotası: iskele, Aya Yani Kilisesi, Sait Faik Abasıyanık Müzesi ve Kalpazankaya. Adalar’da harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat",
+ "duraklar": [
+  {"ad": "Burgazada İskelesi", "lat": 40.88115, "lon": 29.07031, "wiki": "en:Burgazada",
+   "metin": "Adalar’ın üçüncü büyüğü Burgaz’a vapurlar genellikle Kınalıada’dan sonra, Heybeliada ve Büyükada’dan önce uğrar. Adanın eski adı Antigoni’dir."},
+  {"ad": "Aya Yani Kilisesi", "lat": 40.88089, "lon": 29.06819, "wiki": "en:Burgazada",
+   "metin": "Vaftizci Yahya’ya adanan ve 1899’da yapılan kilise, iskelenin hemen üstündeki küçük çarşıya hâkimdir. 1999 Marmara depreminden sonra kapsamlı biçimde onarıldı."},
+  {"ad": "Sait Faik Abasıyanık Müzesi", "lat": 40.88103, "lon": 29.06745, "wiki": "en:Sait Faik Abasıyanık Museum",
+   "metin": "Öykülerinin çoğu Burgaz’da geçen yazar Sait Faik’in (1906–1954) evi. Yazarın sağlığında Darüşşafaka’ya bağışladığı ev, 22 Ağustos 1959’da müze olarak açıldı."},
+  {"ad": "Kalpazankaya", "lat": 40.87818, "lon": 29.05292, "wiki": "en:Burgazada",
+   "metin": "Adının anlamı “kalpazan kayası”. Adanın uzak batı kıyısındaki bu kayalıktan İstanbul kıyılarına geniş bir manzara açılır; dönüşte aynı yoldan iskeleye inilir."}
+ ]
+}
