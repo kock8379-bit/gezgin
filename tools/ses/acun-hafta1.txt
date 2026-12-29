@@ -1,0 +1,91 @@
+!stil: On yaşında, meraklı ve neşeli bir erkek çocuk gibi oku; heyecanlı, gülümseyen, tatlı ve anlaşılır bir sesle, acele etmeden; bağırma
+# kadir-pam-0
+Merhaba! Ben Acun. Bugün seni Pamukkale'ye götürüyorum. Burada koca bir dağ, pamuk gibi bembeyaz!
+# kadir-pam-0b
+Merhaba! Ben Acun. Bugün seni Pamukkale'ye götürüyorum. Burada koca bir dağ, pamuk gibi bembeyaz!
+# kadir-pam-1
+İlk durak travertenler. Sıcak su kireç bırakmış, kireç de bu bembeyaz terasları yapmış. Ayakkabını çıkar, yalınayak yürü!
+# kadir-pam-2
+Şimdi Hierapolis Arkeoloji Müzesi. Eski bir Roma hamamının içinde!
+# kadir-pam-3
+Antik Havuz'da, ılık suyun dibinde mermer sütunlar yatıyor. Sütunların arasında yüzülüyor!
+# kadir-pam-4
+Son durak Hierapolis Tiyatrosu. Roma'dan kalma bu dev tiyatronun en üstünden, bütün ova ayaklarının altında!
+# kadir-pam-5
+Haritası ve yol tarifi, gezginharita nokta kom'da. Kaydet, Pamukkale'ye gidecek arkadaşına gönder. Hadi, birlikte yürüyelim!
+# kadir-bod-0
+Merhaba! Ben Acun. Bugün seni Bodrum'a götürüyorum. Burada dünyanın yedi harikasından biri vardı!
+# kadir-bod-0b
+Merhaba! Ben Acun. Bugün seni Bodrum'a götürüyorum. Burada dünyanın yedi harikasından biri vardı!
+# kadir-bod-1
+İlk durak Bodrum Kalesi. Rodos Şövalyeleri yaptı. Duvarlarında mozolenin taşları var. İçinde de batık gemilerin müzesi!
+# kadir-bod-2
+Şimdi Halikarnas Mozolesi. Kral Mozolos için yapılan dev bir anıt mezar. Dünyanın yedi harikasından biriydi, mozole kelimesi de buradan geliyor!
+# kadir-bod-3
+Son durak Antik Tiyatro. Yukarıdan bak: kale ve koy, kartpostal gibi!
+# kadir-bod-4
+Haritası ve yol tarifi, gezginharita nokta kom'da. Kaydet, Bodrum'a gidecek arkadaşına gönder. Hadi, birlikte yürüyelim!
+# kadir-sin-0
+Merhaba! Ben Acun. Bugün seni Sinop'a götürüyorum. Burada kalenin içinde, koca bir cezaevi var!
+# kadir-sin-0b
+Merhaba! Ben Acun. Bugün seni Sinop'a götürüyorum. Burada kalenin içinde, koca bir cezaevi var!
+# kadir-sin-1
+İlk durak Tarihi Sinop Cezaevi. 1887'de açılmış, 1997'de kapanmış. Bugün içini gezebiliyorsun!
+# kadir-sin-2
+Şimdi Alaaddin Camii. Selçuklular, 1214'te Sinop'u aldıktan sonra yaptırdı.
+# kadir-sin-3
+Sinop Arkeoloji Müzesi'nde, Sinop'un binlerce yıllık hikâyesi seni bekliyor.
+# kadir-sin-4
+Son durak Balatlar Kilisesi. Bizans döneminden kalma, Sinop'un en eski yapılarından biri!
+# kadir-sin-5
+Haritası ve yol tarifi, gezginharita nokta kom'da. Kaydet, Sinop'a gidecek arkadaşına gönder. Hadi, birlikte yürüyelim!
+# kadir-kon-0
+Merhaba! Ben Acun. Bugün seni Konya'ya götürüyorum. Selçukluların başkentine!
+# kadir-kon-0b
+Merhaba! Ben Acun. Bugün seni Konya'ya götürüyorum. Selçukluların başkentine!
+# kadir-kon-1
+İlk durak İnce Minareli Medrese. Kapısındaki taş süslemelere bak! Uzun minaresinin bir kısmı, 1901'de bir yıldırımla yıkılmış.
+# kadir-kon-2
+Şimdi Alaeddin Camii. Tepenin üstünde, Selçuklu sultanlarının camisi.
+# kadir-kon-3
+Karatay Medresesi 1251'de yapıldı. Kubbesi, siyah ve turkuaz çinilerle kaplı. Bugün bir çini müzesi!
+# kadir-kon-4
+Son durak Mevlana Müzesi. Yeşil kubbesi, Konya'nın simgesi!
+# kadir-kon-5
+Haritası ve yol tarifi, gezginharita nokta kom'da. Kaydet, Konya'ya gidecek arkadaşına gönder. Hadi, birlikte yürüyelim!
+# kadir-sfe-0
+Merhaba! Ben Acun. Mısır'dayız, karşımızda Büyük Sfenks! Peki 150 yıl önce burası nasıldı?
+# kadir-sfe-0b
+Merhaba! Ben Acun. Mısır'dayız, karşımızda Büyük Sfenks! Peki 150 yıl önce burası nasıldı?
+# kadir-sfe-1
+İşte o eski fotoğraf! Bak, Sfenks'in gövdesi kumun içinde. Kum, ancak 1925 ile 1936 arasında tamamen temizlenmiş!
+# kadir-sfe-2
+Ve bugün! Aslan gövdesi ortaya çıkmış. Sfenks tam 4500 yaşında!
+# kadir-sfe-3
+Gezgin'de bu noktayı aç. Eski fotoğrafın çekildiği yere git, sen de aynı yerden çek!
+# kadir-sfe-4
+Dünün ve bugünün fotoğrafları, gezginharita nokta kom'da. Kaydet, Mısır'a gidecek arkadaşına gönder!
+# kadir-tac-0
+Merhaba! Ben Acun. Hindistan'dayız, karşımızda Tac Mahal! Peki 130 yıl önce burası nasıldı?
+# kadir-tac-0b
+Merhaba! Ben Acun. Hindistan'dayız, karşımızda Tac Mahal! Peki 130 yıl önce burası nasıldı?
+# kadir-tac-1
+İşte 1890'lar! Şah Cihan, bu türbeyi 1631'de, eşi Mümtaz Mahal için yaptırmaya karar vermiş.
+# kadir-tac-2
+Ve bugün! Bembeyaz türbe hâlâ aynı. Her yıl yaklaşık 5 milyon kişi onu görmeye geliyor!
+# kadir-tac-3
+Gezgin'de bu noktayı aç. Eski fotoğrafın çekildiği yere git, sen de aynı yerden çek!
+# kadir-tac-4
+Dünün ve bugünün fotoğrafları, gezginharita nokta kom'da. Kaydet, Hindistan'a gidecek arkadaşına gönder!
+# kadir-yur-0
+Merhaba! Ben Acun. Bir şehre gidince, nereden yürümeye başlayacağını biliyor musun?
+# kadir-yur-0b
+Merhaba! Ben Acun. Bir şehre gidince, nereden yürümeye başlayacağını biliyor musun?
+# kadir-yur-1
+Gezgin'de Yürüyüş rotaları sayfasını aç. Türkiye'nin dört bir yanından, 250'den fazla rota var!
+# kadir-yur-2
+Birini seç. Duraklar haritada sırayla dizilmiş. Her durağın fotoğrafı ve kısa hikâyesi de burada!
+# kadir-yur-3
+Yol tarifine dokun, ve adım adım yürü. Hepsi ücretsiz!
+# kadir-yur-4
+Senin şehrinde hangi rota var? gezginharita nokta kom'da bul. Kaydet, arkadaşına gönder!
