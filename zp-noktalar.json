@@ -1819,5 +1819,105 @@
    "kay": "Fotokrom, ~1890–1900 · Library of Congress · kamu malı · Nokta: köprü, Hum Dağı ve kıyı yolunun fotoğraftaki konumundan, OSM haritası ve kuzeyden çekilmiş konum etiketli güncel fotoğrafla",
    "dogruluk": "yaklasik"
   }
+ ],
+ "Q258464": [
+  {
+   "f": "Trinity College Dublin, late 19th century (7548442648).jpg",
+   "yil": "~1900",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Trinity_College_Dublin%2C_late_19th_century_%287548442648%29.jpg/1280px-Trinity_College_Dublin%2C_late_19th_century_%287548442648%29.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Trinity_College_Dublin%2C_late_19th_century_%287548442648%29.jpg/500px-Trinity_College_Dublin%2C_late_19th_century_%287548442648%29.jpg",
+   "lat": 53.344106,
+   "lon": -6.259386,
+   "bl": [
+    53.34441,
+    -6.25877
+   ],
+   "not": [
+    "College Green'de, Bank of Ireland binasının doğu ucunun önünde dur; güneydoğuya, Trinity College'ın ana cephesine bak: sol tarafta bankanın kavisli duvarı olsun.",
+    "Stand on College Green in front of the east end of the Bank of Ireland; look southeast at the main front of Trinity College, with the bank's curved wall on your left."
+   ],
+   "kay": "William Lawrence stüdyosu (Robert French), ~1900 · National Library of Ireland · telif kısıtlaması yok · Nokta: Commons dosyasındaki kamera konumu",
+   "dogruluk": "dogrulandi"
+  }
+ ],
+ "Q1516": [
+  {
+   "f": "The Hill of Fourvière from St. Antoine Quay, Lyon, France, ca. 1895 (3338114478).jpg",
+   "yil": "~1895",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/The_Hill_of_Fourvi%C3%A8re_from_St._Antoine_Quay%2C_Lyon%2C_France%2C_ca._1895_%283338114478%29.jpg/1280px-The_Hill_of_Fourvi%C3%A8re_from_St._Antoine_Quay%2C_Lyon%2C_France%2C_ca._1895_%283338114478%29.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/The_Hill_of_Fourvi%C3%A8re_from_St._Antoine_Quay%2C_Lyon%2C_France%2C_ca._1895_%283338114478%29.jpg/500px-The_Hill_of_Fourvi%C3%A8re_from_St._Antoine_Quay%2C_Lyon%2C_France%2C_ca._1895_%283338114478%29.jpg",
+   "lat": 45.760307,
+   "lon": 4.830293,
+   "bl": [
+    45.76229,
+    4.82256
+   ],
+   "not": [
+    "Saône'un doğu kıyısında, Quai Saint-Antoine'da nehir kenarında dur; batıya bak: karşı kıyıda sütunlu Adalet Sarayı, tepede bazilika olsun.",
+    "Stand by the river on Quai Saint-Antoine, on the east bank of the Saône; look west: the columned Palais de Justice across the river, the basilica on the hill."
+   ],
+   "kay": "Fotokrom, ~1895 · Library of Congress (Flickr: trialsanderrors) · CC BY 2.0 · Nokta: Commons dosyasındaki kamera konumu",
+   "dogruluk": "dogrulandi"
+  }
+ ],
+ "Q195141": [
+  {
+   "f": "Frankfurt a-M. Römer LOC ppmsca.52553.jpg",
+   "yil": "~1900",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Frankfurt_a-M._R%C3%B6mer_LOC_ppmsca.52553.jpg",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/5/58/Frankfurt_a-M._R%C3%B6mer_LOC_ppmsca.52553.jpg",
+   "lat": 50.11043,
+   "lon": 8.68275,
+   "bl": [
+    50.11045,
+    8.6819
+   ],
+   "not": [
+    "Römerberg meydanının doğu yarısında, Adalet Çeşmesi'nin yaklaşık 40 m doğusunda dur; batıya, Römer'in üç kademeli cephesine bak: çeşme tam önünde olsun.",
+    "Stand in the eastern half of Römerberg square, about 40 m east of the Justice Fountain; look west at the stepped gables of the Römer, with the fountain straight ahead."
+   ],
+   "kay": "Renkli baskı, ~1900 · Library of Congress · kamu malı · Nokta: Römer cephesi ve Adalet Çeşmesi'nin fotoğraftaki konumundan, OSM haritasıyla",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q1473348": [
+  {
+   "f": "Cathedral, Glasgow, Scotland-LCCN2001706003.jpg",
+   "yil": "~1895",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cathedral%2C_Glasgow%2C_Scotland-LCCN2001706003.jpg/1280px-Cathedral%2C_Glasgow%2C_Scotland-LCCN2001706003.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cathedral%2C_Glasgow%2C_Scotland-LCCN2001706003.jpg/500px-Cathedral%2C_Glasgow%2C_Scotland-LCCN2001706003.jpg",
+   "lat": 55.8619,
+   "lon": -4.2327,
+   "bl": [
+    55.8631,
+    -4.2346
+   ],
+   "not": [
+    "Necropolis mezarlığına gir, Bridge of Sighs köprüsünü geçip alt yamaçta Pattison anıtının yanına çık; kuzeybatıya bak: köprü altında, katedral arkasında olsun.",
+    "Enter the Necropolis, cross the Bridge of Sighs and climb to the Pattison memorial on the lower slope; look northwest, with the bridge below and the cathedral behind it."
+   ],
+   "kay": "Fotokrom, ~1890–1900 · Library of Congress · kamu malı · Nokta: ön plandaki Pattison anıtı (Commons açıklaması), Bridge of Sighs ve OSM haritasından",
+   "dogruluk": "yaklasik"
+  }
+ ],
+ "Q815443": [
+  {
+   "f": "Gent stadhuis belfort 1890-1900.jpg",
+   "yil": "~1895",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Gent_stadhuis_belfort_1890-1900.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Gent_stadhuis_belfort_1890-1900.jpg/500px-Gent_stadhuis_belfort_1890-1900.jpg",
+   "lat": 51.0547,
+   "lon": 3.72582,
+   "bl": [
+    51.05366,
+    3.72479
+   ],
+   "not": [
+    "Botermarkt'ın kuzey ucunda, Hoogpoort köşesinde dur; güneybatıya bak: Belediye Sarayı sağında, Çan Kulesi sokağın sonunda olsun.",
+    "Stand at the north end of Botermarkt, at the corner with Hoogpoort; look southwest, with the City Hall on your right and the Belfry at the end of the street."
+   ],
+   "kay": "Fotoğraf, ~1890–1900 · Library of Congress · kamu malı · Nokta: Belediye Sarayı cephesi ve kulenin fotoğraftaki konumundan, OSM haritasıyla",
+   "dogruluk": "yaklasik"
+  }
  ]
 }
