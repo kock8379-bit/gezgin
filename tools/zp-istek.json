@@ -1,15 +1,14 @@
 {"yerler": [
- {"ara": "Pont Alexandre III", "aramalar": ["Pont Alexandre III photochrom", "Pont Alexandre III 1900", "Pont Alexandre III LCCN", "Pont Alexandre III old photograph"]},
- {"ara": "Custom House, Dublin", "aramalar": ["Custom House Dublin photochrom", "Custom House Dublin LCCN", "Custom House Dublin 1890", "Custom House Dublin Lawrence"]},
- {"ara": "Römer", "aramalar": ["Frankfurt Römerberg photochrom", "Frankfurt Römer 1900", "Römerberg Frankfurt LCCN", "Frankfurt Römer old photograph"]},
- {"ara": "Mezquita-Catedral de Córdoba", "aramalar": ["Cordova mosque bridge photochrom", "Córdoba puente romano mezquita 1890", "Cordoba Roman bridge LCCN", "Córdoba mezquita old photograph"]},
- {"ara": "Paestum", "aramalar": ["Paestum temple of Neptune photochrom", "Paestum temple LCCN", "Paestum 1890", "Paestum Tempio di Nettuno old photograph"]},
- {"ara": "Niagara Şelalesi", "aramalar": ["American Falls Prospect Point photochrom", "Niagara Falls Detroit Publishing", "Niagara Falls LCCN 1900", "Horseshoe Fall photochrom"]},
- {"ara": "Himeji Kalesi", "aramalar": ["Himeji castle 1910", "Himeji castle old photograph", "Himeji castle Meiji", "Himeji castle 1920"]},
- {"ara": "Trinity College Dublin", "aramalar": ["Trinity College Dublin photochrom", "Trinity College Dublin LCCN", "Trinity College College Green 1890", "Trinity College Dublin Lawrence"]},
- {"ara": "Didyma", "aramalar": ["Didyma temple of Apollo 1910", "Didymaion old photograph", "Didyma Wiegand", "Didyma 1900"]},
- {"ara": "Sveti Stefan Kilisesi", "aramalar": ["Bulgarian church Constantinople", "St. Stephen Bulgarian church Istanbul 1900", "Bulgarian Church Fener Balat old photograph", "Bulgar kilisesi Sébah"]},
- {"ara": "Bodrum Kalesi", "aramalar": ["Bodrum castle 1900", "Budrum castle old photograph", "Castle of St. Peter Bodrum 1910", "Halicarnassus castle photograph 1890"]},
- {"ara": "Hadrian Kapısı", "aramalar": ["Hadrian's Gate Antalya 1900", "Adalia gate old photograph", "Antalya Üç Kapılar 1910", "Hadrian gate Adalia"]},
- {"ara": "Chenonceau Şatosu", "aramalar": ["Chenonceau photochrom", "Chenonceaux château LCCN", "Chenonceau 1900", "Chenonceaux old photograph"]}
+ {"ara": "Römerberg", "aramalar": ["Frankfurt a-M. Römer LOC", "Romerberg with Romer Frankfort"], "dosyalar": ["File:Frankfurt a-M. Römer LOC ppmsca.52553.jpg"]},
+ {"ara": "Belfry of Ghent", "aramalar": ["Gand beffroi photochrom", "Ghent belfry LCCN", "Gent Belfort 1900", "Ghent belfry old photograph"]},
+ {"ara": "July Column", "aramalar": ["Colonne de Juillet photochrom", "Place de la Bastille LCCN", "Place de la Bastille 1900", "July Column Paris old photograph"]},
+ {"ara": "Munttoren", "aramalar": ["Munttoren photochrom", "Muntplein Amsterdam 1900", "Munttoren LCCN", "Munttoren oude foto"]},
+ {"ara": "Nidaros Cathedral", "aramalar": ["Trondhjem Dom photochrom", "Nidaros cathedral LCCN", "Trondhjem domkirke 1900", "Nidarosdomen 1890"]},
+ {"ara": "Marble Arch", "aramalar": ["Marble Arch London photochrom", "Marble Arch LCCN", "Marble Arch 1900", "Marble Arch old photograph"]},
+ {"ara": "Mansion House, London", "aramalar": ["Mansion House London photochrom", "Mansion House London LCCN", "Mansion House Bank London 1900", "Mansion House old photograph"]},
+ {"ara": "Beyazıt Kulesi", "aramalar": ["Seraskerat tower Constantinople", "Tour du Seraskier Sébah", "Seraskier tower old photograph", "Beyazit tower 1900"]},
+ {"ara": "İskele Camii", "aramalar": ["Scutari mosque Mihrimah old photograph", "Mosquée Mihrimah Scutari", "Üsküdar İskele Camii 1900", "Scutari mosque Sébah"]},
+ {"ara": "Santa Maria della Salute", "aramalar": ["Santa Maria della Salute photochrom", "Salute Venice LCCN", "Santa Maria della Salute 1890", "Salute church Venice old photograph"]},
+ {"ara": "Basel Minster", "aramalar": ["Basel Münster photochrom", "Basel cathedral LCCN", "Basel Münster 1900", "Basel Rhine cathedral photochrom"]},
+ {"ara": "Glasgow Cathedral", "aramalar": ["Glasgow Cathedral photochrom", "Glasgow Cathedral LCCN", "Glasgow Cathedral 1900", "Glasgow Cathedral old photograph"]}
 ]}
