@@ -1,14 +1,67 @@
-{"yerler": [
- {"ara": "Römerberg", "aramalar": ["Frankfurt a-M. Römer LOC", "Romerberg with Romer Frankfort"], "dosyalar": ["File:Frankfurt a-M. Römer LOC ppmsca.52553.jpg"]},
- {"ara": "Belfry of Ghent", "aramalar": ["Gand beffroi photochrom", "Ghent belfry LCCN", "Gent Belfort 1900", "Ghent belfry old photograph"]},
- {"ara": "July Column", "aramalar": ["Colonne de Juillet photochrom", "Place de la Bastille LCCN", "Place de la Bastille 1900", "July Column Paris old photograph"]},
- {"ara": "Munttoren", "aramalar": ["Munttoren photochrom", "Muntplein Amsterdam 1900", "Munttoren LCCN", "Munttoren oude foto"]},
- {"ara": "Nidaros Cathedral", "aramalar": ["Trondhjem Dom photochrom", "Nidaros cathedral LCCN", "Trondhjem domkirke 1900", "Nidarosdomen 1890"]},
- {"ara": "Marble Arch", "aramalar": ["Marble Arch London photochrom", "Marble Arch LCCN", "Marble Arch 1900", "Marble Arch old photograph"]},
- {"ara": "Mansion House, London", "aramalar": ["Mansion House London photochrom", "Mansion House London LCCN", "Mansion House Bank London 1900", "Mansion House old photograph"]},
- {"ara": "Beyazıt Kulesi", "aramalar": ["Seraskerat tower Constantinople", "Tour du Seraskier Sébah", "Seraskier tower old photograph", "Beyazit tower 1900"]},
- {"ara": "İskele Camii", "aramalar": ["Scutari mosque Mihrimah old photograph", "Mosquée Mihrimah Scutari", "Üsküdar İskele Camii 1900", "Scutari mosque Sébah"]},
- {"ara": "Santa Maria della Salute", "aramalar": ["Santa Maria della Salute photochrom", "Salute Venice LCCN", "Santa Maria della Salute 1890", "Salute church Venice old photograph"]},
- {"ara": "Basel Minster", "aramalar": ["Basel Münster photochrom", "Basel cathedral LCCN", "Basel Münster 1900", "Basel Rhine cathedral photochrom"]},
- {"ara": "Glasgow Cathedral", "aramalar": ["Glasgow Cathedral photochrom", "Glasgow Cathedral LCCN", "Glasgow Cathedral 1900", "Glasgow Cathedral old photograph"]}
-]}
+{
+ "yerler": [
+  {
+   "ara": "Freiburg Minster",
+   "aramalar": [
+    "Freiburg Münster photochrom",
+    "Freiburg im Breisgau Münster LCCN",
+    "Freiburg Münsterplatz 1900",
+    "Freiburg Minster old photograph"
+   ]
+  },
+  {
+   "ara": "Mainz Cathedral",
+   "aramalar": [
+    "Mainz Dom photochrom",
+    "Mainz cathedral LCCN",
+    "Mainz Dom Markt 1900",
+    "Mainz Dom old photograph"
+   ]
+  },
+  {
+   "ara": "Speyer Cathedral",
+   "aramalar": [
+    "Speyer Dom photochrom",
+    "Speyer cathedral LCCN",
+    "Speyer Dom 1900",
+    "Speyer cathedral old photograph"
+   ]
+  },
+  {
+   "ara": "Worms Cathedral",
+   "aramalar": [
+    "Worms Dom photochrom",
+    "Worms cathedral LCCN",
+    "Worms Dom 1900",
+    "Wormser Dom old photograph"
+   ]
+  },
+  {
+   "ara": "Como Cathedral",
+   "aramalar": [
+    "Como cathedral photochrom",
+    "Como Duomo LCCN",
+    "Como Duomo 1900",
+    "Como cathedral old photograph"
+   ]
+  },
+  {
+   "ara": "Basilica of Notre-Dame de Fourvière",
+   "aramalar": [
+    "Lyon Fourvière photochrom",
+    "Lyon Notre-Dame de Fourvière LCCN",
+    "Fourvière 1900",
+    "Lyon Saône Fourvière old photograph"
+   ]
+  },
+  {
+   "ara": "Basilica of Saint Francis of Assisi",
+   "aramalar": [
+    "Assisi San Francesco photochrom",
+    "Assisi church of St. Francis LCCN",
+    "Assisi basilica 1900",
+    "Assisi San Francesco old photograph"
+   ]
+  }
+ ]
+}
