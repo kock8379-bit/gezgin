@@ -1,122 +1,99 @@
 {
  "yerler": [
   {
-   "ara": "Ponte dei Sospiri",
+   "qid": "Q215255",
    "aramalar": [
-    "Bridge of Sighs Venice photochrom",
-    "Bridge of Sighs Venice LCCN",
-    "Bridge of Sighs Venice 1890",
-    "Bridge of Sighs Venice old photograph"
+    "Piccadilly Circus London England",
+    "Piccadilly Circus 1900",
+    "Piccadilly Circus 1890s"
    ]
   },
   {
-   "ara": "Pont Alexandre III",
+   "qid": "Q49137",
    "aramalar": [
-    "Pont Alexandre III Paris photochrom",
-    "Pont Alexandre III Paris LCCN",
-    "Pont Alexandre III Paris 1890",
-    "Pont Alexandre III Paris old photograph"
+    "Faneuil Hall Boston",
+    "Faneuil Hall 1900",
+    "Faneuil Hall Detroit Publishing"
    ]
   },
   {
-   "ara": "Piccadilly Circus",
+   "qid": "Q4273774",
    "aramalar": [
-    "Piccadilly Circus London photochrom",
-    "Piccadilly Circus London LCCN",
-    "Piccadilly Circus London 1890",
-    "Piccadilly Circus London old photograph"
+    "Tomb of Sultan Mahmud Constantinople",
+    "Mahmud II mausoleum",
+    "Türbe Mahmoud Constantinople",
+    "Divanyolu türbe"
    ]
   },
   {
-   "ara": "Piazza del Campidoglio",
+   "ara": "Steinerne Brücke",
    "aramalar": [
-    "Capitol Rome Campidoglio photochrom",
-    "Capitol Rome Campidoglio LCCN",
-    "Capitol Rome Campidoglio 1890",
-    "Capitol Rome Campidoglio old photograph"
-   ]
-  },
-  {
-   "ara": "Børsen",
-   "aramalar": [
-    "Copenhagen Exchange Borsen photochrom",
-    "Copenhagen Exchange Borsen LCCN",
-    "Copenhagen Exchange Borsen 1890",
-    "Copenhagen Exchange Borsen old photograph"
-   ]
-  },
-  {
-   "ara": "Steinerne Brücke Regensburg",
-   "aramalar": [
+    "Regensburg Steinerne Brücke 1900",
     "Regensburg stone bridge photochrom",
-    "Regensburg stone bridge LCCN",
-    "Regensburg stone bridge 1890",
-    "Regensburg stone bridge old photograph"
+    "Regensburg Brücke Dom 1890"
    ]
   },
   {
-   "ara": "Puente de Alcántara Toledo",
-   "aramalar": [
-    "Toledo Alcantara bridge photochrom",
-    "Toledo Alcantara bridge LCCN",
-    "Toledo Alcantara bridge 1890",
-    "Toledo Alcantara bridge old photograph"
-   ]
-  },
-  {
-   "ara": "Old Town Hall Prague",
+   "ara": "Staroměstská radnice",
    "aramalar": [
     "Prague Old Town Hall photochrom",
-    "Prague Old Town Hall LCCN",
-    "Prague Old Town Hall 1890",
-    "Prague Old Town Hall old photograph"
+    "Altstädter Rathaus Prag 1900",
+    "Staroměstská radnice 1890"
    ]
   },
   {
-   "ara": "II. Mahmud Türbesi",
+   "ara": "Marienplatz",
    "aramalar": [
-    "Tomb of Sultan Mahmud Constantinople photochrom",
-    "Tomb of Sultan Mahmud Constantinople LCCN",
-    "Tomb of Sultan Mahmud Constantinople 1890",
-    "Tomb of Sultan Mahmud Constantinople old photograph",
-    "Mahmud II türbe Sébah"
+    "Munich Marienplatz photochrom",
+    "München Marienplatz 1900",
+    "München Rathaus 1900"
    ]
   },
   {
-   "ara": "III. Ahmed Çeşmesi Üsküdar",
+   "ara": "Marcus Aurelius Sütunu",
    "aramalar": [
-    "Scutari fountain Ahmed III photochrom",
-    "Scutari fountain Ahmed III LCCN",
-    "Scutari fountain Ahmed III 1890",
-    "Scutari fountain Ahmed III old photograph",
-    "Üsküdar Ahmed III fountain Abdullah"
+    "Piazza Colonna Rome photochrom",
+    "Piazza Colonna 1890",
+    "Column of Marcus Aurelius Rome LCCN"
    ]
   },
   {
-   "ara": "Shinkyō",
+   "ara": "Fontaine Saint-Michel",
    "aramalar": [
-    "Nikko sacred bridge photochrom",
-    "Nikko sacred bridge LCCN",
-    "Nikko sacred bridge 1890",
-    "Nikko sacred bridge old photograph"
+    "Fontaine Saint-Michel 1900",
+    "Place Saint-Michel Paris photochrom",
+    "Fontaine Saint-Michel Paris"
    ]
   },
   {
-   "ara": "Faneuil Hall",
+   "ara": "Loggia dei Lanzi",
    "aramalar": [
-    "Faneuil Hall Boston photochrom",
-    "Faneuil Hall Boston LCCN",
-    "Faneuil Hall Boston 1890",
-    "Faneuil Hall Boston old photograph"
+    "Loggia dei Lanzi photochrom",
+    "Loggia dei Lanzi Florence LCCN",
+    "Loggia dei Lanzi 1890"
    ]
   },
   {
-   "ara": "Neues Rathaus München",
+   "ara": "Piazza delle Erbe Verona",
    "aramalar": [
-    "Munich new town hall photochrom",
-    "Munich new town hall LCCN",
-    "Munich new town hall 1890",
-    "Munich new town hall old photograph"
+    "Verona Piazza delle Erbe photochrom",
+    "Piazza Erbe Verona 1890",
+    "Verona Piazza delle Erbe LCCN"
+   ]
+  },
+  {
+   "ara": "Kızıl Avlu",
+   "aramalar": [
+    "Pergamon Red Basilica 1900",
+    "Bergama Red Hall",
+    "Pergamon Serapeum old photograph"
+   ]
+  },
+  {
+   "ara": "Holmens Kirke",
+   "aramalar": [
+    "Holmens Kirke 1900",
+    "Copenhagen Holmens church photochrom"
    ]
   }
  ]
