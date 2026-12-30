@@ -151,9 +151,9 @@
  },
  "Q39054": {
   "ad": "Pisa Kulesi",
-  "sayi": 1,
-  "son": "2026-12-15",
-  "neden": "konum etiketli karşılaştırma fotoğrafı yok"
+  "sayi": 2,
+  "son": "2026-12-31",
+  "neden": "konum etiketli eski fotoğraf bulunamadı"
  },
  "Q83125": {
   "ad": "Tower Köprüsü",
@@ -211,9 +211,9 @@
  },
  "Q204871": {
   "ad": "Karl Köprüsü",
-  "sayi": 1,
-  "son": "2026-12-16",
-  "neden": "eski fotoğrafın açısı ve noktası belirlenemedi"
+  "sayi": 2,
+  "son": "2026-12-31",
+  "neden": "konum etiketli eski fotoğraf bulunamadı"
  },
  "Q5933": {
   "ad": "Westminster Manastırı",
@@ -223,9 +223,9 @@
  },
  "Q185382": {
   "ad": "Trevi Çeşmesi",
-  "sayi": 1,
-  "son": "2026-12-17",
-  "neden": "eski fotoğraflar çeşmeye çok yakından (40 m altı)"
+  "sayi": 2,
+  "son": "2026-12-31",
+  "neden": "konum etiketli eski fotoğraf bulunamadı"
  },
  "Q20892": {
   "ad": "Mont Saint-Michel",
@@ -295,9 +295,9 @@
  },
  "Q208633": {
   "ad": "Ponte Vecchio",
-  "sayi": 1,
-  "son": "2026-12-18",
-  "neden": "yalnız gravür ve çizim bulundu"
+  "sayi": 2,
+  "son": "2026-12-31",
+  "neden": "konum etiketli eski fotoğraf bulunamadı"
  },
  "Q330564": {
   "ad": "Madeleine Kilisesi",
@@ -331,9 +331,9 @@
  },
  "Q271928": {
   "ad": "Palazzo Vecchio",
-  "sayi": 1,
-  "son": "2026-12-18",
-  "neden": "eski fotoğraflar yapının kendisinden çekilmiş"
+  "sayi": 2,
+  "son": "2026-12-31",
+  "neden": "konum etiketli eski fotoğraf bulunamadı"
  },
  "Q848072": {
   "ad": "İspanyol Merdivenleri",
@@ -361,9 +361,9 @@
  },
  "Q215429": {
   "ad": "Grand-Place",
-  "sayi": 1,
-  "son": "2026-12-19",
-  "neden": "eski fotoğraflar yüksek bir binadan"
+  "sayi": 2,
+  "son": "2026-12-31",
+  "neden": "konum etiketli eski fotoğraf bulunamadı"
  },
  "Q178114": {
   "ad": "Washington Anıtı",
@@ -1468,5 +1468,47 @@
   "sayi": 1,
   "son": "2026-12-30",
   "neden": "eski fotoğraf yapıya çok yakından"
+ },
+ "Q326528": {
+  "ad": "Børsen (Kopenhag)",
+  "sayi": 1,
+  "son": "2026-12-31",
+  "neden": "fotokrom yüksek ve yeri belirsiz bir noktadan çekilmiş"
+ },
+ "Q215255": {
+  "ad": "Piccadilly Circus",
+  "sayi": 1,
+  "son": "2026-12-31",
+  "neden": "fotokrom bir üst kattan çekilmiş, yer güvenilir belirlenemedi"
+ },
+ "Q839746": {
+  "ad": "Loggia dei Lanzi",
+  "sayi": 1,
+  "son": "2026-12-31",
+  "neden": "eski fotoğraflar yapıya 40 m’den yakın"
+ },
+ "Q34921": {
+  "ad": "Campidoglio Meydanı",
+  "sayi": 1,
+  "son": "2026-12-31",
+  "neden": "1930 öncesi fotoğraf bulunamadı (yalnız gravür/resim)"
+ },
+ "Q49137": {
+  "ad": "Faneuil Hall",
+  "sayi": 1,
+  "son": "2026-12-31",
+  "neden": "Commons aramasında eski fotoğraf bulunamadı"
+ },
+ "Q692839": {
+  "ad": "Saint-Michel Çeşmesi",
+  "sayi": 1,
+  "son": "2026-12-31",
+  "neden": "Commons aramasında eski fotoğraf bulunamadı"
+ },
+ "Q139807701": {
+  "ad": "Steinerne Brücke (Regensburg)",
+  "sayi": 1,
+  "son": "2026-12-31",
+  "neden": "Vikiveri araması yanlış yere gitti, fotokromun çekim yeri belirsiz"
  }
 }
