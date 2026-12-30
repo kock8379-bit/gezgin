@@ -1,99 +1,100 @@
 {
  "yerler": [
   {
-   "qid": "Q215255",
+   "ara": "Piazza delle Erbe",
+   "dosyalar": [
+    "File:Flickr - …trialsanderrors - Piazza delle Erbe, Verona, Italy, ca. 1895.jpg"
+   ],
    "aramalar": [
-    "Piccadilly Circus London England",
-    "Piccadilly Circus 1900",
-    "Piccadilly Circus 1890s"
+    "trialsanderrors Piazza delle Erbe Verona"
    ]
   },
   {
-   "qid": "Q49137",
+   "qid": "Q52517",
    "aramalar": [
-    "Faneuil Hall Boston",
-    "Faneuil Hall 1900",
-    "Faneuil Hall Detroit Publishing"
+    "trialsanderrors Bridge of Sighs Venice",
+    "Ponte dei Sospiri Ponte della Paglia"
+   ]
+  },
+  {
+   "qid": "Q265384",
+   "aramalar": [
+    "trialsanderrors Piazza Colonna",
+    "Piazza Colonna Roma fontana"
+   ]
+  },
+  {
+   "qid": "Q215255",
+   "aramalar": [
+    "trialsanderrors Piccadilly Circus"
+   ]
+  },
+  {
+   "qid": "Q692839",
+   "aramalar": [
+    "trialsanderrors Saint-Michel Paris",
+    "Place Saint-Michel 1900"
+   ]
+  },
+  {
+   "ara": "Steinerne Brücke (Regensburg)",
+   "aramalar": [
+    "trialsanderrors Regensburg",
+    "Regensburg Steinerne Brücke Dom"
    ]
   },
   {
    "qid": "Q4273774",
    "aramalar": [
-    "Tomb of Sultan Mahmud Constantinople",
-    "Mahmud II mausoleum",
-    "Türbe Mahmoud Constantinople",
-    "Divanyolu türbe"
+    "Mahmud II tomb Istanbul",
+    "Sultan Mahmud türbesi",
+    "Tomb of Mahmud II"
    ]
   },
   {
-   "ara": "Steinerne Brücke",
+   "qid": "Q49137",
    "aramalar": [
-    "Regensburg Steinerne Brücke 1900",
-    "Regensburg stone bridge photochrom",
-    "Regensburg Brücke Dom 1890"
+    "Faneuil Hall",
+    "Faneuil Hall Dock Square"
    ]
   },
   {
-   "ara": "Staroměstská radnice",
+   "qid": "Q185382",
    "aramalar": [
-    "Prague Old Town Hall photochrom",
-    "Altstädter Rathaus Prag 1900",
-    "Staroměstská radnice 1890"
+    "trialsanderrors Trevi"
    ]
   },
   {
-   "ara": "Marienplatz",
+   "qid": "Q271928",
    "aramalar": [
-    "Munich Marienplatz photochrom",
-    "München Marienplatz 1900",
-    "München Rathaus 1900"
+    "trialsanderrors Palazzo Vecchio",
+    "trialsanderrors Signoria"
    ]
   },
   {
-   "ara": "Marcus Aurelius Sütunu",
+   "qid": "Q215429",
    "aramalar": [
-    "Piazza Colonna Rome photochrom",
-    "Piazza Colonna 1890",
-    "Column of Marcus Aurelius Rome LCCN"
+    "trialsanderrors Brussels Grand Place",
+    "trialsanderrors Hotel de Ville Brussels"
    ]
   },
   {
-   "ara": "Fontaine Saint-Michel",
+   "qid": "Q204871",
    "aramalar": [
-    "Fontaine Saint-Michel 1900",
-    "Place Saint-Michel Paris photochrom",
-    "Fontaine Saint-Michel Paris"
+    "trialsanderrors Prague bridge",
+    "trialsanderrors Charles bridge"
    ]
   },
   {
-   "ara": "Loggia dei Lanzi",
+   "qid": "Q208633",
    "aramalar": [
-    "Loggia dei Lanzi photochrom",
-    "Loggia dei Lanzi Florence LCCN",
-    "Loggia dei Lanzi 1890"
+    "trialsanderrors Ponte Vecchio"
    ]
   },
   {
-   "ara": "Piazza delle Erbe Verona",
+   "qid": "Q39054",
    "aramalar": [
-    "Verona Piazza delle Erbe photochrom",
-    "Piazza Erbe Verona 1890",
-    "Verona Piazza delle Erbe LCCN"
-   ]
-  },
-  {
-   "ara": "Kızıl Avlu",
-   "aramalar": [
-    "Pergamon Red Basilica 1900",
-    "Bergama Red Hall",
-    "Pergamon Serapeum old photograph"
-   ]
-  },
-  {
-   "ara": "Holmens Kirke",
-   "aramalar": [
-    "Holmens Kirke 1900",
-    "Copenhagen Holmens church photochrom"
+    "trialsanderrors Pisa"
    ]
   }
  ]
