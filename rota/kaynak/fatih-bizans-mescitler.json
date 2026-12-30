@@ -1,0 +1,41 @@
+{
+ "id": "fatih-bizans-mescitler",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "FATİH · 4 DURAK",
+ "baslik": "Fatih’in saklı Bizans kiliseleri: Salmatomruk’tan Ayakapı’ya",
+ "kisa": "Fatih’in saklı Bizans kiliseleri",
+ "giris": "Ara sokaklarda, kimin adına yapıldığı bugün bile tartışılan dört Bizans yapısı. Hepsi sonradan mescide ya da camiye dönüştü.",
+ "aciklama": "Fatih yürüyüş rotası: Kasım Ağa Mescidi, Odalar Camii kalıntıları, Kefeli Camii ve Gül Camii. Camiye dönüşen Bizans kiliseleri, harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat (içeri girmeden)",
+ "duraklar": [
+  {
+   "ad": "Kasım Ağa Mescidi",
+   "lat": 41.02889,
+   "lon": 28.93889,
+   "wiki": "en:Kasım Agha Mosque",
+   "metin": "Kökeni hâlâ çözülemeyen bir Bizans yapısı; 1453’te zaten harabeydi. 1506’da Kasım Bey bin Abdullah’ın vakfı kalıntıların üzerine küçük bir mescit yaptırdı; 1970’lerde restore edildi."
+  },
+  {
+   "ad": "Odalar Camii kalıntıları",
+   "lat": 41.02917,
+   "lon": 28.93972,
+   "wiki": "en:Odalar Mosque",
+   "metin": "Adandığı aziz bilinmeyen bir Bizans manastır kilisesi; 1640’ta Sadrazam Kemankeş Mustafa Paşa camiye çevirdi. 1919 yangınından sonra yalnızca evlerin arasında birkaç duvarı kaldı."
+  },
+  {
+   "ad": "Kefeli Camii",
+   "lat": 41.029527,
+   "lon": 28.941585,
+   "wiki": "en:Kefeli Mosque",
+   "metin": "Adını 1475’te Kırım’daki Kefe’den İstanbul’a getirilen Latin ve Ermeni cemaatinden alır. Bu Bizans kilisesini 1630’da Sadrazam Receb Paşa mescide çevirdi."
+  },
+  {
+   "ad": "Gül Camii",
+   "lat": 41.02667,
+   "lon": 28.9565,
+   "wiki": "en:Gül Mosque",
+   "metin": "Hangi kilise olduğu tartışmalı bir Bizans yapısı; 1490’da onarılıp camiye çevrildi. Rivayete göre fetih günü kilise güllerle süslüydü, adı da buradan gelir."
+  }
+ ]
+}

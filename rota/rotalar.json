@@ -2825,5 +2825,27 @@
   "lon": 29.06472,
   "foto": "",
   "wiki": "en:Burgazada"
+ },
+ {
+  "id": "anzak-koyu",
+  "url": "/rota/anzak-koyu/",
+  "ad": "Anzak Koyu ve Kanlısırt",
+  "sehir": "Çanakkale",
+  "alt": "3 durak · 2,9 km · ~1,5 saat (yokuş var)",
+  "lat": 40.23423,
+  "lon": 26.2805,
+  "foto": "",
+  "wiki": "en:ANZAC Cove"
+ },
+ {
+  "id": "fatih-bizans-mescitler",
+  "url": "/rota/fatih-bizans-mescitler/",
+  "ad": "Fatih’in saklı Bizans kiliseleri",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 2,1 km · ~1 saat (içeri girmeden)",
+  "lat": 41.02856,
+  "lon": 28.94417,
+  "foto": "",
+  "wiki": "en:Kasım Agha Mosque"
  }
 ]

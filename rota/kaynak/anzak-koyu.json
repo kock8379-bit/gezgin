@@ -1,0 +1,34 @@
+{
+ "id": "anzak-koyu",
+ "sehir": "Çanakkale",
+ "rehber": "canakkale",
+ "ust": "GELİBOLU YARIMADASI · 3 DURAK",
+ "baslik": "Anzak Koyu’ndan Kanlısırt’a: 1915’in kıyısı",
+ "kisa": "Anzak Koyu ve Kanlısırt",
+ "giris": "25 Nisan 1915 sabahı Anzak askerlerinin karaya çıktığı kıyıdan, Ağustos 1915’in kanlı sırtına kısa bir yürüyüş. Koyun adı 1985’te Türk hükümetince resmen tanındı.",
+ "aciklama": "Gelibolu Yarımadası Anzak Koyu yürüyüş rotası: Arıburnu Mezarlığı, Beach Mezarlığı, Kanlısırt (Lone Pine). Harita ve yol tarifi.",
+ "sure": "yaklaşık 1,5 saat (yokuş var)",
+ "duraklar": [
+  {
+   "ad": "Arıburnu Mezarlığı",
+   "lat": 40.239002,
+   "lon": 26.278004,
+   "wiki": "en:ANZAC Cove",
+   "metin": "Anzak Koyu’nun kuzey ucu; ilk Avustralya filikaları 25 Nisan 1915’te buraya yanaştı. Mezarlıkta 254 asker yatıyor; Anzak Günü şafak töreni 1999’a kadar burada yapıldı."
+  },
+  {
+   "ad": "Beach Mezarlığı (Hell Spit)",
+   "lat": 40.23299,
+   "lon": 26.27639,
+   "wiki": "en:Beach Commonwealth War Graves Commission Cemetery",
+   "metin": "Koyun güney ucundaki burunda, çıkarma gününden tahliyeye kadar kullanılan mezarlık. 391 asker burada gömülü ya da anılıyor; aralarında Avustralyalı er John Simpson Kirkpatrick da var."
+  },
+  {
+   "ad": "Kanlısırt (Lone Pine) Mezarlığı ve Anıtı",
+   "lat": 40.2307,
+   "lon": 26.2871,
+   "wiki": "en:Lone Pine Cemetery",
+   "metin": "Ağustos 1915’teki Kanlısırt muharebesinin yaşandığı sırt. Mezarlıkta 1.167 asker yatıyor; anıt, bu bölgede ölen ve mezarı bilinmeyen 4.934 Avustralya ve Yeni Zelanda askerini anıyor."
+  }
+ ]
+}
