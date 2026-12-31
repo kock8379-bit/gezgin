@@ -1,17 +1,14 @@
 {
  "yerler": [
-  {"ara": "Beyazıt Kulesi", "aramalar": ["Seraskier tower Constantinople", "Beyazit Tower Sebah", "Bayezid tower old photograph", "Seraskierat tower LOC"]},
-  {"qid": "Q10288", "aramalar": ["Athens Parthenon photochrom", "Parthenon LCCN", "Parthenon 1890", "Parthenon west front old photograph"]},
-  {"ara": "Forth Bridge", "aramalar": ["Forth Bridge photochrom", "Forth Bridge LCCN", "Forth Bridge 1890"]},
-  {"ara": "Château Frontenac", "aramalar": ["Chateau Frontenac Detroit Publishing", "Chateau Frontenac LCCN", "Chateau Frontenac 1900"]},
-  {"ara": "Notre-Dame Basilica Montreal", "aramalar": ["Notre Dame church Montreal Detroit Publishing", "Notre Dame Montreal LCCN", "Place d'Armes Montreal 1900"]},
-  {"ara": "Helsinki Cathedral", "aramalar": ["Helsingfors Nikolaikirche photochrom", "Helsingfors LCCN", "Helsinki Cathedral 1900"]},
-  {"ara": "Pont Neuf", "aramalar": ["Pont Neuf Paris photochrom", "Pont Neuf LCCN", "Pont Neuf 1890"]},
-  {"ara": "Malbork Castle", "aramalar": ["Marienburg photochrom", "Marienburg LCCN", "Marienburg Schloss 1900"]},
-  {"ara": "Palermo Cathedral", "aramalar": ["Palermo cathedral photochrom", "Palermo cathedral LCCN", "Palermo Cattedrale 1890"]},
-  {"ara": "Old Town Hall Prague", "aramalar": ["Prag Rathaus photochrom", "Prague town hall LCCN", "Altstädter Rathaus 1900"]},
-  {"ara": "Custom House Dublin", "aramalar": ["Custom House Dublin photochrom", "Custom House Dublin LCCN", "Custom House Dublin 1900"]},
-  {"ara": "Alcázar of Toledo", "aramalar": ["Toledo Alcazar photochrom", "Toledo Alcazar LCCN", "Toledo Alcazar 1900"]},
-  {"ara": "Alcázar of Segovia", "aramalar": ["Segovia Alcazar photochrom", "Segovia Alcazar LCCN", "Segovia Alcazar 1900"]}
+  {"qid": "Q738015", "dosyalar": ["File:Helsinki Cathedral and statue of Alexander II (1890-1900).jpg"], "aramalar": ["Senate Square Helsinki Alexander II statue cathedral", "Senaatintori Aleksanteri II patsas", "Helsinki Senate Square statue cathedral"]},
+  {"qid": "Q71279", "dosyalar": ["File:Marienburg, west side, Prussia, Germany (i.e., Malbork, Poland)-LCCN2002720598.tif"], "aramalar": ["Malbork castle Nogat west bank", "Malbork castle from Nogat", "Zamek w Malborku widok znad Nogatu"]},
+  {"qid": "Q10288", "dosyalar": ["File:Athènes. Parthenon LCCN2017658100.jpg"], "aramalar": ["Parthenon northwest view", "Parthenon west facade from northwest", "Parthenon from Propylaea"]},
+  {"qid": "Q1478407", "dosyalar": ["File:Giorgio Sommer - Palermo Cattedrale Palermo Cathedral 53 MP albumen print (ante 1890, Polona KUL F-920).jpg"], "aramalar": ["Palermo Cathedral south facade piazza", "Cattedrale di Palermo da corso Vittorio Emanuele", "Palermo Cathedral statues balustrade"]},
+  {"qid": "Q275", "dosyalar": ["File:The Forth Bridge LCCN2017660378.jpg"], "aramalar": ["Forth Bridge from South Queensferry", "Forth Bridge Hawes Pier", "Forth Bridge from Dalmeny"]},
+  {"ara": "Notre-Dame de Montréal", "aramalar": ["Notre Dame Montreal Detroit Publishing", "Notre Dame church Montreal 1900", "Place d'Armes Montreal 1890"]},
+  {"ara": "Pont-Neuf Paris", "aramalar": ["Pont-Neuf Paris photochrom", "Pont Neuf Paris 1890", "Pont-Neuf Henri IV statue 1900"]},
+  {"ara": "Staroměstská radnice", "aramalar": ["Prague Old Town Hall 1900", "Prag Altstädter Ring photochrom", "Prague Old Town Square LCCN"]},
+  {"ara": "Puente de Alcántara Toledo", "aramalar": ["Toledo bridge Alcantara photochrom", "Toledo Puente de Alcantara 1900", "Toledo Alcazar bridge LCCN"]},
+  {"ara": "Alcázar de Segovia", "aramalar": ["Segovia Alcazar 1900", "Segovia Alcazar LCCN", "Alcazar Segovia photochrom"]}
  ]
 }
