@@ -1999,5 +1999,45 @@
    "kay": "Fotoğraf, ~1860 · Library of Congress · kamu malı · Nokta: aynı açıdan çekilmiş konum etiketli 2013 Flickr fotoğrafıyla karşılaştırıldı",
    "dogruluk": "dogrulandi"
   }
+ ],
+ "Q10288": [
+  {
+   "f": "Athènes. Parthenon LCCN2017658100.jpg",
+   "yil": "~1890",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ath%C3%A8nes._Parthenon_LCCN2017658100.jpg?x",
+   "src2": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ath%C3%A8nes._Parthenon_LCCN2017658100.jpg?x",
+   "lat": 37.97179,
+   "lon": 23.7256,
+   "bl": [
+    37.971527,
+    23.726601
+   ],
+   "not": [
+    "Akropolis'te Propylaia'dan çıkınca, Athena Promakhos heykelinin kaidesi yanında dur; Partenon'a güneydoğuya doğru bak: sağda batı cephesi, solda uzun kuzey sütun dizisi olsun.",
+    "On the Acropolis, past the Propylaea, stand by the base of the Athena Promachos statue; look southeast at the Parthenon, with the west front on the right and the long north colonnade on the left."
+   ],
+   "kay": "Fotokrom, ~1890 · Library of Congress · kamu malı · Nokta: aynı açıdan çekilmiş konum etiketli 2017 Commons fotoğrafıyla karşılaştırıldı",
+   "dogruluk": "dogrulandi"
+  }
+ ],
+ "Q738015": [
+  {
+   "f": "Helsinki Cathedral and statue of Alexander II (1890-1900).jpg",
+   "yil": "~1896",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Helsinki_Cathedral_and_statue_of_Alexander_II_%281890-1900%29.jpg/1280px-Helsinki_Cathedral_and_statue_of_Alexander_II_%281890-1900%29.jpg",
+   "src2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Helsinki_Cathedral_and_statue_of_Alexander_II_%281890-1900%29.jpg/500px-Helsinki_Cathedral_and_statue_of_Alexander_II_%281890-1900%29.jpg",
+   "lat": 60.169,
+   "lon": 24.95198,
+   "bl": [
+    60.17038775,
+    24.95212383
+   ],
+   "not": [
+    "Senato Meydanı'nda, II. Aleksandr heykelinin yaklaşık 40 m güneybatısında dur; kuzeye bak: katedral karşında, heykel biraz sağında olsun.",
+    "In Senate Square, stand about 40 m southwest of the Alexander II statue; look north, with the cathedral ahead and the statue slightly to its right."
+   ],
+   "kay": "Fotokrom, ~1896 · Library of Congress · kamu malı · Nokta: heykel ile katedralin fotoğraftaki açısı ve meydan planından bulundu",
+   "dogruluk": "yaklasik"
+  }
  ]
 }

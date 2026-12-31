@@ -1510,5 +1510,47 @@
   "sayi": 1,
   "son": "2026-12-31",
   "neden": "Vikiveri araması yanlış yere gitti, fotokromun çekim yeri belirsiz"
+ },
+ "Q275": {
+  "ad": "Forth Köprüsü",
+  "sayi": 1,
+  "son": "2027-01-01",
+  "neden": "fotokrom yüksek bir noktadan, yer belirlenemedi"
+ },
+ "Q71279": {
+  "ad": "Malbork Kalesi",
+  "sayi": 1,
+  "son": "2027-01-01",
+  "neden": "fotokromdaki kulelerin hangisi olduğu ve nehir kıyısındaki nokta doğrulanamadı"
+ },
+ "Q1478407": {
+  "ad": "Palermo Katedrali",
+  "sayi": 1,
+  "son": "2027-01-01",
+  "neden": "eski fotoğrafın bakış yönü doğrulanamadı"
+ },
+ "Q887686": {
+  "ad": "Notre-Dame Bazilikası (Montreal)",
+  "sayi": 1,
+  "son": "2027-01-01",
+  "neden": "yalnız renklendirilmiş kartpostal, nokta belirsiz"
+ },
+ "Q2300561": {
+  "ad": "Dublin Gümrük Binası",
+  "sayi": 1,
+  "son": "2027-01-01",
+  "neden": "eski fotoğraf tarihi şüpheli, öteki yalnız resimli kartpostal"
+ },
+ "Q1326589": {
+  "ad": "Toledo Alkazarı",
+  "sayi": 1,
+  "son": "2027-01-01",
+  "neden": "arama sonuç vermedi"
+ },
+ "Q557337": {
+  "ad": "Segovia Alkazarı",
+  "sayi": 1,
+  "son": "2027-01-01",
+  "neden": "arama sonuç vermedi"
  }
 }
