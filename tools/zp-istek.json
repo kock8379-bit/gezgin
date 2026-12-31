@@ -1,14 +1,8 @@
 {
  "yerler": [
-  {"qid": "Q738015", "dosyalar": ["File:Helsinki Cathedral and statue of Alexander II (1890-1900).jpg"], "aramalar": ["Senate Square Helsinki Alexander II statue cathedral", "Senaatintori Aleksanteri II patsas", "Helsinki Senate Square statue cathedral"]},
-  {"qid": "Q71279", "dosyalar": ["File:Marienburg, west side, Prussia, Germany (i.e., Malbork, Poland)-LCCN2002720598.tif"], "aramalar": ["Malbork castle Nogat west bank", "Malbork castle from Nogat", "Zamek w Malborku widok znad Nogatu"]},
-  {"qid": "Q10288", "dosyalar": ["File:Athènes. Parthenon LCCN2017658100.jpg"], "aramalar": ["Parthenon northwest view", "Parthenon west facade from northwest", "Parthenon from Propylaea"]},
-  {"qid": "Q1478407", "dosyalar": ["File:Giorgio Sommer - Palermo Cattedrale Palermo Cathedral 53 MP albumen print (ante 1890, Polona KUL F-920).jpg"], "aramalar": ["Palermo Cathedral south facade piazza", "Cattedrale di Palermo da corso Vittorio Emanuele", "Palermo Cathedral statues balustrade"]},
-  {"qid": "Q275", "dosyalar": ["File:The Forth Bridge LCCN2017660378.jpg"], "aramalar": ["Forth Bridge from South Queensferry", "Forth Bridge Hawes Pier", "Forth Bridge from Dalmeny"]},
-  {"ara": "Notre-Dame de Montréal", "aramalar": ["Notre Dame Montreal Detroit Publishing", "Notre Dame church Montreal 1900", "Place d'Armes Montreal 1890"]},
-  {"ara": "Pont-Neuf Paris", "aramalar": ["Pont-Neuf Paris photochrom", "Pont Neuf Paris 1890", "Pont-Neuf Henri IV statue 1900"]},
-  {"ara": "Staroměstská radnice", "aramalar": ["Prague Old Town Hall 1900", "Prag Altstädter Ring photochrom", "Prague Old Town Square LCCN"]},
-  {"ara": "Puente de Alcántara Toledo", "aramalar": ["Toledo bridge Alcantara photochrom", "Toledo Puente de Alcantara 1900", "Toledo Alcazar bridge LCCN"]},
-  {"ara": "Alcázar de Segovia", "aramalar": ["Segovia Alcazar 1900", "Segovia Alcazar LCCN", "Alcazar Segovia photochrom"]}
+  {"qid": "Q887686", "dosyalar": ["File:Church of Notre Dame, Montreal, P. Q (NYPL b12647398-62538).tiff"], "aramalar": ["Notre-Dame Basilica Montreal Place d'Armes Maisonneuve monument", "Basilique Notre-Dame de Montréal place d'Armes", "Notre-Dame Basilica Montreal facade"]},
+  {"qid": "Q1478407", "dosyalar": ["File:Giorgio Sommer - Palermo Cattedrale Palermo Cathedral 53 MP albumen print (ante 1890, Polona KUL F-920).jpg"], "aramalar": ["Cattedrale Palermo piazza statue santi", "Palermo Cathedral from the south", "Palermo Cathedral exterior", "Cattedrale di Palermo esterno"]},
+  {"qid": "Q10288", "dosyalar": ["File:Athènes. Parthenon LCCN2017658100.jpg"], "aramalar": ["Parthenon northwest corner Acropolis", "Parthenon west and north sides", "Parthenon from the west Acropolis Athens"]},
+  {"qid": "Q71279", "dosyalar": ["File:Marienburg, west side, Prussia, Germany (i.e., Malbork, Poland)-LCCN2002720598.tif"], "aramalar": ["Malbork Pałac Wielkich Mistrzów Nogat", "Malbork castle west facade river", "Malbork bridge towers Nogat"]}
  ]
 }
