@@ -1,101 +1,17 @@
 {
  "yerler": [
-  {
-   "ara": "Piazza delle Erbe",
-   "dosyalar": [
-    "File:Flickr - …trialsanderrors - Piazza delle Erbe, Verona, Italy, ca. 1895.jpg"
-   ],
-   "aramalar": [
-    "trialsanderrors Piazza delle Erbe Verona"
-   ]
-  },
-  {
-   "qid": "Q52517",
-   "aramalar": [
-    "trialsanderrors Bridge of Sighs Venice",
-    "Ponte dei Sospiri Ponte della Paglia"
-   ]
-  },
-  {
-   "qid": "Q265384",
-   "aramalar": [
-    "trialsanderrors Piazza Colonna",
-    "Piazza Colonna Roma fontana"
-   ]
-  },
-  {
-   "qid": "Q215255",
-   "aramalar": [
-    "trialsanderrors Piccadilly Circus"
-   ]
-  },
-  {
-   "qid": "Q692839",
-   "aramalar": [
-    "trialsanderrors Saint-Michel Paris",
-    "Place Saint-Michel 1900"
-   ]
-  },
-  {
-   "ara": "Steinerne Brücke (Regensburg)",
-   "aramalar": [
-    "trialsanderrors Regensburg",
-    "Regensburg Steinerne Brücke Dom"
-   ]
-  },
-  {
-   "qid": "Q4273774",
-   "aramalar": [
-    "Mahmud II tomb Istanbul",
-    "Sultan Mahmud türbesi",
-    "Tomb of Mahmud II"
-   ]
-  },
-  {
-   "qid": "Q49137",
-   "aramalar": [
-    "Faneuil Hall",
-    "Faneuil Hall Dock Square"
-   ]
-  },
-  {
-   "qid": "Q185382",
-   "aramalar": [
-    "trialsanderrors Trevi"
-   ]
-  },
-  {
-   "qid": "Q271928",
-   "aramalar": [
-    "trialsanderrors Palazzo Vecchio",
-    "trialsanderrors Signoria"
-   ]
-  },
-  {
-   "qid": "Q215429",
-   "aramalar": [
-    "trialsanderrors Brussels Grand Place",
-    "trialsanderrors Hotel de Ville Brussels"
-   ]
-  },
-  {
-   "qid": "Q204871",
-   "aramalar": [
-    "trialsanderrors Prague bridge",
-    "trialsanderrors Charles bridge"
-   ]
-  },
-  {
-   "qid": "Q208633",
-   "aramalar": [
-    "trialsanderrors Ponte Vecchio"
-   ]
-  },
-  {
-   "qid": "Q39054",
-   "aramalar": [
-    "trialsanderrors Pisa"
-   ]
-  }
+  {"ara": "Beyazıt Kulesi", "aramalar": ["Seraskier tower Constantinople", "Beyazit Tower Sebah", "Bayezid tower old photograph", "Seraskierat tower LOC"]},
+  {"qid": "Q10288", "aramalar": ["Athens Parthenon photochrom", "Parthenon LCCN", "Parthenon 1890", "Parthenon west front old photograph"]},
+  {"ara": "Forth Bridge", "aramalar": ["Forth Bridge photochrom", "Forth Bridge LCCN", "Forth Bridge 1890"]},
+  {"ara": "Château Frontenac", "aramalar": ["Chateau Frontenac Detroit Publishing", "Chateau Frontenac LCCN", "Chateau Frontenac 1900"]},
+  {"ara": "Notre-Dame Basilica Montreal", "aramalar": ["Notre Dame church Montreal Detroit Publishing", "Notre Dame Montreal LCCN", "Place d'Armes Montreal 1900"]},
+  {"ara": "Helsinki Cathedral", "aramalar": ["Helsingfors Nikolaikirche photochrom", "Helsingfors LCCN", "Helsinki Cathedral 1900"]},
+  {"ara": "Pont Neuf", "aramalar": ["Pont Neuf Paris photochrom", "Pont Neuf LCCN", "Pont Neuf 1890"]},
+  {"ara": "Malbork Castle", "aramalar": ["Marienburg photochrom", "Marienburg LCCN", "Marienburg Schloss 1900"]},
+  {"ara": "Palermo Cathedral", "aramalar": ["Palermo cathedral photochrom", "Palermo cathedral LCCN", "Palermo Cattedrale 1890"]},
+  {"ara": "Old Town Hall Prague", "aramalar": ["Prag Rathaus photochrom", "Prague town hall LCCN", "Altstädter Rathaus 1900"]},
+  {"ara": "Custom House Dublin", "aramalar": ["Custom House Dublin photochrom", "Custom House Dublin LCCN", "Custom House Dublin 1900"]},
+  {"ara": "Alcázar of Toledo", "aramalar": ["Toledo Alcazar photochrom", "Toledo Alcazar LCCN", "Toledo Alcazar 1900"]},
+  {"ara": "Alcázar of Segovia", "aramalar": ["Segovia Alcazar photochrom", "Segovia Alcazar LCCN", "Segovia Alcazar 1900"]}
  ]
 }
