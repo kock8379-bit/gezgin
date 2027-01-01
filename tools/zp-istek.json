@@ -1,17 +1,17 @@
 {
  "yerler": [
-  {"qid": "Q1128327", "aramalar": ["Chichen Itza Castillo 1900", "Chichen-Itza old photograph", "Castillo Chichen Itza Maudslay"]},
-  {"qid": "Q191763", "aramalar": ["Itsukushima torii Meiji", "Miyajima torii old photograph", "Miyajima torii Kusakabe"]},
-  {"qid": "Q221716", "aramalar": ["Kiyomizu temple Kyoto 1890", "Kiyomizudera Meiji", "Kiyomizu Kusakabe Kimbei"]},
-  {"qid": "Q610961", "aramalar": ["Cathedral City of Mexico Detroit", "Catedral de México 1900", "Mexico City cathedral 1890s"]},
-  {"ara": "Alaeddin Camii", "aramalar": ["Konia mosque 1900", "Alaeddin Camii Konya 1920"]},
-  {"qid": "Q696951", "aramalar": ["Pfalzgrafenstein Kaub Gutenfels", "Burg Pfalzgrafenstein Rhein Kaub", "Pfalzgrafenstein von links"]},
-  {"qid": "Q750209", "aramalar": ["Colossi of Memnon front view", "Memnon colossi 2019", "Colossi of Memnon Luxor west bank"]},
-  {"qid": "Q540964", "dosyalar": ["File:The castle, Harlech Castle, Wales-LCCN2001703487.jpg"], "aramalar": ["Harlech Castle from the south", "Harlech castle view town houses", "Harlech Castle and Snowdonia"]},
-  {"ara": "Marksburg", "aramalar": ["Marksburg photochrom", "Marksburg Braubach 1900", "Marksburg LCCN"]},
-  {"ara": "Burg Katz", "aramalar": ["Burg Katz photochrom", "St. Goarshausen Katz LCCN", "Burg Katz 1900"]},
-  {"ara": "Burg Hohenzollern", "aramalar": ["Hohenzollern castle photochrom", "Burg Hohenzollern 1900", "Hohenzollern Hechingen LCCN"]},
-  {"ara": "Karlštejn", "aramalar": ["Karlstein Bohemia photochrom", "Karlštejn 1900", "Karlstein castle LCCN"]},
-  {"ara": "Amasya", "aramalar": ["Amasia 1900 photograph", "Amasya tombs old photograph", "Amasya Kral Kaya Mezarları eski"]}
+  {"qid": "Q156457", "aramalar": ["Burg Hohenzollern vom Zeller Horn", "Hohenzollern Castle Zeller Horn view", "Zeller Horn Burg Hohenzollern Blick"]},
+  {"qid": "Q696951", "aramalar": ["Pfalzgrafenstein Kaub von Süden", "Kaub Pfalz Gutenfels linkes Rheinufer", "Pfalzgrafenstein Burg Gutenfels Kaub Rhein"]},
+  {"qid": "Q750209", "aramalar": ["Colossi of Memnon", "Memnon colossi Thebes", "Memnonkolosse"]},
+  {"ara": "Würzburg Residence", "aramalar": ["Würzburg Residenz 1900", "Wurzburg palace photochrom", "Würzburg Residenzplatz LCCN"]},
+  {"ara": "Augsburg Town Hall", "aramalar": ["Augsburg Rathaus 1900", "Augsburg Rathaus Perlachturm photochrom", "Augsburg town hall LCCN"]},
+  {"ara": "Regensburg Cathedral", "aramalar": ["Regensburg Dom 1900", "Regensburg cathedral photochrom", "Ratisbon cathedral LCCN"]},
+  {"ara": "Albrechtsburg", "aramalar": ["Meissen Albrechtsburg 1900", "Meissen Albrechtsburg photochrom", "Meissen castle cathedral LCCN"]},
+  {"ara": "Old Town Hall Leipzig", "aramalar": ["Leipzig Altes Rathaus 1900", "Leipzig Markt Rathaus photochrom", "Leipzig town hall LCCN"]},
+  {"ara": "Marienberg Fortress", "aramalar": ["Würzburg Marienberg photochrom", "Würzburg Alte Mainbrücke 1900", "Wurzburg Marienberg LCCN"]},
+  {"ara": "Wernigerode Town Hall", "aramalar": ["Wernigerode Rathaus 1900", "Wernigerode Rathaus photochrom", "Wernigerode town hall LCCN"]},
+  {"ara": "Passau Cathedral", "aramalar": ["Passau Dom 1900", "Passau photochrom", "Passau cathedral LCCN"]},
+  {"ara": "Meersburg Castle", "aramalar": ["Meersburg 1900 photochrom", "Meersburg Bodensee LCCN", "Meersburg Schloss 1900"]},
+  {"ara": "Lindau Harbour", "aramalar": ["Lindau Hafen 1900", "Lindau harbour photochrom", "Lindau Löwe Leuchtturm LCCN"]}
  ]
 }
