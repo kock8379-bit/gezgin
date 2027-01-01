@@ -1,18 +1,17 @@
 {
  "yerler": [
-  {"ara": "Pont Alexandre III", "aramalar": ["Pont Alexandre III photochrom", "Pont Alexandre III Paris 1900 LCCN", "Pont Alexandre III Exposition 1900 photograph"]},
-  {"ara": "Pfalzgrafenstein", "aramalar": ["Kaub Pfalz photochrom", "Pfalzgrafenstein Kaub 1900", "Kaub Pfalz Rhine LCCN"]},
-  {"ara": "Altes Rathaus Bamberg", "aramalar": ["Bamberg Rathaus photochrom", "Bamberg town hall LCCN", "Bamberg Altes Rathaus 1900"]},
-  {"ara": "Borgund Stave Church", "aramalar": ["Borgund stave church photochrom", "Borgund church LCCN", "Borgund stavkirke 1890"]},
-  {"ara": "St. Mary's Basilica, Kraków", "aramalar": ["Krakau Marienkirche photochrom", "Kraków Kościół Mariacki 1900", "Cracow St. Mary church LCCN"]},
-  {"ara": "Colossi of Memnon", "aramalar": ["Colossi of Memnon Bonfils", "Colossi of Memnon photograph 1880", "Colosses de Memnon Thebes LCCN"]},
-  {"ara": "Itsukushima Shrine", "aramalar": ["Miyajima torii Meiji photograph", "Itsukushima shrine torii 1890s", "Miyajima torii hand-colored"]},
-  {"ara": "Mexico City Metropolitan Cathedral", "aramalar": ["Mexico City cathedral Detroit Publishing", "Cathedral Mexico LCCN 1900", "Catedral de México 1900 fotografía"]},
-  {"ara": "El Castillo, Chichen Itza", "aramalar": ["Castillo Chichen Itza 1890s", "Chichen Itza castillo Maler photograph", "Chichen Itza pyramid 1920s photograph"]},
-  {"ara": "Imperial Palace of Goslar", "aramalar": ["Goslar Kaiserhaus photochrom", "Goslar Kaiserpfalz 1900", "Goslar imperial palace LCCN"]},
-  {"ara": "Lichtenstein Castle", "aramalar": ["Schloss Lichtenstein photochrom", "Lichtenstein castle Württemberg LCCN", "Schloss Lichtenstein 1900"]},
-  {"ara": "Harlech Castle", "aramalar": ["Harlech Castle photochrom", "Harlech Castle LCCN", "Harlech Castle 1890s photograph"]},
-  {"ara": "Alaeddin Camii Konya", "aramalar": ["Konya Alaeddin mosque 1900", "Alaeddin Camii Konya eski fotoğraf", "Konia mosque Alaeddin photograph"]},
-  {"ara": "Kiyomizu-dera", "aramalar": ["Kiyomizu temple Kyoto Meiji photograph", "Kiyomizu-dera 1890s", "Kiyomizu Kyoto hand-colored albumen"]}
+  {"qid": "Q1128327", "aramalar": ["Chichen Itza Castillo 1900", "Chichen-Itza old photograph", "Castillo Chichen Itza Maudslay"]},
+  {"qid": "Q191763", "aramalar": ["Itsukushima torii Meiji", "Miyajima torii old photograph", "Miyajima torii Kusakabe"]},
+  {"qid": "Q221716", "aramalar": ["Kiyomizu temple Kyoto 1890", "Kiyomizudera Meiji", "Kiyomizu Kusakabe Kimbei"]},
+  {"qid": "Q610961", "aramalar": ["Cathedral City of Mexico Detroit", "Catedral de México 1900", "Mexico City cathedral 1890s"]},
+  {"ara": "Alaeddin Camii", "aramalar": ["Konia mosque 1900", "Alaeddin Camii Konya 1920"]},
+  {"qid": "Q696951", "aramalar": ["Pfalzgrafenstein Kaub Gutenfels", "Burg Pfalzgrafenstein Rhein Kaub", "Pfalzgrafenstein von links"]},
+  {"qid": "Q750209", "aramalar": ["Colossi of Memnon front view", "Memnon colossi 2019", "Colossi of Memnon Luxor west bank"]},
+  {"qid": "Q540964", "dosyalar": ["File:The castle, Harlech Castle, Wales-LCCN2001703487.jpg"], "aramalar": ["Harlech Castle from the south", "Harlech castle view town houses", "Harlech Castle and Snowdonia"]},
+  {"ara": "Marksburg", "aramalar": ["Marksburg photochrom", "Marksburg Braubach 1900", "Marksburg LCCN"]},
+  {"ara": "Burg Katz", "aramalar": ["Burg Katz photochrom", "St. Goarshausen Katz LCCN", "Burg Katz 1900"]},
+  {"ara": "Burg Hohenzollern", "aramalar": ["Hohenzollern castle photochrom", "Burg Hohenzollern 1900", "Hohenzollern Hechingen LCCN"]},
+  {"ara": "Karlštejn", "aramalar": ["Karlstein Bohemia photochrom", "Karlštejn 1900", "Karlstein castle LCCN"]},
+  {"ara": "Amasya", "aramalar": ["Amasia 1900 photograph", "Amasya tombs old photograph", "Amasya Kral Kaya Mezarları eski"]}
  ]
 }
