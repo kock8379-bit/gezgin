@@ -1,4 +1,4 @@
-/* Zimbabwe · 5 yer · Vikidata (CC0) · 2026-12-07 */
+/* Zimbabwe · 5 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-zw"]=[
 ["Khami","Khami","hist",-20.14329,28.42344,"","ruined city and capital of the Kingdom of Butua","Khami","Khami","Khami.jpg",39,"Q938685"],
 ["Millî Zimbabve Galerisi","National Gallery of Zimbabwe","museum",-17.8253,31.0489,"","contemporary art museum","Millî Zimbabve Galerisi","National Gallery of Zimbabwe","National Gallery Zimbabwe.jpg",13,"Q4113712"],

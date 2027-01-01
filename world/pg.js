@@ -1,4 +1,4 @@
-/* Papua New Guinea · 4 yer · Vikidata (CC0) · 2026-12-07 */
+/* Papua New Guinea · 4 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-pg"]=[
 ["Kuk Bataklığı","Kuk Swamp","hist",-5.7825,144.33,"","archaeological site","Kuk Bataklığı","Kuk Swamp","Kuk New Guinea 2002.jpg",33,"Q1165562"],
 ["Kilu Mağarası","Kilu Cave","hist",-5.33556,154.68722,"Mağara","Anthropological site in Papua New Guinea","Kilu Mağarası","Kilu Cave","",9,"Q28225102"],

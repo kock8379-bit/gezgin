@@ -1,4 +1,4 @@
-/* Ethiopia · 19 yer · Vikidata (CC0) · 2026-12-07 */
+/* Ethiopia · 19 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-et"]=[
 ["Fasil Ghebbi","Fasil Ghebbi","hist",12.60806,37.46972,"","fortress","Fasil Ghebbi","Fasil Ghebbi","ET Gondar asv2018-02 img02 Fasil Ghebbi.jpg",49,"Q464695"],
 ["Lalibela Kaya-Oyma Kiliseleri","Monolithic churches in Lalibela","hist",12.02935,39.04042,"","Churches made from a single block of stone in Ethiopia","Lalibela Kaya-Oyma Kiliseleri","Rock-Hewn Churches, Lalibela","Lalibela, san giorgio, esterno 07.jpg",36,"Q642979"],
@@ -12,8 +12,8 @@ window.WP=window.WP||{};WP["w-et"]=[
 ["Debre Libanos","Debre Libanos","hist",9.71194,38.8475,"","Ethiopian Orthodox Tewahedo monastery in Ethiopia","","Debre Libanos","Debre Libanos Monastery Ethiopia Oct19 D72 12186.jpg",16,"Q2511832"],
 ["Dikika","Dikika","hist",11.0833,40.5833,"","human settlement","","Dikika","SelamAustralopithecus.jpg",12,"Q1225305"],
 ["Kızıl Terör Şehitleri Anıt Müzesi","\"Red Terror\" Martyrs' Memorial Museum","museum",9.0102,38.76323,"Addis Ababa, Etiyopya'daki bir anıt müzesi","museum in Ethiopia","Kızıl Terör Şehitleri Anıt Müzesi","Red Terror Martyrs' Memorial Museum","ET Addis asv2018-02 img7.jpg",11,"Q15856263"],
-["Middle Awash","Middle Awash","hist",10,40,"","UNESCO World Heritage Site in Ethiopia","","Middle Awash","",10,"Q499030"],
 ["Kutsal Kurtarıcı Katedrali, Adigrat","Cathedral of the Holy Saviour, Adigrat","hist",14.27933,39.46582,"","building in Ethiopia","Kutsal Kurtarıcı Katedrali, Adigrat","Cathedral of the Holy Saviour, Adigrat","Adigrat, cattedrale del Salvatore, esterno 03.jpg",9,"Q26756845"],
+["Middle Awash","Middle Awash","hist",10,40,"","UNESCO World Heritage Site in Ethiopia","","Middle Awash","",9,"Q499030"],
 ["Aramis","Aramis","hist",10.5,40.5,"","where fossil of Australopithecus afarensis have been found in Ethiopia","","Aramis, Ethiopia","",9,"Q2859496"],
 ["National Palace","National Palace","hist",9.0165,38.76047,"","official residence of the President of Ethiopia","","National Palace, Addis Ababa","Jubilee Palace.png",8,"Q3609008"],
 ["Grand Anwar Mosque","Grand Anwar Mosque","hist",9.03306,38.74083,"","largest mosque in Addis Ababa, Ethiopia","","Grand Anwar Mosque","Anwar Mosque (211073075).jpeg",7,"Q113450401"],

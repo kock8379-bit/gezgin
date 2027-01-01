@@ -1,4 +1,4 @@
-/* Malta · 53 yer · Vikidata (CC0) · 2026-12-07 */
+/* Malta · 53 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-mt"]=[
 ["Ħal-Saflieni Katakompu","Hypogeum of Ħal Saflieni","hist",35.86956,14.50688,"","Neolithic subterranean structure in Malta","Ħal-Saflieni Katakompu","Ħal Saflieni Hypogeum","Malta Hypogeum Modell.jpg",47,"Q755514"],
 ["Ġgantija","Ġgantija","hist",36.04727,14.2691,"UNESCO Dünya Mirası Alanı","megalithic temple complex from the Neolithic on the Mediterranean island of Gozo","Ġgantija","Ġgantija","Ggantija Temple on Gozo (cropped).jpg",49,"Q216862"],
@@ -45,8 +45,8 @@ window.WP=window.WP||{};WP["w-mt"]=[
 ["Casa Rocca Piccola","Casa Rocca Piccola","museum",35.89986,14.51542,"","museum palace","","Casa Rocca Piccola","Casa Rocca Piccola.jpeg",7,"Q2044132"],
 ["Żabbar Kutsal Alanı Müzesi","Żabbar Sanctuary Museum","museum",35.87485,14.53383,"","parish museum in Żabbar, Malta","Żabbar Kutsal Alanı Müzesi","Żabbar Sanctuary Museum","Sudika Zabbar Sanctuary Museum.jpg",7,"Q8082955"],
 ["Rinella Battery","Rinella Battery","museum",35.89444,14.5325,"","Victorian battery in Kalkara, Malta","","Fort Rinella","Malta - Kalkara - Fort Rinella 10 ies.jpg",7,"Q1562413"],
-["Spinola Palace","Spinola Palace","hist",35.92069,14.49092,"","Maltese palace","","Spinola Palace, St Julian's","Royal Army Medical Corps; Hospital in Malta Wellcome L0025687.jpg",7,"Q20949726"],
 ["Palazzo Falson","Palazzo Falson","hist",35.887,14.40311,"","medieval townhouse in Mdina, Malta","","Palazzo Falson","Palazzo Falson Palazzo Navarra.png",7,"Q22116621"],
+["Spinola Palace","Spinola Palace","hist",35.92069,14.49092,"","Maltese palace","","Spinola Palace, St Julian's","Royal Army Medical Corps; Hospital in Malta Wellcome L0025687.jpg",7,"Q20949726"],
 ["Fort Delimara","Fort Delimara","hist",35.82389,14.5575,"","historical fort in Marsaxlokk, Malta","","Fort Delimara","Malta - Marsaxlokk - Triq Delimara - Fort Delimara 14 ies.jpg",7,"Q3021660"],
 ["Fort Mosta","Fort Mosta","hist",35.92264,14.42614,"","","","Fort Mosta","Malta - Naxxar - Triq is-Salina - Ballut Blocks + Mosta 02 ies.jpg",7,"Q18708368"],
 ["Xagħra Stone Circle","Xagħra Stone Circle","hist",36.04639,14.26472,"","archaeological site","","Xagħra Stone Circle","Aquarelle de Charles de Brochtorff de 1825.jpg",7,"Q844037"],

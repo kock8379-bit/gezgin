@@ -1,4 +1,4 @@
-/* Mozambique · 5 yer · Vikidata (CC0) · 2026-12-07 */
+/* Mozambique · 5 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-mz"]=[
 ["Sofala","Sofala","hist",-20.15,34.71667,"","geographical object","","Sofala","Sofala1683.jpg",23,"Q1361151"],
 ["Cathedral of Our Lady of the Immaculate Conception","Cathedral of Our Lady of the Immaculate Conception","hist",-25.969,32.575,"","cathedral in Maputo, Mozambique","","Cathedral of Our Lady of the Immaculate Conception, Maputo","Cathedral of maputo 05.jpg",11,"Q127722"],

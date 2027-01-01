@@ -1,4 +1,4 @@
-/* Zambia · 4 yer · Vikidata (CC0) · 2026-12-07 */
+/* Zambia · 4 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-zm"]=[
 ["Kalambo yapısı","Kalambo","hist",-8.59639,31.24028,"","archaeological site in Zambia","Kalambo yapısı","Kalambo structure","Shaping marks on the upper surfaces of object 1033 and on the underlying treetrunk.webp",17,"Q3812559"],
 ["Livingstone Museum","Livingstone Museum","museum",-17.8481,25.8553,"","museum","","Livingstone Museum","Livingstone Museum, Livingstone, Zambia - 200310.jpg",9,"Q2943618"],

@@ -1,4 +1,4 @@
-/* Colombia · 31 yer · Vikidata (CC0) · 2026-12-07 */
+/* Colombia · 32 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-co"]=[
 ["Santa Cruz de Mompox","Santa Cruz de Mompós","hist",9.23944,-74.425,"Kolombiya'da belediye","Colombian municipality of the department of Bolívar","Santa Cruz de Mompox","Santa Cruz de Mompox","Mompox - Vista dal Rio Magdalena.jpg",46,"Q740288"],
 ["Tierradentro","Tierradentro","hist",2.583,-76.033,"","archaeological site in Colombia","Tierradentro","Tierradentro","Tombs in Tierra Dentro.jpg",31,"Q179506"],
@@ -19,8 +19,8 @@ window.WP=window.WP||{};WP["w-co"]=[
 ["Abou Bakr Al-Siddiq Mosque","Abou Bakr Al-Siddiq Mosque","hist",4.67453,-74.06742,"","mosque in Bogotá, Colombia","","Abou Bakr Al-Siddiq Mosque","2017 Bogotá mezquita Central Abou Bakr Alsiddiq - calle 80 con carrera 30.jpg",12,"Q108532501"],
 ["Bogotá Museum of Modern Art","Bogotá Museum of Modern Art","museum",4.61022,-74.06933,"","museum in Colombia","","Bogotá Museum of Modern Art","MAMBO Detalles esquina nororiental.jpg",11,"Q640718"],
 ["National Coffee Park","National Coffee Park","museum",4.54,-75.77,"","Amusement park in Colombia","","Parque del Café","Colombian National Coffee Park 195.JPG",11,"Q4121127"],
-["Quinta de San Pedro Alejandrino","Quinta de San Pedro Alejandrino","museum",11.22806,-74.17917,"","national monument of Colombia","","Quinta de San Pedro Alejandrino","PanteodelaPatria.JPG",10,"Q3414570"],
 ["Bogotá Botanical Garden","Bogotá Botanical Garden","museum",4.66821,-74.1002,"","botanical garden","","Bogotá Botanical Garden","Domos del Tropicario de Bogotá.jpg",10,"Q979670"],
+["Quinta de San Pedro Alejandrino","Quinta de San Pedro Alejandrino","museum",11.22806,-74.17917,"","national monument of Colombia","","Quinta de San Pedro Alejandrino","PanteodelaPatria.JPG",10,"Q3414570"],
 ["Museo Casa de Moneda","Museo Casa de Moneda","museum",4.59667,-74.07361,"","Colombian currency museum based in the city of Bogotá","","Museo Casa de Moneda","Casa de la Moneda, Bogotá.JPG",9,"Q3279784"],
 ["Medellín Museum of Modern Art","Medellín Museum of Modern Art","museum",6.22361,-75.57417,"","museum in Medellín","","Medellín Museum of Modern Art","Museo de Arte Moderno de Medellín - Fachada.jpg",9,"Q3329644"],
 ["Catedral Basílica Metropolitana Nuestra Señora del Rosario (Manizales)","Catedral Basílica Metropolitana Nuestra Señora del Rosario (Manizales)","hist",5.06751,-75.5174,"","national monument of Colombia","","Cathedral Basilica of Our Lady of the Rosary, Manizales","2007-06-12 catedral de manizales-pablo andres toro arias.jpg",9,"Q2942271"],
@@ -29,6 +29,7 @@ window.WP=window.WP||{};WP["w-co"]=[
 ["Cartagena Cathedral, Colombia","Cartagena Cathedral, Colombia","hist",10.42364,-75.551,"","national monument of Colombia","","Cartagena Cathedral, Colombia","Catedral de Cartagena-Fachada.jpg",8,"Q5047033"],
 ["Museum of Colonial Art","Museum of Colonial Art","museum",4.59651,-74.0753,"","art museum in Bogota, Colombia","","Colonial Museum (Bogotá)","Museo AColonialB.jpg",7,"Q3329577"],
 ["Planetarium of Bogotá","Planetarium of Bogotá","museum",4.61222,-74.06889,"","science museum, Planetarium in Bogotá, Colombia","","Planetarium of Bogotá","Planetario de Bogotá.JPG",7,"Q6077641"],
+["San Sebastián de Urabá","San Sebastián de Urabá","hist",8.42717,-76.78446,"","first settlement established by Spaniards in the area of the Darién Gap in Colombia","","San Sebastián de Urabá","Conquest of Colombia.png",7,"Q3471634"],
 ["Serranía de La Lindosa","Archaeological site Serranía La Lindosa","hist",2.4717,-72.77474,"","archaeological site of Colombia","Serranía de La Lindosa","Serranía de la Lindosa","Serrania de la Lindosa rock paintings.jpg",7,"Q109044309"],
 ["Archaeology Museum","Archaeology Museum","museum",5.70944,-72.92389,"","museum in Colombia","","Archaeology Museum, Sogamoso","Templo del sol.jpg",6,"Q4070689"]
 ];

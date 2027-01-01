@@ -1,9 +1,9 @@
-/* Argentina · 59 yer · Vikidata (CC0) · 2026-12-07 */
+/* Argentina · 59 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-ar"]=[
 ["Valdés Yarımadası","Valdés Peninsula","hist",-42.5,-63.93333,"Arjantin'de bulunan yarımada","Argentinian peninsula","Valdés Yarımadası","Valdés Peninsula","Peninsula Valdés STS-68.jpg",58,"Q213237"],
 ["Cueva de las Manos","Cueva de las Manos","hist",-47.15,-70.66667,"","cave with cave paintings in Santa Cruz, Argentina","Cueva de las Manos","Cueva de las Manos","SantaCruz-CuevaManos-P2210651b.jpg",56,"Q223385"],
-["Córdoba'daki Cizvit Yapıları","Jesuit Block and Estancias of Córdoba","hist",-31.65611,-64.43528,"","Jesuit buildings in Córdoba Province, Argentina","Córdoba'daki Cizvit Yapıları","Jesuit Block and Estancias of Córdoba","AltaGracia.jpg",29,"Q837642"],
-["Donanma Astsubay Okulu","Navy Petty-Officers School of Mechanics","hist",-34.53842,-58.46361,"","Argentine military school and detention center","Donanma Astsubay Okulu","Navy Petty-Officers School","ESMA 2.JPG",26,"Q1292306"],
+["Córdoba'daki Cizvit Yapıları","Jesuit Block and Estancias of Córdoba","hist",-31.65611,-64.43528,"","Jesuit buildings in Córdoba Province, Argentina","Córdoba'daki Cizvit Yapıları","Jesuit Block and Estancias of Córdoba","AltaGracia.jpg",30,"Q837642"],
+["Donanma Astsubay Okulu","Navy Petty-Officers School of Mechanics","hist",-34.53842,-58.46361,"","Argentine military school and detention center","Donanma Astsubay Okulu","Navy Petty-Officers School","ESMA 2.JPG",27,"Q1292306"],
 ["San Ignacio Miní","San Ignacio Miní","hist",-27.25528,-55.53167,"","UNESCO World Heritage Site in Misiones Province, Argentina","San Ignacio Miní","San Ignacio Miní","Ruinas-san-ignacio.jpg",32,"Q868799"],
 ["Nuestra Señora de Loreto","Nuestra Señora de Loreto","hist",-27.33556,-55.51722,"","historic Jesuit mission in Misiones Province, Argentina","Nuestra Señora de Loreto","Nuestra Señora de Loreto","Ruinas Loreto Capilla de la Virgen 02.jpg",25,"Q681861"],
 ["Buenos Aires Metropoliten Katedrali","Buenos Aires Cathedral","hist",-34.60741,-58.37328,"","cathedral in Argentina","Buenos Aires Metropoliten Katedrali","Buenos Aires Metropolitan Cathedral","Argentina-02271 - Metropolitan Cathedral (49024465657).jpg",24,"Q967929"],
@@ -34,14 +34,14 @@ window.WP=window.WP||{};WP["w-ar"]=[
 ["Cathedral of Our Lady of Nahuel Huapi","Cathedral of Our Lady of Nahuel Huapi","hist",-41.1328,-71.3028,"","church in San Carlos de Bariloche, Argentina","","Cathedral of Our Lady of Nahuel Huapi","Catedral de San Carlos de Bariloche.JPG",9,"Q2942784"],
 ["Catedral Basílica de Mercedes-Luján","Catedral Basílica de Mercedes-Luján","hist",-34.65133,-59.43153,"","cathedral in Argentina","","Mercedes Cathedral (Argentina)","Catedral Basílica Nuestra Señora de las Mercedes 2012-09-23 18-49-02.jpg",9,"Q2942712"],
 ["Tastil","Tastil","hist",-24.4523,-65.9571,"","archaeological site in Argentina","","Tastil","RUINAS DE TASTIL.JPG",9,"Q2034184"],
-["San José palace","San José palace","museum",-32.42722,-58.52287,"","palace and museum in Argentina","","San José palace","Patio de honor y torre del Palacio San Jose 3.jpg",8,"Q2483110"],
 ["Museo del Fin del Mundo","Museo del Fin del Mundo","museum",-54.8062,-68.3002,"","museum in Ushuaia, Tierra del Fuego, Argentina","","","Museo del Fin del Mundo - Sede Fundacional.jpg",8,"Q1653672"],
+["San José palace","San José palace","museum",-32.42722,-58.52287,"","palace and museum in Argentina","","San José palace","Patio de honor y torre del Palacio San Jose 3.jpg",8,"Q2483110"],
 ["Museo de Arte Español Enrique Larreta","Museum of Spanish Art Enrique Larreta","museum",-34.5614,-58.4556,"","museum in Autonomous City of Buenos Aires, Argentina","Museo de Arte Español Enrique Larreta","Museo de Arte Español Enrique Larreta","Museo de Arte Español Enrique Larreta esquina.jpg",8,"Q6940536"],
 ["San Isidro Cathedral","San Isidro Cathedral","hist",-34.46717,-58.50936,"","Roman Catholic cathedral in San Isidro, Argentina","","San Isidro Cathedral","Catedral san isidro vista frente.jpg",8,"Q2835218"],
 ["Our Lady of the Rosary Cathedral, Paraná","Our Lady of the Rosary Cathedral, Paraná","hist",-31.7333,-60.5289,"","church in Paraná, Argentina","","Paraná Cathedral","Cathedral Paraná Argentina.jpg",8,"Q2942272"],
+["St. Joseph's Cathedral, Posadas","St. Joseph's Cathedral, Posadas","hist",-27.3657,-55.894,"","church in Posadas, Argentina","","Posadas Cathedral","Misiones - Capital - Posadas - Catedral San José de Posadas - frente.JPG",8,"Q22084534"],
 ["Our Lady of the Incarnation Cathedral, San Miguel de Tucumán","Our Lady of the Incarnation Cathedral, San Miguel de Tucumán","hist",-26.8314,-65.2034,"","church in San Miguel de Tucumán, Argentina","","San Miguel de Tucumán Cathedral","Cathedral tucuman2.JPG",8,"Q2942789"],
 ["Cathedral Basilica of Our Lady of Peace","Cathedral Basilica of Our Lady of Peace","hist",-34.7583,-58.4025,"","cathedral in Lomas de Zamora, Argentina","","Cathedral Basilica of Our Lady of Peace, Lomas de Zamora","Catedral de Lomas de Zamora.jpg",8,"Q507983"],
-["St. Joseph's Cathedral, Posadas","St. Joseph's Cathedral, Posadas","hist",-27.3657,-55.894,"","church in Posadas, Argentina","","Posadas Cathedral","Misiones - Capital - Posadas - Catedral San José de Posadas - frente.JPG",8,"Q22084534"],
 ["All Saints Cathedral, Santa Fe","All Saints Cathedral, Santa Fe","hist",-31.65667,-60.71069,"","church building in Santa Fe, Argentina","","All Saints Cathedral, Santa Fe","Catedral metropolitana santaf.JPG",8,"Q16490514"],
 ["Museo Carmen Funes","Museo Carmen Funes","museum",-38.93111,-69.19361,"","museum in Plaza Huincul, Neuquén, Argentina","","Museo Carmen Funes","Interior del Museo municipal \"Carmen Funes\". Exhibición Paleontólogica.jpg",7,"Q1324895"],
 ["Museum of Contemporary Art of Rosario","Museum of Contemporary Art of Rosario","museum",-32.93028,-60.65083,"","museum in Rosario, Santa Fe, Argentina","","Museum of Contemporary Art of Rosario","Fachada macro.jpg",7,"Q6033866"],
@@ -56,7 +56,7 @@ window.WP=window.WP||{};WP["w-ar"]=[
 ["Mar del Plata Museum of the Sea","Mar del Plata Museum of the Sea","museum",-38.01111,-57.53583,"","museum of marine biology and aquarium in Mar del Plata, Argentina","","Mar del Plata Museum of the Sea","Museo del mar 2.jpg",6,"Q9047113"],
 ["Fundación Proa","Fundación Proa","museum",-34.64,-58.36194,"","private art centre in Buenos Aires, Argentina","","Fundación Proa","Fachada del edificio de Fundación Proa, La Boca.jpg",6,"Q16570011"],
 ["Evita Fine Arts Museum","Evita Fine Arts Museum","museum",-31.42703,-64.18497,"","art museum in Córdoba, Argentina","","Evita Fine Arts Museum","Fachadapalacioferreyra.JPG",6,"Q965645"],
-["Juan B. Castagnino Fine Arts Museum","Juan B. Castagnino Fine Arts Museum","museum",-32.9539,-60.6566,"","museum in Rosario, Santa Fe, Argentina","","Juan B. Castagnino Fine Arts Museum","MuseoCastagnino.jpg",6,"Q6298930"],
 ["Museum of Hispanic American Art Isaac Fernández Blanco","Museum of Hispanic American Art Isaac Fernández Blanco","museum",-34.59088,-58.38008,"","museum of Hispanic American art in the Autonomous City of Buenos Aires, Argentina","","Museo de Arte Hispanoamericano Isaac Fernández Blanco","Palacio Noel (fachada).JPG",6,"Q1954289"],
+["Juan B. Castagnino Fine Arts Museum","Juan B. Castagnino Fine Arts Museum","museum",-32.9539,-60.6566,"","museum in Rosario, Santa Fe, Argentina","","Juan B. Castagnino Fine Arts Museum","MuseoCastagnino.jpg",6,"Q6298930"],
 ["Museo Mitre","Museo Mitre","museum",-34.60408,-58.37397,"","museum in Buenos Aires, Argentina","","Museo Mitre","Museo Mitre.jpg",6,"Q1290362"]
 ];

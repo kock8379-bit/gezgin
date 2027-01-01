@@ -1,4 +1,4 @@
-/* Kazakhstan · 37 yer · Vikidata (CC0) · 2026-12-07 */
+/* Kazakhstan · 38 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-kz"]=[
 ["Hoca Ahmed Yesevi Türbesi","Mausoleum of Khoja Ahmed Yasawi","hist",43.29764,68.27104,"1389 yılında Timur tarafından Kazakistan'da inşa edilmiştir","mausoleum in the city of Turkistan, Kazakhstan","Hoca Ahmed Yesevi Türbesi","Mausoleum of Khoja Ahmed Yasawi","Ханака Ахмеда Ясави 2010 003.jpg",50,"Q46069"],
 ["Tamgalı","Tanbaly","hist",43.80333,75.535,"","archaeological site in Kazakhstan","Tamgalı","Tanbaly","Tanbaly.jpg",44,"Q943327"],
@@ -7,9 +7,9 @@ window.WP=window.WP||{};WP["w-kz"]=[
 ["Bayterek","Bayterek","hist",51.12833,71.43056,"","monument in Astana, Kazachstan","Bayterek","Baiterek (monument)","Night at Esil District, Astana (P1190721).jpg",29,"Q804210"],
 ["Hazret Sultan Camii","Khazret Sultan Mosque","hist",51.125,71.47222,"","Mosque in Astana, Kazakhstan","Hazret Sultan Camii","Hazrat Sultan Mosque","Rustam Minnikhanov on Expo 2017 72.jpg",25,"Q4494668"],
 ["Cold Winter Deserts of Turan","Cold Winter Deserts of Turan","hist",44.02583,79.03417,"","World Heritage site in Central Asia","","","Karakum Desert, Turkmenistan.jpg",12,"Q122731152"],
+["Western Tian Shan","Western Tian Shan","hist",42.5,74.58333,"","serial World Heritage Site in Kazakhstan, Uzbekistan, and Kyrgyzstan","","","Aksu Jabagly 2.JPG",10,"Q16434635"],
 ["Central State Museum of Kazakhstan","Central State Museum of Kazakhstan","museum",43.23582,76.95073,"","museum in Almaty, Kazakhstan","","Central State Museum of Kazakhstan","Центральный Государственный музей Республики Казахстан.JPG",19,"Q190456"],
 ["Central Mosque (Almaty)","Central Mosque (Almaty)","hist",43.2683,76.95292,"","architectural structure","","Central Mosque Almaty","Керамический купол Центральной мечети Алматы, 2008-03.jpg",19,"Q190682"],
-["Western Tian Shan","Western Tian Shan","hist",42.5,74.58333,"","serial World Heritage Site in Kazakhstan, Uzbekistan, and Kyrgyzstan","","","Aksu Jabagly 2.JPG",9,"Q16434635"],
 ["Astana Ulu Camii","Astana Grand Mosque","hist",51.0725,71.4095,"","mosque in Astana, Kazakhstan","Nursultan Camii","Nursultan Mosque","",18,"Q113675887"],
 ["Ayşe Bibi Türbesi","Aisha Bibi","hist",42.83379,71.21047,"","mausoleum","","Aisha Bibi","Aisha bibi.png",18,"Q1046027"],
 ["Jarkent Camisi","Zharkent mosque","hist",44.16309,79.99998,"Kazakistan'ın güneyindeki Jarkent şehrinde bulunan, günümüzde müze olarak kullanılan cami","Central mosque in Jarkent, Kazakhstan","Jarkent Camii","Jarkent Mosque","Жаркент, дунганская мечеть (5).jpg",15,"Q2231343"],
@@ -17,6 +17,7 @@ window.WP=window.WP||{};WP["w-kz"]=[
 ["A. Kasteyev State Museum of Arts","A. Kasteyev State Museum of Arts","museum",43.23559,76.9195,"","largest art museum in Kazakhstan, located in Almaty","","A. Kasteyev State Museum of Arts","Rooms of State Museum of Arts, Almaty 03.jpg",13,"Q2324596"],
 ["Kazakistan Cumhuriyeti Ulusal Müzesi","National Museum of the Republic of Kazakhstan","museum",51.1178,71.4701,"","museum in Astana, Kazakhstan","Kazakistan Cumhuriyeti Ulusal Müzesi","National Museum of the Republic of Kazakhstan","",13,"Q18405670"],
 ["Cathedral of Our Lady of Fatima, Karaganda","Cathedral of Our Lady of Fatima, Karaganda","hist",49.78127,73.13483,"","Roman Catholic cathedral in Karaganda, Kazakhstan","","Cathedral of Our Lady of Fatima, Karaganda","Караганда, собор Марии Фатимской сверху (1).jpg",13,"Q1135597"],
+["Rock Mosques and Associated Sacred Sites of Mangystau","Rock Mosques and Associated Sacred Sites of Mangystau","hist",43.59706,54.06994,"","World Heritage Site in Kazakhstan","","","Beket-Ata (Oglandy).jpg",6,"Q140697538"],
 ["Yengi-kend","Jankent","hist",45.61194,61.92167,"","archaeological site in Kazakhstan","Yengi-kend","Jankent","KorkytAta Memorial Karmakshi 07.jpg",12,"Q4537933"],
 ["Kokshetau's Tatar Mosque","Kokshetau's Tatar Mosque","hist",53.2832,69.3787,"","mosque in Kokshetau, Kazakhstan","","Zhakiya Kazhi Mosque","Zhakiya Kazhi Mosque in Kokshetau.jpg",11,"Q65298666"],
 ["Sapran","Sawran","hist",43.51528,67.76861,"","ancient city located in the vicinity of Turkestan, Kazakhstan","Sapran","Sawran (Kazakhstan)","Sauran 1.jpg",11,"Q4409147"],

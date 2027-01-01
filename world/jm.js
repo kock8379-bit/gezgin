@@ -1,4 +1,4 @@
-/* Jamaica · 4 yer · Vikidata (CC0) · 2026-12-07 */
+/* Jamaica · 4 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-jm"]=[
 ["Port Royal","Port Royal","hist",17.9375,-76.84139,"","settlement in Jamaica","Port Royal","Port Royal","Aerial view of Port Royal Jamaica.JPG",45,"Q685357"],
 ["Sevilla la Nueva","Sevilla la Nueva","hist",18.438,-77.214,"","the first Spanish settlement in Jamaica and the third capital established by Spain in the Americas","","Sevilla la Nueva (Jamaica)","",7,"Q48784815"],

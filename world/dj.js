@@ -1,4 +1,4 @@
-/* Djibouti · 6 yer · Vikidata (CC0) · 2026-12-07 */
+/* Djibouti · 6 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-dj"]=[
 ["Hamoudi Mosque","Hamoudi Mosque","hist",11.59111,43.14583,"","mosque in Djibouti City, Djibouti","","Hamoudi Mosque","Hamoudi Mosque (210510633).jpeg",12,"Q10856947"],
 ["Abdülhamid II Mosque","Abdülhamid II Mosque","hist",11.59327,43.1419,"","mosque in Djibouti","","Abdülhamid II Mosque","Photo of Abdülhamid II Mosque.jpg",11,"Q105477513"],

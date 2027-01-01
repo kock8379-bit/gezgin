@@ -1,4 +1,4 @@
-/* Costa Rica · 6 yer · Vikidata (CC0) · 2026-12-07 */
+/* Costa Rica · 6 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-cr"]=[
 ["Kosta Rika'nın taş küreleri","Stone spheres of Costa Rica","hist",8.91139,-83.4775,"","Assortment of over three hundred precolumbian petrospheres in Costa Rica","Kosta Rika'nın taş küreleri","Stone spheres of Costa Rica","Parque de las Esferas de Costa Rica.JPG",42,"Q282275"],
 ["Guanacaste Koruma Alanı","Area de Conservación Guanacaste World Heritage Site","hist",10.85,-85.61667,"","protected area","Guanacaste Koruma Alanı","Area de Conservación Guanacaste World Heritage Site","Guanacaste National Park.jpg",27,"Q775154"],

@@ -1,6 +1,6 @@
-/* Philippines · 28 yer · Vikidata (CC0) · 2026-12-07 */
+/* Philippines · 28 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-ph"]=[
-["Filipinler'deki Barok Kiliseler","Baroque Churches of the Philippines","hist",10.64191,122.23549,"","World Heritage Site consisting of four churches in the Philippines","Filipinler'deki Barok Kiliseler","Baroque Churches of the Philippines","Miagao Church.jpg",35,"Q808563"],
+["Filipinler'deki Barok Kiliseler","Baroque Churches of the Philippines","hist",10.64191,122.23549,"","World Heritage Site consisting of four churches in the Philippines","Filipinler'deki Barok Kiliseler","Baroque Churches of the Philippines","Miagao Church.jpg",36,"Q808563"],
 ["Filipin Sıradağlarındaki Pirinç Terasları","Rice Terraces of the Philippine Cordilleras","hist",16.93389,121.13667,"","various rice terraces located at the Cordillera Administrative Region, Philippines","Filipin Sıradağlarındaki Pirinç Terasları","Rice Terraces of the Philippine Cordilleras","Batad Rice Terraces after the rain.JPG",30,"Q1503858"],
 ["Malacañang Palace","Malacañang Palace","hist",14.59386,120.99452,"","Official residence and principal workplace of the President of the Philippines","","Malacañang Palace","Malacañan Palace 2013 stamp of the Philippines.jpg",24,"Q942688"],
 ["Manila Cathedral","Manila Cathedral","hist",14.59147,120.97356,"","Roman Catholic basilica located in Manila, Philippines","","Manila Cathedral","Catedral de la Inmaculada Concepción, Manila, Filipinas, 2023-08-26, DD 21.jpg",22,"Q773443"],
@@ -16,9 +16,9 @@ window.WP=window.WP||{};WP["w-ph"]=[
 ["Baguio Cathedral","Baguio Cathedral","hist",16.41269,120.59856,"","Roman Catholic cathedral in Baguio, Philippines","","Baguio Cathedral","Baguio Cathedral 2.JPG",11,"Q4842156"],
 ["Malolos Cathedral","Malolos Cathedral","hist",14.84233,120.81159,"","Roman Catholic cathedral in Bulacan, Philippines","","Malolos Cathedral","Malolos Cathedral - NHCP.jpg",10,"Q1659761"],
 ["Fort Pilar","Fort Pilar","hist",6.90111,122.08222,"","Spanish colonial era fortification in Zamboanga City, Philippines","","Fort Pilar","Fort Pilar (2008).jpg",9,"Q1438657"],
-["Antipolo Cathedral","Antipolo Cathedral","hist",14.5875,121.177,"","Roman Catholic cathedral located in Antipolo, Philippines","","Antipolo Cathedral","Antipolo Cathedral facade 2014.JPG",9,"Q18138281"],
-["Vigan Cathedral","Vigan Cathedral","hist",17.5748,120.389,"","Roman Catholic cathedral in Ilocos Sur, Philippines","","Vigan Cathedral","Vigan Church.jpg",9,"Q19899147"],
 ["Metropolitan Cathedral and Parish of Saint John the Evangelist","Metropolitan Cathedral and Parish of Saint John the Evangelist","hist",13.62821,123.18725,"","Roman Catholic cathedral in Naga, Camarines Sur, Philippines","","Naga Cathedral","CATHEDRAL.jpg",9,"Q6958272"],
+["Vigan Cathedral","Vigan Cathedral","hist",17.5748,120.389,"","Roman Catholic cathedral in Ilocos Sur, Philippines","","Vigan Cathedral","Vigan Church.jpg",9,"Q19899147"],
+["Antipolo Cathedral","Antipolo Cathedral","hist",14.5875,121.177,"","Roman Catholic cathedral located in Antipolo, Philippines","","Antipolo Cathedral","Antipolo Cathedral facade 2014.JPG",9,"Q18138281"],
 ["Taluksangay Mosque","Taluksangay Mosque","hist",6.95075,122.18143,"","mosque in Zamboanga, Philippines","","Taluksangay Mosque","",9,"Q7680366"],
 ["Aguinaldo Shrine","Aguinaldo Shrine","museum",14.445,120.90694,"","national shrine in Kawit, Cavite, Philippines","","Aguinaldo Shrine","AguinaldoShrinejf0944 13.JPG",8,"Q3550173"],
 ["Balanga Cathedral","Balanga Cathedral","hist",14.67917,120.54028,"","Roman Catholic cathedral in Balanga, Bataan, Philippines","","Balanga Cathedral","Balanga Cathedral front (Aguirre, Balanga, Bataan; 05-19-2023).jpg",8,"Q4850029"],

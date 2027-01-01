@@ -1,4 +1,4 @@
-/* El Salvador · 8 yer · Vikidata (CC0) · 2026-12-07 */
+/* El Salvador · 8 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-sv"]=[
 ["Joya de Cerén","Joya de Cerén","hist",13.82749,-89.35616,"","archaeological site in La Libertad Department, El Salvador","Joya de Cerén","Joya de Cerén","ES Joya Ceren 05 2012 Estructura 9 Area 2 Tamazcal wide angle 1479.JPG",46,"Q27985"],
 ["Tazumal","Tazumal","hist",13.97956,-89.67442,"","archeological site in Chalchuapa, El Salvador","","Tazumal","El Tazumal, Chalchuapa.jpg",23,"Q690372"],

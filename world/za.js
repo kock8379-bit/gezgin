@@ -1,4 +1,4 @@
-/* South Africa · 45 yer · Vikidata (CC0) · 2026-12-07 */
+/* South Africa · 45 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-za"]=[
 ["Vredefort Kubbesi","Vredefort impact structure","hist",-27,27.5,"UNESCO tarafından dünya mirası olarak ilan edilmiş asteroid","meteorite impact structure in South Africa","Vredefort Kubbesi","Vredefort impact structure","Aasvoelkop.jpg",52,"Q330095"],
 ["İnsanlığın beşiği","Cradle of Humankind","hist",-25.96723,27.66244,"","paleoanthropological site near Johannesburg, South Africa","İnsanlığın Beşiği","Cradle of Humankind","SterkfonteinCave.jpg",50,"Q1130112"],
@@ -10,8 +10,8 @@ window.WP=window.WP||{};WP["w-za"]=[
 ["Afrikaans Language Monument","Afrikaans Language Monument","hist",-33.76556,18.9425,"","architectural structure","","Afrikaans Language Monument","Taalmonument 2.JPG",24,"Q385577"],
 ["Khomani Cultural Landscape","Khomani Cultural Landscape","hist",-25.68761,20.37458,"","UNESCO World Heritage Site in South Africa","","","Arri Raats, Kalahari Khomani San Bushman, Boesmansrus camp, Northern Cape, South Africa (19919544304).jpg",11,"Q33800328"],
 ["Kromdraai fossil site","Kromdraai fossil site","hist",-25.92917,27.78889,"","archeological site in South Africa","","Kromdraai fossil site","Kromdraai A.jpg",21,"Q653322"],
-["Cango Caves","Cango Caves","hist",-33.393,22.215,"","geographical object","","Cango Caves","Cango Caves-001.JPG",21,"Q1033211"],
 ["Makapansgat","Makapansgat","hist",-24.15861,29.17694,"","archaeological and paleontological site in South Africa","Makapansgat","Makapansgat","Potgietersrus, South Africa - panoramio (7).jpg",21,"Q2071706"],
+["Cango Caves","Cango Caves","hist",-33.393,22.215,"","geographical object","","Cango Caves","Cango Caves-001.JPG",21,"Q1033211"],
 ["Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites","Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites","hist",-33.94393,18.52716,"","World Heritage Site in South Africa","","","Old Fort Entrance (from the inside).jpg",10,"Q65936861"],
 ["Satyagraha House","Satyagraha House","museum",-26.1555,28.08364,"","historical house in Johannesburg - previous residence of Mahatma Gandhi","","Satyagraha House","Satyagraha House 4.jpg",19,"Q14320138"],
 ["Diepkloof Kaya Sığınağı","Diepkloof Rock Shelter","hist",-32.38667,18.45278,"","rock shelter in South Africa","Diepkloof Kaya Sığınağı","Diepkloof Rock Shelter","Diepkloof-general-view.JPG",19,"Q2666120"],
@@ -36,8 +36,8 @@ window.WP=window.WP||{};WP["w-za"]=[
 ["Kaditshwene","Kaditshwene","hist",-25.3833,26.2,"","South African Iron Age settlement","","Kaditshwene","Pre-colonial indigenous South African rondavel.png",8,"Q3200564"],
 ["East London Museum","East London Museum","museum",-32.99521,27.89741,"","museum in South Africa","","East London Museum","Dronte med egg.jpg",7,"Q1277935"],
 ["Pretoria Art Museum","Pretoria Art Museum","museum",-25.7481,28.21354,"","art museum in Pretoria, South Africa","","Pretoria Art Museum","Pretoriase kunsmuseum 1.jpg",7,"Q3643223"],
-["Nizamiye Masjid","Nizamiye Masjid","hist",-26.01417,28.12917,"","building in South Africa","","Nizamiye Mosque","Nizamiye Mosque.jpg",7,"Q15262414"],
 ["Juma Mosque","Juma Mosque","hist",-29.85715,31.01658,"","mosque in Durban, South Africa","","Juma Mosque, Durban","Grey Street Masjid (Grey &Queen Street)-20140223.jpg",7,"Q17006922"],
+["Nizamiye Masjid","Nizamiye Masjid","hist",-26.01417,28.12917,"","building in South Africa","","Nizamiye Mosque","Nizamiye Mosque.jpg",7,"Q15262414"],
 ["District Six Museum","District Six Museum","museum",-33.9277,18.4237,"","memorial in Cape Town, South Africa","","District Six Museum","At Cape Town (MP) 2018 029.jpg",6,"Q2616757"],
 ["National Museum, Bloemfontein","National Museum, Bloemfontein","museum",-29.1151,26.2191,"","museum in South Africa","","National Museum, Bloemfontein","National Museum, Bloemfontein, Free State, South Africa (20529066422).jpg",6,"Q6974423"],
 ["Slave Lodge","Slave Lodge","museum",-33.92506,18.42039,"","museum in Cape Town","","Slave Lodge, Cape Town","Slave Lodge museum.jpg",6,"Q20981944"],

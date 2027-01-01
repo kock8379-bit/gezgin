@@ -1,7 +1,7 @@
-/* Mali · 12 yer · Vikidata (CC0) · 2026-12-07 */
+/* Mali · 12 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-ml"]=[
 ["Askia","Tomb of Askia","hist",16.28972,-0.04444,"","tomb in Gao, Mali","Askia'nın Türbesi","Tomb of Askia","Askia.jpg",55,"Q503823"],
-["Jenne Büyük Camii","Great Mosque of Djenné","hist",13.90528,-4.55556,"Mali'deki kerpiç cami","mosque in Djenné, Mali","Cenne Ulu Camii","Great Mosque of Djenné","Great Mosque of Djenné 1.jpg",57,"Q683632"],
+["Jenne Büyük Camii","Great Mosque of Djenné","hist",13.90528,-4.55556,"Mali'deki kerpiç cami","mosque in Djenné, Mali","Cenne Ulu Camii","Great Mosque of Djenné","Great Mosque of Djenné 1.jpg",58,"Q683632"],
 ["Cenne'nin Eski Şehirleri","Old Towns of Djenné","hist",13.90639,-4.555,"","UNESCO World Heritage cite","Cenne'nin Eski Şehirleri","Old Towns of Djenné","Djenné.jpg",18,"Q15278644"],
 ["Sankoré Camii ve Medresesi","Sankore Madrasah","hist",16.77583,-3.00556,"","ancient center of learning in Timbuktu, Mali","","Sankoré Madrasah","Sankore Moske Timboektoe.JPG",28,"Q1265294"],
 ["Djinguereber Camii","Djinguereber Mosque","hist",16.77139,-3.01,"","mosque in Timbuktu, Mali","Djinguereber Camii","Djinguereber Mosque","Djingareiber cour.jpg",24,"Q2480949"],

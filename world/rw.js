@@ -1,4 +1,4 @@
-/* Rwanda · 7 yer · Vikidata (CC0) · 2026-12-07 */
+/* Rwanda · 7 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-rw"]=[
 ["Kigali Soykırım Anı Merkezi","Kigali Genocide Memorial","museum",-1.93089,30.06071,"","Memorial of the 1994 Genocide against the Tutsi in Rwanda","Kigali Soykırım Anı Merkezi","Kigali Genocide Memorial","אתר ההנצחה לרצח העם ברואנדה בקיגאלי 12.jpg",17,"Q6405906"],
 ["Bisesero Soykırım Anı Merkezi","Bisesero Genocide Memorial","museum",-2.192,29.3413,"","Memorial of the 1994 Genocide against the Tutsi in Rwanda","Bisesero Soykırım Anı Merkezi","Bisesero Genocide Memorial Centre","Bisesero Genocide Memorial - Near Karongi-Kibuye - Western Rwanda.jpg",14,"Q24964531"],

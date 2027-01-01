@@ -1,4 +1,4 @@
-/* Iceland · 15 yer · Vikidata (CC0) · 2026-12-07 */
+/* Iceland · 15 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-is"]=[
 ["Hallgrímskirkja","Hallgrímskirkja","hist",64.14194,-21.92694,"","church in Reykjavík, Iceland","","Hallgrímskirkja","Hallgrimskirkja mai 2026.jpg",43,"Q271466"],
 ["İzlanda Penis Müzesi","Icelandic Phallological Museum","museum",64.1485,-21.93578,"Reykjavík, İzlanda'da yer alan müze","museum in Reykjavík, Iceland","İzlanda Penis Müzesi","Icelandic Phallological Museum","Icelandic Phallological Museum visitors.jpg",41,"Q177174"],

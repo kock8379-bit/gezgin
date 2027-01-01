@@ -1,8 +1,8 @@
-/* Benin · 12 yer · Vikidata (CC0) · 2026-12-07 */
+/* Benin · 12 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-bj"]=[
 ["Abomey Kraliyet Sarayları","Royal Palaces of Abomey","hist",7.18556,1.98806,"","group of palaces in Africa","Abomey Kraliyet Sarayları","Royal Palaces of Abomey","Abomey 2006 1.jpg",39,"Q2425839"],
 ["São João Baptista d’Ajudá","São João Baptista d’Ajudá","hist",6.35889,2.09,"günümüzde Benin Cumhuriyeti'ndeki Dünya'nın en ufak sömürge alanı unvanını sahip bölge","Restored fort in Benin","São João Baptista d’Ajudá","Fort of São João Baptista de Ajudá","Fort of São João Baptista de Ajudá (1890).jpg",16,"Q1969968"],
-["Cotonou Cathedral","Cotonou Cathedral","hist",6.35634,2.43916,"","building in Africa","","Cotonou Cathedral","Cotonoucathedral.jpg",10,"Q2942229"],
+["Cotonou Cathedral","Cotonou Cathedral","hist",6.35634,2.43916,"","building in Africa","","Cotonou Cathedral","Cathédrale Notre-Dame-de-Miséricorde de Cotonou, Bénin 15.jpg",10,"Q2942229"],
 ["Royal Palace Museum","Royal Palace Museum","museum",6.46947,2.62519,"","museum in Benin","","Royal Palace, Porto-Novo","Honmé2.jpg",9,"Q2784858"],
 ["Alexandre Sènou Adandé Ethnographic Museum","Alexandre Sènou Adandé Ethnographic Museum","museum",6.4732,2.61744,"","ethnographic museum in Benin","","Alexandre Sènou Adandé Ethnographic Museum","Gate of Porto Novo ethnographic museum Benin Dec 2017.jpg",9,"Q4720905"],
 ["Ouidah Museum of History","Ouidah Museum of History","museum",6.35909,2.09006,"","museum in Benin","","Ouidah Museum of History","Chapel in Ouidah historical museum Benin Jan 2018 in January 2018.jpg",9,"Q7110333"],

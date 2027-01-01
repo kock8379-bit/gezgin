@@ -1,4 +1,4 @@
-/* Mauritania · 7 yer · Vikidata (CC0) · 2026-12-07 */
+/* Mauritania · 7 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-mr"]=[
 ["Ouadane, Chinguetti, Tichitt ve Oualata Antik Ksarları","Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata","hist",20.92889,-11.62361,"Moritanya da bir antik yapı","group of buildings in Mauritania","Ouadane, Chinguetti, Tichitt ve Oualata Antik Ksarları","Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata","مسجد شنقيط التاريخي.jpg",16,"Q2845953"],
 ["Aoudaghost","Aoudaghost","hist",17.42436,-10.41039,"","archaeological site in Mauritania","","Aoudaghost","Aoudaghost.png..jpg",21,"Q616309"],

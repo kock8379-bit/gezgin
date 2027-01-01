@@ -1,4 +1,4 @@
-/* Eritrea · 6 yer · Vikidata (CC0) · 2026-12-07 */
+/* Eritrea · 6 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-er"]=[
 ["Adulis","Adulis","hist",15.26361,39.66056,"","ancient city on the Red Sea","Adulis","Adulis","MapHymiariteKingdom.jpg",24,"Q378940"],
 ["Asmara Ulu Cami","Great Mosque of Asmara","hist",15.33889,38.94167,"","Islamic place of worship in Eritrea","Asmara Ulu Camii","Great Mosque of Asmara","Great Mosque (8351473351).jpg",21,"Q11957212"],

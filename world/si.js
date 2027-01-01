@@ -1,4 +1,4 @@
-/* Slovenia · 57 yer · Vikidata (CC0) · 2026-12-07 */
+/* Slovenia · 57 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-si"]=[
 ["Jože Plečnik'in Ljubljana'daki eserleri - İnsan Merkezli Kentsel Tasarım","The works of Jože Plečnik in Ljubljana – Human Centred Urban Design","hist",46.04333,14.50222,"","World Heritage site in Slovenia","Jože Plečnik'in Ljubljana'daki eserleri - İnsan Merkezli Kentsel Tasarım","The works of Jože Plečnik in Ljubljana – Human Centred Urban Design","Ljubljana (35814711775).jpg",24,"Q64494878"],
 ["Ljubljana Kalesi","Ljubljana Castle","hist",46.04871,14.50863,"","castle in Slovenia","","Ljubljana Castle","Ljubljanski grad in Grajski grič.jpg",32,"Q2075156"],
@@ -18,9 +18,9 @@ window.WP=window.WP||{};WP["w-si"]=[
 ["Raka Castle","Raka Castle","hist",45.92855,15.38579,"","Castel in South Slovenia","","Raka Castle","Raka front.jpg",13,"Q18530072"],
 ["Ljubljana Camii","Ljubljana Mosque","hist",46.06007,14.50289,"","mosque in Ljubljana, Slovenia","Ljubljana Camii","Ljubljana Mosque","Džamija Ljubljana 3.jpg",13,"Q6660940"],
 ["Bogenšperk Castle","Bogenšperk Castle","hist",46.0236,14.85824,"","castle in central Slovenia","","Bogenšperk Castle","Bogenšperk vhodna stran.JPG",12,"Q2046710"],
-["Kostanjevica Monastery","Kostanjevica Monastery","hist",45.94989,13.63659,"","monastery","","Kostanjevica Monastery","Kostanjevica-NG-Samostan.jpg",12,"Q914189"],
 ["Novo Mesto Cathedral","Novo Mesto Cathedral","hist",45.80336,15.16684,"","church in Novo Mesto, Slovenia","","Novo Mesto Cathedral","Kapiteljska cerkev (45798232335).jpg",12,"Q5429578"],
 ["Celje Cathedral","Celje Cathedral","hist",46.22706,15.26475,"","","","Celje Cathedral","Celje Cathedral 13.jpg",12,"Q10976749"],
+["Kostanjevica Monastery","Kostanjevica Monastery","hist",45.94989,13.63659,"","monastery","","Kostanjevica Monastery","Kostanjevica-NG-Samostan.jpg",12,"Q914189"],
 ["Assumption of Mary Church, Koper","Assumption of Mary Church, Koper","hist",45.54821,13.73027,"","church in Koper, Slovenia","","Assumption Cathedral, Koper","Koper, Eslovènia (agost 2013) - panoramio (1).jpg",12,"Q4810378"],
 ["Mokrice Castle","Mokrice Castle","hist",45.85839,15.67561,"","castle near Brežice, Slovenia","","Mokrice Castle","Mokrice Castle 43.jpg",11,"Q4280677"],
 ["Claustra Alpium Iuliarum","Claustra Alpium Iuliarum","hist",45.86361,14.11167,"","Italian region","","Claustra Alpium Iuliarum","Claustra Alpium Iuliarum locator map.jpg",11,"Q1098970"],
@@ -29,8 +29,8 @@ window.WP=window.WP||{};WP["w-si"]=[
 ["City Museum of Ljubljana","City Museum of Ljubljana","museum",46.047,14.5041,"","museum in Slovenia","","City Museum of Ljubljana","AuerspergovaPalaca-Ljubljana.JPG",10,"Q15645583"],
 ["Snežnik Kalesi","Snežnik Castle","hist",45.68268,14.46917,"","medieval Slovenian castle","","Snežnik Castle","Grad Sneznik prenovljen.jpg",10,"Q3397542"],
 ["Brežice Castle","Brežice Castle","hist",45.90162,15.59232,"","castle in Slovenia","","Brežice Castle","Brezice (12) (3981867866).jpg",10,"Q3402579"],
-["Velenje Castle","Velenje Castle","hist",46.35676,15.10998,"","castle in Slovenia","","Velenje Castle","Velenjski grad poleti.jpg",10,"Q6593195"],
 ["Ptuj Kalesi","Ptuj Castle","hist",46.42136,15.8677,"","Castle in Ptuj, Slovenia","","Ptuj Castle","View of Ptuj Castle 03.jpg",10,"Q7257119"],
+["Velenje Castle","Velenje Castle","hist",46.35676,15.10998,"","castle in Slovenia","","Velenje Castle","Velenjski grad poleti.jpg",10,"Q6593195"],
 ["Holy Trinity Church","Holy Trinity Church","hist",45.50966,13.90185,"","church in Hrastovlje, Slovenia","","Holy Trinity Church (Hrastovlje)","Hrastovlje, view of the Holy Trinity church from the Podpec tower.jpg",10,"Q1296934"],
 ["International Centre of Graphic Arts","International Centre of Graphic Arts","museum",46.05471,14.49301,"","museum in Ljubljana, Slovenia","","International Centre of Graphic Arts (Ljubljana)","",9,"Q23090920"],
 ["Brutti Palace","Brutti Palace","hist",45.54837,13.73083,"","18th-century mansion in Koper, Slovenia","","Brutti Mansion","Osrednja knjižnica Srečka Vilharja Koper.jpg",9,"Q4979878"],
@@ -45,8 +45,8 @@ window.WP=window.WP||{};WP["w-si"]=[
 ["St. Bassus's Church","St. Bassus's Church","hist",45.5451,13.73018,"","church building in Koper, Slovenia","","St. Bassus's Church","Koper-St.-Bassa-Kirche-(280711).jpg",8,"Q7587245"],
 ["Regional Museum of Koper","Regional Museum of Koper","museum",45.54826,13.72813,"","Museum in Koper, Slovenia","","Koper Regional Museum","Koper (30) (3957507831).jpg",7,"Q7309106"],
 ["Slovene Ethnographic Museum","Slovene Ethnographic Museum","museum",46.055,14.51614,"","museum in Ljubljana, Slovenia","","Slovene Ethnographic Museum","Slovenia Ethnographic Museum, Ljubljana.jpg",7,"Q12802993"],
-["Kresija Palace","Kresija Palace","hist",46.05082,14.50691,"","palace in Ljubljana","","Kresija Building","Kresija-Ljubljana.JPG",7,"Q5792650"],
 ["Belgramoni-Tacco Palace","Belgramoni-Tacco Palace","hist",45.54812,13.7281,"","","","Belgramoni–Tacco Mansion","6000 Koper, Slovenia - panoramio (10).jpg",7,"Q4882659"],
+["Kresija Palace","Kresija Palace","hist",46.05082,14.50691,"","palace in Ljubljana","","Kresija Building","Kresija-Ljubljana.JPG",7,"Q5792650"],
 ["Borl Castle","Borl Castle","hist",46.37462,16.0042,"","castle","","Borl Castle","Grad Borl3.jpg",7,"Q1010808"],
 ["Turjak Castle","Turjak Castle","hist",45.877,14.60728,"","castle in Slovenia","","Turjak Castle","Aerial image of Turjak Castle (view from the southwest).jpg",7,"Q1752873"],
 ["Strmol Castle","Strmol Castle","hist",46.26396,14.47861,"","castle in Upper Carniola, Slovenia","","Strmol Castle","Strmol Castle HDR-3.jpg",7,"Q3402549"],

@@ -1,4 +1,4 @@
-/* Cameroon · 8 yer · Vikidata (CC0) · 2026-12-07 */
+/* Cameroon · 8 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-cm"]=[
 ["Dja Doğa Siti","Dja Faunal Reserve","hist",3.0167,12.9833,"","reserve in Cameroon","Dja Doğa Siti","Dja Faunal Reserve","Mantelmangabe Dja.JPG",40,"Q843147"],
 ["Diy-Gid-Biy","Diy-Gid-Biy","hist",10.91667,13.83333,"","monument of Cameroon","Diy-Gid-Biy","Diy-Gid-Biy","",12,"Q5285004"],

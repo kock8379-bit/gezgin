@@ -1,7 +1,7 @@
-/* Vietnam · 48 yer · Vikidata (CC0) · 2026-12-07 */
+/* Vietnam · 48 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-vn"]=[
 ["Ha Long Koyu","Hạ Long Bay","hist",20.9,107.2,"","UNESCO World Heritage Site in Vietnam","Hạ Long Körfezi","Hạ Long Bay","Halong ensemble (colour corrected).jpg",87,"Q190128"],
-["Mỹ Sơn","Mỹ Sơn Sanctuary","hist",15.76324,108.12445,"","Hindu temple complex in Vietnam","Mỹ Sơn","Mỹ Sơn Sanctuary","2024 - Mỹ Sơn Sanctuary Temple E7 - img 01.jpg",55,"Q391406"],
+["Mỹ Sơn","Mỹ Sơn Sanctuary","hist",15.76324,108.12445,"","Cham temple complex and UNESCO World Heritage Site in Vietnam","Mỹ Sơn","Mỹ Sơn Sanctuary","Mỹ Sơn Vietnam Temple.jpg",56,"Q391406"],
 ["Thăng Long İmparatorluk Kalesi","Imperial Citadel of Thăng Long","hist",21.0325,105.83972,"","imperial citadel in Hanoi, Vietnam","Thăng Long İmparatorluk Kalesi","Imperial Citadel of Thăng Long","Main Gate - Citadel of Hanoi.jpg",43,"Q206219"],
 ["Ho Chi Minh Mozolesi","Ho Chi Minh Mausoleum","hist",21.03667,105.83472,"","national mausoleum in Hanoi, Vietnam","Ho Chi Minh Mozolesi","Ho Chi Minh Mausoleum","Lăng Bác - NKS.jpg",35,"Q874234"],
 ["Edebiyat Tapınağı","Temple of Literature","hist",21.02861,105.83556,"","complex of monuments in Hanoi","Edebiyat Tapınağı","Temple of Literature, Hanoi","Hanoi Temple of Literature.jpg",30,"Q1202019"],
@@ -11,14 +11,14 @@ window.WP=window.WP||{};WP["w-vn"]=[
 ["Hoi An Ancient Town","Hoi An Ancient Town","hist",15.87714,108.32863,"","The World Cultural Heritage in Vietnam","","Hội An Ancient Town","Boat by the water - Hoi An (16922189291).jpg",10,"Q5965459"],
 ["Imperial City of Hue","Imperial City of Hue","hist",16.46944,107.57778,"","walled enclosure within the citadel of Huế, Vietnam","","Imperial City of Huế","Citadel Hue.jpg",20,"Q10769129"],
 ["Savaş Kalıntıları Müzesi (Ho Chi Minh Kenti)","War Remnants Museum","museum",10.7795,106.692,"","military museum in Vietnam","Savaş Kalıntıları Müzesi (Ho Chi Minh Kenti)","War Remnants Museum","War Remnants Museum.jpg",19,"Q703871"],
-["Po Nagar","Po Nagar","hist",12.26528,109.19556,"","8th century Hindu temples complex in Nha Trang, Vietnam","Po Nagar","Po Nagar","04052023 Ponagar Hindu temples complex, Nha Trang Vietnam - 240.jpg",18,"Q600269"],
+["Po Nagar","Po Nagar","hist",12.26528,109.19556,"","8th century Cham temple complex in Bắc Nha Trang, Vietnam","Po Nagar","Po Nagar","04052023 Ponagar Hindu temples complex, Nha Trang Vietnam - 240.jpg",19,"Q600269"],
 ["Thiên Mụ Tapınağı","Thiên Mụ Temple","hist",16.4536,107.54481,"","Historical temple in Vietnam","Thiên Mụ Tapınağı","Thiên Mụ Temple","Exit gate of Thiên Mụ Pagoda.jpg",17,"Q975568"],
 ["One Pillar Pagoda","One Pillar Pagoda","hist",21.03588,105.83363,"","Historic Buddhist temple in Hanoi, Vietnam, dedicated to the deity Guanyin","","One Pillar Pagoda","Hanoi, Vietnam (12041825854).jpg",17,"Q1186292"],
 ["Hoa Lư","Hoa Lư Ancient Capital","hist",20.25528,105.95417,"","ancient capital of Vietnam","Hoa Lư (tarihî kent)","Hoa Lư Ancient Capital","Codohoalu2010k1.jpg",16,"Q2421186"],
 ["Vietnam Milli Güzel Sanatlar Müzesi","Vietnam National Museum of Fine Arts","museum",21.03056,105.83694,"","museum in Hanoi, Vietnam, showcasing Vietnam's fine arts from every historical period","Vietnam Millî Güzel Sanatlar Müzesi","Vietnam National Museum of Fine Arts","Vietnam National Museum of Fine Arts, Hanoi, Vietnam - 20131030-03.JPG",15,"Q3654706"],
+["Po Klong Garai Temple","Po Klong Garai Temple","hist",11.60183,108.94653,"","A 13th century Cham Hindu temple in southeastern Vietnam","","Po Klong Garai Temple","Po Klong Garai.jpg",15,"Q1069757"],
 ["Co Loa Citadel","Co Loa Citadel","hist",21.11341,105.87321,"","Archaeological site in Vietnam","","Citadel of Cổ Loa","Citadelle de Cổ Loa.jpg",15,"Q798059"],
 ["Saint Joseph Cathedral","Saint Joseph Cathedral","hist",21.0286,105.849,"","church in Hanoi, Vietnam","","St. Joseph's Cathedral, Hanoi","St. Joseph's Cathedral - 50129345872.jpg",14,"Q1923783"],
-["Po Klong Garai Temple","Po Klong Garai Temple","hist",11.60183,108.94653,"","A 13th century Cham Hindu temple in southeastern Vietnam","","Po Klong Garai Temple","Po Klong Garai.jpg",14,"Q1069757"],
 ["Vietnamese Women’s Museum","Vietnamese Women’s Museum","museum",21.02346,105.85162,"","museum in Hanoi dedicated to Vietnamese women","","Vietnamese Women's Museum","Vietnamese Women's Museum, Women's Fashion section.JPG",13,"Q10743287"],
 ["Trấn Quốc Pagoda","Trấn Quốc Pagoda","hist",21.0479,105.837,"","Buddhist temple in Hanoi","","Trấn Quốc Pagoda","Chùa Trấn Quốc, Hà Nội.jpg",13,"Q864770"],
 ["Museum of Ho Chi Minh City","Museum of Ho Chi Minh City","museum",10.77611,106.69972,"","museum in Ho Chi Minh, Vietnam","","Museum of Ho Chi Minh City","Bảo tàng Thành phố Hồ Chí Minh 7.jpg",12,"Q864767"],
@@ -39,13 +39,13 @@ window.WP=window.WP||{};WP["w-vn"]=[
 ["Sacred Heart Cathedral","Sacred Heart Cathedral","hist",12.68056,108.04506,"","church in Buôn Ma Thuột, Vietnam","","Sacred Heart Cathedral, Buôn Ma Thuột","Nhà thờ chính tòa Ban Ma Thuột.jpg",8,"Q20026052"],
 ["Queen of Peace Cathedral","Queen of Peace Cathedral","hist",10.38161,105.43963,"","church in Long Xuyên, Vietnam","","Queen of Peace Cathedral, Long Xuyên","Nhà thờ chính tòa Long Xuyên.jpg",8,"Q16480532"],
 ["Saigon Central Mosque","Saigon Central Mosque","hist",10.77622,106.70428,"","mosque in Ho Chi Minh City, Vietnam","","Saigon Central Mosque","Mosque in Ho Chi Minh City.jpg",8,"Q108864020"],
-["Bái Đính pagoda","Bái Đính pagoda","hist",20.27694,105.86278,"","Buddhist pagoda complex in Vietnam","","Bái Đính Pagoda","",8,"Q3360468"],
 ["Bút Tháp Temple","Bút Tháp Temple","hist",21.06083,106.0222,"","Buddhist temple in Vietnam","","Bút Tháp Temple","VN But Thap3 tango7174.jpg",8,"Q1091048"],
+["Bái Đính pagoda","Bái Đính pagoda","hist",20.27694,105.86278,"","Buddhist pagoda complex in Vietnam","","Bái Đính Pagoda","",8,"Q3360468"],
 ["Vietnam Museum of Revolution","Vietnam Museum of Revolution","museum",21.0253,105.8587,"","","","Vietnam Museum of Revolution","Vietnam Museum of Revolution.JPG",7,"Q5370340"],
 ["State Guest House","State Guest House","hist",21.02664,105.85528,"","Historical monument, Hanoi, Vietnam","","Tonkin Palace","Bắc Bộ phủ - 2022-09-02 01.jpg",7,"Q10743330"],
-["Ngọc Sơn Temple","Ngọc Sơn Temple","hist",21.03069,105.85239,"","Temple in Vietnam","","Ngọc Sơn Temple","Cổng đền Ngọc Sơn.jpg",7,"Q3517494"],
 ["Quán Thánh Temple","Quán Thánh Temple","hist",21.04311,105.83651,"","Taoist temple in Hanoi, Vietnam","","Quán Thánh Temple","Đền Quán Thánh.JPG",7,"Q5370148"],
 ["Vinh Trang Temple","Vinh Trang Temple","hist",10.36281,106.37375,"","Buddhist temple in Mỹ Tho, Vietnam","","Vĩnh Tràng Temple","Budai.jpg",7,"Q7932540"],
+["Ngọc Sơn Temple","Ngọc Sơn Temple","hist",21.03069,105.85239,"","Temple in Vietnam","","Ngọc Sơn Temple","Cổng đền Ngọc Sơn.jpg",7,"Q3517494"],
 ["Hue Museum of Royal Fine Arts","Hue Museum of Royal Fine Arts","museum",16.4713,107.5819,"","museum in Vietnam","","Huế Museum of Royal Fine Arts","Bảo tàng Cổ vật Cung đình Huế (15245479432).jpg",6,"Q5929149"],
 ["Presidential Palace Historical Site","Presidential Palace Historical Site","museum",21.0379,105.83355,"","ho Chi Minh's home in Hanoi","","Presidential Palace Historical Site","Ho Chi Minh House 1463237026 5317a7aaed.jpg",6,"Q5370392"]
 ];

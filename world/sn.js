@@ -1,4 +1,4 @@
-/* Senegal · 8 yer · Vikidata (CC0) · 2026-12-07 */
+/* Senegal · 8 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-sn"]=[
 ["Bassari Ülkesi","Bassari Country","hist",12.59333,-12.84583,"","World Heritage Site in Senegal","Bassari Ülkesi","Bassari Country","BedikVillage.jpg",29,"Q2916296"],
 ["IFAN Museum of African Arts","IFAN Museum of African Arts","museum",14.66331,-17.43807,"","art museum in Dakar, Senegal","","Théodore Monod African Art Museum","DakarMusée.jpg",13,"Q2629758"],

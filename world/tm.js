@@ -1,9 +1,9 @@
-/* Turkmenistan · 21 yer · Vikidata (CC0) · 2026-12-07 */
+/* Turkmenistan · 21 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-tm"]=[
 ["Merv","Merv","hist",37.66278,62.1925,"Türkmenistan'da kent","archaeological site in Turkmenistan","Merv","Merv","Merv City Walls (10) (44747325714).jpg",72,"Q193325"],
 ["Türkmenbaşı Ruhy Camii","Türkmenbaşy Mosque","hist",38.01778,58.25278,"","mosque and mausoleum in Ashgabat, Turkmenistan","Türkmenbaşı Ruhi Camii","Türkmenbaşy Ruhy Mosque","Rustam Minnikhanov's trip to Turkmenistan 2008 11.jpg",24,"Q558159"],
+["Konur Tepe","Gonur Depe","hist",38.21333,62.0375,"","archaeological site in Turkmenistan","Konur Tepe","Gonur Depe","Gonur ruins.jpg",22,"Q3110595"],
 ["Ertuğrul Gazi Camii","Ertuğrul Gazi Mosque","hist",37.93306,58.39889,"","mosque in Ashgabat, Turkmenistan","Ertuğrul Gazi Camii","Ertuğrul Gazi Mosque","Ertugrul Gazi Mosque (12) (45999846362).jpg",21,"Q993863"],
-["Konur Tepe","Gonur Depe","hist",38.21333,62.0375,"","archaeological site in Turkmenistan","Konur Tepe","Gonur Depe","Gonur ruins.jpg",21,"Q3110595"],
 ["Altıntepe, Türkmenistan","Altyndepe","hist",36.85792,60.43238,"","archaeological site in Turkmenistan","Altıntepe, Türkmenistan","Altyndepe","Altyndepe, Turkmenistan.jpg",20,"Q2559322"],
 ["Bağımsızlık Anıtı (Aşkabat)","Independence Monument, Ashgabat","hist",37.88119,58.38236,"","monument in Ashgabat, Turkmenistan","Bağımsızlık Anıtı (Aşkabat)","Independence Monument (Turkmenistan)","Ashgabat - panoramio.jpg",18,"Q3323339"],
 ["Türkmen Millî Halı Müzesi","Turkmen Carpet Museum","museum",37.92402,58.37788,"","Museums in Ashgabat, Turkmenistan","Türkmen Millî Halı Müzesi","Turkmen Carpet Museum","The largest carpet in the world.JPG",15,"Q1835821"],

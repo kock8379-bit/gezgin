@@ -1,4 +1,4 @@
-/* Panama · 8 yer · Vikidata (CC0) · 2026-12-07 */
+/* Panama · 8 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-pa"]=[
 ["Portobelo-San Lorenzo","fortifications on the Caribbean Side of Panama: Portobelo-San Lorenzo","hist",9.55389,-79.65583,"Panama'daki Dünya Mirası alanı","World Heritage site in Panama","Portobelo-San Lorenzo","Fortifications on the Caribbean Side of Panama: Portobelo-San Lorenzo","Portobelo.jpg",22,"Q3320082"],
 ["Panamá Viejo","Panamá Viejo","hist",9.00683,-79.48515,"arkeolojik alan","archaeological site","Panamá Viejo","Panamá Viejo","Torre de Panama Viejo.jpg",27,"Q712335"],

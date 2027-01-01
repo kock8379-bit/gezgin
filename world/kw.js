@@ -1,4 +1,4 @@
-/* Kuwait · 5 yer · Vikidata (CC0) · 2026-12-07 */
+/* Kuwait · 5 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-kw"]=[
 ["Grand Mosque","Grand Mosque","hist",29.36972,47.97833,"","mosque in Kuwait City, Kuwait","","Grand Mosque of Kuwait","Kuwait City Grand Mosque Exterior South Facade 5.jpg",19,"Q1432832"],
 ["Imam Hussein Mosque","Imam Hussein Mosque","hist",29.36972,47.97833,"","Mosque in Kuwait","","Imam Hussein Mosque (Kuwait)","Imam Hussein Mosque, Kuwait City 1980 01.jpg",10,"Q3906657"],

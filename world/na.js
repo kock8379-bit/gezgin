@@ -1,4 +1,4 @@
-/* Namibia · 5 yer · Vikidata (CC0) · 2026-12-07 */
+/* Namibia · 5 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-na"]=[
 ["Twyfelfontein","Twyfelfontein","hist",-20.59558,14.37258,"","rock art in Namibia","Twyfelfontein","Twyfelfontein","Rock Paintig Twyfelfontein Namibia.jpg",38,"Q754791"],
 ["Christuskirche","Christ Church, Windhoek","hist",-22.56778,17.08722,"","architectural structure","Christuskirche","Christ Church, Windhoek","Iglesia de Cristo, Windhoek, Namibia, 2018-08-04, DD 05.jpg",17,"Q1087458"],

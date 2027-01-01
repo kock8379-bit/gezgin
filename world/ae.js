@@ -1,10 +1,11 @@
-/* United Arab Emirates · 26 yer · Vikidata (CC0) · 2026-12-07 */
+/* United Arab Emirates · 27 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-ae"]=[
 ["Şeyh Zayed Camii","Sheikh Zayed Mosque","hist",24.412,54.474,"Arap emirlikleri","grand mosque in Abu Dhabi","Şeyh Zayid Camii","Sheikh Zayed Grand Mosque","Sheikh Zayed Mosque Silhouette.jpg",56,"Q695604"],
+["Cebel Faya","Jabal Al Fayah","hist",25.1114,55.83896,"","hill and archaeological site in the UAE","Cebel Faya","Jebel Faya","Jebel Faya.jpg",21,"Q6172505"],
 ["Louvre Abu Dabi Müzesi","Louvre Abu Dhabi","museum",24.533,54.40001,"","art museum in Abu Dhabi, United Arab Emirates","Louvre Abu Dabi Müzesi","Louvre Abu Dhabi","LouvreAD tree.jpg",36,"Q3176133"],
-["Cebel Faya","Jabal Al Fayah","hist",25.1114,55.83896,"","hill and archaeological site in the UAE","Cebel Faya","Jebel Faya","Jebel Faya.jpg",20,"Q6172505"],
 ["Wadi Wurayah","Wadi Wurayah","hist",25.4226,56.36346,"","wadi in UAE","","Wadi Wurayah","Wadi Wurayah - Lower course, just before the dam - 1.jpg",18,"Q2538723"],
 ["Museum of the Future","Museum of the Future","museum",25.21912,55.2821,"","exhibition space in the UAE","","Museum of the Future","Museum of the Future.jpg",22,"Q22948398"],
+["Guggenheim Abu Dabi","Guggenheim Abu Dhabi","museum",24.53951,54.39896,"","planned architectural structure","Guggenheim Abu Dabi","Guggenheim Abu Dhabi","Maquetas de edificios-abu dhabi-2011 (4).JPG",21,"Q1321116"],
 ["Jumeirah Mosque","Jumeirah Mosque","hist",25.23397,55.2655,"","Mosque in Dubai, United Arab Emirates","","Jumeirah Mosque","Jumeirah Mosque.jpg",16,"Q2298717"],
 ["Grand Mosque","Grand Mosque","hist",25.26444,55.29667,"","mosque in Dubai","","Grand Mosque of Dubai","Grand Mosque of Bur Dubai.jpg",16,"Q5594813"],
 ["Bastakiya","Al Bastakiya","museum",25.26389,55.3,"","neighborhood in Dubai, UAE","Bastakiya, Dubai","Al Bastakiya","Al Bastakiya Dubai.jpg",12,"Q2094764"],
@@ -18,11 +19,11 @@ window.WP=window.WP||{};WP["w-ae"]=[
 ["Sheikh Khalifa Bin Zayed Al Nahyan Mosque","Sheikh Khalifa Bin Zayed Al Nahyan Mosque","hist",24.226,55.747,"","Mosque in Al-Ain, Abu Dhabi, UAE","","Sheikh Khalifa Bin Zayed Al Nahyan Mosque","",8,"Q20424991"],
 ["Mary, Mother of Jesus Mosque","Mary, Mother of Jesus Mosque","hist",24.44992,54.38581,"","Mosque in Abu Dhabi","","Mary, Mother of Jesus Mosque","Mary, The Mother of Jesus Mosque (entrance view).png",8,"Q46850596"],
 ["Sheikh Zayed Mosque, Fujairah","Sheikh Zayed Mosque, Fujairah","hist",25.12608,56.32688,"","Mosque in Fujairah, United Arab Emirates","","Sheikh Zayed Mosque, Fujairah","1F0A2599.jpg",8,"Q55888134"],
+["BAPS Hindu Mandir, Abu Dhabi","BAPS Hindu Mandir, Abu Dhabi","hist",24.6165,54.73186,"","Hindu temple in UAE","","BAPS Hindu Mandir Abu Dhabi","BAPS Abu Dhabi Mandir.jpg",8,"Q48734707"],
 ["Hili Arkeoloji Parkı","Hili Archaeological Park","hist",24.29472,55.79389,"","archaeological park","Hili Arkeoloji Parkı","Hili Archaeological Park","Alley in Al Ain Oasis.JPG",8,"Q16892306"],
 ["Sharjah Art Museum","Sharjah Art Museum","museum",25.3614,55.387,"","art museum in United Arab Emirates","","Sharjah Art Museum","Sharjah Art Museum.jpg",7,"Q1835562"],
 ["Sheikha Salama mosque","Sheikha Salama mosque","hist",24.2228,55.7664,"","mosque in Al Ain, United Arab Emirares","","Sheikha Salama Mosque","",7,"Q16900033"],
 ["King Faisal Mosque, Sharjah","King Faisal Mosque, Sharjah","hist",25.34944,55.3875,"","famous mosque in Sharjah","","King Faisal Mosque, Sharjah","King Faisal Mosque, Sharjah.jpg",7,"Q63745654"],
-["BAPS Hindu Mandir, Abu Dhabi","BAPS Hindu Mandir, Abu Dhabi","hist",24.6165,54.73186,"","Hindu temple in UAE","","BAPS Hindu Mandir Abu Dhabi","BAPS Abu Dhabi Mandir.jpg",7,"Q48734707"],
 ["Saruq Al Hadid Archaeological Site","Saruq Al Hadid Archaeological Site","hist",24.66544,55.23929,"","archaeological site in Dubai","","Saruq Al Hadid","Saruq Al Hadid.jpg",7,"Q20423063"],
 ["Jebel Buhais","Jebel Buhais","hist",25.01667,55.78333,"","hill and archaeological site in the United Arab Emirates","","Jebel Buhais","Jebel Buhais 'Iron Age' building.jpg",7,"Q55117033"],
 ["Sharjah Museum of Islamic Civilization","Sharjah Museum of Islamic Civilization","museum",25.36492,55.38922,"","museum in United Arab Emirates","","Sharjah Museum of Islamic Civilization","Vladimir Medeyko and Dmitry Rozhkov in Sharjah, 16 July 2018 (2).jpg",6,"Q7489771"]

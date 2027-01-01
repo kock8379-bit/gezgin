@@ -1,4 +1,4 @@
-/* Qatar · 10 yer · Vikidata (CC0) · 2026-12-07 */
+/* Qatar · 10 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-qa"]=[
 ["Zübare","Zubarah","hist",25.98339,51.02722,"","ruined and deserted town in Qatar","Zübare","Zubarah","Ruins in Zubarah on a cloudy day.jpg",43,"Q2727469"],
 ["İslam Eserleri Müzesi, Doha","Museum of Islamic Art","museum",25.29502,51.53927,"","art museum in Doha, Qatar","İslam Eserleri Müzesi (Doha)","Museum of Islamic Art, Doha","IslamicArtMuseumDohaSkyline.jpg",28,"Q1148353"],

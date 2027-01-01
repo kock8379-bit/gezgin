@@ -1,4 +1,4 @@
-/* Paraguay · 10 yer · Vikidata (CC0) · 2026-12-07 */
+/* Paraguay · 10 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-py"]=[
 ["La Santísima Trinidad de Paraná","La Santísima Trinidad del Paraná","hist",-27.132,-55.702,"","historic Jesuit mission in Itapúa Department, Paraguay","La Santísima Trinidad de Paraná","La Santísima Trinidad de Paraná","Jesuit Missions of La Santísima Trinidad - panoramio (4).jpg",28,"Q1366015"],
 ["Jesús de Tavarangue Harabeleri","Jesús de Tavarangüé","hist",-27.056,-55.753,"","historic Jesuit mission in Itapúa Department, Paraguay","Jesús de Tavarangue Harabeleri","Ruins of Jesús de Tavarangue","J37 730 Jesús de Tavarangüe, colegio.jpg",27,"Q318338"],

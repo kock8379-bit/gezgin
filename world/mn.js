@@ -1,6 +1,6 @@
-/* Mongolia · 14 yer · Vikidata (CC0) · 2026-12-07 */
+/* Mongolia · 14 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-mn"]=[
-["Karakurum","Karakorum","hist",47.19753,102.82379,"Moğol İmparatorluğu'nun başkenti olarak 1220 yılında kurulan yerleşim","first capital of the Mongol empire, established in 1220","Karakurum","Karakorum","Karakorum Silver Tree.jpg",58,"Q62677"],
+["Karakurum","Karakorum","hist",47.19753,102.82379,"Moğol İmparatorluğu'nun başkenti olarak 1220 yılında kurulan yerleşim","first capital of the Mongol empire, established in 1220","Karakurum","Karakorum","Karakorum Silver Tree.jpg",59,"Q62677"],
 ["Moğol Altayları Petroglif Kompleksi","Petroglyphic Complexes of the Mongolian Altai","hist",49.33389,88.39528,"","prehistoric rock engravings and World Heritage site in western Mongolia","Moğol Altayları Petroglif Kompleksi","","Petroglyphic Complexes of the Altai, Mongolia.jpg",23,"Q4361429"],
 ["Erdene Zuu Manastırı","Erdene Zuu Monastery","hist",47.20167,102.84333,"","monastery","Erdene Zuu Manastırı","Erdene Zuu Monastery","Niebo nad budynkami klasztoru Erdene Dzuu 02.jpg",27,"Q1058965"],
 ["Ordu-Balık","Ordu-Baliq","hist",47.43111,102.65944,"Uygur Kağanlığı'nın aynı isimdeki başkentinde yer alan kale","archaeological site in Mongolia","Ordu-Balık","Ordu-Baliq","Ordu-baliq.jpg",23,"Q2475401"],

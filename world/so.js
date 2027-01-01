@@ -1,4 +1,4 @@
-/* Somalia · 8 yer · Vikidata (CC0) · 2026-12-07 */
+/* Somalia · 8 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-so"]=[
 ["İslam Dayanışma Camii","Mosque of Islamic Solidarity","hist",2.03583,45.3308,"Somali'de cami","Mosque in Mogadishu, Somalia","","Mosque of Islamic Solidarity","Mosque of Islamic Solidarity.jpeg",16,"Q2474798"],
 ["Ebu Bekir bin Fakhrüddin","Fakr ad-Din Mosque","hist",2.03347,45.34295,"Somali'de cami","mosque in Somalia","","Fakhr al-Din Mosque","Fakr Ud Din Mosque.jpg",15,"Q186169"],

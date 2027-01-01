@@ -1,4 +1,4 @@
-/* Suriname · 8 yer · Vikidata (CC0) · 2026-12-07 */
+/* Suriname · 8 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-sr"]=[
 ["Jodensavanne","Jodensavanne","hist",5.4312,-54.9823,"","human settlement","Jodensavanne","Jodensavanne","Jodensavanne.jpg",24,"Q648787"],
 ["Fort Zeelandia","Fort Zeelandia","hist",5.82528,-55.15,"","17th century Dutch fortress in Paramaribo, Suriname","","Fort Zeelandia (Paramaribo)","Zicht op buitenmuur aan de rivierzijde met zicht op bastion - Paramaribo - 20377866 - RCE.jpg",16,"Q656587"],

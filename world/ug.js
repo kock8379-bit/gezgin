@@ -1,4 +1,4 @@
-/* Uganda · 4 yer · Vikidata (CC0) · 2026-12-07 */
+/* Uganda · 4 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-ug"]=[
 ["Kasubi Mezarları","Kasubi Tombs","hist",0.32917,32.55333,"","Grass thatched round house containing the tombs and insignia of Mutesa I, and three northern subsequent rulers of Buganda","Kasubi Mezarları","Kasubi Tombs","Kasubi Tombs 20250815 1.jpg",57,"Q309426"],
 ["Kampala Mosque","Kampala Mosque","hist",0.3,32.63333,"","mosque in Uganda","","Uganda National Mosque","Gaddafi Mosque uganda.jpg",19,"Q4022677"],

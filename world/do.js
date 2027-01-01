@@ -1,4 +1,4 @@
-/* Dominican Republic · 7 yer · Vikidata (CC0) · 2026-12-07 */
+/* Dominican Republic · 7 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-do"]=[
 ["Ciudad Colonial","Colonial City of Santo Domingo","hist",18.473,-69.883,"","place in Distrito Nacional, Dominican Republic","Ciudad Colonial (Santo Domingo)","Ciudad Colonial (Santo Domingo)","Aerial view Ciudad Colonial Santo Domingo 09 2019 0067.jpg",20,"Q2470834"],
 ["Fortaleza Ozama","Fortaleza Ozama","hist",18.4732,-69.88171,"","early sixteenth-century fortress built by the Spaniards","","Fortaleza Ozama","Fortaleza Ozama RD 11 2017 6493.jpg",21,"Q2516819"],

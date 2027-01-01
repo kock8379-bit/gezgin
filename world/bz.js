@@ -1,4 +1,4 @@
-/* Belize · 9 yer · Vikidata (CC0) · 2026-12-07 */
+/* Belize · 9 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-bz"]=[
 ["Cuello","Cuello","hist",18.06667,-88.6,"","archaeological site in Belize","","Cuello","",17,"Q899503"],
 ["El Pilar","El Pilar","hist",17.24816,-89.15056,"","protected area","","El Pilar","Tzunuun El Pilar.jpg",14,"Q1324484"],

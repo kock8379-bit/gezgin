@@ -1,9 +1,9 @@
-/* Cyprus · 48 yer · Vikidata (CC0) · 2026-12-07 */
+/* Cyprus · 48 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-cy"]=[
 ["Hirokitya","Khirokitia","hist",34.79673,33.34372,"","archaeological site in Cyprus","Hirokitya","Khirokitia","Khirokitia2.jpg",49,"Q385086"],
 ["Trodos Bölgesi'ndeki Boyalı Kiliseler","Painted Churches in the Troödos Region","hist",34.92028,33.09583,"","10 churches and monasteries designated as one of Cyprus' UNESCO World Heritage Sites","Trodos Bölgesi'ndeki Boyalı Kiliseler","Painted Churches in the Troodos Region","Pedoulas Konstantin.jpg",35,"Q462702"],
 ["Lala Mustafa Paşa Camii","Lala Mustafa Pasha Mosque","hist",35.12489,33.94273,"Kuzey Kıbrıs'ın Gazimağusa kentinde kiliseden çevrilmiş cami","mosque in Northern Cyprus, former catholic cathedral","Lala Mustafa Paşa Camii (Mağusa)","Lala Mustafa Pasha Mosque","Famagusta 01-2017 img14 Lala Mustafa Pasha Mosque.jpg",44,"Q2047700"],
-["Salamis","Salamis","hist",35.1751,33.90359,"","historical state on Cyprus and archaeological site","Salamis","Salamis, Cyprus","Salamis.jpg",41,"Q767089"],
+["Salamis","Salamis","hist",35.1751,33.90359,"","historical state on Cyprus and archaeological site","Salamis","Salamis, Cyprus","Salamis.jpg",42,"Q767089"],
 ["Selimiye Camii","Saint Sophia Cathedral","hist",35.17639,33.36444,"","Gothic-style mosque in Northern Cyprus","Selimiye Camii (Lefkoşa)","Selimiye Mosque, Nicosia","Nicosia 01-2017 img20 View from Shacolas Tower.jpg",40,"Q1476251"],
 ["Kantara Kalesi","Kantara Castle","hist",35.4064,33.9233,"","fortification","Kantara Kalesi","Kantara Castle","Kantara castle 8.JPG",32,"Q1271457"],
 ["Hala Sultan Tekkesi","Hala Sultan Tekke","hist",34.88528,33.61001,"Güney Kıbrıs Rum Kesimi'nin Larnaka kentinde tarihi tekke","mosque in Cyprus","Hala Sultan Tekkesi","Hala Sultan Tekke","Larnaca 01-2017 img30 Salt Lake.jpg",30,"Q1570185"],
@@ -35,8 +35,8 @@ window.WP=window.WP||{};WP["w-cy"]=[
 ["Trooditissa Manastırı","Trooditissa Monastery","hist",34.9129,32.8383,"Kıbrıs, Trodos Dağları'nda bir manastır","monastery in Cyprus","Trooditissa Manastırı","Trooditissa Monastery","Troditissa Monastery 00910.jpg",10,"Q1330216"],
 ["Ganchvor Manastırı","Ganchvor monastery","hist",35.12731,33.93639,"","Armenian monastery in Cyprus","Ganchvor Manastırı","Ganchvor Monastery","Armenian Church, Famagusta (3).JPG",10,"Q4133388"],
 ["Larnaca District Archaeological Museum","Larnaca District Archaeological Museum","museum",34.9191,33.6334,"","Archaeological museum in Larnaca","","Larnaca District Archaeological Museum","Ausstellungssaal Archäologisches Museum Larnaka.JPG",9,"Q6489690"],
-["Surp Magar Manastırı","Sourp Magar","hist",35.2875,33.52222,"","Armenian monastery in Cyprus","Surp Magar Manastırı","Sourp Magar Monastery, Cyprus","Армянский монастырь.jpg",9,"Q7565217"],
 ["Agios Neophytos Monastery","Agios Neophytos Monastery","hist",34.8464,32.4462,"","monastery in Cyprus founded in the 12th century","","Agios Neophytos Monastery","Agios Neophytos Monastery Cyprus 01.jpg",9,"Q11739828"],
+["Surp Magar Manastırı","Sourp Magar","hist",35.2875,33.52222,"","Armenian monastery in Cyprus","Surp Magar Manastırı","Sourp Magar Monastery, Cyprus","Армянский монастырь.jpg",9,"Q7565217"],
 ["Akkavuk Mescidi","Akkavuk Masjid","hist",35.17972,33.36444,"","mosque in Nicosia","Akkavuk Mescidi","Akkavuk Mosque","",9,"Q20949018"],
 ["Turunçlu Camii","Turunçlu Mosque","hist",35.17592,33.36103,"Camii","mosque in North Nicosia, Northern Cyprus","Turunçlu Camii","Turunçlu Mosque","Turunçlu mosque.JPG",9,"Q24914491"],
 ["Karpasia","Karpasia","hist",35.61994,34.35175,"","ancient town in Cyprus","","Karpasia (town)","Karpasia - Agios Filon1.JPG",9,"Q1734309"],

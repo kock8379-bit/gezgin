@@ -1,4 +1,4 @@
-/* Cape Verde · 5 yer · Vikidata (CC0) · 2026-12-07 */
+/* Cape Verde · 5 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-cv"]=[
 ["Cidade Velha","Cidade Velha","hist",14.91667,-23.60417,"Santiago'da bulunan yerleşim yeri, Cape verde","oldest settlement in Cape Verde, and former capital of the territory","Cidade Velha","Cidade Velha","Cidade Velha-Bord de mer (2).jpg",54,"Q464913"],
 ["Fort Real de São Filipe","Fort Real de São Filipe","hist",14.91722,-23.60194,"","UNESCO World Heritage Site","","Forte Real de São Filipe","CidadeVelha-SaoFelipe2.jpg",11,"Q8962993"],

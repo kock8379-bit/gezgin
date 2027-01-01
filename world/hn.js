@@ -1,4 +1,4 @@
-/* Honduras · 5 yer · Vikidata (CC0) · 2026-12-07 */
+/* Honduras · 5 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-hn"]=[
 ["Copán","Copán","hist",14.83796,-89.14244,"","maya archaeological site in western Honduras","Copán","Copán","Copán Stela B.jpg",57,"Q214827"],
 ["Immaculate Conception Cathedral, Comayagua","Immaculate Conception Cathedral, Comayagua","hist",14.46019,-87.6407,"","cathedral in Comayagua, Honduras","","Immaculate Conception Cathedral, Comayagua","CATEDRAL DE COMAYAGUA circa 2008.JPG",10,"Q2942492"],

@@ -1,4 +1,4 @@
-/* Ghana · 42 yer · Vikidata (CC0) · 2026-12-07 */
+/* Ghana · 42 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-gh"]=[
 ["Asante Geleneksel Yapıları","Asante Traditional Buildings","hist",6.40111,-1.62583,"","group of structures and buildings","Asante Geleneksel Yapıları","Asante Traditional Buildings","Gold Coast Map 1896.jpg",34,"Q1141003"],
 ["Elmina Kalesi","Elmina Castle","hist",5.08274,-1.34821,"","fortified colonial trading post in Ghana","Elmina Kalesi","Elmina Castle","Elmina Castle - Ghana.jpg",35,"Q55264655"],
@@ -7,7 +7,7 @@ window.WP=window.WP||{};WP["w-gh"]=[
 ["Osu Kalesi","Osu Castle","hist",5.54689,-0.18353,"","coastal castle in Osu, Accra, Ghana, built by Denmark-Norway in the 1660s as a slave-trading fort; served as capital of the Danish Gold Coast and later as British colonial seat of government; UNESCO World Heritage Site since 1979","Osu Kalesi","Osu Castle","Osu Castle (also known as Fort Christiansborg or Christiansborg Castle) in Accra, Ghana.jpg",27,"Q1082964"],
 ["National Museum of Ghana","National Museum of Ghana","museum",5.55675,-0.20613,"","material cultural heritage site in Ghana","","National Museum of Ghana","Museum Ground floor from 1st floor.jpg",21,"Q1967472"],
 ["Cape Coast Kalesi","Cape Coast Castle","hist",5.10358,-1.24125,"","former fortified colonial trading post in Ghana","Cape Coast Kalesi","Cape Coast Castle","Cape coast castle II.JPG",21,"Q1254826"],
-["Prinzenstein Kalesi","Fort Prinzenstein","hist",5.9107,0.99187,"","fortified colonial trade post in Ghana","Prinzenstein Kalesi","Fort Prinzenstein","Fort Prinzenstein in Keta.jpg",15,"Q1438675"],
+["Prinzenstein Kalesi","Fort Prinzenstein","hist",5.9107,0.99187,"","fortified colonial trade post in Ghana","Prinzenstein Kalesi","Fort Prinzenstein","Fort Prinzenstein in Keta.jpg",16,"Q1438675"],
 ["Kwame Nkrumah Mausoleum","Kwame Nkrumah Mausoleum","hist",5.54444,-0.20278,"","location of Kwame Nkrumah's tomb","","Kwame Nkrumah Memorial Park","Kwame nkrumah grave accra ghana.jpg",15,"Q13848097"],
 ["São Sebastião de Xama Kalesi","Fort São Sebastião de Xama","hist",5.01082,-1.6292,"","former fortified colonial trading post in Ghana","São Sebastião de Xama Kalesi","Fort São Sebastião de Xama","Fort St. Sebastian (Shama, Ghana 2013).jpg",14,"Q1318387"],
 ["Amsterdam Kalesi, Gana","Fort Amsterdam","hist",5.19237,-1.09312,"","fortidied colonial trading post in Kormantin, Ghana","Amsterdam Kalesi, Gana","Fort Amsterdam, Ghana","FortAmsterdamCormantine.JPG",13,"Q478784"],
@@ -20,8 +20,8 @@ window.WP=window.WP||{};WP["w-gh"]=[
 ["Goede Hoop Kalesi (Gana)","Fort Goede Hoop","hist",5.3874,-0.4898,"","material cultural heritage site in Ghana","Goede Hoop Kalesi (Gana)","Fort Goede Hoop, Ghana","Overzicht binnenplaats naar de achtergevel - Senya Beraku - 20375244 - RCE.jpg",10,"Q1963564"],
 ["Sabır Kalesi","Fort Patience","hist",5.28615,-0.72812,"","Dutch-built fort in Apam, Ghana","Sabır Kalesi","Fort Patience","Overzicht bovenop hoekpunt rechts voor - Apam - 20375238 - RCE.jpg",10,"Q954593"],
 ["Dixcove Kalesi","Fort Metal Cross","hist",4.79342,-1.94504,"","former fortified colonial trading post in Ghana","Dixcove Kalesi","Fort Metal Cross","Fort Metal Cross.jpg",10,"Q1427246"],
-["Fredensborg Kalesi","Fort Fredensborg","hist",5.74464,0.18333,"","building in Ghana","Fredensborg Kalesi","Fort Fredensborg","The National Archives UK - CO 1069-34-28-2-001.jpg",10,"Q11970014"],
 ["Ussher Kalesi","Ussher Fort","hist",5.5385,-0.2082,"","former colonial fortified trading post in Ghana","Ussher Kalesi","Ussher Fort","Crevecoeur and James Fort.png",10,"Q2424003"],
+["Fredensborg Kalesi","Fort Fredensborg","hist",5.74464,0.18333,"","building in Ghana","Fredensborg Kalesi","Fort Fredensborg","The National Archives UK - CO 1069-34-28-2-001.jpg",10,"Q11970014"],
 ["Manhyia Palace","Manhyia Palace","museum",6.70348,-1.61579,"","The official Palace of the Asantehene in Ghana","","Manhyia Palace","Manhyia Palace Museum.jpg",9,"Q6749385"],
 ["Elmina Java Museum","Elmina Java Museum","museum",5.0995,-1.3468,"","museum in Elmina, Central Region of Ghana","","Elmina Java Museum","Elmina Java Museum sign.jpg",9,"Q15045463"],
 ["Apollonia Kalesi","Fort Apollonia","hist",4.987,-2.59,"","material cultural heritage site in Ghana","Apollonia Kalesi","Fort Apollonia","Fort Apollonia 001.jpg",9,"Q2159452"],

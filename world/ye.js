@@ -1,12 +1,12 @@
-/* Yemen · 28 yer · Vikidata (CC0) · 2026-12-07 */
+/* Yemen · 28 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-ye"]=[
 ["Saba Antik Krallığı'nın Simge Yapıları, Marib","Landmarks of the Ancient Kingdom of Saba","hist",15.42677,45.33523,"","World Heritage Site in Yemen","Saba Antik Krallığı'nın Simge Yapıları, Marib","Landmarks of the Ancient Kingdom of Saba, Marib","Barran Temple.jpg",18,"Q116943542"],
 ["San'a Ulu Cami","Great Mosque of Sana'a","hist",15.35309,44.21493,"","mosque in Sanaa, Yemen","San'a Ulu Camii","Great Mosque of Sanaa","Old City, Sana'a, Yemen (15335600470).jpg",22,"Q2548705"],
+["Old Sana'a","Old Sana'a","hist",15.3551,44.2145,"","fortified city in Yemen","","Old City of Sana'a","View of Old Sana'a, Yemen, Jan. 2009.jpg",10,"Q12220316"],
 ["Zafar","Zafar","hist",14.2139,44.40287,"","human settlement in Yemen","","Zafar, Yemen","Zafar engl simple.jpg",20,"Q140131"],
 ["Shabwa","Shabwa","hist",15.36889,47.02361,"","ancient city in Yemen; former capital of the Kingdom of Hadramaut","","Shabwa","Yémen-104.JPG",18,"Q2005211"],
 ["Timna","Timna","hist",15.00167,45.81583,"","human settlement in Yemen","","Timna","",18,"Q1533048"],
 ["Al Saleh Mosque","Al Saleh Mosque","hist",15.3258,44.2077,"","mosque in Sana'a, Yemen","","Al-Saleh Mosque","Al Saleh Mosque - Sana'a 2013.jpg",17,"Q4115837"],
-["Old Sana'a","Old Sana'a","hist",15.3551,44.2145,"","fortified city in Yemen","","Old City of Sana'a","View of Old Sana'a, Yemen, Jan. 2009.jpg",8,"Q12220316"],
 ["Avvam Tapınağı","Temple of Awwam","hist",15.40442,45.35584,"","Archaeological site in Yemen","Avvam Tapınağı","Temple of Awwam","Bar'an temple 1986-1.jpg",15,"Q791823"],
 ["El-Muhzar Camii","Al-Muhdhar Mosque","hist",16.05452,48.99838,"Yemen'deki tarihi bir cami","Historic mosque in Tarim, Yemen","El-Muhzar Camii","Al-Muhdhar Mosque","Minaret Al Muhdhar Mosque Tarim Yemen.jpg",14,"Q10951815"],
 ["Sirvah","Sirwah","hist",15.45178,45.01812,"","ancient city in Yemen","Sirvah","Sirwah","Jemen Sirwah 04.JPG",14,"Q130254"],
@@ -21,9 +21,9 @@ window.WP=window.WP||{};WP["w-ye"]=[
 ["Barran Tapınağı","Barran Temple","hist",15.40321,45.34312,"","Sabean temple in Yemen","Barran Tapınağı","Bar'an Temple","Baran Temple.jpg",9,"Q16120623"],
 ["Al-Asha'ir Mosque","Al-Asha'ir Mosque","hist",14.19519,43.31668,"cami","Mosque","","Al-Asha'ir Mosque","30 Zabid (15).jpg",8,"Q12204201"],
 ["Al-Ashrafiya Madrasa","Al-Ashrafiya Madrasa","hist",13.56937,44.0109,"","A historic Islamic school, mosque, and Khanqah in the city of Taiz. It was built by the seventh king of the Rasulid dynasty, Sultan Al-Malik Al-Ashraf Ismail ibn Al-Abbas, in the year 800 AH (corresponding to 1397 AD).","","Ashrafiya Mosque","Domes of the Ashrafiya Mosque in Taiz.jpg",8,"Q12204203"],
-["Talha Mosque","Talha Mosque","hist",15.35389,44.2125,"","mosque in Yemen","","Talha Mosque","사나 모스크.png",8,"Q13668727"],
-["Al-Hadi Mosque","Al-Hadi Mosque","hist",16.93889,43.76502,"","mosque located in Sa'da - Yemen","","Al-Hadi Mosque","Mosque in Sa'dah.jpg",8,"Q20410540"],
 ["Aidrus Mosque","Aidrus Mosque","hist",12.7724,45.0364,"","mosque in Crater, Aden, Yemen","","Aidrus Mosque","جامع العيدروس (15983).jpg",8,"Q16207731"],
+["Al-Hadi Mosque","Al-Hadi Mosque","hist",16.93889,43.76502,"","mosque located in Sa'da - Yemen","","Al-Hadi Mosque","Mosque in Sa'dah.jpg",8,"Q20410540"],
+["Talha Mosque","Talha Mosque","hist",15.35389,44.2125,"","mosque in Yemen","","Talha Mosque","사나 모스크.png",8,"Q13668727"],
 ["Arim","Ancient Dam of Ma’rib","hist",15.40334,45.26619,"","ancient dam and archaeological site in Yemen","","","Jemen1988-022 hg.jpg",8,"Q119047189"],
 ["Al-Maashiq Palace","Al-Maashiq Palace","hist",12.76444,45.05417,"","building in Yemen","","Al-Maashiq Palace","",7,"Q24951022"],
 ["Fort Al-Ghwayzi","Fort Al-Ghwayzi","hist",14.55838,49.13646,"","Historical fort in Mukalla","","Al-Ghwayzi Fortress","Al-Gwayzi Fort.jpg",7,"Q12208348"],

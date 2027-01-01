@@ -1,4 +1,4 @@
-/* Estonia · 42 yer · Vikidata (CC0) · 2026-12-07 */
+/* Estonia · 42 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-ee"]=[
 ["Toompea Kalesi","Toompea Castle","hist",59.43556,24.73722,"","castle in Tallinn, Estonia","Toompea Kalesi","Toompea Castle","Toompea linnus.jpg",43,"Q859010"],
 ["Hermann Kalesi","Hermann Castle","hist",59.37583,28.20139,"","castle in Narva, Estonia","Hermann Kalesi","Hermann Castle","Narva asv2022-04 img09 Castle.jpg",40,"Q660001"],

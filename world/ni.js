@@ -1,6 +1,6 @@
-/* Nicaragua · 7 yer · Vikidata (CC0) · 2026-12-07 */
+/* Nicaragua · 7 yer · Vikidata (CC0) · 2027-01-01 */
 window.WP=window.WP||{};WP["w-ni"]=[
-["Léon Katedrali","León Cathedral","hist",12.435,-86.8781,"","cathedral in Nicaragua","Léon Katedrali (Nikaragua)","León Cathedral, Nicaragua","Nicaragua 2017-03-13 (32976253324).jpg",34,"Q48605"],
+["Léon Katedrali","León Cathedral","hist",12.435,-86.8781,"","cathedral in Nicaragua","Léon Katedrali (Nikaragua)","León Cathedral, Nicaragua","Nicaragua 2017-03-13 (32976253324).jpg",35,"Q48605"],
 ["Ruínas de León Viejo","Ruínas de León Viejo","hist",12.40055,-86.6178,"","archaeological site in Nicaragua","León Viejo","León Viejo","Leon Viejo - panoramio.jpg",29,"Q1422898"],
 ["Old Cathedral of Managua","Old Cathedral of Managua","hist",12.15635,-86.27135,"","Catholic church building in Managua, Nicaragua","","Old Cathedral of Managua","Antigua catedral de Managua (cropped).jpg",14,"Q1542099"],
 ["Fortress of the Immaculate Conception","Fortress of the Immaculate Conception","hist",11.01923,-84.39672,"","fortress in southern Nicaragua","","Fortress of the Immaculate Conception","El castillo fortress.jpg",9,"Q3847804"],
