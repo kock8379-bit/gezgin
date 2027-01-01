@@ -2847,5 +2847,38 @@
   "lon": 28.94417,
   "foto": "",
   "wiki": "en:Kasım Agha Mosque"
+ },
+ {
+  "id": "pera-levanten",
+  "url": "/rota/pera-levanten/",
+  "ad": "Pera’nın Levanten izleri",
+  "sehir": "İstanbul",
+  "alt": "4 durak · 1,2 km · ~1 saat (içeri girmeden)",
+  "lat": 41.03026,
+  "lon": 28.97598,
+  "foto": "",
+  "wiki": "en:Church of St. Anthony of Padua, Istanbul"
+ },
+ {
+  "id": "kandilli-rasathane",
+  "url": "/rota/kandilli-rasathane/",
+  "ad": "Kandilli ve Rasathane",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 2,5 km · ~1 saat",
+  "lat": 41.06967,
+  "lon": 29.05872,
+  "foto": "",
+  "wiki": "en:Kandilli, Üsküdar"
+ },
+ {
+  "id": "findikli-kabatas",
+  "url": "/rota/findikli-kabatas/",
+  "ad": "Fındıklı–Kabataş sahili",
+  "sehir": "İstanbul",
+  "alt": "3 durak · 1,0 km · ~45 dakika",
+  "lat": 41.033,
+  "lon": 28.9916,
+  "foto": "",
+  "wiki": "en:Mimar Sinan Fine Arts University"
  }
 ]

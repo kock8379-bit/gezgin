@@ -1,0 +1,19 @@
+{
+ "id": "kandilli-rasathane",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "KANDİLLİ · 3 DURAK",
+ "baslik": "Kandilli: Boğaz kıyısından rasathane tepesine",
+ "kisa": "Kandilli ve Rasathane",
+ "giris": "Sakin bir Boğaz iskelesinden bir Osmanlı prensesinin sarayına, oradan Türkiye’nin depremlerini izleyen rasathaneye. Yol bir süre yokuş yukarı çıkıyor.",
+ "aciklama": "İstanbul Kandilli yürüyüş rotası: Kandilli İskelesi, Adile Sultan Sarayı ve Kandilli Rasathanesi. Üsküdar için harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat",
+ "duraklar": [
+  {"ad": "Kandilli İskelesi", "lat": 41.074094, "lon": 29.058245, "wiki": "en:Kandilli, Üsküdar",
+   "metin": "Boğaz’ın Anadolu yakasında, Üsküdar’a bağlı sahil semti. Şehrin içinde kalmış koruluklara ev sahipliği yapar."},
+  {"ad": "Adile Sultan Sarayı", "lat": 41.072157, "lon": 29.058111, "wiki": "en:Adile Sultan Palace",
+   "metin": "Osmanlı prensesi Adile Sultan’ın eski sarayı. Adile Sultan yapıyı okul olarak kullanılması için devlete bağışladı; burada Osmanlı’nın ilk kız liselerinden Kandilli Kız Lisesi eğitim verdi. Bugün kültür merkezi."},
+  {"ad": "Kandilli Rasathanesi", "lat": 41.062747, "lon": 29.059793, "wiki": "en:Kandilli Observatory",
+   "metin": "1868’de Rasathane-i Âmire adıyla kuruldu; 1909’da 31 Mart Vakası’nda tahrip oldu ve buradaki tepede sistemli çalışmalar 1911’de başladı. 1982’den beri Boğaziçi Üniversitesi’ne bağlı, ağırlıkla deprem bilimiyle uğraşıyor."}
+ ]
+}

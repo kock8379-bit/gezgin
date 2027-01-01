@@ -1,0 +1,21 @@
+{
+ "id": "pera-levanten",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "PERA · 4 DURAK",
+ "baslik": "Pera’nın Levanten izleri: kiliseler ve efsane otel",
+ "kisa": "Pera’nın Levanten izleri",
+ "giris": "İstiklal’in kalabalığından birkaç adım ötede Avrupalı mimarların bıraktığı kiliseler ve Orient Express yolcularının oteli. Kısa, kolay bir yürüyüş; sonu yokuş aşağı.",
+ "aciklama": "Pera yürüyüş rotası: Sent Antuan Kilisesi, Pera Palas Oteli, Santa Maria Draperis ve Kırım Kilisesi. Beyoğlu için harita ve yol tarifi.",
+ "sure": "yaklaşık 1 saat (içeri girmeden)",
+ "duraklar": [
+  {"ad": "Sent Antuan Kilisesi", "lat": 41.032276, "lon": 28.977198, "wiki": "en:Church of St. Anthony of Padua, Istanbul",
+   "metin": "İstanbul’un en büyük Katolik kilisesi. Mimar Giulio Mongeri’nin tasarladığı neo-gotik yapı 1906–1912 arasında İstiklal Caddesi üzerinde inşa edildi."},
+  {"ad": "Pera Palas Oteli", "lat": 41.031048, "lon": 28.973474, "wiki": "en:Pera Palace Hotel",
+   "metin": "Orient Express yolcularını ağırlamak için yapıldı: inşaatı 1892’de başladı, açılış balosu 1895’te verildi. Mimarı Alexandre Vallaury; saraylar dışında Osmanlı’da elektrikle çalışan ilk bina olarak bilinir."},
+  {"ad": "Santa Maria Draperis Kilisesi", "lat": 41.030099, "lon": 28.976152, "wiki": "en:Church of St. Mary Draperis, Istanbul",
+   "metin": "İstanbul’un en eski Katolik cemaatlerinden birine ait; kuruluşu 1584’e uzanır. Bugün İstiklal Caddesi 215 numarada."},
+  {"ad": "Kırım Kilisesi", "lat": 41.027611, "lon": 28.977082, "wiki": "en:Crimea Memorial Church",
+   "metin": "Kırım Savaşı’nda ölen İngiliz askerlerinin anısına, Sultan Abdülmecid’in bağışladığı arsada 1858–1868 arasında yapıldı. Gotik üsluplu yapının mimarı George Edmund Street."}
+ ]
+}

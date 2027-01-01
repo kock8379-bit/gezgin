@@ -1,0 +1,19 @@
+{
+ "id": "findikli-kabatas",
+ "sehir": "İstanbul",
+ "rehber": "istanbul",
+ "ust": "FINDIKLI · 3 DURAK",
+ "baslik": "Fındıklı’dan Dolmabahçe’ye: Sinan’dan Balyan’a",
+ "kisa": "Fındıklı–Kabataş sahili",
+ "giris": "Osman Hamdi Bey’in kurduğu sanat okulundan Mimar Sinan’ın bir camisine, oradan Balyan’ın Boğaz kıyısındaki camisine. Düz, sahil boyunca kolay bir yürüyüş.",
+ "aciklama": "Fındıklı–Kabataş yürüyüş rotası: Mimar Sinan Güzel Sanatlar Üniversitesi, Molla Çelebi Camii ve Dolmabahçe Camii. Harita ve yol tarifi.",
+ "sure": "yaklaşık 45 dakika",
+ "duraklar": [
+  {"ad": "Mimar Sinan Güzel Sanatlar Üniversitesi", "lat": 41.030054, "lon": 28.989136, "wiki": "en:Mimar Sinan Fine Arts University",
+   "metin": "Kökü, ressam ve arkeolog Osman Hamdi Bey’in kurduğu Sanayi-i Nefise Mektebi’ne dayanır; okul 1883’te 20 öğrenciyle derslere başladı. Bugün Fındıklı’da, Boğaz kıyısında."},
+  {"ad": "Molla Çelebi (Fındıklı) Camii", "lat": 41.032162, "lon": 28.990538, "wiki": "en:Molla Çelebi Mosque",
+   "metin": "Anadolu Kazaskeri Mehmed Vusûlî Efendi’nin (Molla Çelebi) yaptırdığı bu cami Mimar Sinan’ın eseri. Külliyeden günümüze yalnız cami ulaştı; hamamı 1957’de yol genişletilirken yıkıldı."},
+  {"ad": "Dolmabahçe Camii", "lat": 41.036775, "lon": 28.995123, "wiki": "en:Dolmabahçe Mosque",
+   "metin": "Bezmiâlem Valide Sultan yaptırmaya başladı, ölümünden sonra oğlu Sultan Abdülmecid tamamlattı. Mimarı Garabet Balyan; 1855’te ibadete açıldı."}
+ ]
+}
